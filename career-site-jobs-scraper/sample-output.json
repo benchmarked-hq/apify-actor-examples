@@ -1,0 +1,62 @@
+[
+  {
+    "jobId": "2a55d6c9-c564-443a-be3e-a3851db5a93b",
+    "title": "Account Executive - Commercial, Spotify Technology",
+    "company": "Spotify",
+    "ats": "lever",
+    "companyToken": "spotify",
+    "location": "New York, NY",
+    "locations": [
+      "New York, NY"
+    ],
+    "country": "US",
+    "isRemote": false,
+    "workplaceType": "Hybrid",
+    "department": "Operations and Business Support",
+    "team": "Platform",
+    "employmentType": "Full-time",
+    "postedAt": "2026-10-23T15:00:40.768Z",
+    "updatedAt": null,
+    "salaryMin": 87069,
+    "salaryMax": 124385,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "YEAR",
+    "salaryText": "$87,069-$124,385",
+    "salarySource": "description",
+    "description": "Spotify Technology is our business-to-business software team, helping organizations improve how they build and deliver software. Our products, including Backstage Portal, Confidence, and Xirp, support developers and AI-powered systems as th…",
+    "jobUrl": "https://jobs.lever.co/spotify/2a55d6c9-c564-443a-be3e-a3851db5a93b",
+    "applyUrl": "https://jobs.lever.co/spotify/2a55d6c9-c564-443a-be3e-a3851db5a93b/apply",
+    "sourceUrl": "https://jobs.lever.co/spotify",
+    "scrapedAt": "2026-12-03T21:23:01.384Z"
+  },
+  {
+    "jobId": "2d67c471-9015-41c0-a041-b982ec4a14fd",
+    "title": "Account Executive - Commercial, Spotify Technology",
+    "company": "Spotify",
+    "ats": "lever",
+    "companyToken": "spotify",
+    "location": "London",
+    "locations": [
+      "London"
+    ],
+    "country": "GB",
+    "isRemote": false,
+    "workplaceType": "Hybrid",
+    "department": "Operations and Business Support",
+    "team": "Platform",
+    "employmentType": "Full-time",
+    "postedAt": "2026-10-23T21:51:17.203Z",
+    "updatedAt": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryPeriod": null,
+    "salaryText": null,
+    "salarySource": null,
+    "description": "Spotify Technology is our business-to-business software team, helping organizations improve how they build and deliver software. Our products, including Backstage Portal, Confidence, and Xirp, support developers and AI-powered systems as th…",
+    "jobUrl": "https://jobs.lever.co/spotify/2d67c471-9015-41c0-a041-b982ec4a14fd",
+    "applyUrl": "https://jobs.lever.co/spotify/2d67c471-9015-41c0-a041-b982ec4a14fd/apply",
+    "sourceUrl": "https://jobs.lever.co/spotify",
+    "scrapedAt": "2026-12-03T21:23:01.385Z"
+  }
+]

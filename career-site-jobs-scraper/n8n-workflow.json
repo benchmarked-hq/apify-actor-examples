@@ -1,0 +1,55 @@
+{
+  "name": "Career Site Jobs Scraper (Greenhouse, Lever, Ashby, Workday) (Benchmarked, Apify)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "abea21a5-32fc-5e52-971b-21146e9def3d",
+      "name": "When clicking \"Execute workflow\"",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/benchmarked~career-site-jobs-scraper/run-sync-get-dataset-items",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"companies\": [\n    \"https://boards.greenhouse.io/airbnb\",\n    \"https://jobs.lever.co/spotify\",\n    \"https://jobs.ashbyhq.com/ramp\"\n  ],\n  \"maxJobsPerCompany\": 20\n}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "id": "7d0bb9fe-74f7-5393-b6e7-72680bba1016",
+      "name": "Run on Apify",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        240,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "When clicking \"Execute workflow\"": {
+      "main": [
+        [
+          {
+            "node": "Run on Apify",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}
