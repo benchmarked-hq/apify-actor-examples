@@ -1,0 +1,55 @@
+{
+  "name": "Indeed Jobs Scraper (Benchmarked, Apify)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "0719c5f9-32cb-5de9-ae28-b8ddf914c7fa",
+      "name": "When clicking \"Execute workflow\"",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/benchmarked~indeed-jobs-scraper/run-sync-get-dataset-items",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"keywords\": \"software engineer\",\n  \"location\": \"New York, NY\",\n  \"country\": \"us\",\n  \"maxJobsPerSearch\": 100\n}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "id": "de763946-4eeb-55fd-8ac9-f6f7e35226f1",
+      "name": "Run on Apify",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        240,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "When clicking \"Execute workflow\"": {
+      "main": [
+        [
+          {
+            "node": "Run on Apify",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

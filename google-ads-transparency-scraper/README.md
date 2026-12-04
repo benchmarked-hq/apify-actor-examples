@@ -33,7 +33,14 @@ pip install apify-client && python run.py  # Python
 npm install apify-client && node run.mjs   # JavaScript
 ```
 
-Files: [`run.sh`](run.sh) · [`run.py`](run.py) · [`run.mjs`](run.mjs)
+Files: [`run.sh`](run.sh) · [`run.py`](run.py) · [`run.mjs`](run.mjs) · [`n8n-workflow.json`](n8n-workflow.json)
+
+### In n8n, Make or Zapier
+
+- **n8n:** Workflows > Import from file > [`n8n-workflow.json`](n8n-workflow.json). Open the "Run on Apify" node, create a "Header Auth" credential with name `Authorization` and value `Bearer <YOUR_API_TOKEN>`, then run it. Each result row comes out as one n8n item; change the input in the node's JSON body.
+- **Make:** add an HTTP "Make a request" module: method POST, URL `https://api.apify.com/v2/acts/benchmarked~google-ads-transparency-scraper/run-sync-get-dataset-items`, header `Authorization: Bearer <YOUR_API_TOKEN>`, body type raw, content type JSON, request content = [`input.json`](input.json), parse response = yes. Or use the official Apify app in Make and pick this actor.
+- **Zapier:** the official Apify app, action "Run Actor", then this actor.
+Runs through the sync endpoint wait up to 5 minutes; for bigger runs start the run and read the dataset when it finishes.
 
 ## Sample output
 
@@ -113,4 +120,4 @@ Example: 1,000 ads = $0.80. 1,000 ads with details = $1.50.
 - **Format changes.** If Google renumbers its data fields, some can come back empty until we update.
 
 ---
-Full documentation, all input options and the changelog: [https://apify.com/benchmarked/google-ads-transparency-scraper](https://apify.com/benchmarked/google-ads-transparency-scraper)
+Full documentation, all input options and the changelog: [https://apify.com/benchmarked/google-ads-transparency-scraper](https://apify.com/benchmarked/google-ads-transparency-scraper) · How we measure: [github.com/benchmarked-hq](https://github.com/benchmarked-hq)

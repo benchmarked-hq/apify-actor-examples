@@ -1,0 +1,55 @@
+{
+  "name": "Google Ads Transparency Center Scraper (Benchmarked, Apify)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "149b5d79-0829-5232-a3b8-c79076d51a1f",
+      "name": "When clicking \"Execute workflow\"",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/benchmarked~google-ads-transparency-scraper/run-sync-get-dataset-items",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"queries\": [\n    \"nike.com\",\n    \"AR16735076323512287233\"\n  ],\n  \"region\": \"anywhere\",\n  \"format\": \"ALL\",\n  \"maxAdsPerQuery\": 100,\n  \"includeDetails\": false,\n  \"includeText\": false\n}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "id": "af52c136-ef98-5fd7-b8a4-b9e1dff3d641",
+      "name": "Run on Apify",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        240,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "When clicking \"Execute workflow\"": {
+      "main": [
+        [
+          {
+            "node": "Run on Apify",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

@@ -1,60 +1,57 @@
 # Apify actor examples by Benchmarked
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/banner-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/banner-light.png" alt="Benchmarked. Under the line: our price per 1,000 results against the most used alternative" width="920"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/examples-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/examples-light.png" alt="Apify actor examples: 5 actors in 3 categories, curl, Python and JavaScript" width="920"></picture></p>
 
-Copy-paste examples for the [Benchmarked actors on the Apify Store](https://apify.com/benchmarked): a working input, a sample of the output, the call in curl, Python and JavaScript, and the numbers we measured.
+Copy-paste examples for the [Benchmarked actors on the Apify Store](https://apify.com/benchmarked): a working input, a sample of the output and the call in curl, Python and JavaScript.
 
-Click a card to open its example folder.
+## Run one in 30 seconds
 
-<p><a href="https://github.com/benchmarked-hq/apify-actor-examples/tree/main/google-ads-transparency-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-google-ads-transparency-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-google-ads-transparency-scraper-light.png" alt="Google Ads Transparency Center Scraper: open the example folder" width="920"></picture></a></p>
+You need a free [Apify](https://apify.com) account and its API token (Console > Settings > API & Integrations).
 
-<p><a href="https://github.com/benchmarked-hq/apify-actor-examples/tree/main/google-hotels-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-google-hotels-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-google-hotels-scraper-light.png" alt="Google Hotels Scraper: open the example folder" width="920"></picture></a></p>
+```bash
+git clone https://github.com/benchmarked-hq/apify-actor-examples.git
+cd apify-actor-examples/indeed-jobs-scraper
+export APIFY_TOKEN=<YOUR_API_TOKEN>
+./run.sh
+```
 
-<p><a href="https://github.com/benchmarked-hq/apify-actor-examples/tree/main/indeed-jobs-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-indeed-jobs-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-indeed-jobs-scraper-light.png" alt="Indeed Jobs Scraper: open the example folder" width="920"></picture></a></p>
+Edit `input.json` to change what it collects. Same call in Python: `pip install apify-client && python run.py`; in JavaScript: `npm install apify-client && node run.mjs`.
+You pay per result, on your own Apify account; the price is in each folder and on the actor's Apify page.
 
-<p><a href="https://github.com/benchmarked-hq/apify-actor-examples/tree/main/naukri-jobs-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-naukri-jobs-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-naukri-jobs-scraper-light.png" alt="Naukri Jobs Scraper: open the example folder" width="920"></picture></a></p>
+## Find an actor
 
-<p><a href="https://github.com/benchmarked-hq/apify-actor-examples/tree/main/trustpilot-reviews-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-trustpilot-reviews-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-trustpilot-reviews-scraper-light.png" alt="Trustpilot Reviews Scraper: open the example folder" width="920"></picture></a></p>
+5 actors in 3 categories. Open a category, then the actor's folder: `input.json`, `sample-output.json`, `run.sh` / `run.py` / `run.mjs`, an `n8n-workflow.json` to import, and a README with the measured numbers, the price, the limits and the Make / Zapier steps.
 
 <details>
-<summary>All actors as a table (with links to Apify)</summary>
+<summary><b>Jobs</b> · 2 actors</summary>
 
-| Actor | What you get | Price per 1,000 (Free plan) | Example |
+| Actor | What you get | Price per 1,000 | vs most used alternative |
 |---|---|---|---|
-| [Google Ads Transparency Center Scraper](https://apify.com/benchmarked/google-ads-transparency-scraper) | Google Ads Transparency Center scraper: ads by advertiser name, domain or ID. Text, image, video, dates, regions. No browser, no proxy. | $0.80 | [google-ads-transparency-scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/google-ads-transparency-scraper) |
-| [Google Hotels Scraper](https://apify.com/benchmarked/google-hotels-scraper) | Google Hotels scraper: prices from every booking site (Booking.com, Expedia, Agoda, official site), rating, stars, address. | $2.50 | [google-hotels-scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/google-hotels-scraper) |
-| [Indeed Jobs Scraper](https://apify.com/benchmarked/indeed-jobs-scraper) | Indeed jobs scraper: title, company, rating, salary min/max, job type, remote, posted date, full description. 58 countries. | $0.08 | [indeed-jobs-scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/indeed-jobs-scraper) |
-| [Naukri Jobs Scraper](https://apify.com/benchmarked/naukri-jobs-scraper) | Naukri.com jobs scraper for India: salary, experience, skills, company rating, work mode, apply link. | $0.30 | [naukri-jobs-scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/naukri-jobs-scraper) |
-| [Trustpilot Reviews Scraper](https://apify.com/benchmarked/trustpilot-reviews-scraper) | Trustpilot reviews scraper: rating, text, author, country, company reply, TrustScore, contacts. Past the 200-review limit. | $0.40 | [trustpilot-reviews-scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/trustpilot-reviews-scraper) |
+| [Indeed Jobs Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/indeed-jobs-scraper) | Title, company, rating, salary min/max, job type, remote, posted date, full description. 58 countries. | $0.08 | −20% |
+| [Naukri Jobs Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/naukri-jobs-scraper) | Salary, experience, skills, company rating, work mode, apply link. | $0.30 | −25% |
 
 </details>
 
-More actors are added here as they go public.
+<details>
+<summary><b>Reviews & ads</b> · 2 actors</summary>
 
-## Run any example
+| Actor | What you get | Price per 1,000 | vs most used alternative |
+|---|---|---|---|
+| [Google Ads Transparency Center Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/google-ads-transparency-scraper) | Ads by advertiser name, domain or ID. Text, image, video, dates, regions. No browser, no proxy. | $0.80 | −60% |
+| [Trustpilot Reviews Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/trustpilot-reviews-scraper) | Rating, text, author, country, company reply, TrustScore, contacts. Past the 200-review limit. | $0.40 | −30% |
 
-1. Create a free [Apify](https://apify.com) account and copy your API token from Console > Settings > API & Integrations.
-2. Clone this repository and open the folder of the actor you need.
-3. Run it:
+</details>
 
-```bash
-export APIFY_TOKEN=<YOUR_API_TOKEN>
-./run.sh                                   # curl
-pip install apify-client && python run.py  # Python
-npm install apify-client && node run.mjs   # JavaScript
-```
+<details>
+<summary><b>Travel & real estate</b> · 1 actor</summary>
 
-Each folder has `input.json` (edit it), `sample-output.json` (what comes back) and a README with the test results and the price.
-You pay per result, on your own Apify account; the price of each actor is in its folder and on its Apify page.
+| Actor | What you get | Price per 1,000 | vs most used alternative |
+|---|---|---|---|
+| [Google Hotels Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/google-hotels-scraper) | Prices from every booking site (Booking.com, Expedia, Agoda, official site), rating, stars, address. | $2.50 | −50% |
 
-## How we measure
+</details>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/measure-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/measure-light.png" alt="How we measure: real runs, same yardstick, losses included, limits listed" width="920"></picture></p>
-
-- Every number comes from a real run on Apify. The date and the sample size are next to it.
-- "Alternatives" are the most used actors in the same niche on the Apify Store, compared on their public prices and public run statistics.
-- When an alternative is cheaper or better at something, the table says so.
-- Limits are listed in "What it can't do", not left for you to find out.
+More actors are added here as they go public. How we measure: [github.com/benchmarked-hq](https://github.com/benchmarked-hq).
 
 ## License
 
