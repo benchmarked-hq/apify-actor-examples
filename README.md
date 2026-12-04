@@ -4,6 +4,21 @@
 
 Copy-paste examples for the [Benchmarked actors on the Apify Store](https://apify.com/benchmarked): a working input, a sample of the output, the call in curl, Python and JavaScript, and the numbers we measured.
 
+Click a card to open its example folder.
+
+<p><a href="https://github.com/benchmarked-hq/apify-actor-examples/tree/main/google-ads-transparency-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-google-ads-transparency-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-google-ads-transparency-scraper-light.png" alt="Google Ads Transparency Center Scraper: open the example folder" width="920"></picture></a></p>
+
+<p><a href="https://github.com/benchmarked-hq/apify-actor-examples/tree/main/google-hotels-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-google-hotels-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-google-hotels-scraper-light.png" alt="Google Hotels Scraper: open the example folder" width="920"></picture></a></p>
+
+<p><a href="https://github.com/benchmarked-hq/apify-actor-examples/tree/main/indeed-jobs-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-indeed-jobs-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-indeed-jobs-scraper-light.png" alt="Indeed Jobs Scraper: open the example folder" width="920"></picture></a></p>
+
+<p><a href="https://github.com/benchmarked-hq/apify-actor-examples/tree/main/naukri-jobs-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-naukri-jobs-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-naukri-jobs-scraper-light.png" alt="Naukri Jobs Scraper: open the example folder" width="920"></picture></a></p>
+
+<p><a href="https://github.com/benchmarked-hq/apify-actor-examples/tree/main/trustpilot-reviews-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-trustpilot-reviews-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-trustpilot-reviews-scraper-light.png" alt="Trustpilot Reviews Scraper: open the example folder" width="920"></picture></a></p>
+
+<details>
+<summary>All actors as a table (with links to Apify)</summary>
+
 | Actor | What you get | Price per 1,000 (Free plan) | Example |
 |---|---|---|---|
 | [Google Ads Transparency Center Scraper](https://apify.com/benchmarked/google-ads-transparency-scraper) | Google Ads Transparency Center scraper: ads by advertiser name, domain or ID. Text, image, video, dates, regions. No browser, no proxy. | $0.80 | [google-ads-transparency-scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/google-ads-transparency-scraper) |
@@ -11,6 +26,8 @@ Copy-paste examples for the [Benchmarked actors on the Apify Store](https://apif
 | [Indeed Jobs Scraper](https://apify.com/benchmarked/indeed-jobs-scraper) | Indeed jobs scraper: title, company, rating, salary min/max, job type, remote, posted date, full description. 58 countries. | $0.08 | [indeed-jobs-scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/indeed-jobs-scraper) |
 | [Naukri Jobs Scraper](https://apify.com/benchmarked/naukri-jobs-scraper) | Naukri.com jobs scraper for India: salary, experience, skills, company rating, work mode, apply link. | $0.30 | [naukri-jobs-scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/naukri-jobs-scraper) |
 | [Trustpilot Reviews Scraper](https://apify.com/benchmarked/trustpilot-reviews-scraper) | Trustpilot reviews scraper: rating, text, author, country, company reply, TrustScore, contacts. Past the 200-review limit. | $0.40 | [trustpilot-reviews-scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/trustpilot-reviews-scraper) |
+
+</details>
 
 More actors are added here as they go public.
 
