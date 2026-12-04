@@ -1,10 +1,10 @@
 # Google Hotels Scraper & Hotel Price Tracker
 
+<p><a href="https://apify.com/benchmarked/google-hotels-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-google-hotels-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-google-hotels-scraper-light.png" alt="Google Hotels Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
+
 Hotel prices from Google Hotels for any city and dates, with the price from every booking site (Booking.com, Expedia, Agoda, the official site and more) in one row per hotel, for $2.50 per 1,000 hotels: half the $4.99 of the most used Google Hotels scraper, no start fee, all booking-site prices included.
 
 **Run it on Apify: [benchmarked/google-hotels-scraper](https://apify.com/benchmarked/google-hotels-scraper)**
-
-![Test card: Google Hotels Scraper](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/card-google-hotels.png?signature=dmuWMxz3gy28yUS4W1Av)
 
 ## Quick start
 

@@ -1,10 +1,10 @@
 # Google Ads Transparency Center Scraper & New Ads Monitor
 
+<p><a href="https://apify.com/benchmarked/google-ads-transparency-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-google-ads-transparency-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-google-ads-transparency-scraper-light.png" alt="Google Ads Transparency Center Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
+
 Get every public Google ad of an advertiser or website from the Google Ads Transparency Center (format, images, first/last shown, regions) for $0.80 per 1,000 ads, against $2.00 for the most used scraper of this kind, with no start fee. It reads Google's own data API over plain HTTP: 2,000 ads took 3.2 seconds in our test, with no browser and no proxy.
 
 **Run it on Apify: [benchmarked/google-ads-transparency-scraper](https://apify.com/benchmarked/google-ads-transparency-scraper)**
-
-![Test card: Google Ads Transparency Center Scraper](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/card-google-ads-transparency.png?signature=2nNDkdC1l0r4mdxuxHgf)
 
 ## Quick start
 

@@ -1,10 +1,10 @@
 # Trustpilot Reviews Scraper & New Review Monitor
 
+<p><a href="https://apify.com/benchmarked/trustpilot-reviews-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-trustpilot-reviews-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-trustpilot-reviews-scraper-light.png" alt="Trustpilot Reviews Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
+
 Trustpilot reviews and company profiles (TrustScore, rating distribution, contacts) by domain or URL, for $0.40 per 1,000 reviews: $0.175 under the most used Trustpilot scraper ($0.575), with a $0.003 start fee instead of $0.005. In our test, 1,820 reviews from 91 companies took 28 seconds.
 
 **Run it on Apify: [benchmarked/trustpilot-reviews-scraper](https://apify.com/benchmarked/trustpilot-reviews-scraper)**
-
-![Test card: Trustpilot Reviews Scraper](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/card-trustpilot.png?signature=l0kaSPZEUJIR4fekLouu)
 
 ## Quick start
 

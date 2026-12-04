@@ -1,10 +1,10 @@
 # Indeed Jobs Scraper: New Jobs Only + Salary Stats
 
+<p><a href="https://apify.com/benchmarked/indeed-jobs-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-indeed-jobs-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-indeed-jobs-scraper-light.png" alt="Indeed Jobs Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
+
 Indeed jobs from 58 country sites with salary min/max, company rating, job type, remote flag and full description, for $0.08 per 1,000 jobs ($0.05 on Gold): 20% under the most used alternative, no start fee.
 
 **Run it on Apify: [benchmarked/indeed-jobs-scraper](https://apify.com/benchmarked/indeed-jobs-scraper)**
-
-![Test card: Indeed Jobs Scraper](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/card-indeed.png?signature=RS1IcEPA3ujljZMaaQ6P)
 
 ## Quick start
 

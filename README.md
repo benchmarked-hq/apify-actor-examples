@@ -1,5 +1,7 @@
 # Apify actor examples by Benchmarked
 
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/banner-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/banner-light.png" alt="Benchmarked. Under the line: our price per 1,000 results against the most used alternative" width="920"></picture></p>
+
 Copy-paste examples for the [Benchmarked actors on the Apify Store](https://apify.com/benchmarked): a working input, a sample of the output, the call in curl, Python and JavaScript, and the numbers we measured.
 
 | Actor | What you get | Price per 1,000 (Free plan) | Example |
@@ -29,6 +31,8 @@ Each folder has `input.json` (edit it), `sample-output.json` (what comes back) a
 You pay per result, on your own Apify account; the price of each actor is in its folder and on its Apify page.
 
 ## How we measure
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/measure-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/measure-light.png" alt="How we measure: real runs, same yardstick, losses included, limits listed" width="920"></picture></p>
 
 - Every number comes from a real run on Apify. The date and the sample size are next to it.
 - "Alternatives" are the most used actors in the same niche on the Apify Store, compared on their public prices and public run statistics.

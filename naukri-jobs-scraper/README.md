@@ -1,10 +1,10 @@
 # Naukri Jobs Scraper: New Jobs Only + Salary Stats
 
+<p><a href="https://apify.com/benchmarked/naukri-jobs-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-naukri-jobs-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-naukri-jobs-scraper-light.png" alt="Naukri Jobs Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
+
 Job listings from Naukri.com (India) with title, company, AmbitionBox rating, salary in INR, experience, skills, work mode and apply link, for $0.30 per 1,000 jobs. That is $0.30 vs $0.40 per 1,000 for the most used alternative on the Store, and we charge no start fee.
 
 **Run it on Apify: [benchmarked/naukri-jobs-scraper](https://apify.com/benchmarked/naukri-jobs-scraper)**
-
-![Test card: Naukri Jobs Scraper](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/card-naukri.png?signature=gYJTK6cLhLFQmUBdKWbq)
 
 ## Quick start
 
