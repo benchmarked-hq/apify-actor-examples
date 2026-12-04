@@ -1,0 +1,40 @@
+# Apify actor examples by Benchmarked
+
+Copy-paste examples for the [Benchmarked actors on the Apify Store](https://apify.com/benchmarked): a working input, a sample of the output, the call in curl, Python and JavaScript, and the numbers we measured.
+
+| Actor | What you get | Price per 1,000 (Free plan) | Example |
+|---|---|---|---|
+| [Google Ads Transparency Center Scraper](https://apify.com/benchmarked/google-ads-transparency-scraper) | Google Ads Transparency Center scraper: ads by advertiser name, domain or ID. Text, image, video, dates, regions. No browser, no proxy. | $0.80 | [google-ads-transparency-scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/google-ads-transparency-scraper) |
+| [Google Hotels Scraper](https://apify.com/benchmarked/google-hotels-scraper) | Google Hotels scraper: prices from every booking site (Booking.com, Expedia, Agoda, official site), rating, stars, address. | $2.50 | [google-hotels-scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/google-hotels-scraper) |
+| [Indeed Jobs Scraper](https://apify.com/benchmarked/indeed-jobs-scraper) | Indeed jobs scraper: title, company, rating, salary min/max, job type, remote, posted date, full description. 58 countries. | $0.08 | [indeed-jobs-scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/indeed-jobs-scraper) |
+| [Naukri Jobs Scraper](https://apify.com/benchmarked/naukri-jobs-scraper) | Naukri.com jobs scraper for India: salary, experience, skills, company rating, work mode, apply link. | $0.30 | [naukri-jobs-scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/naukri-jobs-scraper) |
+| [Trustpilot Reviews Scraper](https://apify.com/benchmarked/trustpilot-reviews-scraper) | Trustpilot reviews scraper: rating, text, author, country, company reply, TrustScore, contacts. Past the 200-review limit. | $0.40 | [trustpilot-reviews-scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/trustpilot-reviews-scraper) |
+
+More actors are added here as they go public.
+
+## Run any example
+
+1. Create a free [Apify](https://apify.com) account and copy your API token from Console > Settings > API & Integrations.
+2. Clone this repository and open the folder of the actor you need.
+3. Run it:
+
+```bash
+export APIFY_TOKEN=<YOUR_API_TOKEN>
+./run.sh                                   # curl
+pip install apify-client && python run.py  # Python
+npm install apify-client && node run.mjs   # JavaScript
+```
+
+Each folder has `input.json` (edit it), `sample-output.json` (what comes back) and a README with the test results and the price.
+You pay per result, on your own Apify account; the price of each actor is in its folder and on its Apify page.
+
+## How we measure
+
+- Every number comes from a real run on Apify. The date and the sample size are next to it.
+- "Alternatives" are the most used actors in the same niche on the Apify Store, compared on their public prices and public run statistics.
+- When an alternative is cheaper or better at something, the table says so.
+- Limits are listed in "What it can't do", not left for you to find out.
+
+## License
+
+The examples are MIT licensed: copy them into your own project.

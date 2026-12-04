@@ -1,0 +1,11 @@
+{
+  "queries": [
+    "nike.com",
+    "AR16735076323512287233"
+  ],
+  "region": "anywhere",
+  "format": "ALL",
+  "maxAdsPerQuery": 100,
+  "includeDetails": false,
+  "includeText": false
+}

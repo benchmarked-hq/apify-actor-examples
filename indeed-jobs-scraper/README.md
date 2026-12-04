@@ -1,0 +1,155 @@
+# Indeed Jobs Scraper: New Jobs Only + Salary Stats
+
+Indeed jobs from 58 country sites with salary min/max, company rating, job type, remote flag and full description, for $0.08 per 1,000 jobs ($0.05 on Gold): 20% under the most used alternative, no start fee.
+
+**Run it on Apify: [benchmarked/indeed-jobs-scraper](https://apify.com/benchmarked/indeed-jobs-scraper)**
+
+![Test card: Indeed Jobs Scraper](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/card-indeed.png?signature=RS1IcEPA3ujljZMaaQ6P)
+
+## Quick start
+
+Input ([`input.json`](input.json)):
+
+```json
+{
+  "keywords": "software engineer",
+  "location": "New York, NY",
+  "country": "us",
+  "maxJobsPerSearch": 100
+}
+```
+
+Get your API token from Apify Console > Settings > API & Integrations, then:
+
+```bash
+export APIFY_TOKEN=<YOUR_API_TOKEN>
+./run.sh                                   # curl
+pip install apify-client && python run.py  # Python
+npm install apify-client && node run.mjs   # JavaScript
+```
+
+Files: [`run.sh`](run.sh) · [`run.py`](run.py) · [`run.mjs`](run.mjs)
+
+## Sample output
+
+One row from a real run. More rows: [`sample-output.json`](sample-output.json). Long texts are cut, lists stop at 3 items and names, emails and phone numbers are hidden in the sample only.
+
+```json
+{
+  "jobKey": "b6d2ee6ce3e3d6a2",
+  "title": "Software Engineer",
+  "company": "Apple",
+  "companyRating": 4.1,
+  "companyReviewCount": 14266,
+  "companyUrl": "https://www.indeed.com/cmp/Apple",
+  "companyIndustry": null,
+  "companySize": "10,000+",
+  "companyRevenue": "more than $10B (USD)",
+  "companyWebsite": "http://www.apple.com",
+  "companyLogo": "https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/0543909b7f6029855455e1cbb6a02a7f",
+  "location": "New York, NY 10007",
+  "city": "New York",
+  "region": "NY",
+  "postalCode": "10007",
+  "countryCode": "US",
+  "latitude": 40.713013,
+  "longitude": -74.00374,
+  "salaryText": "USD 129,300 - 225,300 per year",
+  "salaryMin": 129300,
+  "salaryMax": 225300,
+  "salaryCurrency": "USD",
+  "salaryPeriod": "year",
+  "salaryIsEstimate": false,
+  "salaryYearlyMin": 129300,
+  "jobTypes": [
+    "Full-time"
+  ],
+  "remote": false,
+  "postedAt": "2026-12-04T04:05:58Z",
+  "firstPublishedAt": "2026-12-02T06:00:00Z",
+  "snippet": "Summary The Apple Services Engineering (ASE) Commerce group is looking for an extraordinary Software Engineer, Playback and Media Protection that will help protect the experiences that hundreds of millions of people trust every day—from App…",
+  "attributes": [
+    "Authentication",
+    "Data model design",
+    "Endpoint Security"
+  ],
+  "occupations": [
+    "Software Development Occupations",
+    "Back End Developers",
+    "Technology Occupations"
+  ],
+  "url": "https://www.indeed.com/viewjob?jk=b6d2ee6ce3e3d6a2",
+  "applyUrl": "https://jsv3.recruitics.com/redirect?rx_cid=3427&rx_jobId=200697484-2459-en-US&rx_url=https%3A%2F%2Fjobs.apple.com%2Fen-us%2Fdetails%2F200697484-2459%3Fboard_id%3DJB001%26rx_a%3D0%26rx_c%3D%26rx_ch%3Djobp4p%26rx_group%3D122365%26rx_id%3Db0a…",
+  "searchKeywords": "software engineer",
+  "searchLocation": "New York, NY",
+  "searchCountry": "us",
+  "workSetting": null,
+  "hybrid": false,
+  "experienceLevel": "Mid-level",
+  "benefits": [
+    "Employee stock purchase plan",
+    "Health insurance",
+    "Dental insurance"
+  ],
+  "easyApply": false,
+  "urgentlyHiring": false,
+  "highVolumeHiring": false,
+  "expired": false,
+  "expiresAt": null,
+  "postedAtTimestamp": 1796357158848,
+  "normalizedTitle": "software engineer",
+  "language": "en",
+  "jobSource": "Apple",
+  "countryName": "United States",
+  "streetAddress": "1 Centre St Rm 19s",
+  "companyId": "6e7b40121fbb5e2f",
+  "companyDescription": "This is where you can do the best work of your life.",
+  "companyCeo": "John Ternus",
+  "companyHeadquarters": "Cupertino, CA"
+}
+```
+
+## Measured
+
+Runs on Apify, 256 MB memory, Apify datacenter proxy.
+
+| Tested | Input | Searches answered | Jobs | Run time | Time per 100 jobs | Cost to you per 1,000 |
+|---|---|---|---|---|---|---|
+| 3 Dec 2026 | 3 New York keywords, 6 URLs (UK, DE, IN, CA, US, nonsense word), 1 Google URL | 9 / 9 (100%) | 737 | 46 s | 6.2 s | $0.08 |
+| 3 Dec 2026 | "engineer" on all 58 country sites, 6 more URLs | 62 / 62 (100%) | 1,229 | 80 s | 6.5 s | $0.08 |
+| 3 Dec 2026 | Filters: last 3 or 7 days, full-time, remote, min 40,000 a year | 4 / 4 (100%) | 203 | 39 s | 19 s (most filtered out) | $0.08 |
+| 4 Dec 2026 | 13 runs: UK / DE / IN, overlapping keywords, last 3 days, 300 and 1,000 per search, only-new | 19 / 19 (100%) | 3,076 | 3 to 69 s | 5.8 s | $0.08 |
+
+Sample: 94 searches, 5,245 jobs; wrong inputs gave free error rows.
+
+## How it compares
+
+| Actor | Price per 1,000 (Free plan) | Start fee | Runs succeeded (30 days) |
+|---|---|---|---|
+| This actor | $0.08 | none | new (test: 100%) |
+| Most used alternative | $0.10 + $0.001 start | $0.001 | 99.9% |
+| 2nd most used alternative | $6.00 | none | 99.6% |
+| 3rd most used alternative | $5.00 | none | 96.3% |
+
+Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on the Free plan; paid plans are cheaper for everyone.
+
+## Pricing
+
+| Event | Price |
+|---|---|
+| Job returned, Free plan | $0.08 per 1,000 ($0.00008 each) |
+| Job returned, Bronze / Silver / Gold | $0.07 / $0.06 / $0.05 per 1,000 |
+
+Not charged: empty searches, error rows, filtered jobs, jobs found twice. Filters and the description are included. Example: 1,000 jobs on the Free plan cost $0.08.
+
+## What it can't do
+
+- Indeed ends a search after a few hundred to ~1,000 jobs (US "warehouse": 614). Split by location or keyword.
+- "Posted within" uses the date posted on Indeed; reposts keep an older `firstPublishedAt` (18 of 100).
+- Date filter plus job type or remote: the date filter runs on our side and stops after 2 pages with nothing recent.
+- Only-new mode may miss a new job Indeed's loose date order puts after a mostly known page.
+- `benefits` reads English tags only; `experienceLevel` was empty in UK, German and Indian samples (150 jobs). Job types tagged on ~half of jobs.
+- No employee reviews; local-language labels on non-English sites.
+
+---
+Full documentation, all input options and the changelog: [https://apify.com/benchmarked/indeed-jobs-scraper](https://apify.com/benchmarked/indeed-jobs-scraper)
