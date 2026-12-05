@@ -1,0 +1,55 @@
+{
+  "name": "Booking.com Reviews Scraper (Benchmarked, Apify)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "d9736f87-5922-5165-a581-bebbbc9863f3",
+      "name": "When clicking \"Execute workflow\"",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/benchmarked~booking-reviews-scraper/run-sync-get-dataset-items",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"startUrls\": [\n    {\n      \"url\": \"https://www.booking.com/hotel/gb/the-savoy.html\"\n    }\n  ],\n  \"maxReviewsPerHotel\": 25\n}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "id": "7d2de805-e3fa-5629-8a63-e99e0dd23ddb",
+      "name": "Run on Apify",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        240,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "When clicking \"Execute workflow\"": {
+      "main": [
+        [
+          {
+            "node": "Run on Apify",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

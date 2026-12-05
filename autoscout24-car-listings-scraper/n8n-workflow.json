@@ -1,0 +1,55 @@
+{
+  "name": "AutoScout24 Scraper (Benchmarked, Apify)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "b6f1aaa5-1a6a-5fcc-8840-f0f4cb5d3533",
+      "name": "When clicking \"Execute workflow\"",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/benchmarked~autoscout24-car-listings-scraper/run-sync-get-dataset-items",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"site\": \"de\",\n  \"maxItems\": 20,\n  \"includeDetails\": true\n}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "id": "3face749-ba7f-5766-ae0b-bfd37b960b6c",
+      "name": "Run on Apify",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        240,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "When clicking \"Execute workflow\"": {
+      "main": [
+        [
+          {
+            "node": "Run on Apify",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}
