@@ -47,13 +47,19 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 ```json
 {
   "jobId": "14764498",
+  "jobGlobalId": "89d5e9b4-abc5-43b8-a991-043c26aee62d",
   "title": "Backend-Softwareentwickler Python (m/w/d)",
   "companyName": "lekker Energie GmbH",
   "companyId": "19266",
   "companyUrl": "https://www.stepstone.de/cmp/de/lekker-energie-gmbh-19266/jobs",
   "companyLogo": "https://www.stepstone.de/upload_DE/logo/L/logolekker-Energie-GmbH-Berlin-19266DE.gif",
   "location": "Berlin",
+  "locations": [
+    "Berlin"
+  ],
+  "postalCode": null,
   "postedAt": "2026-12-03T10:03:10.497Z",
+  "postedAgo": "1 day ago",
   "validUntil": "2026-12-18T09:22:55.953Z",
   "salaryText": null,
   "salaryMin": null,
@@ -61,22 +67,33 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "salaryCurrency": null,
   "salaryPeriod": null,
   "workFromHome": null,
+  "homeOffice": null,
   "employmentType": null,
   "labels": [
     "Schnelle Bewerbung"
   ],
+  "labelTypes": [
+    "QUICK_APPLY"
+  ],
+  "quickApply": true,
+  "applyType": "stepstone",
   "matchType": "main",
   "snippet": "lekker Energie ist ein Energieversorger mit etwa 230 Mitarbeitenden und rund 400.000 Kund*innen. Gesucht wird ein Backend-Softwareentwickler Python (m/w/d) zur Weiterentwicklung der zentralen API-Plattform mit Python und FastAPI. Fundierte…",
   "benefits": "Arbeite bei einer Top Company\nZum fünften Mal in Folge sind wir Top Company bei kununu – weil wir das leben, was wir versprechen: Zusammenhalt, Vertrauen und Energie, die verbindet. Überzeuge dich selbst vom lekker Spirit.\n Erwarte eine fai…",
+  "benefitsList": [
+    "Arbeite bei einer Top Company",
+    "Genieße ein Team, das Persönlichkeit lebt"
+  ],
   "isSponsored": false,
   "isTopJob": false,
   "isAnonymous": false,
+  "searchRank": 1,
   "jobUrl": "https://www.stepstone.de/stellenangebote--Backend-Softwareentwickler-Python-m-w-d-Berlin-lekker-Energie-GmbH--14764498-inline.html",
   "country": "de",
   "searchKeyword": "python",
   "searchLocation": "Berlin",
   "searchUrl": "https://www.stepstone.de/jobs/python/in-berlin?radius=30",
-  "scrapedAt": "2026-12-03T21:24:15.031Z"
+  "scrapedAt": "2026-12-05T05:33:08.614Z"
 }
 ```
 

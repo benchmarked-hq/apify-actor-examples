@@ -41,130 +41,149 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "name": "Piapia Hotel",
-  "entityId": "ChoI1vHKnsTr5Mj3ARoNL2cvMTFxMzdjZ3Q1dxAB",
-  "googleHotelId": "3739034905977485222",
-  "featureId": "0x47e673ac8ce89315:0xf791935c43d2b8d6",
-  "latitude": 48.8485684,
-  "longitude": 2.4079859,
-  "hotelClass": 3,
-  "hotelClassText": "3-star tourist hotel",
-  "rating": 4.6,
-  "reviewsCount": 659,
+  "name": "HOTEL REGENCE PARIS",
+  "entityId": "ChcI0-eS2t7c6PdJGgsvZy8xdGdkc2Z0bhAB",
+  "googleHotelId": "10456393617800241417",
+  "featureId": "0x47e66e45ebad671f:0x49efa2e5eb44b3d3",
+  "latitude": 48.882131099999995,
+  "longitude": 2.3257985,
+  "hotelClass": null,
+  "hotelClassText": null,
+  "rating": 3.1,
+  "reviewsCount": 169,
   "ratingDistribution": {
-    "1": 26,
-    "2": 22,
-    "3": 16,
-    "4": 93,
-    "5": 502
+    "1": 45,
+    "2": 21,
+    "3": 27,
+    "4": 21,
+    "5": 55
   },
-  "checkInTime": "3:00 PM",
+  "checkInTime": "3:30 PM",
   "checkOutTime": "12:00 PM",
-  "description": "Stylish hotel featuring coworking space, 2 terraces & a TV lounge, plus breakfast.",
-  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfvdTy4rwUH8SSDn79TnbUmqet6e3RrNH465SYilUCL2foZ1eYXTZDVlW1Oi1Mm4d-N1nUpv7sf_fJH2U1LCuqi78v6Dq9C62qLY6nZbggufg0CUlULx2hRlXxSKv2KoCV6Zng=s150-w92-h150-n-k-no",
+  "description": "Traditional rooms with free WiFi & small balconies, in a 19th-century townhouse property.",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcl-RxvZp_00ZqqdokchVzrQfGTpnV9wLeJdLRx1C-WcRBoKR9yD8VXEFjiLu85_cE-cVVB0T4ctE3W6uIXthbfH6j8_7S2jZZgklpHl5uC6DBgxzp5bzETQ3HJpnusAQJ6KW_V=s150-w92-h150-n-k-no",
   "countryCode": "FR",
-  "address": "14 Rue des Maraîchers, 75020 Paris, France",
+  "address": "33 Rue de Saint-Pétersbourg, 75008 Paris, France",
   "phone": "<hidden in this sample>",
-  "website": "https://www.piapiahotel.com/?utm_source=gmb&utm_medium=organic&utm_campaign=fiche_gmb",
+  "website": "http://www.leregencehotel.com/",
   "isVacationRental": false,
   "images": [
-    "https://lh3.googleusercontent.com/grass-cs/AABkmLfvdTy4rwUH8SSDn79TnbUmqet6e3RrNH465SYilUCL2foZ1eYXTZDVlW1Oi1Mm4d-N1nUpv7sf_fJH2U1LCuqi78v6Dq9C62qLY6nZbggufg0CUlULx2hRlXxSKv2KoCV6Zng=s287-w287-h192-n-k-no-v1",
-    "https://lh3.googleusercontent.com/grass-cs/AABkmLcIlpBi0ERZF5i5grmEVEw9JHmoHfLW55v13t7b1t5GcGfCQoqmfVOZqIhRBHaMoZqUvlnX4LVod9z8bWwwciZXlBGmv7OBEtLsdcYNf_1olRPNalpJ5vjtK3y8vEHZVLM2l8Ku60rPGaw=s287-w287-h192-n-k-no-v1",
-    "https://lh3.googleusercontent.com/grass-cs/AABkmLfzXyML6q9MnDmitxc9YszA7P7ehB0HEC43Q70PFGdTQhe6w2KaiYl4e69Hqg3AumWdOAUCjbkSWUs_rjnni7mC_jCzR-wE8YX8B2RTeSTyvarxebo5YDc7r29AUS4Bl_pCjuVc=s287-w287-h192-n-k-no-v1"
+    "https://lh3.googleusercontent.com/grass-cs/AABkmLcl-RxvZp_00ZqqdokchVzrQfGTpnV9wLeJdLRx1C-WcRBoKR9yD8VXEFjiLu85_cE-cVVB0T4ctE3W6uIXthbfH6j8_7S2jZZgklpHl5uC6DBgxzp5bzETQ3HJpnusAQJ6KW_V=s287-w287-h192-n-k-no-v1",
+    "https://lh3.googleusercontent.com/grass-cs/AABkmLfeMcsChpEofNaUDbaeJ8r4qztTx7zy8dpHm9vGEWeAXskzZ--rBEylNXrb6MvWfFNYtVUUgmhlV_Ws20ybbSOS4CTaBc6-4SKpAQE28vbi95chXHIfHIGMyMUguwxHiLneQ8jkq8HPbEA=s287-w287-h192-n-k-no-v1",
+    "https://lh3.googleusercontent.com/grass-cs/AABkmLeQMs8SVIf097buAo004c_uDXNwPD9O4nD4QSoui5IST9YfGQoUG7ngt44XrAdujGCSMg13GstO0xE2eshBlxR8gAjW6fNV8ulvlv2bPmTegJ9VW4QIAfa0HtGtRUMR91FHcrpBQQ=s287-w287-h192-n-k-no-v1"
   ],
   "deal": "29% less than usual",
   "dealPercentBelowUsual": 29,
   "isGreatDeal": true,
-  "lowestPriceWithTaxesText": "$97",
-  "lowestTotalPriceWithTaxes": 193.23,
-  "taxesAndFees": 39.31,
+  "lowestPriceWithTaxesText": "$86",
+  "lowestTotalPriceWithTaxes": 171.49,
+  "taxesAndFees": 15.58,
   "reviewAspects": [
     {
-      "aspect": "Property",
-      "mentions": 69,
-      "positive": 53,
-      "negative": 11
+      "aspect": "Room amenities",
+      "mentions": 12,
+      "positive": 3,
+      "negative": 7
     },
     {
-      "aspect": "Breakfast",
-      "mentions": 28,
-      "positive": 21,
+      "aspect": "Accessibility",
+      "mentions": 5,
+      "positive": 0,
       "negative": 5
     },
     {
-      "aspect": "Bar or lounge",
-      "mentions": 14,
-      "positive": 14,
-      "negative": 0
+      "aspect": "Property",
+      "mentions": 20,
+      "positive": 10,
+      "negative": 9
     }
   ],
   "nearbyPlaces": [
     {
-      "name": "Notre-Dame Cathedral of Paris",
-      "time": "21 min"
+      "name": "Basilique du Sacré-Cœur de Montmartre",
+      "time": "10 min"
     },
     {
       "name": "Louvre Museum",
-      "time": "20 min"
+      "time": "15 min"
     },
     {
-      "name": "The Centre Pompidou",
-      "time": "20 min"
+      "name": "Arc de Triomphe",
+      "time": "10 min"
     }
   ],
-  "lowestPricePerNight": 76.96,
-  "lowestPriceText": "$77",
+  "lowestPricePerNight": 77.95,
+  "lowestPriceText": "$78",
   "currency": "USD",
-  "placeId": "ChIJFZPojKxz5kcR1rjSQ1yTkfc",
+  "placeId": "ChIJH2et60Vu5kcR07NE6-Wi70k",
   "prices": [
     {
-      "provider": "Piapia Hotel",
-      "pricePerNight": 76.96,
-      "totalPrice": 153.92,
-      "pricePerNightText": "$77",
-      "totalPriceText": "$154",
-      "pricePerNightWithTaxes": 96.62,
-      "totalPriceWithTaxes": 193.23,
-      "isOfficialSite": true,
-      "url": "https://reservation.mirai.com/Forwarder/googleFrontDispatcher.htm?idtokenprovider=521138064&checkin=25/12/2026&nights=2&lang=en&hsri=08041&adults=2&children=0&ages=&babies=0&googlecrawler=false&utm_source=hotelfinder&utm_medium=organic&utm_…"
+      "provider": "Agoda",
+      "pricePerNight": 77.95,
+      "totalPrice": 155.91,
+      "pricePerNightText": "$78",
+      "totalPriceText": "$156",
+      "pricePerNightWithTaxes": 85.74,
+      "totalPriceWithTaxes": 171.49,
+      "isOfficialSite": false,
+      "url": "https://www.agoda.com/partners/partnersearch.aspx?site_id=1917614&CkInDay=26&CkInMonth=12&CkInYear=2026&CkOutDay=28&campaignid=&CkOutMonth=12&CkOutYear=2026&SearchDateType=default&NumberOfAdults=2&LT=21&NumberOfChildren=0&childages=&NumberO…"
     },
     {
       "provider": "Vio.com",
-      "pricePerNight": 78.73,
-      "totalPrice": 157.47,
-      "pricePerNightText": "$79",
-      "totalPriceText": "$157",
-      "pricePerNightWithTaxes": 98.56,
-      "totalPriceWithTaxes": 197.12,
+      "pricePerNight": 79.99,
+      "totalPrice": 159.98,
+      "pricePerNightText": "$80",
+      "totalPriceText": "$160",
+      "pricePerNightWithTaxes": 87.68,
+      "totalPriceWithTaxes": 175.37,
       "isOfficialSite": false,
-      "url": "https://deals.vio.com/?sig=73aca13c7f952d2641c156f3e69125e1eb497c325f122828ee5aa8797168b9a12d32303331333438363233&turl=https%3A%2F%2Fwww.vio.com%2FHotel%2FSearch%3FcheckIn%3D2026-12-25%26checkOut%3D2026-12-27%26currency%3DUSD%26forceCurrenc…"
+      "url": "https://deals.vio.com/?sig=73aca13c7f952d2641c156f3e69125e1eb497c325f122828ee5aa8797168b9a12d32303331333438363233&turl=https%3A%2F%2Fwww.vio.com%2FHotel%2FSearch%3FcheckIn%3D2026-12-26%26checkOut%3D2026-12-28%26currency%3DUSD%26forceCurrenc…"
     },
     {
       "provider": "Etrip.net",
-      "pricePerNight": 78.73,
-      "totalPrice": 157.47,
-      "pricePerNightText": "$79",
-      "totalPriceText": "$157",
-      "pricePerNightWithTaxes": 98.56,
-      "totalPriceWithTaxes": 197.12,
+      "pricePerNight": 79.99,
+      "totalPrice": 159.98,
+      "pricePerNightText": "$80",
+      "totalPriceText": "$160",
+      "pricePerNightWithTaxes": 87.68,
+      "totalPriceWithTaxes": 175.37,
       "isOfficialSite": false,
-      "url": "https://deals.etrip.net/?sig=e9cc68956712e1e5d60f579a67e54afadd83f5d631dc9782cc50d47864de2f2c2d32303330363031313335&turl=https%3A%2F%2Fsearch.etrip.net%2FHotel%2FSearch%3FcheckIn%3D2026-12-25%26checkOut%3D2026-12-27%26currency%3DUSD%26force…"
+      "url": "https://deals.etrip.net/?sig=e9cc68956712e1e5d60f579a67e54afadd83f5d631dc9782cc50d47864de2f2c2d32303330363031313335&turl=https%3A%2F%2Fsearch.etrip.net%2FHotel%2FSearch%3FcheckIn%3D2026-12-26%26checkOut%3D2026-12-28%26currency%3DUSD%26force…"
     }
   ],
-  "providersCount": 12,
-  "cheapestProvider": "Piapia Hotel",
-  "cheapestPrice": 76.96,
-  "cheapestTotalPrice": 153.92,
+  "providersCount": 15,
+  "cheapestProvider": "Agoda",
+  "cheapestPrice": 77.95,
+  "cheapestTotalPrice": 155.91,
   "amenities": null,
-  "about": "A 2-minute walk from the nearest tram stop, this hip hotel is a 13-minute walk from Nation Square, and 7 km from both the Luxembourg Gardens and art exhibits at the renowned Louvre Museum. The chic rooms with colorful decor and artwork prov…",
-  "otherRatings": null,
-  "checkIn": "2026-12-25",
-  "checkOut": "2026-12-27",
+  "about": "In the 8th arr., in a 19th-century townhouse, this subdued hotel is a 3-minute walk from Place de Clichy metro station, 12 minutes from Gare Saint-Lazare (metro and main-line train station), and 1.4 km from Montmartre. Traditional, double-g…",
+  "otherRatings": [
+    {
+      "source": "Priceline",
+      "rating": 4.69,
+      "maxRating": 10,
+      "reviewsCount": 16
+    },
+    {
+      "source": "Tripadvisor",
+      "rating": 3.3,
+      "maxRating": 5,
+      "reviewsCount": 152
+    },
+    {
+      "source": "Trip.com",
+      "rating": 3.9,
+      "maxRating": 5,
+      "reviewsCount": 56
+    }
+  ],
+  "checkIn": "2026-12-26",
+  "checkOut": "2026-12-28",
   "nights": 2,
   "adults": 2,
   "searchLocation": "Paris",
-  "googleUrl": "https://www.google.com/travel/hotels/entity/ChoI1vHKnsTr5Mj3ARoNL2cvMTFxMzdjZ3Q1dxAB/prices?hl=en-US&gl=us&ts=CAESCgoCCAMKAggDEAAaIAoCGgASGhIUCgcI6g8QDBgZEgcI6g8QDBgbGAIyAhAAKgkKBToDVVNEGgA",
-  "scrapedAt": "2026-12-04T05:31:04Z"
+  "googleUrl": "https://www.google.com/travel/hotels/entity/ChcI0-eS2t7c6PdJGgsvZy8xdGdkc2Z0bhAB/prices?hl=en-US&gl=us&ts=CAESCgoCCAMKAggDEAAaIAoCGgASGhIUCgcI6g8QDBgaEgcI6g8QDBgcGAIyAhAAKgkKBToDVVNEGgA",
+  "scrapedAt": "2026-12-05T05:31:16Z"
 }
 ```
 

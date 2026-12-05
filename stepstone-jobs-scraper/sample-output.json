@@ -1,13 +1,19 @@
 [
   {
     "jobId": "14764498",
+    "jobGlobalId": "89d5e9b4-abc5-43b8-a991-043c26aee62d",
     "title": "Backend-Softwareentwickler Python (m/w/d)",
     "companyName": "lekker Energie GmbH",
     "companyId": "19266",
     "companyUrl": "https://www.stepstone.de/cmp/de/lekker-energie-gmbh-19266/jobs",
     "companyLogo": "https://www.stepstone.de/upload_DE/logo/L/logolekker-Energie-GmbH-Berlin-19266DE.gif",
     "location": "Berlin",
+    "locations": [
+      "Berlin"
+    ],
+    "postalCode": null,
     "postedAt": "2026-12-03T10:03:10.497Z",
+    "postedAgo": "1 day ago",
     "validUntil": "2026-12-18T09:22:55.953Z",
     "salaryText": null,
     "salaryMin": null,
@@ -15,54 +21,85 @@
     "salaryCurrency": null,
     "salaryPeriod": null,
     "workFromHome": null,
+    "homeOffice": null,
     "employmentType": null,
     "labels": [
       "Schnelle Bewerbung"
     ],
+    "labelTypes": [
+      "QUICK_APPLY"
+    ],
+    "quickApply": true,
+    "applyType": "stepstone",
     "matchType": "main",
     "snippet": "lekker Energie ist ein Energieversorger mit etwa 230 Mitarbeitenden und rund 400.000 Kund*innen. Gesucht wird ein Backend-Softwareentwickler Python (m/w/d) zur Weiterentwicklung der zentralen API-Plattform mit Python und FastAPI. Fundierte…",
     "benefits": "Arbeite bei einer Top Company\nZum fünften Mal in Folge sind wir Top Company bei kununu – weil wir das leben, was wir versprechen: Zusammenhalt, Vertrauen und Energie, die verbindet. Überzeuge dich selbst vom lekker Spirit.\n Erwarte eine fai…",
+    "benefitsList": [
+      "Arbeite bei einer Top Company",
+      "Genieße ein Team, das Persönlichkeit lebt"
+    ],
     "isSponsored": false,
     "isTopJob": false,
     "isAnonymous": false,
+    "searchRank": 1,
     "jobUrl": "https://www.stepstone.de/stellenangebote--Backend-Softwareentwickler-Python-m-w-d-Berlin-lekker-Energie-GmbH--14764498-inline.html",
     "country": "de",
     "searchKeyword": "python",
     "searchLocation": "Berlin",
     "searchUrl": "https://www.stepstone.de/jobs/python/in-berlin?radius=30",
-    "scrapedAt": "2026-12-03T21:24:15.031Z"
+    "scrapedAt": "2026-12-05T05:33:08.614Z"
   },
   {
-    "jobId": "14828293",
-    "title": "(Senior) Full Stack Python Developer – Fokus Transaction Advisory Tech (m/w/d)",
-    "companyName": "RSM Ebner Stolz",
-    "companyId": "75975",
-    "companyUrl": "https://www.stepstone.de/cmp/de/rsm-ebner-stolz-75975/jobs",
-    "companyLogo": "https://www.stepstone.de/upload_DE/logo/B/logoEbner-Stolz-Wirtschaftsprufer-Steuerberater-Rechtsanwaelte-Partnerschaft-mbB-75975DE-2310041559.gif",
-    "location": "Berlin, Stuttgart",
-    "postedAt": "2026-12-01T08:05:12.417Z",
-    "validUntil": "2026-12-31T08:05:12.417Z",
+    "jobId": "14538729",
+    "jobGlobalId": "e87b4b54-f17c-4a81-8bbe-011b983615c4",
+    "title": "Software Engineer (m/w/d) – Python-Services & Operations Research",
+    "companyName": "flaschenpost SE",
+    "companyId": "135518",
+    "companyUrl": "https://www.stepstone.de/cmp/de/flaschenpost-se-135518/jobs",
+    "companyLogo": "https://www.stepstone.de/upload_DE/logo/5/logoflaschenpost-SE-135518DE-2203221217.gif",
+    "location": "Münster, Berlin, Köln",
+    "locations": [
+      "Münster",
+      "Berlin",
+      "Köln"
+    ],
+    "postalCode": null,
+    "postedAt": "2026-11-23T02:32:09.66Z",
+    "postedAgo": "12 days ago",
+    "validUntil": "2026-12-23T02:32:09.66Z",
     "salaryText": null,
     "salaryMin": null,
     "salaryMax": null,
     "salaryCurrency": null,
     "salaryPeriod": null,
     "workFromHome": null,
+    "homeOffice": null,
     "employmentType": null,
     "labels": [
       "Anschreiben nicht erforderlich"
     ],
+    "labelTypes": [
+      "NO_COVER_LETTER"
+    ],
+    "quickApply": false,
+    "applyType": null,
     "matchType": "main",
-    "snippet": "RSM Ebner Stolz ist eine Wirtschaftsprüfungs- und Beratungsgesellschaft mit über 2.900 Mitarbeitenden deutschlandweit. Gesucht wird ein (Senior) Full Stack Python Developer (m/w/d) zur End-to-End-Entwicklung von KI-verstärkten Anwendungen f…",
-    "benefits": "Mitgestaltung und Digitalisierung: Bei uns treibst du die digitale Financial Due Diligence aktiv voran – kurze Entscheidungswege, echter Gestaltungsspielraum und sichtbarer Impact in einem wachsenden Tech-Bereich, den du von Anfang an mitpr…",
+    "snippet": "flaschenpost ist ein Sofortlieferdienst für Getränke und Lebensmittel in deutschen Metropolregionen. Gesucht wird ein Software Engineer (m/w/d) – Operations Research, um Python- und Julia-Services für die Last-Mile-Delivery zu entwickeln un…",
+    "benefits": "- Work-Life Balance – Gestalte deinen Arbeitstag flexibel nach deinen Vorstellungen und genieße die Freiheit des mobilen Arbeitens \n - Job-Ticket & Business-Bike – Damit nicht nur die Arbeitszeit flexibel ist  \n - Start-Up-Features – Genieß…",
+    "benefitsList": [
+      "Work-Life Balance – Gestalte deinen Arbeitstag flexibel nach deinen Vorstellungen und genieße die Freiheit des mobilen Arbeitens",
+      "Job-Ticket & Business-Bike – Damit nicht nur die Arbeitszeit flexibel ist",
+      "Start-Up-Features – Genieße Freigetränke und die ein oder andere Partie Kicker oder Tischtennis als Ausgleich zur Arbeit"
+    ],
     "isSponsored": false,
     "isTopJob": false,
     "isAnonymous": false,
-    "jobUrl": "https://www.stepstone.de/stellenangebote--Senior-Full-Stack-Python-Developer-Fokus-Transaction-Advisory-Tech-m-w-d-Berlin-Stuttgart-RSM-Ebner-Stolz--14828293-inline.html",
+    "searchRank": 2,
+    "jobUrl": "https://www.stepstone.de/stellenangebote--Software-Engineer-m-w-d-Python-Services-Operations-Research-Muenster-Berlin-Koeln-flaschenpost-SE--14538729-inline.html",
     "country": "de",
     "searchKeyword": "python",
     "searchLocation": "Berlin",
     "searchUrl": "https://www.stepstone.de/jobs/python/in-berlin?radius=30",
-    "scrapedAt": "2026-12-03T21:24:15.031Z"
+    "scrapedAt": "2026-12-05T05:33:08.615Z"
   }
 ]

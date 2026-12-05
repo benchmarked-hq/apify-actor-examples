@@ -52,37 +52,55 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "rating": 4.97,
   "reviewsCount": 32,
   "isNew": false,
-  "priceShown": "$196",
+  "priceShown": "$147",
   "priceQualifier": "for 2 nights",
-  "pricePerNight": 98,
-  "totalPrice": 196,
-  "nightlyRate": 97.59,
-  "originalPrice": 256,
+  "pricePerNight": 73.5,
+  "totalPrice": 147,
+  "nightlyRate": 73.1,
+  "originalPrice": 304,
+  "discount": 157,
+  "discountPct": 51.6,
+  "priceBreakdown": [
+    {
+      "label": "2 nights x $73.10",
+      "amount": 146.2
+    }
+  ],
+  "priceNote": "Your Local Stay recently lowered the price for these dates (from the average rate for the past 60 nights).",
   "currency": "USD",
-  "checkIn": "2026-12-24",
-  "checkOut": "2026-12-26",
+  "checkIn": "2026-12-26",
+  "checkOut": "2026-12-28",
   "nights": 2,
+  "adults": 2,
   "bedrooms": 1,
   "beds": 2,
   "bathrooms": 1,
+  "roomsText": "1 bedroom · 2 beds · 1 bath",
   "latitude": 38.7134,
   "longitude": -9.1303,
   "isSuperhost": false,
   "isGuestFavorite": true,
   "freeCancellation": false,
+  "payNothingUpfront": false,
   "badges": [
     "Guest favorite"
   ],
+  "badgeTypes": [
+    "GUEST_FAVORITE"
+  ],
+  "nameLanguage": "en",
   "thumbnail": "https://a0.muscache.com/im/pictures/hosting/Hosting-1674821986831105019/original/1481043b-26e0-4c72-9f6f-e5d2fa074811.jpeg",
   "photos": [
     "https://a0.muscache.com/im/pictures/hosting/Hosting-1674821986831105019/original/1481043b-26e0-4c72-9f6f-e5d2fa074811.jpeg",
     "https://a0.muscache.com/im/pictures/hosting/Hosting-1674821986831105019/original/4466c2ee-a431-4129-a7e6-f4147958587a.jpeg",
     "https://a0.muscache.com/im/pictures/hosting/Hosting-1674821986831105019/original/6f71a670-cd06-4472-9cbb-9d274c94a834.jpeg"
   ],
-  "url": "https://www.airbnb.com/rooms/1674821986831105019?check_in=2026-12-24&check_out=2026-12-26&adults=2",
+  "url": "https://www.airbnb.com/rooms/1674821986831105019?check_in=2026-12-26&check_out=2026-12-28&adults=2",
   "searchQuery": "Lisbon",
+  "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2026-12-26&checkout=2026-12-28&adults=2&currency=USD&locale=en&query=Lisbon",
   "matchedLocation": "Lisbon, Portugal",
-  "position": 1
+  "position": 1,
+  "scrapedAt": "2026-12-05T05:33:23+00:00"
 }
 ```
 

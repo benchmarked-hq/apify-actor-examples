@@ -45,34 +45,40 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "jobId": "2a55d6c9-c564-443a-be3e-a3851db5a93b",
-  "title": "Account Executive - Commercial, Spotify Technology",
+  "jobId": "a7434f24-4a92-4771-9a5e-82d3f73da02f",
+  "title": "2027 Summer Internship, Research Scientist - PhD, Content Platform (London)",
   "company": "Spotify",
+  "companyLogo": "https://lever-client-logos.s3.us-west-2.amazonaws.com/0f50cbb4-b98b-444e-bf90-e2e61463d146-1738001983373.png",
   "ats": "lever",
   "companyToken": "spotify",
-  "location": "New York, NY",
+  "location": "London",
   "locations": [
-    "New York, NY"
+    "London"
   ],
-  "country": "US",
+  "country": "United Kingdom",
+  "countryCode": "GB",
+  "city": "London",
+  "region": null,
   "isRemote": false,
   "workplaceType": "Hybrid",
-  "department": "Operations and Business Support",
-  "team": "Platform",
-  "employmentType": "Full-time",
-  "postedAt": "2026-10-23T15:00:40.768Z",
+  "department": "Students",
+  "team": "Students",
+  "employmentType": "Internship",
+  "experienceLevel": "Internship",
+  "requisitionId": null,
+  "postedAt": "2026-11-30T20:58:48.947Z",
   "updatedAt": null,
-  "salaryMin": 87069,
-  "salaryMax": 124385,
-  "salaryCurrency": "USD",
-  "salaryPeriod": "YEAR",
-  "salaryText": "$87,069-$124,385",
-  "salarySource": "description",
-  "description": "Spotify Technology is our business-to-business software team, helping organizations improve how they build and deliver software. Our products, including Backstage Portal, Confidence, and Xirp, support developers and AI-powered systems as th…",
-  "jobUrl": "https://jobs.lever.co/spotify/2a55d6c9-c564-443a-be3e-a3851db5a93b",
-  "applyUrl": "https://jobs.lever.co/spotify/2a55d6c9-c564-443a-be3e-a3851db5a93b/apply",
+  "salaryMin": null,
+  "salaryMax": null,
+  "salaryCurrency": null,
+  "salaryPeriod": null,
+  "salaryText": null,
+  "salarySource": null,
+  "description": "Spotify is looking for enthusiastic students/recent graduates with a passion for audiobooks, podcasts, or music and an ambition to go far. This isn't just any internship! Our paid internship program will give you the chance to gain in-depth…",
+  "jobUrl": "https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f",
+  "applyUrl": "https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f/apply",
   "sourceUrl": "https://jobs.lever.co/spotify",
-  "scrapedAt": "2026-12-03T21:23:01.384Z"
+  "scrapedAt": "2026-12-05T05:32:53.546Z"
 }
 ```
 

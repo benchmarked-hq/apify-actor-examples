@@ -67,7 +67,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "homeType": "SINGLE_FAMILY",
   "status": "FOR_SALE",
   "statusText": "Active",
-  "daysOnZillow": 4,
+  "daysOnZillow": 6,
   "broker": "eXp Realty, LLC",
   "taxAssessedValue": 681289,
   "priceReduction": null,
@@ -80,7 +80,37 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "imgSrc": "https://photos.zillowstatic.com/fp/4d725a95e9caddf8d55180f13ca38f3a-p_e.jpg",
   "has3DModel": true,
   "search": "Austin, TX",
-  "scrapedAt": "2026-12-03T21:31:29+00:00"
+  "scrapedAt": "2026-12-05T05:34:02+00:00",
+  "listingType": "forSale",
+  "statusType": "FOR_SALE",
+  "listingSubType": "For Sale by Agent",
+  "soldPrice": null,
+  "pricePerSquareFoot": 362,
+  "listedDate": "2026-11-29",
+  "priceChange": null,
+  "priceChangeDate": null,
+  "openHouse": "Sat. 11am-1pm",
+  "openHouseShowings": [
+    {
+      "start": "2026-12-05T19:00+00:00",
+      "end": "2026-12-05T21:00+00:00"
+    },
+    {
+      "start": "2026-12-13T20:00+00:00",
+      "end": "2026-12-13T22:00+00:00"
+    }
+  ],
+  "highlight": "Open: Sat 11am-1pm (12/5)",
+  "isForSaleByOwner": false,
+  "isNewConstruction": false,
+  "isForeclosure": false,
+  "isComingSoon": false,
+  "isAuction": false,
+  "isOpenHouse": true,
+  "isShowcase": true,
+  "unit": null,
+  "newConstructionType": null,
+  "mlsId": "5361606"
 }
 ```
 

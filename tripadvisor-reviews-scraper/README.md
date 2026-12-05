@@ -51,8 +51,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "name": "Hyatt Grand Central New York",
   "url": "https://www.tripadvisor.com/Hotel_Review-g60763-d93450-Reviews-Hyatt_Grand_Central_New_York-New_York_City_New_York.html",
   "rating": 3.5,
-  "reviewCount": 15090,
-  "reviewsInLanguage": 12851,
+  "reviewCount": 15091,
+  "reviewsInLanguage": 12852,
   "ranking": "#417 of 530 hotels in New York City",
   "rankingPosition": 417,
   "rankingTotal": 530,
@@ -63,7 +63,50 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "phone": "<hidden in this sample>",
   "latitude": 40.752064,
   "longitude": -73.9763,
-  "website": "https://www.hyatt.com/hyatt-hotels/en-US/nycgh-hyatt-grand-central-new-york"
+  "website": "https://www.hyatt.com/hyatt-hotels/en-US/nycgh-hyatt-grand-central-new-york",
+  "street": "109 East 42nd Street Grand Central Terminal",
+  "postalCode": "10017-8500",
+  "region": "New York",
+  "email": null,
+  "ratingHistogram": {
+    "1": 1683,
+    "2": 1717,
+    "3": 2960,
+    "4": 4340,
+    "5": 4391
+  },
+  "subRatings": {
+    "activities_and_gym": 3.4,
+    "cleanliness": 3.8,
+    "dining": 3.4,
+    "location": 4.6,
+    "pool": 3.1,
+    "room": 3.6,
+    "service": 3.7,
+    "sleep": 3.9,
+    "value": 3.4
+  },
+  "photoCount": 4099,
+  "description": "Located in the heart of midtown Manhattan, elevate your stay at Hyatt Grand Central New York, the only hotel connected to the majesty and advantages of Grand Central Terminal. Our 42nd Street location places you within walking distance to t…",
+  "cuisines": null,
+  "diets": null,
+  "mealTypes": null,
+  "features": null,
+  "amenities": [
+    "Valet parking",
+    "Free High Speed Internet (WiFi)",
+    "Fitness Center with Gym / Workout Room"
+  ],
+  "hotelClass": 3,
+  "priceMin": 225,
+  "priceMax": 788,
+  "priceCurrency": "$",
+  "neighborhoods": [
+    "Manhattan",
+    "Midtown East"
+  ],
+  "matchedPlaceName": "Hyatt Grand Central New York",
+  "matchedPlaceUrl": "https://www.tripadvisor.com/Hotel_Review-g60763-d93450-Reviews-Hyatt_Grand_Central_New_York-New_York_City_New_York.html"
 }
 ```
 

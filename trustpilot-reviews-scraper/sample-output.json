@@ -8,15 +8,15 @@
     "websiteUrl": "https://apify.com",
     "trustScore": 4.8,
     "stars": 5,
-    "totalReviews": 891,
-    "reviewsLast12Months": 561,
+    "totalReviews": 895,
+    "reviewsLast12Months": 565,
     "ratingDistribution": {
-      "total": 891,
+      "total": 895,
       "one": 17,
       "two": 4,
       "three": 4,
       "four": 73,
-      "five": 793
+      "five": 797
     },
     "categories": [
       "Software Company",
@@ -31,9 +31,9 @@
     "negativeReviewsWithReplyCount": 0,
     "reviewLanguages": {
       "de": 4,
-      "en": 826,
+      "en": 829,
       "es": 11,
-      "fr": 16,
+      "fr": 17,
       "id": 2,
       "it": 9,
       "ko": 1,
@@ -63,20 +63,20 @@
     "zipCode": "110 00",
     "country": "CZ",
     "profileImageUrl": "<hidden in this sample>",
-    "scrapedAt": "2026-12-04T05:31:43.192Z"
+    "scrapedAt": "2026-12-05T05:31:34.862Z"
   },
   {
     "type": "review",
     "companyDomain": "apify.com",
     "companyName": "Apify",
-    "reviewId": "6b11a7aa9ef20abaadd64574",
-    "reviewUrl": "https://www.trustpilot.com/reviews/6b11a7aa9ef20abaadd64574",
+    "reviewId": "6b12eab8551645f30c10a2e6",
+    "reviewUrl": "https://www.trustpilot.com/reviews/6b12eab8551645f30c10a2e6",
     "rating": 5,
-    "title": "A useful platform for automation developers",
-    "text": "I've recently started using Apify to develop and publish my own automation solutions. So far, my experience has been positive. The platform is convenient, and I like the ability to turn existing solutions into reusable Actors. One area I wo…",
+    "title": "Reliable scraping platform that just works",
+    "text": "I use Apify to power the data pipeline behind my B2B lead-data product, and it has been excellent. The ready-made actors in the Apify Store saved me weeks of building and maintaining scrapers myself, and runs are dependable even at volume.…",
     "language": "en",
-    "publishedDate": "2026-12-03T19:32:27.000Z",
-    "experiencedDate": "2026-12-03T00:00:00.000Z",
+    "publishedDate": "2026-12-04T18:30:48.000Z",
+    "experiencedDate": "2026-12-04T00:00:00.000Z",
     "updatedDate": null,
     "isVerified": false,
     "verificationLevel": "invited",
@@ -93,6 +93,6 @@
     "authorImageUrl": "<hidden in this sample>",
     "companyReply": null,
     "companyReplyDate": null,
-    "scrapedAt": "2026-12-04T05:31:43.310Z"
+    "scrapedAt": "2026-12-05T05:31:34.961Z"
   }
 ]

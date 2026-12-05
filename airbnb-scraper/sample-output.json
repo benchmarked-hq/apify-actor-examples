@@ -8,77 +8,113 @@
     "rating": 4.97,
     "reviewsCount": 32,
     "isNew": false,
-    "priceShown": "$196",
+    "priceShown": "$147",
     "priceQualifier": "for 2 nights",
-    "pricePerNight": 98,
-    "totalPrice": 196,
-    "nightlyRate": 97.59,
-    "originalPrice": 256,
+    "pricePerNight": 73.5,
+    "totalPrice": 147,
+    "nightlyRate": 73.1,
+    "originalPrice": 304,
+    "discount": 157,
+    "discountPct": 51.6,
+    "priceBreakdown": [
+      {
+        "label": "2 nights x $73.10",
+        "amount": 146.2
+      }
+    ],
+    "priceNote": "Your Local Stay recently lowered the price for these dates (from the average rate for the past 60 nights).",
     "currency": "USD",
-    "checkIn": "2026-12-24",
-    "checkOut": "2026-12-26",
+    "checkIn": "2026-12-26",
+    "checkOut": "2026-12-28",
     "nights": 2,
+    "adults": 2,
     "bedrooms": 1,
     "beds": 2,
     "bathrooms": 1,
+    "roomsText": "1 bedroom · 2 beds · 1 bath",
     "latitude": 38.7134,
     "longitude": -9.1303,
     "isSuperhost": false,
     "isGuestFavorite": true,
     "freeCancellation": false,
+    "payNothingUpfront": false,
     "badges": [
       "Guest favorite"
     ],
+    "badgeTypes": [
+      "GUEST_FAVORITE"
+    ],
+    "nameLanguage": "en",
     "thumbnail": "https://a0.muscache.com/im/pictures/hosting/Hosting-1674821986831105019/original/1481043b-26e0-4c72-9f6f-e5d2fa074811.jpeg",
     "photos": [
       "https://a0.muscache.com/im/pictures/hosting/Hosting-1674821986831105019/original/1481043b-26e0-4c72-9f6f-e5d2fa074811.jpeg",
       "https://a0.muscache.com/im/pictures/hosting/Hosting-1674821986831105019/original/4466c2ee-a431-4129-a7e6-f4147958587a.jpeg",
       "https://a0.muscache.com/im/pictures/hosting/Hosting-1674821986831105019/original/6f71a670-cd06-4472-9cbb-9d274c94a834.jpeg"
     ],
-    "url": "https://www.airbnb.com/rooms/1674821986831105019?check_in=2026-12-24&check_out=2026-12-26&adults=2",
+    "url": "https://www.airbnb.com/rooms/1674821986831105019?check_in=2026-12-26&check_out=2026-12-28&adults=2",
     "searchQuery": "Lisbon",
+    "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2026-12-26&checkout=2026-12-28&adults=2&currency=USD&locale=en&query=Lisbon",
     "matchedLocation": "Lisbon, Portugal",
-    "position": 1
+    "position": 1,
+    "scrapedAt": "2026-12-05T05:33:23+00:00"
   },
   {
-    "id": "51939760",
-    "name": "Av Liberdade Historic Center I Balcony I AC I WiFi",
-    "title": "Condo in Lisbon",
-    "roomType": "Condo",
-    "area": "Lisbon",
-    "rating": 4.97,
-    "reviewsCount": 274,
+    "id": "20267093",
+    "name": "Cais do Tojo - Loft",
+    "title": "Loft in São Paulo",
+    "roomType": "Loft",
+    "area": "São Paulo",
+    "rating": 4.89,
+    "reviewsCount": 464,
     "isNew": false,
-    "priceShown": "$249",
+    "priceShown": "$141",
     "priceQualifier": "for 2 nights",
-    "pricePerNight": 124.5,
-    "totalPrice": 249,
-    "nightlyRate": 190.84,
-    "originalPrice": 382,
+    "pricePerNight": 70.5,
+    "totalPrice": 141,
+    "nightlyRate": 70.39,
+    "originalPrice": 216,
+    "discount": 75,
+    "discountPct": 34.7,
+    "priceBreakdown": [
+      {
+        "label": "2 nights x $70.39",
+        "amount": 140.78
+      }
+    ],
+    "priceNote": "Inês recently lowered the price for these dates (from the average rate for the past 60 nights).",
     "currency": "USD",
-    "checkIn": "2026-12-24",
-    "checkOut": "2026-12-26",
+    "checkIn": "2026-12-26",
+    "checkOut": "2026-12-28",
     "nights": 2,
+    "adults": 2,
     "bedrooms": 1,
     "beds": 2,
-    "bathrooms": 2,
-    "latitude": 38.7188,
-    "longitude": -9.1433,
+    "bathrooms": 1,
+    "roomsText": "1 bedroom · 2 beds · 1 bath",
+    "latitude": 38.70924,
+    "longitude": -9.15286,
     "isSuperhost": false,
     "isGuestFavorite": true,
     "freeCancellation": true,
+    "payNothingUpfront": true,
     "badges": [
       "Guest favorite"
     ],
-    "thumbnail": "https://a0.muscache.com/im/pictures/ff31340a-2f45-4322-a648-2c56f798fbeb.jpg",
-    "photos": [
-      "https://a0.muscache.com/im/pictures/ff31340a-2f45-4322-a648-2c56f798fbeb.jpg",
-      "https://a0.muscache.com/im/pictures/miso/Hosting-51939760/original/544b597b-5eab-4668-94d3-8f9638af9587.jpeg",
-      "https://a0.muscache.com/im/pictures/d913a2e3-4959-4b51-afa3-3f103988dbf3.jpg"
+    "badgeTypes": [
+      "GUEST_FAVORITE"
     ],
-    "url": "https://www.airbnb.com/rooms/51939760?check_in=2026-12-24&check_out=2026-12-26&adults=2",
+    "nameLanguage": "en",
+    "thumbnail": "https://a0.muscache.com/im/pictures/airflow/Hosting-20267093/original/9d2a9201-7c5b-4691-a9b8-f9343c552236.jpg",
+    "photos": [
+      "https://a0.muscache.com/im/pictures/airflow/Hosting-20267093/original/9d2a9201-7c5b-4691-a9b8-f9343c552236.jpg",
+      "https://a0.muscache.com/im/pictures/airflow/Hosting-20267093/original/a59dcb99-c440-4697-b079-ab0f28edbea4.jpg",
+      "https://a0.muscache.com/im/pictures/airflow/Hosting-20267093/original/cbc4bebb-d1d0-48e0-9fc0-660c166625aa.jpg"
+    ],
+    "url": "https://www.airbnb.com/rooms/20267093?check_in=2026-12-26&check_out=2026-12-28&adults=2",
     "searchQuery": "Lisbon",
+    "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2026-12-26&checkout=2026-12-28&adults=2&currency=USD&locale=en&query=Lisbon",
     "matchedLocation": "Lisbon, Portugal",
-    "position": 2
+    "position": 2,
+    "scrapedAt": "2026-12-05T05:33:23+00:00"
   }
 ]
