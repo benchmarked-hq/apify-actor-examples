@@ -44,63 +44,63 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "id": "1674821986831105019",
-  "name": "Charming Alfama Retreat w/ Balcony - Portas do Sol",
-  "title": "Apartment in Graça",
+  "id": "6429072",
+  "name": "Lisbon rooftop with terrace and stunning views",
+  "title": "Apartment in Lisbon",
   "roomType": "Apartment",
-  "area": "Graça",
-  "rating": 4.97,
-  "reviewsCount": 32,
+  "area": "Lisbon",
+  "rating": 4.95,
+  "reviewsCount": 903,
   "isNew": false,
-  "priceShown": "$147",
+  "priceShown": "$253",
   "priceQualifier": "for 2 nights",
-  "pricePerNight": 73.5,
-  "totalPrice": 147,
-  "nightlyRate": 73.1,
-  "originalPrice": 304,
-  "discount": 157,
-  "discountPct": 51.6,
+  "pricePerNight": 126.5,
+  "totalPrice": 253,
+  "nightlyRate": 126.17,
+  "originalPrice": null,
+  "discount": null,
+  "discountPct": null,
   "priceBreakdown": [
     {
-      "label": "2 nights x $73.10",
-      "amount": 146.2
+      "label": "2 nights x $126.17",
+      "amount": 252.33
     }
   ],
-  "priceNote": "Your Local Stay recently lowered the price for these dates (from the average rate for the past 60 nights).",
+  "priceNote": null,
   "currency": "USD",
-  "checkIn": "2026-12-26",
-  "checkOut": "2026-12-28",
+  "checkIn": "2026-12-27",
+  "checkOut": "2026-12-29",
   "nights": 2,
   "adults": 2,
   "bedrooms": 1,
-  "beds": 2,
+  "beds": 1,
   "bathrooms": 1,
-  "roomsText": "1 bedroom · 2 beds · 1 bath",
-  "latitude": 38.7134,
-  "longitude": -9.1303,
+  "roomsText": "1 bedroom · 1 double bed · 1 bath",
+  "latitude": 38.7249,
+  "longitude": -9.1524,
   "isSuperhost": false,
   "isGuestFavorite": true,
-  "freeCancellation": false,
-  "payNothingUpfront": false,
+  "freeCancellation": true,
+  "payNothingUpfront": true,
   "badges": [
     "Guest favorite"
   ],
   "badgeTypes": [
-    "GUEST_FAVORITE"
+    "TOP_X_GUEST_FAVORITE"
   ],
   "nameLanguage": "en",
-  "thumbnail": "https://a0.muscache.com/im/pictures/hosting/Hosting-1674821986831105019/original/1481043b-26e0-4c72-9f6f-e5d2fa074811.jpeg",
+  "thumbnail": "https://a0.muscache.com/im/pictures/miso/Hosting-6429072/original/a543303c-57bc-4df2-b6c3-c356e67046e9.jpeg",
   "photos": [
-    "https://a0.muscache.com/im/pictures/hosting/Hosting-1674821986831105019/original/1481043b-26e0-4c72-9f6f-e5d2fa074811.jpeg",
-    "https://a0.muscache.com/im/pictures/hosting/Hosting-1674821986831105019/original/4466c2ee-a431-4129-a7e6-f4147958587a.jpeg",
-    "https://a0.muscache.com/im/pictures/hosting/Hosting-1674821986831105019/original/6f71a670-cd06-4472-9cbb-9d274c94a834.jpeg"
+    "https://a0.muscache.com/im/pictures/miso/Hosting-6429072/original/a543303c-57bc-4df2-b6c3-c356e67046e9.jpeg",
+    "https://a0.muscache.com/im/pictures/miso/Hosting-6429072/original/8e9d312d-d076-447b-b3f9-a89cdff46f9c.jpeg",
+    "https://a0.muscache.com/im/pictures/miso/Hosting-6429072/original/c0733769-da61-46ee-b757-5f3f1817dc4d.jpeg"
   ],
-  "url": "https://www.airbnb.com/rooms/1674821986831105019?check_in=2026-12-26&check_out=2026-12-28&adults=2",
+  "url": "https://www.airbnb.com/rooms/6429072?check_in=2026-12-27&check_out=2026-12-29&adults=2",
   "searchQuery": "Lisbon",
-  "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2026-12-26&checkout=2026-12-28&adults=2&currency=USD&locale=en&query=Lisbon",
+  "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2026-12-27&checkout=2026-12-29&adults=2&currency=USD&locale=en&query=Lisbon",
   "matchedLocation": "Lisbon, Portugal",
   "position": 1,
-  "scrapedAt": "2026-12-05T05:33:23+00:00"
+  "scrapedAt": "2026-12-06T12:26:10+00:00"
 }
 ```
 

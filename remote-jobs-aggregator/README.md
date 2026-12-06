@@ -43,34 +43,44 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "title": "Growth Marketing Manager",
-  "company": "LiveKit",
+  "title": "Site Reliability Engineer (AWS & GCP)",
+  "company": "Miratech",
   "source": "Remote OK",
-  "url": "https://remoteOK.com/remote-jobs/remote-growth-marketing-manager-livekit-1138475",
-  "applyUrl": "https://remoteOK.com/remote-jobs/remote-growth-marketing-manager-livekit-1138475",
-  "location": "US Only",
+  "sourceId": "remoteok",
+  "jobKey": "miratech|sitereliabilityengineerawsgcp",
+  "url": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-aws-gcp-miratech-1138618",
+  "applyUrl": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-aws-gcp-miratech-1138618",
+  "location": "Canada Only",
   "locationRestrictions": [],
   "timezoneRestrictions": [],
   "worldwide": false,
   "jobType": null,
+  "employmentType": null,
   "seniority": null,
+  "experienceLevel": null,
   "category": null,
+  "categoryNormalized": "software-development",
   "tags": [
-    "marketing"
+    "programming"
   ],
-  "salaryMin": 150000,
-  "salaryMax": 204000,
-  "salaryCurrency": "USD",
-  "salaryPeriod": "yearly",
-  "postedAt": "2026-12-02T20:20:21.000Z",
+  "salaryMin": null,
+  "salaryMax": null,
+  "salaryCurrency": null,
+  "salaryPeriod": null,
+  "postedAt": "2026-12-05T12:00:04.000Z",
   "expiresAt": null,
   "companyLogo": null,
-  "description": "About LiveKit\nLiveKit is building the infrastructure layer for the voice-driven era of computing. Our platform gives developers everything they need to build, test, deploy, scale, and observe agents in production. Founded in 2021, LiveKit p…",
+  "companyWebsite": null,
+  "companyProfileUrl": null,
+  "contactEmail": null,
+  "excerpt": null,
+  "description": "Company Description\nMiratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's la…",
+  "descriptionHtml": "<h3>Company Description</h3><p>Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the…",
   "matchedKeywords": [],
   "alsoOn": [],
   "attribution": "Job from Remote OK (https://remoteok.com). Link back to the job URL when you show it.",
-  "sourceJobId": "1138475",
-  "scrapedAt": "2026-12-03T21:22:15.707Z"
+  "sourceJobId": "1138618",
+  "scrapedAt": "2026-12-06T12:22:02.401Z"
 }
 ```
 

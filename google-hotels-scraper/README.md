@@ -41,149 +41,130 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "name": "HOTEL REGENCE PARIS",
-  "entityId": "ChcI0-eS2t7c6PdJGgsvZy8xdGdkc2Z0bhAB",
-  "googleHotelId": "10456393617800241417",
-  "featureId": "0x47e66e45ebad671f:0x49efa2e5eb44b3d3",
-  "latitude": 48.882131099999995,
-  "longitude": 2.3257985,
+  "name": "Glint Paris",
+  "entityId": "ChcIhPDt-4LWsolAGgsvZy8xdjZsNnQ2bRAB",
+  "googleHotelId": "13142714882844172186",
+  "featureId": "0x47e66e67ab78db57:0x4012cab02f7b7804",
+  "latitude": 48.888618699999995,
+  "longitude": 2.3498362,
   "hotelClass": null,
   "hotelClassText": null,
-  "rating": 3.1,
-  "reviewsCount": 169,
+  "rating": 4.5,
+  "reviewsCount": 3404,
   "ratingDistribution": {
-    "1": 45,
-    "2": 21,
-    "3": 27,
-    "4": 21,
-    "5": 55
+    "1": 102,
+    "2": 79,
+    "3": 190,
+    "4": 631,
+    "5": 2402
   },
-  "checkInTime": "3:30 PM",
-  "checkOutTime": "12:00 PM",
-  "description": "Traditional rooms with free WiFi & small balconies, in a 19th-century townhouse property.",
-  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcl-RxvZp_00ZqqdokchVzrQfGTpnV9wLeJdLRx1C-WcRBoKR9yD8VXEFjiLu85_cE-cVVB0T4ctE3W6uIXthbfH6j8_7S2jZZgklpHl5uC6DBgxzp5bzETQ3HJpnusAQJ6KW_V=s150-w92-h150-n-k-no",
+  "checkInTime": "3:00 PM",
+  "checkOutTime": "11:00 AM",
+  "description": "Modern rooms & suites, some with garden views, in a hip property offering a wine bar & a brasserie.",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfN4Ii9AqxrcnxEmEEg1DOTg6ir4tYfrpDoH4qSpiAa7KyQxfq-iq5d-QYEp6UIORwLi7NizWgvMywldIYS4YUqSIP2c3qv1IFWQbaBpLy9g3RtryRyoA3T5vwbQLV7R-D-516LI94JeLWI=s150-w92-h150-n-k-no",
   "countryCode": "FR",
-  "address": "33 Rue de Saint-Pétersbourg, 75008 Paris, France",
+  "address": "66 Bd Barbès, 75018 Paris, France",
   "phone": "<hidden in this sample>",
-  "website": "http://www.leregencehotel.com/",
+  "website": "https://www.glint-stay.com/",
   "isVacationRental": false,
   "images": [
-    "https://lh3.googleusercontent.com/grass-cs/AABkmLcl-RxvZp_00ZqqdokchVzrQfGTpnV9wLeJdLRx1C-WcRBoKR9yD8VXEFjiLu85_cE-cVVB0T4ctE3W6uIXthbfH6j8_7S2jZZgklpHl5uC6DBgxzp5bzETQ3HJpnusAQJ6KW_V=s287-w287-h192-n-k-no-v1",
-    "https://lh3.googleusercontent.com/grass-cs/AABkmLfeMcsChpEofNaUDbaeJ8r4qztTx7zy8dpHm9vGEWeAXskzZ--rBEylNXrb6MvWfFNYtVUUgmhlV_Ws20ybbSOS4CTaBc6-4SKpAQE28vbi95chXHIfHIGMyMUguwxHiLneQ8jkq8HPbEA=s287-w287-h192-n-k-no-v1",
-    "https://lh3.googleusercontent.com/grass-cs/AABkmLeQMs8SVIf097buAo004c_uDXNwPD9O4nD4QSoui5IST9YfGQoUG7ngt44XrAdujGCSMg13GstO0xE2eshBlxR8gAjW6fNV8ulvlv2bPmTegJ9VW4QIAfa0HtGtRUMR91FHcrpBQQ=s287-w287-h192-n-k-no-v1"
+    "https://lh3.googleusercontent.com/grass-cs/AABkmLfN4Ii9AqxrcnxEmEEg1DOTg6ir4tYfrpDoH4qSpiAa7KyQxfq-iq5d-QYEp6UIORwLi7NizWgvMywldIYS4YUqSIP2c3qv1IFWQbaBpLy9g3RtryRyoA3T5vwbQLV7R-D-516LI94JeLWI=s287-w287-h192-n-k-no-v1",
+    "https://lh3.googleusercontent.com/grass-cs/AABkmLcvIWHBK0O8xiclycrHHZFDoLIhqYZcaaUtgxH1-_QPd41sOApfsLSo099pvBmU7QHR0FozddyxR-kqpTPuLspEd3Z6ijmCAfejRbeXnizZtfhL5vW0Ll0cN3xHTX9gd9FS1e-JfQxQO54-=s287-w287-h192-n-k-no-v1",
+    "https://lh3.googleusercontent.com/grass-cs/AABkmLeRrrUX5GYaQeHdIwHjs4OtKVhG02i_SxYZRf3wihttPPhc97iNPOvDD8FPn7P7SHylCi2GMjW2x0_cW1PtZZsyix0wpYHfX9C94onDhkFD5xrc4fBjVQ5GAmyEv5le1MovcCVCCBMCdXY=s287-w287-h192-n-k-no-v1"
   ],
-  "deal": "29% less than usual",
-  "dealPercentBelowUsual": 29,
+  "deal": "45% less than usual",
+  "dealPercentBelowUsual": 45,
   "isGreatDeal": true,
-  "lowestPriceWithTaxesText": "$86",
-  "lowestTotalPriceWithTaxes": 171.49,
-  "taxesAndFees": 15.58,
+  "lowestPriceWithTaxesText": "$66",
+  "lowestTotalPriceWithTaxes": 132.41,
+  "taxesAndFees": 11.23,
   "reviewAspects": [
     {
-      "aspect": "Room amenities",
-      "mentions": 12,
-      "positive": 3,
-      "negative": 7
+      "aspect": "Bar or lounge",
+      "mentions": 63,
+      "positive": 57,
+      "negative": 3
     },
     {
-      "aspect": "Accessibility",
-      "mentions": 5,
-      "positive": 0,
-      "negative": 5
+      "aspect": "Safety",
+      "mentions": 45,
+      "positive": 19,
+      "negative": 23
     },
     {
-      "aspect": "Property",
-      "mentions": 20,
-      "positive": 10,
-      "negative": 9
+      "aspect": "Service",
+      "mentions": 252,
+      "positive": 232,
+      "negative": 17
     }
   ],
   "nearbyPlaces": [
     {
       "name": "Basilique du Sacré-Cœur de Montmartre",
-      "time": "10 min"
+      "time": "11 min"
+    },
+    {
+      "name": "Montmartre",
+      "time": "11 min"
     },
     {
       "name": "Louvre Museum",
-      "time": "15 min"
-    },
-    {
-      "name": "Arc de Triomphe",
-      "time": "10 min"
+      "time": "28 min"
     }
   ],
-  "lowestPricePerNight": 77.95,
-  "lowestPriceText": "$78",
+  "lowestPricePerNight": 60.59,
+  "lowestPriceText": "$61",
   "currency": "USD",
-  "placeId": "ChIJH2et60Vu5kcR07NE6-Wi70k",
+  "placeId": "ChIJV9t4q2du5kcRBHh7L7DKEkA",
   "prices": [
     {
-      "provider": "Agoda",
-      "pricePerNight": 77.95,
-      "totalPrice": 155.91,
-      "pricePerNightText": "$78",
-      "totalPriceText": "$156",
-      "pricePerNightWithTaxes": 85.74,
-      "totalPriceWithTaxes": 171.49,
+      "provider": "Hostelworld",
+      "pricePerNight": 60.59,
+      "totalPrice": 121.18,
+      "pricePerNightText": "$61",
+      "totalPriceText": "$121",
+      "pricePerNightWithTaxes": 66.21,
+      "totalPriceWithTaxes": 132.41,
       "isOfficialSite": false,
-      "url": "https://www.agoda.com/partners/partnersearch.aspx?site_id=1917614&CkInDay=26&CkInMonth=12&CkInYear=2026&CkOutDay=28&campaignid=&CkOutMonth=12&CkOutYear=2026&SearchDateType=default&NumberOfAdults=2&LT=21&NumberOfChildren=0&childages=&NumberO…"
+      "url": "https://www.hostelworld.com/pwa/hosteldetails.php/338413?from=2026-12-27&to=2026-12-29&HostelNumber=338413&guests=2&Type=0&aff2=US_x_desktop&utm_medium=metasearch&utm_source=googlehotelfinder&utm_content=hpa_27_12_2026_2_localuniversal_3384…"
     },
     {
-      "provider": "Vio.com",
-      "pricePerNight": 79.99,
-      "totalPrice": 159.98,
-      "pricePerNightText": "$80",
-      "totalPriceText": "$160",
-      "pricePerNightWithTaxes": 87.68,
-      "totalPriceWithTaxes": 175.37,
+      "provider": "Booking.com",
+      "pricePerNight": 61.43,
+      "totalPrice": 122.86,
+      "pricePerNightText": "$61",
+      "totalPriceText": "$123",
+      "pricePerNightWithTaxes": 73.2,
+      "totalPriceWithTaxes": 146.4,
       "isOfficialSite": false,
-      "url": "https://deals.vio.com/?sig=73aca13c7f952d2641c156f3e69125e1eb497c325f122828ee5aa8797168b9a12d32303331333438363233&turl=https%3A%2F%2Fwww.vio.com%2FHotel%2FSearch%3FcheckIn%3D2026-12-26%26checkOut%3D2026-12-28%26currency%3DUSD%26forceCurrenc…"
+      "url": "https://www.booking.com/searchresults.en.html?dest_id=237896&highlighted_hotels=237896&dest_type=hotel&checkin=2026-12-27&checkout=2026-12-29&group_adults=2&req_adults=2&show_room=23789610_379851065_2_2_0&lang=en&selected_currency=USD&exrt=…"
     },
     {
-      "provider": "Etrip.net",
-      "pricePerNight": 79.99,
-      "totalPrice": 159.98,
-      "pricePerNightText": "$80",
-      "totalPriceText": "$160",
-      "pricePerNightWithTaxes": 87.68,
-      "totalPriceWithTaxes": 175.37,
+      "provider": "Super.com",
+      "pricePerNight": 89.21,
+      "totalPrice": 178.42,
+      "pricePerNightText": "$89",
+      "totalPriceText": "$178",
+      "pricePerNightWithTaxes": 97.56,
+      "totalPriceWithTaxes": 195.13,
       "isOfficialSite": false,
-      "url": "https://deals.etrip.net/?sig=e9cc68956712e1e5d60f579a67e54afadd83f5d631dc9782cc50d47864de2f2c2d32303330363031313335&turl=https%3A%2F%2Fsearch.etrip.net%2FHotel%2FSearch%3FcheckIn%3D2026-12-26%26checkOut%3D2026-12-28%26currency%3DUSD%26force…"
+      "url": "https://www.super.com/travel/transition/?data=price=154.37%26total_price=169.8%26surcharge=10.39%26request_id=10433491148677361664%26ps=125358856027%26pb=0-slAkZlDjP06IhVxwa_7HB6CKibZNQHa3Pr9IB6EmBISRJGDMNIlZSEqN2qNmAn1nDK7kqE8FM4GU36XX08OV…"
     }
   ],
-  "providersCount": 15,
-  "cheapestProvider": "Agoda",
-  "cheapestPrice": 77.95,
-  "cheapestTotalPrice": 155.91,
+  "providersCount": 19,
+  "cheapestProvider": "Hostelworld",
+  "cheapestPrice": 60.59,
+  "cheapestTotalPrice": 121.18,
   "amenities": null,
-  "about": "In the 8th arr., in a 19th-century townhouse, this subdued hotel is a 3-minute walk from Place de Clichy metro station, 12 minutes from Gare Saint-Lazare (metro and main-line train station), and 1.4 km from Montmartre. Traditional, double-g…",
-  "otherRatings": [
-    {
-      "source": "Priceline",
-      "rating": 4.69,
-      "maxRating": 10,
-      "reviewsCount": 16
-    },
-    {
-      "source": "Tripadvisor",
-      "rating": 3.3,
-      "maxRating": 5,
-      "reviewsCount": 152
-    },
-    {
-      "source": "Trip.com",
-      "rating": 3.9,
-      "maxRating": 5,
-      "reviewsCount": 56
-    }
-  ],
-  "checkIn": "2026-12-26",
-  "checkOut": "2026-12-28",
+  "about": "On a tree-lined street with shops in the artsy Montmartre district, this trendy hotel is 4 minutes’ walk from Château Rouge metro station and 14 minutes’ walk from the iconic 1912 Sacré–Coeur church. The modern rooms have Wi-Fi access and f…",
+  "otherRatings": null,
+  "checkIn": "2026-12-27",
+  "checkOut": "2026-12-29",
   "nights": 2,
   "adults": 2,
   "searchLocation": "Paris",
-  "googleUrl": "https://www.google.com/travel/hotels/entity/ChcI0-eS2t7c6PdJGgsvZy8xdGdkc2Z0bhAB/prices?hl=en-US&gl=us&ts=CAESCgoCCAMKAggDEAAaIAoCGgASGhIUCgcI6g8QDBgaEgcI6g8QDBgcGAIyAhAAKgkKBToDVVNEGgA",
-  "scrapedAt": "2026-12-05T05:31:16Z"
+  "googleUrl": "https://www.google.com/travel/hotels/entity/ChcIhPDt-4LWsolAGgsvZy8xdjZsNnQ2bRAB/prices?hl=en-US&gl=us&ts=CAESCgoCCAMKAggDEAAaIAoCGgASGhIUCgcI6g8QDBgbEgcI6g8QDBgdGAIyAhAAKgkKBToDVVNEGgA",
+  "scrapedAt": "2026-12-06T12:19:49Z"
 }
 ```
 

@@ -44,32 +44,32 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "zpid": "29461521",
-  "url": "https://www.zillow.com/homedetails/1900-Woodland-Ave-Austin-TX-78741/29461521_zpid/",
+  "zpid": "58299358",
+  "url": "https://www.zillow.com/homedetails/4306-Walhill-Ln-Austin-TX-78759/58299358_zpid/",
   "isBuilding": false,
-  "address": "1900 Woodland Ave, Austin, TX 78741",
-  "street": "1900 Woodland Ave",
+  "address": "4306 Walhill Ln, Austin, TX 78759",
+  "street": "4306 Walhill Ln",
   "city": "Austin",
   "state": "TX",
-  "zipcode": "78741",
-  "latitude": 30.23775,
-  "longitude": -97.730865,
-  "price": 750000,
-  "priceText": "$750,000",
+  "zipcode": "78759",
+  "latitude": 30.381714,
+  "longitude": -97.756096,
+  "price": 1095000,
+  "priceText": "$1,095,000",
   "currency": "USD",
   "zestimate": null,
   "rentZestimate": null,
   "beds": 4,
   "baths": 3,
-  "livingArea": 2073,
-  "lotAreaValue": 0.30060000000000003,
+  "livingArea": 2308,
+  "lotAreaValue": 0.2603,
   "lotAreaUnit": "acres",
   "homeType": "SINGLE_FAMILY",
   "status": "FOR_SALE",
   "statusText": "Active",
-  "daysOnZillow": 6,
+  "daysOnZillow": 4,
   "broker": "eXp Realty, LLC",
-  "taxAssessedValue": 681289,
+  "taxAssessedValue": 932240,
   "priceReduction": null,
   "datePriceChanged": null,
   "dateSold": null,
@@ -77,30 +77,30 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "unitCount": null,
   "builderName": null,
   "units": null,
-  "imgSrc": "https://photos.zillowstatic.com/fp/4d725a95e9caddf8d55180f13ca38f3a-p_e.jpg",
+  "imgSrc": "https://photos.zillowstatic.com/fp/dfd508cf985286c04514211a75f714cd-p_e.jpg",
   "has3DModel": true,
   "search": "Austin, TX",
-  "scrapedAt": "2026-12-05T05:34:02+00:00",
+  "scrapedAt": "2026-12-06T12:33:58+00:00",
   "listingType": "forSale",
   "statusType": "FOR_SALE",
   "listingSubType": "For Sale by Agent",
   "soldPrice": null,
-  "pricePerSquareFoot": 362,
-  "listedDate": "2026-11-29",
+  "pricePerSquareFoot": 474,
+  "listedDate": "2026-12-01",
   "priceChange": null,
   "priceChangeDate": null,
-  "openHouse": "Sat. 11am-1pm",
+  "openHouse": "Sun. 11am-1pm",
   "openHouseShowings": [
     {
-      "start": "2026-12-05T19:00+00:00",
-      "end": "2026-12-05T21:00+00:00"
+      "start": "2026-12-06T19:00+00:00",
+      "end": "2026-12-06T21:00+00:00"
     },
     {
-      "start": "2026-12-13T20:00+00:00",
-      "end": "2026-12-13T22:00+00:00"
+      "start": "2026-12-12T21:00+00:00",
+      "end": "2026-12-13T00:00+00:00"
     }
   ],
-  "highlight": "Open: Sat 11am-1pm (12/5)",
+  "highlight": "Open: Sun 11am-1pm (12/6)",
   "isForSaleByOwner": false,
   "isNewConstruction": false,
   "isForeclosure": false,
@@ -110,7 +110,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "isShowcase": true,
   "unit": null,
   "newConstructionType": null,
-  "mlsId": "5361606"
+  "mlsId": "7331408"
 }
 ```
 

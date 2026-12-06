@@ -43,21 +43,21 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "jobId": "031226500723",
+  "jobId": "011226502270",
   "title": "Python Developer",
-  "companyName": "Accufy",
-  "companyId": "124750701",
-  "companyRating": null,
-  "companyReviewsCount": null,
-  "companyReviewsUrl": null,
-  "companyLogo": "https://img.naukimg.com/logo_images/groups/v1/7704085.gif",
+  "companyName": "Knowledgesprint Technologies",
+  "companyId": "4677414",
+  "companyRating": 4.7,
+  "companyReviewsCount": 20,
+  "companyReviewsUrl": "https://www.ambitionbox.com/reviews/knowledge-sprint-technologies-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri",
+  "companyLogo": "https://img.naukimg.com/logo_images/groups/v1/9065363.gif",
   "locations": [
     "Hyderabad"
   ],
   "workMode": null,
-  "experienceText": "0-2 Yrs",
+  "experienceText": "0-3 Yrs",
   "experienceMin": 0,
-  "experienceMax": 2,
+  "experienceMax": 3,
   "salaryText": "Not disclosed",
   "salaryMin": null,
   "salaryMax": null,
@@ -65,31 +65,31 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "salaryDisclosed": false,
   "salaryVariablePct": null,
   "skills": [
-    "Data modeling",
-    "Automation systems",
-    "Python Development"
+    "SQL",
+    "Architecture",
+    "DBMS"
   ],
-  "descriptionSnippet": "Bachelors or Masters degree in Computer Science,Engineering,AI / ML,Data Science,or related fields. . Strong programming skills in Python. \nExperience / Exposure",
-  "postedAt": "2026-12-03T08:30:39.000Z",
-  "postedTimestamp": 1796286639000,
-  "postedLabel": "1 Day Ago",
-  "jobUrl": "https://www.naukri.com/job-listings-python-developer-accufy-hyderabad-0-to-2-years-031226500723",
+  "descriptionSnippet": "Demonstrate knowledge of Git,DevOps workflows,and CI / CD concepts,along with strong analytical,communication,documentation,and collaboration skills. . A relevant Bachelors or Masters degree and interest in emerging AI technologies are requ…",
+  "postedAt": "2026-12-01T12:09:21.000Z",
+  "postedTimestamp": 1796126961000,
+  "postedLabel": "5 Days Ago",
+  "jobUrl": "https://www.naukri.com/job-listings-python-developer-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-011226502270",
   "applyType": "company_site",
-  "applyUrl": "https://accufy.in/career/python-developer",
+  "applyUrl": "https://knowledgesprint.com/careers",
   "walkIn": false,
   "walkInDetails": null,
   "openings": null,
   "roleCategoryId": "1028",
   "roleCategory": "Software Development",
-  "companyGroupId": "7704085",
-  "companyPageUrl": "https://www.naukri.com/accufy-jobs-careers-124750701",
+  "companyGroupId": "9065363",
+  "companyPageUrl": "https://www.naukri.com/knowledgesprint-technologies-jobs-careers-4677414",
   "consultantJob": false,
   "hiringFor": null,
   "tags": [],
   "source": "crawled",
   "searchKeyword": "python developer",
   "searchLocation": null,
-  "scrapedAt": "2026-12-04T05:32:13.227Z"
+  "scrapedAt": "2026-12-06T12:21:04.104Z"
 }
 ```
 

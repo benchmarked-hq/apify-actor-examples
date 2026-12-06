@@ -71,7 +71,19 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "trainingJob": false,
   "ukEligibilityRequired": true,
   "url": "https://www.reed.co.uk/jobs/software-engineer/57623913",
-  "search": "software engineer | London"
+  "search": "software engineer | London",
+  "employerId": 702673,
+  "employerProfileId": 114134,
+  "companyLogo": null,
+  "recruiterType": "<hidden in this sample>",
+  "featured": true,
+  "hybrid": false,
+  "salaryHidden": null,
+  "salaryYearlyEstimateMin": 40000,
+  "salaryYearlyEstimateMax": 55000,
+  "postedAtUtc": "2026-11-30T11:08:40Z",
+  "postedAgo": "6 days ago",
+  "updatedAt": "2026-12-04T11:17:17"
 }
 ```
 

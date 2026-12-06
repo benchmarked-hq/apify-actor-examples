@@ -51,8 +51,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "name": "Hyatt Grand Central New York",
   "url": "https://www.tripadvisor.com/Hotel_Review-g60763-d93450-Reviews-Hyatt_Grand_Central_New_York-New_York_City_New_York.html",
   "rating": 3.5,
-  "reviewCount": 15091,
-  "reviewsInLanguage": 12852,
+  "reviewCount": 15093,
+  "reviewsInLanguage": 12854,
   "ranking": "#417 of 530 hotels in New York City",
   "rankingPosition": 417,
   "rankingTotal": 530,
@@ -71,9 +71,9 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "ratingHistogram": {
     "1": 1683,
     "2": 1717,
-    "3": 2960,
+    "3": 2961,
     "4": 4340,
-    "5": 4391
+    "5": 4392
   },
   "subRatings": {
     "activities_and_gym": 3.4,
@@ -98,8 +98,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "Fitness Center with Gym / Workout Room"
   ],
   "hotelClass": 3,
-  "priceMin": 225,
-  "priceMax": 788,
+  "priceMin": 224,
+  "priceMax": 789,
   "priceCurrency": "$",
   "neighborhoods": [
     "Manhattan",
