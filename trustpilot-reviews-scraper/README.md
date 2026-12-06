@@ -107,7 +107,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "zipCode": "110 00",
   "country": "CZ",
   "profileImageUrl": "<hidden in this sample>",
-  "scrapedAt": "2026-12-06T12:20:32.426Z"
+  "scrapedAt": "2026-12-06T12:45:18.902Z"
 }
 ```
 

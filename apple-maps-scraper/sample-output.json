@@ -1,0 +1,198 @@
+[
+  {
+    "name": "Joe's Pizza",
+    "category": "Pizza Restaurant",
+    "categories": [
+      "Dining",
+      "Pizza Restaurant",
+      "Restaurant"
+    ],
+    "address": "124 Fulton St, New York, NY 10038",
+    "street": "124 Fulton St",
+    "city": "New York",
+    "district": "Manhattan",
+    "state": "New York",
+    "stateCode": "NY",
+    "postalCode": "10038",
+    "country": "United States",
+    "countryCode": "US",
+    "latitude": 40.7100401,
+    "longitude": -74.0076908,
+    "phone": "<hidden in this sample>",
+    "phoneFormatted": "<hidden in this sample>",
+    "altPhones": [
+      "<hidden in this sample>"
+    ],
+    "website": "https://www.joespizzanyc.com",
+    "rating": null,
+    "ratingCount": null,
+    "ratingSource": null,
+    "ratingSourceUrl": null,
+    "appleRatingPercent": 87,
+    "appleRatingCount": 418,
+    "priceLevel": null,
+    "openingHours": {
+      "Sunday": "10:00-03:00",
+      "Monday": "10:00-03:00",
+      "Tuesday": "10:00-03:00",
+      "Wednesday": "10:00-03:00",
+      "Thursday": "10:00-04:00",
+      "Friday": "10:00-05:00",
+      "Saturday": "10:00-05:00"
+    },
+    "openNow": false,
+    "photosCount": 38,
+    "photoUrl": "https://ir.4sqi.net/img/general/450x600/56045987_0cQOhMPyJUs7W242bGgF1mcmZkOUxlhyVmd7Osragh0.jpg",
+    "photoUrls": [
+      "https://ir.4sqi.net/img/general/450x600/56045987_0cQOhMPyJUs7W242bGgF1mcmZkOUxlhyVmd7Osragh0.jpg",
+      "https://ir.4sqi.net/img/general/600x450/3877069_yxXsv8rPYMNU7YAFlkSrZHMClGc5i5jIxBVx9bkicvU.jpg",
+      "https://ir.4sqi.net/img/general/450x600/14284262_U-EZGf1Ura1Ku7LIkc1WSxlQWPxDcQc-j6UEAVeRopA.jpg"
+    ],
+    "amenities": [
+      "accepts apple pay",
+      "accepts credit cards",
+      "wheelchair accessible"
+    ],
+    "goodToKnow": [
+      "Accepts Apple Pay",
+      "Accepts Contactless Payments",
+      "Takeout"
+    ],
+    "description": null,
+    "editorialSummary": "Joe’s is going to be the best slice shop wherever it’s located, and their location in FiDi is no exception. This outpost a block from the Fulton Street subway stop serves the same great New York-style pizza as the original, and it’s a good…",
+    "editorialSource": "The Infatuation",
+    "reviews": [],
+    "menuUrl": "https://www.yelp.com/menu/joes-pizza-new-york-152?utm_campaign=action_link_view_menu&utm_medium=feed_v2&utm_source=apple",
+    "orderUrl": "https://doordash.com/store/1558256?src=ac",
+    "reservationUrl": null,
+    "actionLinks": {
+      "order_food": [
+        "https://doordash.com/store/1558256?src=ac",
+        "https://appclip.delivery.com/0e13c74281",
+        "https://www.ubereats.com/wrapper/apple-maps/joes-pizza-fulton-street-fidi/wFKzyP4ZRvqFbxQ9S7n23g"
+      ],
+      "view_menu": [
+        "https://www.yelp.com/menu/joes-pizza-new-york-152?utm_campaign=action_link_view_menu&utm_medium=feed_v2&utm_source=apple"
+      ],
+      "pickup": [
+        "https://direct.chownow.com/order/11015/locations/19487?cn_channel=cn_apple&utm_source=cn_apple"
+      ],
+      "order_delivery": [
+        "https://direct.chownow.com/order/11015/locations/19487?cn_channel=cn_apple&utm_source=cn_apple&deliversToMe=1"
+      ]
+    },
+    "brandId": null,
+    "categoryIds": [
+      "dining",
+      "pizza_restaurant",
+      "restaurant"
+    ],
+    "fullAddress": "124 Fulton St, New York, NY 10038, United States",
+    "claimable": true,
+    "timezone": "America/New_York",
+    "placeId": "ICB3E183B1325B5D",
+    "muid": "915323105016175453",
+    "appleMapsUrl": "https://maps.apple.com/place?auid=915323105016175453&q=Joe%27s%20Pizza&ll=40.7100401,-74.0076908",
+    "distanceFromCenterKm": 0.33,
+    "outsideAskedArea": false,
+    "matchedCategory": "Pizza Restaurant",
+    "search": "pizza @ New York, NY"
+  },
+  {
+    "name": "Lucia",
+    "category": "Pizza Restaurant",
+    "categories": [
+      "Dining",
+      "Pizza Restaurant",
+      "Restaurant"
+    ],
+    "address": "375 Canal St, New York, NY 10013",
+    "street": "375 Canal St",
+    "city": "New York",
+    "district": "Manhattan",
+    "state": "New York",
+    "stateCode": "NY",
+    "postalCode": "10013",
+    "country": "United States",
+    "countryCode": "US",
+    "latitude": 40.7214597,
+    "longitude": -74.0043254,
+    "phone": "<hidden in this sample>",
+    "phoneFormatted": "<hidden in this sample>",
+    "altPhones": [],
+    "website": "https://lucia.pizza/",
+    "rating": null,
+    "ratingCount": null,
+    "ratingSource": null,
+    "ratingSourceUrl": null,
+    "appleRatingPercent": 96,
+    "appleRatingCount": 104,
+    "priceLevel": null,
+    "openingHours": {
+      "Sunday": "12:00-22:00",
+      "Monday": "11:00-22:00",
+      "Tuesday": "11:00-22:00",
+      "Wednesday": "11:00-22:00",
+      "Thursday": "11:00-00:00",
+      "Friday": "11:00-00:00",
+      "Saturday": "11:00-00:00"
+    },
+    "openNow": false,
+    "photosCount": 20,
+    "photoUrl": "https://is1-ssl.mzstatic.com/image/thumb/7DaNRrV7Au0NIMKRvCunQQ/1920x1080bb.jpg",
+    "photoUrls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/7DaNRrV7Au0NIMKRvCunQQ/1920x1080bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/jCdkmrys8ykfPZaOT0CWDQ/1920x1080bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/H9kkYEbv6U33y0nzVnjVfQ/1920x1080bb.jpg"
+    ],
+    "amenities": [
+      "accepts apple pay",
+      "has free wifi",
+      "accepts credit cards"
+    ],
+    "goodToKnow": [
+      "Accepts Apple Pay",
+      "Accepts Contactless Payments",
+      "Takeout"
+    ],
+    "description": null,
+    "editorialSummary": "Lucia Alimentari was never supposed to exist. Okay, that’s a little dramatic, but this tiny, personal pie-slinging, natural wine-pouring spot, tucked behind Lucia Pizza’s Soho location wasn’t part of the pizzeria’s original plan. The people…",
+    "editorialSource": "The Infatuation",
+    "reviews": [],
+    "menuUrl": "https://www.yelp.com/menu/lucia-pizza-of-soho-new-york?utm_campaign=action_link_view_menu&utm_medium=feed_v2&utm_source=apple",
+    "orderUrl": "https://m.yelp.com/opportunity/lucia-of-soho-new-york?vertical=food&_version=v1",
+    "reservationUrl": null,
+    "actionLinks": {
+      "order_food": [
+        "https://m.yelp.com/opportunity/lucia-of-soho-new-york?vertical=food&_version=v1",
+        "https://www.ubereats.com/wrapper/apple-maps/lucia-pizza-of-soho/R6TF6enkU-eCZB6uZm751A",
+        "https://slicelife.com/restaurants/ny/new-york/10013/lucia-pizza-of-soho/menu?utm_source=apple_maps_partner"
+      ],
+      "view_menu": [
+        "https://www.yelp.com/menu/lucia-pizza-of-soho-new-york?utm_campaign=action_link_view_menu&utm_medium=feed_v2&utm_source=apple"
+      ],
+      "pickup": [
+        "https://direct.chownow.com/order/38692/locations/58899?cn_channel=cn_apple&utm_source=cn_apple"
+      ],
+      "order_delivery": [
+        "https://direct.chownow.com/order/38692/locations/58899?cn_channel=cn_apple&utm_source=cn_apple&deliversToMe=1"
+      ]
+    },
+    "brandId": null,
+    "categoryIds": [
+      "dining",
+      "pizza_restaurant",
+      "restaurant"
+    ],
+    "fullAddress": "375 Canal St, New York, NY 10013, United States",
+    "claimable": true,
+    "timezone": "America/New_York",
+    "placeId": "I79FFACE23C067229",
+    "muid": "8790935085320139305",
+    "appleMapsUrl": "https://maps.apple.com/place?auid=8790935085320139305&q=Lucia&ll=40.7214597,-74.0043254",
+    "distanceFromCenterKm": 0.97,
+    "outsideAskedArea": false,
+    "matchedCategory": "Pizza Restaurant",
+    "search": "pizza @ New York, NY"
+  }
+]

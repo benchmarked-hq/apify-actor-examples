@@ -63,7 +63,7 @@
     "zipCode": "110 00",
     "country": "CZ",
     "profileImageUrl": "<hidden in this sample>",
-    "scrapedAt": "2026-12-06T12:20:32.426Z"
+    "scrapedAt": "2026-12-06T12:45:18.902Z"
   },
   {
     "type": "review",
@@ -93,6 +93,6 @@
     "authorImageUrl": "<hidden in this sample>",
     "companyReply": null,
     "companyReplyDate": null,
-    "scrapedAt": "2026-12-06T12:20:32.567Z"
+    "scrapedAt": "2026-12-06T12:45:19.236Z"
   }
 ]
