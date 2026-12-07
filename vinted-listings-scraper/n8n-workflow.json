@@ -1,0 +1,55 @@
+{
+  "name": "Vinted Scraper (Benchmarked, Apify)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "9d7a4c8c-06f4-5487-90e1-b90dee5775f3",
+      "name": "When clicking \"Execute workflow\"",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/benchmarked~vinted-listings-scraper/run-sync-get-dataset-items",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"search\": \"nike\",\n  \"country\": \"fr\",\n  \"maxItems\": 100,\n  \"sortBy\": \"newest_first\",\n  \"includeDetails\": false\n}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "id": "c7e8fe96-82ed-5dea-8860-817c103eb490",
+      "name": "Run on Apify",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        240,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "When clicking \"Execute workflow\"": {
+      "main": [
+        [
+          {
+            "node": "Run on Apify",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

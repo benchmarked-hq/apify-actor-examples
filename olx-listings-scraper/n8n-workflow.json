@@ -1,0 +1,55 @@
+{
+  "name": "OLX Scraper (Benchmarked, Apify)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "cb4719eb-8dbe-564c-8d04-98c93d4d764d",
+      "name": "When clicking \"Execute workflow\"",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/benchmarked~olx-listings-scraper/run-sync-get-dataset-items",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"keyword\": \"iphone\",\n  \"country\": \"pl\",\n  \"maxItems\": 50\n}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "id": "7b8c6fa0-d284-5359-9d1e-a523cee88d6f",
+      "name": "Run on Apify",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        240,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "When clicking \"Execute workflow\"": {
+      "main": [
+        [
+          {
+            "node": "Run on Apify",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

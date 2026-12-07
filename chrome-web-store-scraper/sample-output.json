@@ -1,0 +1,137 @@
+[
+  {
+    "id": "gphandlahdpffmccakmbngmbjnjiiahp",
+    "name": "PDF Editor for Chrome:Edit, Fill, Sign, Print",
+    "url": "https://chromewebstore.google.com/detail/pdf-editor-for-chrome-edit-fill-sign-pri/gphandlahdpffmccakmbngmbjnjiiahp",
+    "users": 200000,
+    "rating": 1.46,
+    "ratingCount": 802,
+    "shortDescription": "Edit, e-sign, print or fax PDFs directly from search engine results and webpages with the pdfFiller extension.",
+    "website": "http://pdffiller.com/",
+    "establishedPublisher": true,
+    "featured": false,
+    "category": "productivity/workflow",
+    "categoryGroup": "productivity",
+    "createdAt": "2014-07-15T21:22:09Z",
+    "manifestVersion": 3,
+    "permissions": [
+      "storage"
+    ],
+    "hostPermissions": [
+      "*://*/*"
+    ],
+    "optionalPermissions": [],
+    "iconUrl": "https://lh3.googleusercontent.com/4NNfIy0U1Dty28ioDTfT819kznE2NQcM8R8id0LChCOC-o77x7jFX-Q_SwuUucCjxIC13X8CGNQSdHWx-7WXt2FvrZ8",
+    "version": "0.5.8",
+    "lastUpdated": "2026-10-21T05:16:39Z",
+    "size": "1.87MiB",
+    "languages": [
+      "English"
+    ],
+    "description": "Create, edit, and manage PDFs for free with a 30-day trial at pdffiller.com or add the pdfFiller extension to Chrome!\n\nFind the PDF form or document you need in Google Chrome and instantly edit, annotate, sign, and share it online with the…",
+    "developer": {
+      "name": "PDFfiller, Inc.",
+      "legalName": null,
+      "email": "<hidden in this sample>",
+      "phone": null,
+      "address": null,
+      "trader": false,
+      "publisherId": "ubbffad9a427b30fbd7019407cce7dec3",
+      "publisherUrl": "https://chromewebstore.google.com/publisher/pdffiller-inc/ubbffad9a427b30fbd7019407cce7dec3",
+      "website": "http://pdffiller.com/",
+      "contactName": null,
+      "dunsNumber": null
+    },
+    "supportUrl": "https://www.pdffiller.com/en/support.htm",
+    "privacyPolicyUrl": "https://www.pdffiller.com/en/privacy_policy",
+    "media": [
+      "https://lh3.googleusercontent.com/yU-1kdAfavMdtWVPzCqVn2p0Msa394RSjMLsC394mIhpR4ZI93EYEKJzP3_mC9eF1CXXn91TJQsx8smlEjIZ191PRco",
+      "https://lh3.googleusercontent.com/NARepHSZdGGa-VH7qXJZBf6FnHnAEOaaKr8fhHf9eXo5KGgwpBEA2mnSIc3AOLDE0UhzZZGtfWxQe3oklP_ZxmLbzJ8",
+      "https://lh3.googleusercontent.com/1hgn2bVjP3a8MvzrEoTBenRsHF71qsabZLipeaU0Y_yF_PrWmZ-9OU47dPv6htUI6UsXxbv2ecutmhN0yK2GW5X6"
+    ],
+    "screenshots": [
+      "https://lh3.googleusercontent.com/yU-1kdAfavMdtWVPzCqVn2p0Msa394RSjMLsC394mIhpR4ZI93EYEKJzP3_mC9eF1CXXn91TJQsx8smlEjIZ191PRco",
+      "https://lh3.googleusercontent.com/NARepHSZdGGa-VH7qXJZBf6FnHnAEOaaKr8fhHf9eXo5KGgwpBEA2mnSIc3AOLDE0UhzZZGtfWxQe3oklP_ZxmLbzJ8",
+      "https://lh3.googleusercontent.com/1hgn2bVjP3a8MvzrEoTBenRsHF71qsabZLipeaU0Y_yF_PrWmZ-9OU47dPv6htUI6UsXxbv2ecutmhN0yK2GW5X6"
+    ],
+    "promoVideo": null,
+    "languageCodes": [
+      "en"
+    ],
+    "minChromeVersion": "88",
+    "dataCollected": [],
+    "relatedExtensionIds": [
+      "ggacghlcchiiejclfdajbpkbjfgjhfol",
+      "hfclpkkbpndfhcoabboelmfipnamahma",
+      "danljjhmjagcpepjgboijniakfmkmbjp"
+    ],
+    "source": "search: pdf editor",
+    "scrapedAt": "2026-12-07T08:06:56Z"
+  },
+  {
+    "id": "deaiapbieocoklikiokamcdklicacgdo",
+    "name": "PDF Editor",
+    "url": "https://chromewebstore.google.com/detail/pdf-editor/deaiapbieocoklikiokamcdklicacgdo",
+    "users": 70000,
+    "rating": 1.63,
+    "ratingCount": 87,
+    "shortDescription": "PDF Editor - edit, merge and combine PDF documents.",
+    "website": null,
+    "establishedPublisher": false,
+    "featured": false,
+    "category": "productivity/tools",
+    "categoryGroup": "productivity",
+    "createdAt": "2024-11-13T09:36:45Z",
+    "manifestVersion": 3,
+    "permissions": [
+      "storage"
+    ],
+    "hostPermissions": [],
+    "optionalPermissions": [],
+    "iconUrl": "https://lh3.googleusercontent.com/b8jLAl-Aj0WSA8Ge9Yii3C1fuVlUY4btubZx8EJZNpq273FHapmZwW32gvJ1O0vBiUllesV3gjtqcYwICosqrguw-w",
+    "version": "1.0.4",
+    "lastUpdated": "2026-03-21T03:46:57Z",
+    "size": "1.52MiB",
+    "languages": [
+      "English"
+    ],
+    "description": "PDF Editor - Edit, Merge, and Combine PDF Documents with Ease (Works Completely Offline)\n\nIntroducing the ultimate PDF editing tool for your browser - PDF Editor. This powerful extension puts all the essential PDF management features right…",
+    "developer": {
+      "name": null,
+      "legalName": null,
+      "email": "<hidden in this sample>",
+      "phone": null,
+      "address": null,
+      "trader": false,
+      "publisherId": "uf42a537ed6a134a4b1a0f13f241d1b75",
+      "publisherUrl": null,
+      "website": null,
+      "contactName": null,
+      "dunsNumber": null
+    },
+    "supportUrl": null,
+    "privacyPolicyUrl": "https://pdfeditorchromestore.blogspot.com/2026/03/pdf-editor-privacy-policy.html",
+    "media": [
+      "https://lh3.googleusercontent.com/5gnRKKZXy0iV24tcM76wcc4bhTEoEWoKOPCkiQUhT4XQ3SRlEBCiF4tOgNImla98RHNSlYqvzfEq8hJYKWPfhi3pcw"
+    ],
+    "screenshots": [
+      "https://lh3.googleusercontent.com/5gnRKKZXy0iV24tcM76wcc4bhTEoEWoKOPCkiQUhT4XQ3SRlEBCiF4tOgNImla98RHNSlYqvzfEq8hJYKWPfhi3pcw"
+    ],
+    "promoVideo": null,
+    "languageCodes": [
+      "en"
+    ],
+    "minChromeVersion": "88",
+    "dataCollected": [
+      "Personally identifiable information",
+      "User activity"
+    ],
+    "relatedExtensionIds": [
+      "pfenkjbbpmnpfkpkhcoahacddlponpkc",
+      "cndcekipmknppjimkblnklbiaaljhoda",
+      "bcnnefenjejjghcnakmjjemmepipdpnp"
+    ],
+    "source": "search: pdf editor",
+    "scrapedAt": "2026-12-07T08:06:57Z"
+  }
+]

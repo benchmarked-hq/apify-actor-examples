@@ -1,0 +1,7 @@
+{
+  "search": "nike",
+  "country": "fr",
+  "maxItems": 100,
+  "sortBy": "newest_first",
+  "includeDetails": false
+}

@@ -89,7 +89,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "source": "crawled",
   "searchKeyword": "python developer",
   "searchLocation": null,
-  "scrapedAt": "2026-12-06T12:21:04.104Z"
+  "scrapedAt": "2026-12-07T07:58:28.909Z"
 }
 ```
 

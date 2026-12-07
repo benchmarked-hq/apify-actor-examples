@@ -76,8 +76,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "salaryPeriod": null,
   "salaryCurrency": null,
   "listingDate": "2026-12-02T20:48:04Z",
-  "listingDateDisplay": "3d ago",
-  "listedAtRelative": "3d ago",
+  "listingDateDisplay": "4d ago",
+  "listedAtRelative": "4d ago",
   "teaser": "Be part of Australia’s digital health future. Telehealth RN roles: WFH, paid training. Flexibility + real impact",
   "bulletPoints": [
     "Work remotely from home with flexible hours tailored to your schedule",
@@ -93,7 +93,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "applyUrl": "https://www.seek.com.au/job/96261791/apply",
   "searchKeyword": "nurse",
   "searchLocation": "All Australia",
-  "scrapedAt": "2026-12-06T12:45:51.034Z"
+  "scrapedAt": "2026-12-07T08:00:57.119Z"
 }
 ```
 

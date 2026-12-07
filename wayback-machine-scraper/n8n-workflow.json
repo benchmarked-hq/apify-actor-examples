@@ -1,0 +1,55 @@
+{
+  "name": "Wayback Machine Scraper (Benchmarked, Apify)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "04469d90-295c-59b6-8506-fbbf29f5a6f8",
+      "name": "When clicking \"Execute workflow\"",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/benchmarked~wayback-machine-scraper/run-sync-get-dataset-items",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"urls\": [\n    \"apify.com\"\n  ],\n  \"matchType\": \"exact\",\n  \"collapse\": \"digest\",\n  \"order\": \"oldest\",\n  \"statusFilter\": \"any\",\n  \"maxItemsPerUrl\": 100,\n  \"fetchContent\": false\n}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "id": "d0cb9630-0d2d-5fb4-bb20-72f9bce8b5ab",
+      "name": "Run on Apify",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        240,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "When clicking \"Execute workflow\"": {
+      "main": [
+        [
+          {
+            "node": "Run on Apify",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

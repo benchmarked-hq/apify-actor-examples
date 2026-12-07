@@ -93,7 +93,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "searchKeyword": "python",
   "searchLocation": "Berlin",
   "searchUrl": "https://www.stepstone.de/jobs/python/in-berlin?radius=30",
-  "scrapedAt": "2026-12-06T12:24:12.253Z"
+  "scrapedAt": "2026-12-07T08:01:44.056Z"
 }
 ```
 

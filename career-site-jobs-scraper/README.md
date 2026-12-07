@@ -78,7 +78,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "jobUrl": "https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f",
   "applyUrl": "https://jobs.lever.co/spotify/a7434f24-4a92-4771-9a5e-82d3f73da02f/apply",
   "sourceUrl": "https://jobs.lever.co/spotify",
-  "scrapedAt": "2026-12-06T12:22:53.562Z"
+  "scrapedAt": "2026-12-07T08:00:15.093Z"
 }
 ```
 

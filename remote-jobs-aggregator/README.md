@@ -43,44 +43,44 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "title": "Site Reliability Engineer (AWS & GCP)",
-  "company": "Miratech",
+  "title": "Director, Credit Service Operations",
+  "company": "Altisource",
   "source": "Remote OK",
   "sourceId": "remoteok",
-  "jobKey": "miratech|sitereliabilityengineerawsgcp",
-  "url": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-aws-gcp-miratech-1138618",
-  "applyUrl": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-aws-gcp-miratech-1138618",
-  "location": "Canada Only",
+  "jobKey": "altisource|directorcreditserviceoperations",
+  "url": "https://remoteOK.com/remote-jobs/remote-director-credit-service-operations-altisource-1138654",
+  "applyUrl": "https://remoteOK.com/remote-jobs/remote-director-credit-service-operations-altisource-1138654",
+  "location": "US Only",
   "locationRestrictions": [],
   "timezoneRestrictions": [],
   "worldwide": false,
   "jobType": null,
   "employmentType": null,
   "seniority": null,
-  "experienceLevel": null,
+  "experienceLevel": "director",
   "category": null,
-  "categoryNormalized": "software-development",
+  "categoryNormalized": "management-operations",
   "tags": [
-    "programming"
+    "exec"
   ],
   "salaryMin": null,
   "salaryMax": null,
   "salaryCurrency": null,
   "salaryPeriod": null,
-  "postedAt": "2026-12-05T12:00:04.000Z",
+  "postedAt": "2026-12-06T07:40:04.000Z",
   "expiresAt": null,
   "companyLogo": null,
   "companyWebsite": null,
   "companyProfileUrl": null,
   "contactEmail": null,
   "excerpt": null,
-  "description": "Company Description\nMiratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the world's la…",
-  "descriptionHtml": "<h3>Company Description</h3><p>Miratech helps visionaries change the world. We are a global IT services and consulting company that brings together enterprise and start-up innovation. Today, we support digital transformation for some of the…",
+  "description": "Company Description\nLenders One is a leading national mortgage cooperative serving independent mortgage bankers, banks, credit unions, and financial institutions across the United States. Through an extensive network of strategic partnershi…",
+  "descriptionHtml": "<h3>Company Description</h3><p>Lenders One is a leading national mortgage cooperative serving independent mortgage bankers, banks, credit unions, and financial institutions across the United States. Through an extensive network of strategic…",
   "matchedKeywords": [],
   "alsoOn": [],
   "attribution": "Job from Remote OK (https://remoteok.com). Link back to the job URL when you show it.",
-  "sourceJobId": "1138618",
-  "scrapedAt": "2026-12-06T12:22:02.401Z"
+  "sourceJobId": "1138654",
+  "scrapedAt": "2026-12-07T07:59:23.488Z"
 }
 ```
 

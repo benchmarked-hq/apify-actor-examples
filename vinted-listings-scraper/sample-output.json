@@ -1,0 +1,56 @@
+[
+  {
+    "id": 11120816270,
+    "title": "Nike chaqueta fútbol SV Grödig azul entrenamiento M",
+    "price": 10,
+    "currency": "EUR",
+    "buyerProtectionFee": 1.2,
+    "totalPrice": 11.2,
+    "brand": "Nike",
+    "brandId": null,
+    "size": "M",
+    "condition": "Very good",
+    "favourites": 0,
+    "photo": "https://images1.vinted.net/t/01_00f6b_tFHM3mdF9T3YxTLSjuHXEeZb/f800/a399bf39.webp?s=55d610c4b0dbe0d3f54f5ff172460cee4e31367c",
+    "photos": [
+      "https://images1.vinted.net/t/01_00f6b_tFHM3mdF9T3YxTLSjuHXEeZb/f800/a399bf39.webp?s=55d610c4b0dbe0d3f54f5ff172460cee4e31367c"
+    ],
+    "sellerId": 26203888,
+    "sellerIsBusiness": false,
+    "sellerProfileUrl": "<hidden in this sample>",
+    "isPromoted": false,
+    "isSold": false,
+    "url": "https://www.vinted.fr/items/11120816270-nike-chaqueta-futbol-sv-grodig-azul-entrenamiento-m",
+    "country": "fr",
+    "site": "www.vinted.fr",
+    "search": "nike | fr",
+    "scrapedAt": "2026-12-07T08:08:49Z"
+  },
+  {
+    "id": 11120844244,
+    "title": "Nike Sneakers wit",
+    "price": 20,
+    "currency": "EUR",
+    "buyerProtectionFee": 1.7,
+    "totalPrice": 21.7,
+    "brand": "Nike",
+    "brandId": null,
+    "size": "35",
+    "condition": "New without tags",
+    "favourites": 0,
+    "photo": "https://images1.vinted.net/t/03_0052c_eTKJNFXYJP1szdFPfGxcw4MK/f800/ea49c05d.webp?s=7a70ca8034dc5986055913e1a055d1ff46119618",
+    "photos": [
+      "https://images1.vinted.net/t/03_0052c_eTKJNFXYJP1szdFPfGxcw4MK/f800/ea49c05d.webp?s=7a70ca8034dc5986055913e1a055d1ff46119618"
+    ],
+    "sellerId": 73059556,
+    "sellerIsBusiness": false,
+    "sellerProfileUrl": "<hidden in this sample>",
+    "isPromoted": false,
+    "isSold": false,
+    "url": "https://www.vinted.fr/items/11120844244-nike-sneakers-wit",
+    "country": "fr",
+    "site": "www.vinted.fr",
+    "search": "nike | fr",
+    "scrapedAt": "2026-12-07T08:08:49Z"
+  }
+]

@@ -52,15 +52,15 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "websiteUrl": "https://apify.com",
   "trustScore": 4.8,
   "stars": 5,
-  "totalReviews": 896,
-  "reviewsLast12Months": 566,
+  "totalReviews": 898,
+  "reviewsLast12Months": 568,
   "ratingDistribution": {
-    "total": 896,
+    "total": 898,
     "one": 17,
     "two": 4,
     "three": 4,
     "four": 73,
-    "five": 798
+    "five": 800
   },
   "categories": [
     "Software Company",
@@ -75,7 +75,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "negativeReviewsWithReplyCount": 0,
   "reviewLanguages": {
     "de": 4,
-    "en": 830,
+    "en": 832,
     "es": 11,
     "fr": 17,
     "id": 2,
@@ -107,7 +107,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "zipCode": "110 00",
   "country": "CZ",
   "profileImageUrl": "<hidden in this sample>",
-  "scrapedAt": "2026-12-06T12:45:18.902Z"
+  "scrapedAt": "2026-12-07T07:57:59.074Z"
 }
 ```
 

@@ -8,15 +8,15 @@
     "websiteUrl": "https://apify.com",
     "trustScore": 4.8,
     "stars": 5,
-    "totalReviews": 896,
-    "reviewsLast12Months": 566,
+    "totalReviews": 898,
+    "reviewsLast12Months": 568,
     "ratingDistribution": {
-      "total": 896,
+      "total": 898,
       "one": 17,
       "two": 4,
       "three": 4,
       "four": 73,
-      "five": 798
+      "five": 800
     },
     "categories": [
       "Software Company",
@@ -31,7 +31,7 @@
     "negativeReviewsWithReplyCount": 0,
     "reviewLanguages": {
       "de": 4,
-      "en": 830,
+      "en": 832,
       "es": 11,
       "fr": 17,
       "id": 2,
@@ -63,19 +63,19 @@
     "zipCode": "110 00",
     "country": "CZ",
     "profileImageUrl": "<hidden in this sample>",
-    "scrapedAt": "2026-12-06T12:45:18.902Z"
+    "scrapedAt": "2026-12-07T07:57:59.074Z"
   },
   {
     "type": "review",
     "companyDomain": "apify.com",
     "companyName": "Apify",
-    "reviewId": "6b12eab8551645f30c10a2e6",
-    "reviewUrl": "https://www.trustpilot.com/reviews/6b12eab8551645f30c10a2e6",
+    "reviewId": "6b158fd8e88c4e35d9a0ec4c",
+    "reviewUrl": "https://www.trustpilot.com/reviews/6b158fd8e88c4e35d9a0ec4c",
     "rating": 5,
-    "title": "Reliable scraping platform that just works",
-    "text": "I use Apify to power the data pipeline behind my B2B lead-data product, and it has been excellent. The ready-made actors in the Apify Store saved me weeks of building and maintaining scrapers myself, and runs are dependable even at volume.…",
+    "title": "Apify helps us massively to find…",
+    "text": "Apify helps us massively to find relevant posts and content creators each day to drive our business forward.",
     "language": "en",
-    "publishedDate": "2026-12-04T18:30:48.000Z",
+    "publishedDate": "2026-12-06T18:39:52.000Z",
     "experiencedDate": "2026-12-04T00:00:00.000Z",
     "updatedDate": null,
     "isVerified": false,
@@ -93,6 +93,6 @@
     "authorImageUrl": "<hidden in this sample>",
     "companyReply": null,
     "companyReplyDate": null,
-    "scrapedAt": "2026-12-06T12:45:19.236Z"
+    "scrapedAt": "2026-12-07T07:57:59.255Z"
   }
 ]

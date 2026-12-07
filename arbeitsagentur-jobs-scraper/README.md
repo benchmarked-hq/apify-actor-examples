@@ -92,7 +92,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-988259507-S",
   "searchKeywords": "Pflegefachkraft",
   "searchLocation": "Berlin",
-  "scrapedAt": "2026-12-06T12:46:07Z",
+  "scrapedAt": "2026-12-07T08:10:18Z",
   "detailsMissing": false,
   "emails": [],
   "phones": [],

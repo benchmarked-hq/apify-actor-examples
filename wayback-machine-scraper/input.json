@@ -1,0 +1,11 @@
+{
+  "urls": [
+    "apify.com"
+  ],
+  "matchType": "exact",
+  "collapse": "digest",
+  "order": "oldest",
+  "statusFilter": "any",
+  "maxItemsPerUrl": 100,
+  "fetchContent": false
+}

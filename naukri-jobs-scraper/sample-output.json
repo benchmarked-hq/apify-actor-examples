@@ -46,7 +46,7 @@
     "source": "crawled",
     "searchKeyword": "python developer",
     "searchLocation": null,
-    "scrapedAt": "2026-12-06T12:21:04.104Z"
+    "scrapedAt": "2026-12-07T07:58:28.909Z"
   },
   {
     "jobId": "031126929050",
@@ -54,7 +54,7 @@
     "companyName": "Infosys",
     "companyId": "410527",
     "companyRating": 3.5,
-    "companyReviewsCount": 55749,
+    "companyReviewsCount": 55809,
     "companyReviewsUrl": "https://www.ambitionbox.com/reviews/infosys-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri",
     "companyLogo": "https://img.naukimg.com/logo_images/groups/v1/13832.gif",
     "locations": [
@@ -78,7 +78,7 @@
     "descriptionSnippet": "Educational RequirementMCA,MSc,MTech,Bachelor of Engineering,BTech\nTechnical Requirement\nPreferred SkillsTechnology->OpenSystem->Python - OpenSystem->Python\nExperience leading modules / teams,including sprint planning support,estimation,and…",
     "postedAt": "2026-11-30T06:17:50.471Z",
     "postedTimestamp": 1796019470471,
-    "postedLabel": "6 Days Ago",
+    "postedLabel": "7 Days Ago",
     "jobUrl": "https://www.naukri.com/job-listings-python-developer-infosys-limited-bengaluru-5-to-9-years-031126929050",
     "applyType": "naukri",
     "applyUrl": null,
@@ -95,6 +95,6 @@
     "source": "jp",
     "searchKeyword": "python developer",
     "searchLocation": null,
-    "scrapedAt": "2026-12-06T12:21:04.104Z"
+    "scrapedAt": "2026-12-07T07:58:28.909Z"
   }
 ]
