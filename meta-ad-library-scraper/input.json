@@ -1,0 +1,18 @@
+{
+  "advertisers": [
+    "nike"
+  ],
+  "keywords": [],
+  "country": "ALL",
+  "activeStatus": "active",
+  "mediaType": "all",
+  "sortBy": "newest",
+  "maxAds": 100,
+  "includeEuDetails": false,
+  "proxyConfiguration": {
+    "useApifyProxy": true,
+    "apifyProxyGroups": [
+      "RESIDENTIAL"
+    ]
+  }
+}

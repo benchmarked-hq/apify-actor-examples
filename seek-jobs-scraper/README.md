@@ -44,56 +44,52 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "jobId": "96261791",
-  "title": "Digital Health Nurse (Healthdirect)",
-  "advertiser": "Serco Asia Pacific",
-  "advertiserId": "62990060",
-  "companyName": "Serco",
-  "companyId": "432405",
+  "jobId": "96346530",
+  "title": "Registered Nurse, Virtual Triage (work from home)",
+  "advertiser": "uPaged Pty Ltd",
+  "advertiserId": "41305318",
+  "companyName": "Upaged Pty Ltd",
+  "companyId": "174539297535977",
   "companyProfileUrl": "<hidden in this sample>",
-  "location": "Brisbane QLD",
+  "location": "Sydney NSW",
   "suburb": null,
-  "city": "Brisbane",
-  "state": "QLD",
+  "city": "Sydney",
+  "state": "NSW",
   "postcode": null,
-  "area": "Queensland QLD",
+  "area": "New South Wales NSW",
   "countryCode": "AU",
   "classification": "Healthcare & Medical",
   "classificationId": "1211",
   "subClassification": "Nursing - General Medical & Surgical",
   "subClassificationId": "6342",
-  "roleId": "health-nurse",
+  "roleId": "registered-nurse",
   "workTypes": [
-    "Contract/Temp"
+    "Casual/Vacation"
   ],
   "workArrangement": "Remote",
   "workArrangements": [
     "Remote"
   ],
-  "salary": null,
-  "salaryMin": null,
-  "salaryMax": null,
-  "salaryPeriod": null,
-  "salaryCurrency": null,
-  "listingDate": "2026-12-02T20:48:04Z",
-  "listingDateDisplay": "4d ago",
-  "listedAtRelative": "4d ago",
-  "teaser": "Be part of Australia’s digital health future. Telehealth RN roles: WFH, paid training. Flexibility + real impact",
-  "bulletPoints": [
-    "Work remotely from home with flexible hours tailored to your schedule",
-    "Full week of paid online training and national clinical support",
-    "Be part of Australia’s digital health future"
-  ],
+  "salary": "$56 – $68 per hour base + loading + super",
+  "salaryMin": 56,
+  "salaryMax": 68,
+  "salaryPeriod": "hour",
+  "salaryCurrency": "AUD",
+  "listingDate": "2026-12-08T01:05:19Z",
+  "listingDateDisplay": "4h ago",
+  "listedAtRelative": "4h ago",
+  "teaser": "Use your clinical judgement from home. Triage callers by phone on Amplar Health's virtual service, on a 3-month contract",
+  "bulletPoints": [],
   "isFeatured": false,
   "adType": "ORGANIC",
   "tags": [],
   "badges": [],
-  "logoUrl": "https://bx-branding-gateway.cloud.seek.com.au/23fa2fec-e363-485f-af66-78d4c1fee1c0.1/jdpLogo",
-  "url": "https://www.seek.com.au/job/96261791",
-  "applyUrl": "https://www.seek.com.au/job/96261791/apply",
+  "logoUrl": null,
+  "url": "https://www.seek.com.au/job/96346530",
+  "applyUrl": "https://www.seek.com.au/job/96346530/apply",
   "searchKeyword": "nurse",
   "searchLocation": "All Australia",
-  "scrapedAt": "2026-12-07T08:00:57.119Z"
+  "scrapedAt": "2026-12-08T05:33:53.017Z"
 }
 ```
 

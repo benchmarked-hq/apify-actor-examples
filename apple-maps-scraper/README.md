@@ -84,7 +84,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "Friday": "10:00-05:00",
     "Saturday": "10:00-05:00"
   },
-  "openNow": false,
+  "openNow": true,
   "photosCount": 38,
   "photoUrl": "https://ir.4sqi.net/img/general/450x600/56045987_0cQOhMPyJUs7W242bGgF1mcmZkOUxlhyVmd7Osragh0.jpg",
   "photoUrls": [

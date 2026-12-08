@@ -42,7 +42,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "jobId": 57623913,
+  "jobId": 57655960,
   "title": "Software Engineer",
   "company": "Wissen Technology",
   "companyUrl": "https://www.reed.co.uk/jobs/wissen-technology-114134/p114134",
@@ -56,21 +56,21 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "contractType": "Permanent",
   "fullTime": true,
   "partTime": false,
-  "workingOption": "on-site",
+  "workingOption": null,
   "remote": false,
-  "postedAt": "2026-11-30T11:08:40",
-  "createdAt": "2026-11-30T11:08:40",
-  "expiresAt": "2027-01-11T23:55:00",
+  "postedAt": "2026-12-07T09:46:30",
+  "createdAt": "2026-12-07T09:46:30",
+  "expiresAt": "2027-01-18T23:55:00",
   "category": "Engineer",
   "occupation": "Software Engineer",
   "snippet": "The Wissen team continues to expand its footprint in the USA, Canada, UK, Australia, and India. More openings to come as we continue to grow the team Please read below for a brilliant career opportunity. Seeking a Java Developer with 3-7 ye…",
   "easyApply": false,
   "externalApply": false,
-  "applyUrl": "https://www.reed.co.uk/jobs/software-engineer/57623913",
+  "applyUrl": "https://www.reed.co.uk/jobs/software-engineer/57655960",
   "promoted": true,
   "trainingJob": false,
   "ukEligibilityRequired": true,
-  "url": "https://www.reed.co.uk/jobs/software-engineer/57623913",
+  "url": "https://www.reed.co.uk/jobs/software-engineer/57655960",
   "search": "software engineer | London",
   "employerId": 702673,
   "employerProfileId": 114134,
@@ -81,9 +81,9 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "salaryHidden": null,
   "salaryYearlyEstimateMin": 40000,
   "salaryYearlyEstimateMax": 55000,
-  "postedAtUtc": "2026-11-30T11:08:40Z",
-  "postedAgo": "7 days ago",
-  "updatedAt": "2026-12-04T11:17:17"
+  "postedAtUtc": "2026-12-07T09:46:30Z",
+  "postedAgo": "1 day ago",
+  "updatedAt": "2026-12-07T09:46:30"
 }
 ```
 

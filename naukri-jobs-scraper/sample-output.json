@@ -1,7 +1,7 @@
 [
   {
-    "jobId": "011226502270",
-    "title": "Python Developer",
+    "jobId": "071226500626",
+    "title": "Python developers",
     "companyName": "Knowledgesprint Technologies",
     "companyId": "4677414",
     "companyRating": 4.7,
@@ -22,15 +22,15 @@
     "salaryDisclosed": false,
     "salaryVariablePct": null,
     "skills": [
-      "SQL",
-      "Architecture",
-      "DBMS"
+      "Automation",
+      "Python",
+      "Bfsi"
     ],
-    "descriptionSnippet": "Demonstrate knowledge of Git,DevOps workflows,and CI / CD concepts,along with strong analytical,communication,documentation,and collaboration skills. . A relevant Bachelors or Masters degree and interest in emerging AI technologies are requ…",
-    "postedAt": "2026-12-01T12:09:21.000Z",
-    "postedTimestamp": 1796126961000,
-    "postedLabel": "5 Days Ago",
-    "jobUrl": "https://www.naukri.com/job-listings-python-developer-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-011226502270",
+    "descriptionSnippet": "BFSI and product engineering experience are preferred",
+    "postedAt": "2026-12-07T10:12:01.000Z",
+    "postedTimestamp": 1796638321000,
+    "postedLabel": "1 Day Ago",
+    "jobUrl": "https://www.naukri.com/job-listings-python-developers-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-071226500626",
     "applyType": "company_site",
     "applyUrl": "https://knowledgesprint.com/careers",
     "walkIn": false,
@@ -46,24 +46,24 @@
     "source": "crawled",
     "searchKeyword": "python developer",
     "searchLocation": null,
-    "scrapedAt": "2026-12-07T07:58:28.909Z"
+    "scrapedAt": "2026-12-08T05:32:51.669Z"
   },
   {
-    "jobId": "031126929050",
+    "jobId": "071226030431",
     "title": "Python Developer",
-    "companyName": "Infosys",
-    "companyId": "410527",
-    "companyRating": 3.5,
-    "companyReviewsCount": 55809,
-    "companyReviewsUrl": "https://www.ambitionbox.com/reviews/infosys-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri",
-    "companyLogo": "https://img.naukimg.com/logo_images/groups/v1/13832.gif",
+    "companyName": "Tech Mahindra",
+    "companyId": "100007",
+    "companyRating": 3.2,
+    "companyReviewsCount": 50201,
+    "companyReviewsUrl": "https://www.ambitionbox.com/reviews/tech-mahindra-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri",
+    "companyLogo": "https://img.naukimg.com/logo_images/groups/v1/2114.gif",
     "locations": [
       "Bengaluru"
     ],
-    "workMode": null,
-    "experienceText": "5-9 Yrs",
+    "workMode": "hybrid",
+    "experienceText": "5-10 Yrs",
     "experienceMin": 5,
-    "experienceMax": 9,
+    "experienceMax": 10,
     "salaryText": "Not disclosed",
     "salaryMin": null,
     "salaryMax": null,
@@ -71,15 +71,15 @@
     "salaryDisclosed": false,
     "salaryVariablePct": null,
     "skills": [
-      "Coding",
-      "Technical design",
-      "Architecture"
+      "SQL",
+      "AWS",
+      "Python"
     ],
-    "descriptionSnippet": "Educational RequirementMCA,MSc,MTech,Bachelor of Engineering,BTech\nTechnical Requirement\nPreferred SkillsTechnology->OpenSystem->Python - OpenSystem->Python\nExperience leading modules / teams,including sprint planning support,estimation,and…",
-    "postedAt": "2026-11-30T06:17:50.471Z",
-    "postedTimestamp": 1796019470471,
-    "postedLabel": "7 Days Ago",
-    "jobUrl": "https://www.naukri.com/job-listings-python-developer-infosys-limited-bengaluru-5-to-9-years-031126929050",
+    "descriptionSnippet": "Conceptualize robust system architectures,data schemas,and API blueprints to ensure maximum operational efficiency\nLocation: Bangalore . We are looking for immediate joiners only. \nRequired Skills",
+    "postedAt": "2026-12-07T12:50:07.040Z",
+    "postedTimestamp": 1796647807040,
+    "postedLabel": "1 Day Ago",
+    "jobUrl": "https://www.naukri.com/job-listings-python-developer-tech-mahindra-bengaluru-5-to-10-years-071226030431",
     "applyType": "naukri",
     "applyUrl": null,
     "walkIn": false,
@@ -87,14 +87,14 @@
     "openings": null,
     "roleCategoryId": "1028",
     "roleCategory": "Software Development",
-    "companyGroupId": "13832",
-    "companyPageUrl": "https://www.naukri.com/infosys-jobs-careers-11244",
+    "companyGroupId": "2114",
+    "companyPageUrl": "https://www.naukri.com/tech-mahindra-jobs-careers-1066",
     "consultantJob": false,
     "hiringFor": null,
     "tags": [],
     "source": "jp",
     "searchKeyword": "python developer",
     "searchLocation": null,
-    "scrapedAt": "2026-12-07T07:58:28.909Z"
+    "scrapedAt": "2026-12-08T05:32:51.669Z"
   }
 ]

@@ -1,98 +1,98 @@
 [
   {
-    "id": "29990558",
-    "name": "Tram 28 - Marvelous Balcony & Tagus River Views 3D",
-    "title": "Apartment in Graça",
+    "id": "1684759906745091523",
+    "name": "Panteão Urban Retreat • By the River & Train/Metro",
+    "title": "Apartment in Lisbon",
     "roomType": "Apartment",
-    "area": "Graça",
-    "rating": 4.92,
-    "reviewsCount": 742,
+    "area": "Lisbon",
+    "rating": 4.91,
+    "reviewsCount": 34,
     "isNew": false,
-    "priceShown": "$247",
+    "priceShown": "$164",
     "priceQualifier": "for 2 nights",
-    "pricePerNight": 123.5,
-    "totalPrice": 247,
-    "nightlyRate": 123.37,
-    "originalPrice": 417,
-    "discount": 170,
-    "discountPct": 40.8,
+    "pricePerNight": 82,
+    "totalPrice": 164,
+    "nightlyRate": 81.53,
+    "originalPrice": 304,
+    "discount": 140,
+    "discountPct": 46.1,
     "priceBreakdown": [
       {
-        "label": "2 nights x $123.37",
-        "amount": 246.74
+        "label": "2 nights x $81.53",
+        "amount": 163.06
       }
     ],
-    "priceNote": "Ernest recently lowered the price for these dates (from the average rate for the past 60 nights).",
+    "priceNote": "Your Local Stay recently lowered the price for these dates (from the average rate for the past 60 nights).",
     "currency": "USD",
-    "checkIn": "2026-12-28",
-    "checkOut": "2026-12-30",
+    "checkIn": "2026-12-29",
+    "checkOut": "2026-12-31",
     "nights": 2,
     "adults": 2,
     "bedrooms": 1,
     "beds": 2,
     "bathrooms": 1,
     "roomsText": "1 bedroom · 2 beds · 1 bath",
-    "latitude": 38.71785,
-    "longitude": -9.12793,
+    "latitude": 38.7141,
+    "longitude": -9.1253,
     "isSuperhost": false,
     "isGuestFavorite": true,
-    "freeCancellation": true,
-    "payNothingUpfront": true,
+    "freeCancellation": false,
+    "payNothingUpfront": false,
     "badges": [
       "Guest favorite"
     ],
     "badgeTypes": [
-      "TOP_X_GUEST_FAVORITE"
+      "GUEST_FAVORITE"
     ],
     "nameLanguage": "en",
-    "thumbnail": "https://a0.muscache.com/im/pictures/47608a2a-ea37-4d3d-ab8b-9272427a6b25.jpg",
+    "thumbnail": "https://a0.muscache.com/im/pictures/hosting/Hosting-1684759906745091523/original/284f3c04-668c-4621-9b83-0744c1d76236.jpeg",
     "photos": [
-      "https://a0.muscache.com/im/pictures/47608a2a-ea37-4d3d-ab8b-9272427a6b25.jpg",
-      "https://a0.muscache.com/im/pictures/46db520d-3ffe-47eb-abf9-6f3ba4c7aa19.jpg",
-      "https://a0.muscache.com/im/pictures/6903ddaf-5883-4132-93b7-652c73375676.jpg"
+      "https://a0.muscache.com/im/pictures/hosting/Hosting-1684759906745091523/original/284f3c04-668c-4621-9b83-0744c1d76236.jpeg",
+      "https://a0.muscache.com/im/pictures/hosting/Hosting-1684759906745091523/original/34aa2a72-112e-4d96-8d4c-56bd026936d8.jpeg",
+      "https://a0.muscache.com/im/pictures/hosting/Hosting-1684759906745091523/original/9fe73d8a-eb08-455f-a91c-64fde3511c4f.jpeg"
     ],
-    "url": "https://www.airbnb.com/rooms/29990558?check_in=2026-12-28&check_out=2026-12-30&adults=2",
+    "url": "https://www.airbnb.com/rooms/1684759906745091523?check_in=2026-12-29&check_out=2026-12-31&adults=2",
     "searchQuery": "Lisbon",
-    "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2026-12-28&checkout=2026-12-30&adults=2&currency=USD&locale=en&query=Lisbon",
+    "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2026-12-29&checkout=2026-12-31&adults=2&currency=USD&locale=en&query=Lisbon",
     "matchedLocation": "Lisbon, Portugal",
     "position": 1,
-    "scrapedAt": "2026-12-07T08:03:31+00:00"
+    "scrapedAt": "2026-12-08T05:34:23+00:00"
   },
   {
-    "id": "31585729",
-    "name": "Cais do Sodré rooftop apt. with a view",
-    "title": "Apartment in São Paulo",
+    "id": "1678363511054906169",
+    "name": "Duplex Under the Lisbon Sky",
+    "title": "Apartment in Estrela",
     "roomType": "Apartment",
-    "area": "São Paulo",
-    "rating": 4.89,
-    "reviewsCount": 270,
+    "area": "Estrela",
+    "rating": 4.91,
+    "reviewsCount": 44,
     "isNew": false,
-    "priceShown": "$363",
+    "priceShown": "$218",
     "priceQualifier": "for 2 nights",
-    "pricePerNight": 181.5,
-    "totalPrice": 363,
-    "nightlyRate": 181.27,
-    "originalPrice": 485,
-    "discount": 122,
-    "discountPct": 25.2,
+    "pricePerNight": 109,
+    "totalPrice": 218,
+    "nightlyRate": 108.71,
+    "originalPrice": null,
+    "discount": null,
+    "discountPct": null,
     "priceBreakdown": [
       {
-        "label": "2 nights x $181.27",
-        "amount": 362.54
+        "label": "2 nights x $108.71",
+        "amount": 217.42
       }
     ],
-    "priceNote": "Second House recently lowered the price for these dates (from the average rate for the past 60 nights).",
+    "priceNote": null,
     "currency": "USD",
-    "checkIn": "2026-12-28",
-    "checkOut": "2026-12-30",
+    "checkIn": "2026-12-29",
+    "checkOut": "2026-12-31",
     "nights": 2,
     "adults": 2,
     "bedrooms": 1,
-    "beds": 2,
+    "beds": 1,
     "bathrooms": 1,
-    "roomsText": "1 bedroom · 2 beds · 1 bath",
-    "latitude": 38.7085,
-    "longitude": -9.14372,
+    "roomsText": "1 bedroom · 1 double bed · 1 bath",
+    "latitude": 38.7146,
+    "longitude": -9.1527,
     "isSuperhost": false,
     "isGuestFavorite": true,
     "freeCancellation": true,
@@ -101,20 +101,20 @@
       "Guest favorite"
     ],
     "badgeTypes": [
-      "TOP_X_GUEST_FAVORITE"
+      "GUEST_FAVORITE"
     ],
     "nameLanguage": "en",
-    "thumbnail": "https://a0.muscache.com/im/pictures/hosting/Hosting-31585729/original/8b81def1-ed7b-4d0d-9e4c-fcffca888227.jpeg",
+    "thumbnail": "https://a0.muscache.com/im/pictures/hosting/Hosting-1678363511054906169/original/23dd6522-5d55-47e8-ad02-68ff41c5f656.jpeg",
     "photos": [
-      "https://a0.muscache.com/im/pictures/hosting/Hosting-31585729/original/8b81def1-ed7b-4d0d-9e4c-fcffca888227.jpeg",
-      "https://a0.muscache.com/im/pictures/69961ef1-531b-4fc4-9ac8-b5e3cd1e7867.jpg",
-      "https://a0.muscache.com/im/pictures/eb099705-afc9-49e8-a1eb-64e9dfb56bfa.jpg"
+      "https://a0.muscache.com/im/pictures/hosting/Hosting-1678363511054906169/original/23dd6522-5d55-47e8-ad02-68ff41c5f656.jpeg",
+      "https://a0.muscache.com/im/pictures/hosting/Hosting-1678363511054906169/original/e0288189-0a5a-4e2b-850e-2a389bc266bd.jpeg",
+      "https://a0.muscache.com/im/pictures/hosting/Hosting-1678363511054906169/original/0e8af75a-e0f2-422e-b921-173029c81974.jpeg"
     ],
-    "url": "https://www.airbnb.com/rooms/31585729?check_in=2026-12-28&check_out=2026-12-30&adults=2",
+    "url": "https://www.airbnb.com/rooms/1678363511054906169?check_in=2026-12-29&check_out=2026-12-31&adults=2",
     "searchQuery": "Lisbon",
-    "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2026-12-28&checkout=2026-12-30&adults=2&currency=USD&locale=en&query=Lisbon",
+    "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2026-12-29&checkout=2026-12-31&adults=2&currency=USD&locale=en&query=Lisbon",
     "matchedLocation": "Lisbon, Portugal",
     "position": 2,
-    "scrapedAt": "2026-12-07T08:03:31+00:00"
+    "scrapedAt": "2026-12-08T05:34:23+00:00"
   }
 ]

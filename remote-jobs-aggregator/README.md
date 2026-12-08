@@ -43,13 +43,13 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "title": "Director, Credit Service Operations",
-  "company": "Altisource",
+  "title": "Sr Counsel",
+  "company": "AECOM",
   "source": "Remote OK",
   "sourceId": "remoteok",
-  "jobKey": "altisource|directorcreditserviceoperations",
-  "url": "https://remoteOK.com/remote-jobs/remote-director-credit-service-operations-altisource-1138654",
-  "applyUrl": "https://remoteOK.com/remote-jobs/remote-director-credit-service-operations-altisource-1138654",
+  "jobKey": "aecom|srcounsel",
+  "url": "https://remoteOK.com/remote-jobs/remote-sr-counsel-aecom-1138698",
+  "applyUrl": "https://remoteOK.com/remote-jobs/remote-sr-counsel-aecom-1138698",
   "location": "US Only",
   "locationRestrictions": [],
   "timezoneRestrictions": [],
@@ -57,30 +57,30 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "jobType": null,
   "employmentType": null,
   "seniority": null,
-  "experienceLevel": "director",
+  "experienceLevel": "senior",
   "category": null,
-  "categoryNormalized": "management-operations",
+  "categoryNormalized": null,
   "tags": [
     "exec"
   ],
-  "salaryMin": null,
-  "salaryMax": null,
-  "salaryCurrency": null,
-  "salaryPeriod": null,
-  "postedAt": "2026-12-06T07:40:04.000Z",
+  "salaryMin": 240000,
+  "salaryMax": 280000,
+  "salaryCurrency": "USD",
+  "salaryPeriod": "yearly",
+  "postedAt": "2026-12-07T05:20:04.000Z",
   "expiresAt": null,
   "companyLogo": null,
   "companyWebsite": null,
   "companyProfileUrl": null,
   "contactEmail": null,
   "excerpt": null,
-  "description": "Company Description\nLenders One is a leading national mortgage cooperative serving independent mortgage bankers, banks, credit unions, and financial institutions across the United States. Through an extensive network of strategic partnershi…",
-  "descriptionHtml": "<h3>Company Description</h3><p>Lenders One is a leading national mortgage cooperative serving independent mortgage bankers, banks, credit unions, and financial institutions across the United States. Through an extensive network of strategic…",
+  "description": "Company Description\nWork with Us. Change the World.\nAt AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and commu…",
+  "descriptionHtml": "<h3>Company Description</h3><p><strong>Work with Us. Change the World.</strong></p><p>At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skyline…",
   "matchedKeywords": [],
   "alsoOn": [],
   "attribution": "Job from Remote OK (https://remoteok.com). Link back to the job URL when you show it.",
-  "sourceJobId": "1138654",
-  "scrapedAt": "2026-12-07T07:59:23.488Z"
+  "sourceJobId": "1138698",
+  "scrapedAt": "2026-12-08T05:33:06.178Z"
 }
 ```
 

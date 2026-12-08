@@ -1,0 +1,55 @@
+{
+  "name": "Meta Ad Library Scraper (Facebook & Instagram Ads) + EU Reach (Benchmarked, Apify)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "1a7ff6b8-66a7-5c9b-a204-cf0d16a54d73",
+      "name": "When clicking \"Execute workflow\"",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/benchmarked~meta-ad-library-scraper/run-sync-get-dataset-items",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"advertisers\": [\n    \"nike\"\n  ],\n  \"keywords\": [],\n  \"country\": \"ALL\",\n  \"activeStatus\": \"active\",\n  \"mediaType\": \"all\",\n  \"sortBy\": \"newest\",\n  \"maxAds\": 100,\n  \"includeEuDetails\": false,\n  \"proxyConfiguration\": {\n    \"useApifyProxy\": true,\n    \"apifyProxyGroups\": [\n      \"RESIDENTIAL\"\n    ]\n  }\n}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "id": "c5cdb2b1-dcf3-5c96-a00f-05ba98425db2",
+      "name": "Run on Apify",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        240,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "When clicking \"Execute workflow\"": {
+      "main": [
+        [
+          {
+            "node": "Run on Apify",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

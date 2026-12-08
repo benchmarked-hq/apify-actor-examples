@@ -43,8 +43,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "jobId": "011226502270",
-  "title": "Python Developer",
+  "jobId": "071226500626",
+  "title": "Python developers",
   "companyName": "Knowledgesprint Technologies",
   "companyId": "4677414",
   "companyRating": 4.7,
@@ -65,15 +65,15 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "salaryDisclosed": false,
   "salaryVariablePct": null,
   "skills": [
-    "SQL",
-    "Architecture",
-    "DBMS"
+    "Automation",
+    "Python",
+    "Bfsi"
   ],
-  "descriptionSnippet": "Demonstrate knowledge of Git,DevOps workflows,and CI / CD concepts,along with strong analytical,communication,documentation,and collaboration skills. . A relevant Bachelors or Masters degree and interest in emerging AI technologies are requ…",
-  "postedAt": "2026-12-01T12:09:21.000Z",
-  "postedTimestamp": 1796126961000,
-  "postedLabel": "5 Days Ago",
-  "jobUrl": "https://www.naukri.com/job-listings-python-developer-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-011226502270",
+  "descriptionSnippet": "BFSI and product engineering experience are preferred",
+  "postedAt": "2026-12-07T10:12:01.000Z",
+  "postedTimestamp": 1796638321000,
+  "postedLabel": "1 Day Ago",
+  "jobUrl": "https://www.naukri.com/job-listings-python-developers-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-071226500626",
   "applyType": "company_site",
   "applyUrl": "https://knowledgesprint.com/careers",
   "walkIn": false,
@@ -89,7 +89,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "source": "crawled",
   "searchKeyword": "python developer",
   "searchLocation": null,
-  "scrapedAt": "2026-12-07T07:58:28.909Z"
+  "scrapedAt": "2026-12-08T05:32:51.669Z"
 }
 ```
 

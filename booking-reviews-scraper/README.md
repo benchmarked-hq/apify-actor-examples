@@ -72,7 +72,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "stayStatus": "stayed",
   "photoCount": 0,
   "hotelScore": 9.39,
-  "hotelReviewCount": 1381,
+  "hotelReviewCount": 1379,
   "hotelScoreStaff": 9.68,
   "hotelScoreFacilities": 9.55,
   "hotelScoreCleanliness": 9.73,

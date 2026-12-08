@@ -44,63 +44,63 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "id": "29990558",
-  "name": "Tram 28 - Marvelous Balcony & Tagus River Views 3D",
-  "title": "Apartment in Graça",
+  "id": "1684759906745091523",
+  "name": "Panteão Urban Retreat • By the River & Train/Metro",
+  "title": "Apartment in Lisbon",
   "roomType": "Apartment",
-  "area": "Graça",
-  "rating": 4.92,
-  "reviewsCount": 742,
+  "area": "Lisbon",
+  "rating": 4.91,
+  "reviewsCount": 34,
   "isNew": false,
-  "priceShown": "$247",
+  "priceShown": "$164",
   "priceQualifier": "for 2 nights",
-  "pricePerNight": 123.5,
-  "totalPrice": 247,
-  "nightlyRate": 123.37,
-  "originalPrice": 417,
-  "discount": 170,
-  "discountPct": 40.8,
+  "pricePerNight": 82,
+  "totalPrice": 164,
+  "nightlyRate": 81.53,
+  "originalPrice": 304,
+  "discount": 140,
+  "discountPct": 46.1,
   "priceBreakdown": [
     {
-      "label": "2 nights x $123.37",
-      "amount": 246.74
+      "label": "2 nights x $81.53",
+      "amount": 163.06
     }
   ],
-  "priceNote": "Ernest recently lowered the price for these dates (from the average rate for the past 60 nights).",
+  "priceNote": "Your Local Stay recently lowered the price for these dates (from the average rate for the past 60 nights).",
   "currency": "USD",
-  "checkIn": "2026-12-28",
-  "checkOut": "2026-12-30",
+  "checkIn": "2026-12-29",
+  "checkOut": "2026-12-31",
   "nights": 2,
   "adults": 2,
   "bedrooms": 1,
   "beds": 2,
   "bathrooms": 1,
   "roomsText": "1 bedroom · 2 beds · 1 bath",
-  "latitude": 38.71785,
-  "longitude": -9.12793,
+  "latitude": 38.7141,
+  "longitude": -9.1253,
   "isSuperhost": false,
   "isGuestFavorite": true,
-  "freeCancellation": true,
-  "payNothingUpfront": true,
+  "freeCancellation": false,
+  "payNothingUpfront": false,
   "badges": [
     "Guest favorite"
   ],
   "badgeTypes": [
-    "TOP_X_GUEST_FAVORITE"
+    "GUEST_FAVORITE"
   ],
   "nameLanguage": "en",
-  "thumbnail": "https://a0.muscache.com/im/pictures/47608a2a-ea37-4d3d-ab8b-9272427a6b25.jpg",
+  "thumbnail": "https://a0.muscache.com/im/pictures/hosting/Hosting-1684759906745091523/original/284f3c04-668c-4621-9b83-0744c1d76236.jpeg",
   "photos": [
-    "https://a0.muscache.com/im/pictures/47608a2a-ea37-4d3d-ab8b-9272427a6b25.jpg",
-    "https://a0.muscache.com/im/pictures/46db520d-3ffe-47eb-abf9-6f3ba4c7aa19.jpg",
-    "https://a0.muscache.com/im/pictures/6903ddaf-5883-4132-93b7-652c73375676.jpg"
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-1684759906745091523/original/284f3c04-668c-4621-9b83-0744c1d76236.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-1684759906745091523/original/34aa2a72-112e-4d96-8d4c-56bd026936d8.jpeg",
+    "https://a0.muscache.com/im/pictures/hosting/Hosting-1684759906745091523/original/9fe73d8a-eb08-455f-a91c-64fde3511c4f.jpeg"
   ],
-  "url": "https://www.airbnb.com/rooms/29990558?check_in=2026-12-28&check_out=2026-12-30&adults=2",
+  "url": "https://www.airbnb.com/rooms/1684759906745091523?check_in=2026-12-29&check_out=2026-12-31&adults=2",
   "searchQuery": "Lisbon",
-  "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2026-12-28&checkout=2026-12-30&adults=2&currency=USD&locale=en&query=Lisbon",
+  "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2026-12-29&checkout=2026-12-31&adults=2&currency=USD&locale=en&query=Lisbon",
   "matchedLocation": "Lisbon, Portugal",
   "position": 1,
-  "scrapedAt": "2026-12-07T08:03:31+00:00"
+  "scrapedAt": "2026-12-08T05:34:23+00:00"
 }
 ```
 

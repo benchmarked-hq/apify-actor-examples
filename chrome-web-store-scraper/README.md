@@ -104,7 +104,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "danljjhmjagcpepjgboijniakfmkmbjp"
   ],
   "source": "search: pdf editor",
-  "scrapedAt": "2026-12-07T08:06:56Z"
+  "scrapedAt": "2026-12-08T05:34:58Z"
 }
 ```
 

@@ -1,0 +1,102 @@
+[
+  {
+    "source": "discord",
+    "searchInput": "minecraft",
+    "rank": 1,
+    "serverId": "302094807046684672",
+    "name": "MINECRAFT",
+    "description": "The official Minecraft Discord!",
+    "inviteUrl": "https://discord.gg/minecraft",
+    "vanityCode": "minecraft",
+    "memberCount": 4369019,
+    "onlineCount": 377630,
+    "tags": [
+      "minecraft",
+      "mc",
+      "mcpe"
+    ],
+    "category": "Gaming",
+    "categories": [
+      "Gaming"
+    ],
+    "language": "en-US",
+    "createdAt": "2017-04-13T14:56:54Z",
+    "verified": true,
+    "partnered": false,
+    "boosts": 549,
+    "bumpedAt": null,
+    "rating": null,
+    "reviews": null,
+    "about": null,
+    "socialLinks": [],
+    "iconUrl": "https://cdn.discordapp.com/icons/302094807046684672/48ccb5065ff5b507c0419e718bcd7292.png?size=256",
+    "listingUrl": "https://discord.com/servers/302094807046684672",
+    "bannerUrl": "https://cdn.discordapp.com/banners/302094807046684672/dbdf056b93bfa7a171f567c513ebf065.png?size=1024",
+    "splashUrl": "https://cdn.discordapp.com/discovery-splashes/302094807046684672/b508fa8d871dc606c3658e6a5b7293ce.jpg?size=2048",
+    "features": [
+      "AGE_VERIFICATION_LARGE_GUILD",
+      "ANIMATED_BANNER",
+      "ANIMATED_ICON"
+    ],
+    "community": true,
+    "joinUrl": "https://discord.gg/minecraft",
+    "searchPage": "home",
+    "matchedIn": [
+      "name",
+      "description",
+      "tags"
+    ],
+    "scrapedAt": "2026-12-07T08:15:15Z"
+  },
+  {
+    "source": "discord",
+    "searchInput": "minecraft",
+    "rank": 2,
+    "serverId": "783016638877663324",
+    "name": "MINECRAFT",
+    "description": "One of the biggest and most active Minecraft Discord Communities.FInd Players, Server, Events, Tournaments and more.",
+    "inviteUrl": "https://discord.gg/minecraft-783016638877663324",
+    "vanityCode": "minecraft-783016638877663324",
+    "memberCount": 6610,
+    "onlineCount": 535,
+    "tags": [
+      "minecraft",
+      "official",
+      "event"
+    ],
+    "category": "Gaming",
+    "categories": [
+      "Gaming",
+      "LFG",
+      "Creative Arts"
+    ],
+    "language": "en-US",
+    "createdAt": "2020-11-30T17:08:34Z",
+    "verified": false,
+    "partnered": false,
+    "boosts": 0,
+    "bumpedAt": null,
+    "rating": null,
+    "reviews": null,
+    "about": null,
+    "socialLinks": [],
+    "iconUrl": "https://cdn.discordapp.com/icons/783016638877663324/a_bf202f5c5fc67dde0bced023387cd08c.png?size=256",
+    "listingUrl": "https://discord.com/servers/783016638877663324",
+    "bannerUrl": null,
+    "splashUrl": "https://cdn.discordapp.com/discovery-splashes/783016638877663324/f6c7f7abd595774318019db090b50867.jpg?size=2048",
+    "features": [
+      "AGE_VERIFICATION_LARGE_GUILD",
+      "CHANNEL_ICON_EMOJIS_GENERATED",
+      "COMMUNITY"
+    ],
+    "community": true,
+    "joinUrl": "https://discord.gg/minecraft-783016638877663324",
+    "searchPage": "home",
+    "matchedIn": [
+      "name",
+      "description",
+      "tags"
+    ],
+    "scrapedAt": "2026-12-07T08:15:15Z"
+  }
+]

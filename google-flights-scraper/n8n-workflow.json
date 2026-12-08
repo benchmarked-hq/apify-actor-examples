@@ -1,0 +1,55 @@
+{
+  "name": "Google Flights Scraper (Benchmarked, Apify)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "5ab55065-0887-5742-8b35-c93f2ac40527",
+      "name": "When clicking \"Execute workflow\"",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/benchmarked~google-flights-scraper/run-sync-get-dataset-items",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"origin\": \"AMS\",\n  \"destination\": \"BCN\",\n  \"departureDate\": \"2027-02-04\",\n  \"dateRangeEnd\": \"2027-02-10\",\n  \"dateRangeMode\": \"allFlights\",\n  \"stops\": \"nonstop\",\n  \"currency\": \"EUR\"\n}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "id": "138054da-613c-530a-b802-c4d8764afc45",
+      "name": "Run on Apify",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        240,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "When clicking \"Execute workflow\"": {
+      "main": [
+        [
+          {
+            "node": "Run on Apify",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

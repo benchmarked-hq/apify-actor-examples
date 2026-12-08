@@ -44,31 +44,31 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "id": 11120816270,
-  "title": "Nike chaqueta fútbol SV Grödig azul entrenamiento M",
-  "price": 10,
+  "id": 11133369248,
+  "title": "Nike AF1 40",
+  "price": 14,
   "currency": "EUR",
-  "buyerProtectionFee": 1.2,
-  "totalPrice": 11.2,
+  "buyerProtectionFee": 1.4,
+  "totalPrice": 15.4,
   "brand": "Nike",
   "brandId": null,
-  "size": "M",
+  "size": "40",
   "condition": "Very good",
   "favourites": 0,
-  "photo": "https://images1.vinted.net/t/01_00f6b_tFHM3mdF9T3YxTLSjuHXEeZb/f800/a399bf39.webp?s=55d610c4b0dbe0d3f54f5ff172460cee4e31367c",
+  "photo": "https://images1.vinted.net/t/06_002ec_SqwGGvNXtpexgJEQstsvyR8K/f800/a8ae4419.webp?s=88cdeb96e30053a0c3ce754802ddb34ae433de5f",
   "photos": [
-    "https://images1.vinted.net/t/01_00f6b_tFHM3mdF9T3YxTLSjuHXEeZb/f800/a399bf39.webp?s=55d610c4b0dbe0d3f54f5ff172460cee4e31367c"
+    "https://images1.vinted.net/t/06_002ec_SqwGGvNXtpexgJEQstsvyR8K/f800/a8ae4419.webp?s=88cdeb96e30053a0c3ce754802ddb34ae433de5f"
   ],
-  "sellerId": 26203888,
+  "sellerId": 287560037,
   "sellerIsBusiness": false,
   "sellerProfileUrl": "<hidden in this sample>",
   "isPromoted": false,
   "isSold": false,
-  "url": "https://www.vinted.fr/items/11120816270-nike-chaqueta-futbol-sv-grodig-azul-entrenamiento-m",
+  "url": "https://www.vinted.fr/items/11133369248-nike-af1-40",
   "country": "fr",
   "site": "www.vinted.fr",
   "search": "nike | fr",
-  "scrapedAt": "2026-12-07T08:08:49Z"
+  "scrapedAt": "2026-12-08T05:36:58Z"
 }
 ```
 
