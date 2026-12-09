@@ -1,0 +1,55 @@
+{
+  "name": "App Store Reviews Scraper (Benchmarked, Apify)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "4194e5ee-3965-5a9d-9f44-5e6ef4921528",
+      "name": "When clicking \"Execute workflow\"",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.apify.com/v2/acts/benchmarked~app-store-reviews-scraper/run-sync-get-dataset-items",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "{\n  \"apps\": [\n    \"https://apps.apple.com/us/app/facebook/id284882215\"\n  ],\n  \"countries\": [\n    \"us\"\n  ],\n  \"maxReviewsPerApp\": 100,\n  \"sort\": \"mostRecent\"\n}",
+        "options": {
+          "timeout": 300000
+        }
+      },
+      "id": "85ad6fbf-63f0-52a0-a8ac-3458d8ec4a34",
+      "name": "Run on Apify",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        240,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "When clicking \"Execute workflow\"": {
+      "main": [
+        [
+          {
+            "node": "Run on Apify",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {}
+}

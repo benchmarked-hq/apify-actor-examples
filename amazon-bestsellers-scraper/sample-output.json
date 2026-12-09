@@ -1,0 +1,52 @@
+[
+  {
+    "rank": 1,
+    "asin": "B08JHCVHTY",
+    "title": "blink plus plan with monthly auto-renewal",
+    "price": 11.99,
+    "priceText": "$11.99",
+    "currency": "USD",
+    "offersCount": null,
+    "rating": 4.4,
+    "ratingsCount": 282566,
+    "image": "https://images-na.ssl-images-amazon.com/images/I/31YHGbJsldL.png",
+    "url": "https://www.amazon.com/dp/B08JHCVHTY",
+    "listType": "bestsellers",
+    "listTypeName": "Best Sellers",
+    "categoryName": "Electronics",
+    "categoryPath": "Electronics",
+    "categoryBreadcrumbs": [
+      "Electronics"
+    ],
+    "categoryId": "electronics",
+    "categoryUrl": "https://www.amazon.com/gp/bestsellers/electronics",
+    "marketplace": "amazon.com",
+    "input": "Electronics",
+    "scrapedAt": "2026-12-09T08:11:58+00:00"
+  },
+  {
+    "rank": 2,
+    "asin": "B0FQFB8FMG",
+    "title": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation | Live Translation, Heart Rate Sensing, Hearing Aid Feature, Bluetooth Headphones, Spatial Audio, USB-C Charging",
+    "price": 140.13,
+    "priceText": "$140.13",
+    "currency": "USD",
+    "offersCount": 7,
+    "rating": 4.4,
+    "ratingsCount": 19329,
+    "image": "https://images-na.ssl-images-amazon.com/images/I/61solmQSSlL.jpg",
+    "url": "https://www.amazon.com/dp/B0FQFB8FMG",
+    "listType": "bestsellers",
+    "listTypeName": "Best Sellers",
+    "categoryName": "Electronics",
+    "categoryPath": "Electronics",
+    "categoryBreadcrumbs": [
+      "Electronics"
+    ],
+    "categoryId": "electronics",
+    "categoryUrl": "https://www.amazon.com/gp/bestsellers/electronics",
+    "marketplace": "amazon.com",
+    "input": "Electronics",
+    "scrapedAt": "2026-12-09T08:11:58+00:00"
+  }
+]
