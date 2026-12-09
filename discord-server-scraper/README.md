@@ -52,8 +52,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "description": "The official Minecraft Discord!",
   "inviteUrl": "https://discord.gg/minecraft",
   "vanityCode": "minecraft",
-  "memberCount": 4369019,
-  "onlineCount": 377630,
+  "memberCount": 4380362,
+  "onlineCount": 380171,
   "tags": [
     "minecraft",
     "mc",
@@ -67,13 +67,13 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "createdAt": "2017-04-13T14:56:54Z",
   "verified": true,
   "partnered": false,
-  "boosts": 549,
+  "boosts": 542,
   "bumpedAt": null,
   "rating": null,
   "reviews": null,
   "about": null,
   "socialLinks": [],
-  "iconUrl": "https://cdn.discordapp.com/icons/302094807046684672/48ccb5065ff5b507c0419e718bcd7292.png?size=256",
+  "iconUrl": "https://cdn.discordapp.com/icons/302094807046684672/a99dad53b766d86ff3a2b261c910e278.png?size=256",
   "listingUrl": "https://discord.com/servers/302094807046684672",
   "bannerUrl": "https://cdn.discordapp.com/banners/302094807046684672/dbdf056b93bfa7a171f567c513ebf065.png?size=1024",
   "splashUrl": "https://cdn.discordapp.com/discovery-splashes/302094807046684672/b508fa8d871dc606c3658e6a5b7293ce.jpg?size=2048",
@@ -90,7 +90,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "description",
     "tags"
   ],
-  "scrapedAt": "2026-12-07T08:15:15Z"
+  "scrapedAt": "2026-12-09T05:48:26Z"
 }
 ```
 

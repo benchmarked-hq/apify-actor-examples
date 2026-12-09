@@ -51,22 +51,22 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "bestFlight": true,
   "price": 310,
   "airlines": [
-    "American"
+    "Virgin Atlantic"
   ],
   "flightNumbers": [
-    "AA142"
+    "VS26"
   ],
-  "departure": "2027-01-06T10:10",
-  "arrival": "2027-01-06T22:10",
+  "departure": "2027-01-20T08:00",
+  "arrival": "2027-01-20T20:10",
   "from": "JFK",
   "to": "LHR",
   "arrivalDayOffset": 0,
-  "durationMinutes": 420,
+  "durationMinutes": 430,
   "stops": 0,
   "layovers": [],
-  "co2Grams": 428000,
-  "co2TypicalGrams": 431000,
-  "co2DiffPercent": -1,
+  "co2Grams": 444000,
+  "co2TypicalGrams": 474000,
+  "co2DiffPercent": -6,
   "selfTransfer": null,
   "legs": [
     {
@@ -74,47 +74,47 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "fromName": "John F. Kennedy International Airport",
       "to": "LHR",
       "toName": "Heathrow Airport",
-      "departure": "2027-01-06T10:10",
-      "arrival": "2027-01-06T22:10",
-      "durationMinutes": 420,
-      "airlineCode": "AA",
-      "flightNumber": "AA142",
-      "airline": "American",
+      "departure": "2027-01-20T08:00",
+      "arrival": "2027-01-20T20:10",
+      "durationMinutes": 430,
+      "airlineCode": "VS",
+      "flightNumber": "VS26",
+      "airline": "Virgin Atlantic",
       "operatedBy": null,
-      "aircraft": "Boeing 777",
+      "aircraft": "Airbus A330-900neo",
       "legroom": "31 in"
     }
   ],
-  "firstAirline": "American",
-  "lastAirline": "American",
+  "firstAirline": "Virgin Atlantic",
+  "lastAirline": "Virgin Atlantic",
   "stopAirports": "",
   "layoverMinutesTotal": 0,
   "overnightLayover": false,
   "airportChange": false,
-  "co2Kg": 428,
-  "co2TypicalKg": 431,
+  "co2Kg": 444,
+  "co2TypicalKg": 474,
   "carryOnIncluded": true,
   "priceCurrency": "USD",
-  "aircraft": "Boeing 777",
+  "aircraft": "Airbus A330-900neo",
   "segments": [
     {
       "from": "JFK",
       "fromName": "John F. Kennedy International Airport",
       "to": "LHR",
       "toName": "Heathrow Airport",
-      "departure": "2027-01-06T10:10",
-      "arrival": "2027-01-06T22:10",
-      "durationMinutes": 420,
-      "airlineCode": "AA",
-      "flightNumber": "AA142",
-      "airline": "American",
+      "departure": "2027-01-20T08:00",
+      "arrival": "2027-01-20T20:10",
+      "durationMinutes": 430,
+      "airlineCode": "VS",
+      "flightNumber": "VS26",
+      "airline": "Virgin Atlantic",
       "operatedBy": null,
-      "aircraft": "Boeing 777",
+      "aircraft": "Airbus A330-900neo",
       "legroom": "31 in",
       "legroomInches": 31,
       "wifi": "paid",
       "power": "plug_and_usb",
-      "co2Grams": 428328
+      "co2Grams": 443883
     }
   ],
   "priceType": "one_way",
@@ -122,14 +122,14 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "priceLevel": "typical",
   "typicalPriceLow": 205,
   "typicalPriceHigh": 315,
-  "bookingUrl": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTA2Ih8KA0pGSxIKMjAyNy0wMS0wNhoDTEhSKgJBQTIDMTQyagcIARIDSkZLcgcIARIDTEhSQAFIAXABggELCP___________wGYAQI&hl=en&curr=USD",
-  "googleFlightsUrl": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTA2agcIARIDSkZLcgcIARIDTEhSQAFIAXABmAEC&hl=en&gl=US&curr=USD",
-  "departureDate": "2027-01-06",
+  "bookingUrl": "https://www.google.com/travel/flights/booking?tfs=CBwQAho-EgoyMDI3LTAxLTIwIh4KA0pGSxIKMjAyNy0wMS0yMBoDTEhSKgJWUzICMjZqBwgBEgNKRktyBwgBEgNMSFJAAUgBcAGCAQsI____________AZgBAg&hl=en&curr=USD",
+  "googleFlightsUrl": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTIwagcIARIDSkZLcgcIARIDTEhSQAFIAXABmAEC&hl=en&gl=US&curr=USD",
+  "departureDate": "2027-01-20",
   "returnDate": null,
   "search": {
     "origin": "JFK",
     "destination": "LHR",
-    "departureDate": "2027-01-06",
+    "departureDate": "2027-01-20",
     "returnDate": null,
     "tripType": "one_way",
     "cabinClass": "economy",
@@ -140,7 +140,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "stopsFilter": "any"
   },
   "searchIndex": 0,
-  "scrapedAt": "2026-12-07T08:02:48.097939Z"
+  "scrapedAt": "2026-12-09T08:12:17.567789Z"
 }
 ```
 

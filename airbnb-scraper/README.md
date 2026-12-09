@@ -44,44 +44,44 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "id": "1684759906745091523",
-  "name": "Panteão Urban Retreat • By the River & Train/Metro",
+  "id": "1726260032744677789",
+  "name": "Lisbon Heart Pulse Stays",
   "title": "Apartment in Lisbon",
   "roomType": "Apartment",
   "area": "Lisbon",
-  "rating": 4.91,
-  "reviewsCount": 34,
+  "rating": 4.95,
+  "reviewsCount": 40,
   "isNew": false,
-  "priceShown": "$164",
+  "priceShown": "$332",
   "priceQualifier": "for 2 nights",
-  "pricePerNight": 82,
-  "totalPrice": 164,
-  "nightlyRate": 81.53,
-  "originalPrice": 304,
-  "discount": 140,
-  "discountPct": 46.1,
+  "pricePerNight": 166,
+  "totalPrice": 332,
+  "nightlyRate": 165.68,
+  "originalPrice": null,
+  "discount": null,
+  "discountPct": null,
   "priceBreakdown": [
     {
-      "label": "2 nights x $81.53",
-      "amount": 163.06
+      "label": "2 nights x $165.68",
+      "amount": 331.36
     }
   ],
-  "priceNote": "Your Local Stay recently lowered the price for these dates (from the average rate for the past 60 nights).",
+  "priceNote": null,
   "currency": "USD",
-  "checkIn": "2026-12-29",
-  "checkOut": "2026-12-31",
+  "checkIn": "2026-12-30",
+  "checkOut": "2027-01-01",
   "nights": 2,
   "adults": 2,
-  "bedrooms": 1,
-  "beds": 2,
+  "bedrooms": null,
+  "beds": 1,
   "bathrooms": 1,
-  "roomsText": "1 bedroom · 2 beds · 1 bath",
-  "latitude": 38.7141,
-  "longitude": -9.1253,
+  "roomsText": "1 double bed · 1 bath",
+  "latitude": 38.7138,
+  "longitude": -9.1439,
   "isSuperhost": false,
   "isGuestFavorite": true,
-  "freeCancellation": false,
-  "payNothingUpfront": false,
+  "freeCancellation": true,
+  "payNothingUpfront": true,
   "badges": [
     "Guest favorite"
   ],
@@ -89,18 +89,18 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "GUEST_FAVORITE"
   ],
   "nameLanguage": "en",
-  "thumbnail": "https://a0.muscache.com/im/pictures/hosting/Hosting-1684759906745091523/original/284f3c04-668c-4621-9b83-0744c1d76236.jpeg",
+  "thumbnail": "https://a0.muscache.com/im/pictures/airflow/Hosting-1726260032744677789/original/541ade30-349b-4b87-be5c-56bf2b590c6e.jpg",
   "photos": [
-    "https://a0.muscache.com/im/pictures/hosting/Hosting-1684759906745091523/original/284f3c04-668c-4621-9b83-0744c1d76236.jpeg",
-    "https://a0.muscache.com/im/pictures/hosting/Hosting-1684759906745091523/original/34aa2a72-112e-4d96-8d4c-56bd026936d8.jpeg",
-    "https://a0.muscache.com/im/pictures/hosting/Hosting-1684759906745091523/original/9fe73d8a-eb08-455f-a91c-64fde3511c4f.jpeg"
+    "https://a0.muscache.com/im/pictures/airflow/Hosting-1726260032744677789/original/541ade30-349b-4b87-be5c-56bf2b590c6e.jpg",
+    "https://a0.muscache.com/im/pictures/airflow/Hosting-1726260032744677789/original/984b03c4-4278-41f2-961e-5925db9ee6a3.jpg",
+    "https://a0.muscache.com/im/pictures/airflow/Hosting-1726260032744677789/original/670e4cf3-c01d-4df9-80e2-022671d43252.jpg"
   ],
-  "url": "https://www.airbnb.com/rooms/1684759906745091523?check_in=2026-12-29&check_out=2026-12-31&adults=2",
+  "url": "https://www.airbnb.com/rooms/1726260032744677789?check_in=2026-12-30&check_out=2027-01-01&adults=2",
   "searchQuery": "Lisbon",
-  "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2026-12-29&checkout=2026-12-31&adults=2&currency=USD&locale=en&query=Lisbon",
+  "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2026-12-30&checkout=2027-01-01&adults=2&currency=USD&locale=en&query=Lisbon",
   "matchedLocation": "Lisbon, Portugal",
   "position": 1,
-  "scrapedAt": "2026-12-08T05:34:23+00:00"
+  "scrapedAt": "2026-12-09T05:36:29+00:00"
 }
 ```
 

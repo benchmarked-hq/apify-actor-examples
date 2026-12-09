@@ -1,291 +1,279 @@
 [
   {
-    "name": "The Originals Boutique, Hôtel Maison Montmartre, Paris",
-    "entityId": "ChoI_uTZsvz1i6-bARoNL2cvMTFmZHB6eDEwMxAB",
-    "googleHotelId": "7716869139179449979",
-    "featureId": "0x47e66ef9dd703afd:0x9b5e2fafc656727e",
-    "latitude": 48.900537,
-    "longitude": 2.3362689999999997,
+    "name": "Le Grand Quartier",
+    "entityId": "ChoInqekxery_b3NARoNL2cvMTFoMTBydHZnaBAB",
+    "googleHotelId": "11065083817447023241",
+    "featureId": "0x47e66fcd3ec11807:0xcd7bf796a8a9139e",
+    "latitude": 48.8722917,
+    "longitude": 2.3585917999999997,
     "hotelClass": 4,
     "hotelClassText": "4-star tourist hotel",
-    "rating": 4,
-    "reviewsCount": 2156,
+    "rating": 4.5,
+    "reviewsCount": 658,
     "ratingDistribution": {
-      "1": 227,
-      "2": 108,
-      "3": 182,
-      "4": 502,
-      "5": 1137
+      "1": 34,
+      "2": 28,
+      "3": 25,
+      "4": 51,
+      "5": 520
     },
     "checkInTime": "3:00 PM",
     "checkOutTime": "12:00 PM",
-    "description": "Hip hotel featuring a sophisticated restaurant & a cool rooftop eatery/bar with a terrace.",
-    "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLd0ZDcYD22UcK0mq7drHn6mx7lZX3Zn_VGtipcyuO-pjEsE_WgA-n96KWtMNfXUlU2v0S8VETJZvksZNLEGucGRUUN2nKmUwNkdORgBSQLuvSvUazr3wx0-01Lc7LIcXxzy687T=s150-w92-h150-n-k-no",
+    "description": "Modern quarters in a laid-back hotel with a cool cafe & a bar, plus a garden & a rooftop terrace.",
+    "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcRGwJFr1xWKejUut-5rmMbJj7ocGL34zQ8h9iHMX6i9lMGg-aTiMtTG9zuXy9Sq5KSmkvPiiJB9EWgjR5O3Hut_MW7bAaF1MBHVEow_AlGco5quISZtmldkda_G7mb4ZkUhNLbuiYuR17u=s150-w92-h150-n-k-no",
     "countryCode": "FR",
-    "address": "32 Av. de la Prte de Montmartre, 75018 Paris, France",
+    "address": "15 Rue de Nancy, 75010 Paris, France",
     "phone": "<hidden in this sample>",
-    "website": "https://www.hotelmaisonmontmartre.com/?utm_campaign=uberall&utm_medium=organic&utm_source=googlelisting",
+    "website": "https://www.legrandquartier.com/",
     "isVacationRental": false,
     "images": [
-      "https://lh3.googleusercontent.com/grass-cs/AABkmLd0ZDcYD22UcK0mq7drHn6mx7lZX3Zn_VGtipcyuO-pjEsE_WgA-n96KWtMNfXUlU2v0S8VETJZvksZNLEGucGRUUN2nKmUwNkdORgBSQLuvSvUazr3wx0-01Lc7LIcXxzy687T=s287-w287-h192-n-k-no-v1",
-      "https://lh3.googleusercontent.com/grass-cs/AABkmLeSFnpcC32PDWz00hLKNLp8oT6DXjjjmdPHuiOZ1bQwrmecNPjWAtkdNLvD4Tkyt-ryEJ2tYy5uJ-nqqOPMTDwHGZ2bXsNifMX95cvYhT0ALA7Gv4a5VjDAdook6rlyamXvkY5OpA=s287-w287-h192-n-k-no-v1",
-      "https://lh3.googleusercontent.com/grass-cs/AABkmLeoq0Ew1X1bVZaOUNtPiyWJC27_uvCLKwjOkUhp4dKoVtCveXWHbMzV9DdVfnF4Akh6YyUXNO4BU6rHAO4Lm-78eqJY4X1mH2wFKoT6JmAPEXl_0ZvNhVoNX2Iu_gVmvwnJvek2=s287-w287-h192-n-k-no-v1"
+      "https://lh3.googleusercontent.com/grass-cs/AABkmLcRGwJFr1xWKejUut-5rmMbJj7ocGL34zQ8h9iHMX6i9lMGg-aTiMtTG9zuXy9Sq5KSmkvPiiJB9EWgjR5O3Hut_MW7bAaF1MBHVEow_AlGco5quISZtmldkda_G7mb4ZkUhNLbuiYuR17u=s287-w287-h192-n-k-no-v1",
+      "https://lh3.googleusercontent.com/grass-cs/AABkmLeOGpgYKKGwsmir6Z-x8EBve-o-W0SZobr7MZxHhBFkUkEUOHB-rNhXUmWy8Mn6l5m7DDdWGYHGX4cW_SDxH6cBnO8JNHJrxjUL6RqVlC0LrJakpteq4suSUnONa0KNykaZJSam=s287-w287-h192-n-k-no-v1",
+      "https://lh3.googleusercontent.com/grass-cs/AABkmLeawPdxe0Hh_T5gUwtEj0yQaSnWoRmCF4_YnsBex5mueJnhnZMcpO7Jh8HdGWdTHgiuvsH1SeyD4dhUioDCVX-Acs1PUiMDZ101iIfZu-r9ruQpfXUUN9tT64UZFSw1UN5w_mDj=s287-w287-h192-n-k-no-v1"
+    ],
+    "deal": "26% less than usual",
+    "dealPercentBelowUsual": 26,
+    "isGreatDeal": true,
+    "lowestPriceWithTaxesText": "$233",
+    "lowestTotalPriceWithTaxes": 465.5,
+    "taxesAndFees": 42.33,
+    "reviewAspects": [
+      {
+        "aspect": "Safety",
+        "mentions": 8,
+        "positive": 5,
+        "negative": 2
+      },
+      {
+        "aspect": "Property",
+        "mentions": 54,
+        "positive": 48,
+        "negative": 3
+      },
+      {
+        "aspect": "Atmosphere",
+        "mentions": 24,
+        "positive": 23,
+        "negative": 1
+      }
+    ],
+    "nearbyPlaces": [
+      {
+        "name": "The Centre Pompidou",
+        "time": "9 min"
+      },
+      {
+        "name": "Strasbourg - Saint-Denis",
+        "time": "8 min"
+      },
+      {
+        "name": "Aéroport de Paris-Charles de Gaulle",
+        "time": "37 min"
+      }
+    ],
+    "lowestPricePerNight": 211.6,
+    "lowestPriceText": "$212",
+    "currency": "USD",
+    "placeId": "ChIJBxjBPs1v5kcRnhOpqJb3e80",
+    "prices": [
+      {
+        "provider": "Agoda",
+        "pricePerNight": 211.6,
+        "totalPrice": 423.2,
+        "pricePerNightText": "$212",
+        "totalPriceText": "$423",
+        "pricePerNightWithTaxes": 232.75,
+        "totalPriceWithTaxes": 465.5,
+        "isOfficialSite": false,
+        "url": "https://www.agoda.com/partners/partnersearch.aspx?site_id=1917614&CkInDay=30&CkInMonth=12&CkInYear=2026&CkOutDay=01&campaignid=&CkOutMonth=01&CkOutYear=2027&SearchDateType=default&NumberOfAdults=2&LT=21&NumberOfChildren=0&childages=&NumberO…"
+      },
+      {
+        "provider": "trivago DEALS",
+        "pricePerNight": 213.3,
+        "totalPrice": 426.61,
+        "pricePerNightText": "$213",
+        "totalPriceText": "$427",
+        "pricePerNightWithTaxes": 253,
+        "totalPriceWithTaxes": 506,
+        "isOfficialSite": false,
+        "url": "https://www.trivago.deals/hotels/france_75_paris/4292263_le-grand-quartier?checkIn=2026-12-30&checkOut=2027-01-01&placeId=H4292263&campaignName=TrivagoDeals_Google_US&currencyCode=USD&dealKey=CAIQjQYiCwjksOPYBhDkpIxDKksNAAB9QxUAAPVDJdejKkIt…"
+      },
+      {
+        "provider": "Priceline",
+        "pricePerNight": 228.74,
+        "totalPrice": 457.49,
+        "pricePerNightText": "$229",
+        "totalPriceText": "$457",
+        "pricePerNightWithTaxes": 250.47,
+        "totalPriceWithTaxes": 500.94,
+        "isOfficialSite": false,
+        "url": "https://www.priceline.com/r/?channel=meta&product=hotel&theme=Google-L&refid=PLGOOGLEMSS&refclickid=US_HP%7C96507403_localuniversal_2%7C20261230%7Cdesktop%7Cdefaultdate|17317038|||21%7C2%7C0|0|EN&hotelid=96507403&checkin=20261230&checkout=2…"
+      }
+    ],
+    "providersCount": 18,
+    "cheapestProvider": "Agoda",
+    "cheapestPrice": 211.6,
+    "cheapestTotalPrice": 423.2,
+    "amenities": [
+      "This offer includes a full buffet breakfast in the restaurant with a Stokke baby high chair.",
+      "Pets are welcome at the Hotel provided they are kept on a lead or in a carrier in the Hotel's common areas."
+    ],
+    "about": "Set in the 10th arr., this warm hotel with an artsy vibe is 4 minutes on foot from the Château d'Eau metro station, and 3 km from both the Tuileries Garden and the iconic Louvre Museum. Modern rooms offer Wi-Fi and smart TVs, plus safes, an…",
+    "otherRatings": [
+      {
+        "source": "Tripadvisor",
+        "rating": 4.6,
+        "maxRating": 5,
+        "reviewsCount": 125
+      },
+      {
+        "source": "Trip.com",
+        "rating": 4.5,
+        "maxRating": 5,
+        "reviewsCount": 86
+      }
+    ],
+    "checkIn": "2026-12-30",
+    "checkOut": "2027-01-01",
+    "nights": 2,
+    "adults": 2,
+    "searchLocation": "Paris",
+    "googleUrl": "https://www.google.com/travel/hotels/entity/ChoInqekxery_b3NARoNL2cvMTFoMTBydHZnaBAB/prices?hl=en-US&gl=us&ts=CAESCgoCCAMKAggDEAAaIAoCGgASGhIUCgcI6g8QDBgeEgcI6w8QARgBGAIyAhAAKgkKBToDVVNEGgA",
+    "scrapedAt": "2026-12-09T05:32:27Z"
+  },
+  {
+    "name": "Grand Hotel Lafayette",
+    "entityId": "ChoIhbDL-P_mzo_kARoNL2cvMTF0c3QxZzA3chAB",
+    "googleHotelId": "1681851991073383906",
+    "featureId": "0x47e66f0915bde325:0xe41f3b37ff12d805",
+    "latitude": 48.8750109,
+    "longitude": 2.3416495999999998,
+    "hotelClass": 4,
+    "hotelClassText": "4-star tourist hotel",
+    "rating": 4.4,
+    "reviewsCount": 319,
+    "ratingDistribution": {
+      "1": 21,
+      "2": 6,
+      "3": 21,
+      "4": 61,
+      "5": 210
+    },
+    "checkInTime": "2:00 PM",
+    "checkOutTime": "12:00 PM",
+    "description": null,
+    "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLdufI9OInHi_CRqGnhBDPkbyalRLXhm-jrdCZbEFGPyIJ8qxlkKV7E1gPHnYL0SeXvIu5ztVvTiUHNUEPXxGU_y1PBHv90GPM3GW2qN3iPhmRlNHvyv_k5hJgJYz3BqQG8HiZGtsLZB_aC7=s150-w92-h150-n-k-no",
+    "countryCode": "FR",
+    "address": "6 Rue Buffault, 75009 Paris, France",
+    "phone": "<hidden in this sample>",
+    "website": "https://grandhotellafayette.fr/",
+    "isVacationRental": false,
+    "images": [
+      "https://lh3.googleusercontent.com/grass-cs/AABkmLdufI9OInHi_CRqGnhBDPkbyalRLXhm-jrdCZbEFGPyIJ8qxlkKV7E1gPHnYL0SeXvIu5ztVvTiUHNUEPXxGU_y1PBHv90GPM3GW2qN3iPhmRlNHvyv_k5hJgJYz3BqQG8HiZGtsLZB_aC7=s287-w287-h192-n-k-no-v1",
+      "https://lh3.googleusercontent.com/grass-cs/AABkmLcpW9iQvrm_g40TJ9edeSsOrHj_4R836obghQSw3L52hztciCWNzb44nuSradzx_OJ-z7zVRn2zabwsourXEEcv6oW8UE3M51SmNJH4AMNvfUpcqiAZ7Op41ZjniQ6DfNElhHePTyZt8eh-=s287-w287-h192-n-k-no-v1",
+      "https://lh3.googleusercontent.com/grass-cs/AABkmLfKSsqbYLcId9cKYxjDr_CyrbclagYsEP0kjIis85xmmVxrA4PMPFD40NKPAILybr8xk3mUUIxsdPeMCFPt0V0pG7QGwbAEcSKTyKClHObOuI68w-bJPhJmfJqGL58zHCH4NF_oPrN4U8KE=s287-w287-h192-n-k-no-v1"
     ],
     "deal": "18% less than usual",
     "dealPercentBelowUsual": 18,
     "isGreatDeal": false,
-    "lowestPriceWithTaxesText": "$122",
-    "lowestTotalPriceWithTaxes": 244.72,
-    "taxesAndFees": 40.8,
+    "lowestPriceWithTaxesText": "$262",
+    "lowestTotalPriceWithTaxes": 523.26,
+    "taxesAndFees": 81.95,
     "reviewAspects": [
       {
-        "aspect": "Safety",
-        "mentions": 67,
-        "positive": 13,
-        "negative": 51
-      },
-      {
-        "aspect": "Bar or lounge",
+        "aspect": "Service",
         "mentions": 60,
-        "positive": 47,
-        "negative": 6
+        "positive": 48,
+        "negative": 11
       },
       {
-        "aspect": "Room entertainment",
-        "mentions": 17,
-        "positive": 8,
-        "negative": 9
+        "aspect": "Property",
+        "mentions": 50,
+        "positive": 35,
+        "negative": 11
+      },
+      {
+        "aspect": "Location",
+        "mentions": 47,
+        "positive": 42,
+        "negative": 4
       }
     ],
     "nearbyPlaces": [
       {
-        "name": "Basilique du Sacré-Cœur de Montmartre",
+        "name": "Louvre Museum",
         "time": "11 min"
       },
       {
-        "name": "Montmartre",
-        "time": "14 min"
-      },
-      {
-        "name": "Louvre Museum",
-        "time": "29 min"
-      }
-    ],
-    "lowestPricePerNight": 101.96,
-    "lowestPriceText": "$102",
-    "currency": "USD",
-    "placeId": "ChIJ_Tpw3flu5kcRfnJWxq8vXps",
-    "prices": [
-      {
-        "provider": "Vio.com",
-        "pricePerNight": 101.96,
-        "totalPrice": 203.91,
-        "pricePerNightText": "$102",
-        "totalPriceText": "$204",
-        "pricePerNightWithTaxes": 122.36,
-        "totalPriceWithTaxes": 244.72,
-        "isOfficialSite": false,
-        "url": "https://deals.vio.com/?sig=73aca13c7f952d2641c156f3e69125e1eb497c325f122828ee5aa8797168b9a12d32303331333438363233&turl=https%3A%2F%2Fwww.vio.com%2FHotel%2FSearch%3FcheckIn%3D2026-12-29%26checkOut%3D2026-12-31%26currency%3DUSD%26forceCurrenc…"
-      },
-      {
-        "provider": "Etrip.net",
-        "pricePerNight": 101.96,
-        "totalPrice": 203.91,
-        "pricePerNightText": "$102",
-        "totalPriceText": "$204",
-        "pricePerNightWithTaxes": 122.36,
-        "totalPriceWithTaxes": 244.72,
-        "isOfficialSite": false,
-        "url": "https://deals.etrip.net/?sig=e9cc68956712e1e5d60f579a67e54afadd83f5d631dc9782cc50d47864de2f2c2d32303330363031313335&turl=https%3A%2F%2Fsearch.etrip.net%2FHotel%2FSearch%3FcheckIn%3D2026-12-29%26checkOut%3D2026-12-31%26currency%3DUSD%26force…"
-      },
-      {
-        "provider": "Super.com",
-        "pricePerNight": 117.91,
-        "totalPrice": 235.82,
-        "pricePerNightText": "$118",
-        "totalPriceText": "$236",
-        "pricePerNightWithTaxes": 127.84,
-        "totalPriceWithTaxes": 255.68,
-        "isOfficialSite": false,
-        "url": "https://www.super.com/travel/transition/?data=price=152.92%26total_price=168.21%26retail_price=291.83%26retail_total_price=321.0%26surcharge=28.63%26request_id=9445225789511665664%26ps=296306%26pb=0-slAkZlDjP06IhVxwa_7O27pmHt9xUsQH8aPqLaK5K…"
-      }
-    ],
-    "providersCount": 16,
-    "cheapestProvider": "Vio.com",
-    "cheapestPrice": 101.96,
-    "cheapestTotalPrice": 203.91,
-    "amenities": [
-      "every morning, a full all-you-can-eat hot and cold buffet breakfast awaits you from 7am."
-    ],
-    "about": "Off a tree-lined thoroughfare, this trendy hotel is a 10-minute walk from Porte de Saint-Ouen metro station and 8 minutes away by foot from the Saint Ouen Flea Market. It's 3 km from the Sacré-Cœur church. Relaxed rooms with a modern vibe f…",
-    "otherRatings": [
-      {
-        "source": "Tripadvisor",
-        "rating": 3.6,
-        "maxRating": 5,
-        "reviewsCount": 534
-      },
-      {
-        "source": "Priceline",
-        "rating": 6.46,
-        "maxRating": 10,
-        "reviewsCount": 26
-      }
-    ],
-    "checkIn": "2026-12-29",
-    "checkOut": "2026-12-31",
-    "nights": 2,
-    "adults": 2,
-    "searchLocation": "Paris",
-    "googleUrl": "https://www.google.com/travel/hotels/entity/ChoI_uTZsvz1i6-bARoNL2cvMTFmZHB6eDEwMxAB/prices?hl=en-US&gl=us&ts=CAESCgoCCAMKAggDEAAaIAoCGgASGhIUCgcI6g8QDBgdEgcI6g8QDBgfGAIyAhAAKgkKBToDVVNEGgA",
-    "scrapedAt": "2026-12-08T05:31:56Z"
-  },
-  {
-    "name": "ibis Paris Issy-les-Moulineaux Val de Seine",
-    "entityId": "ChcIydWuvOeCmf4BGgsvZy8xdG14ZHduaBAB",
-    "googleHotelId": "619494356144817875",
-    "featureId": "0x47e67a8bfe56ed67:0x1fc6416778baac9",
-    "latitude": 48.822371399999994,
-    "longitude": 2.2577688,
-    "hotelClass": 3,
-    "hotelClassText": "3-star tourist hotel",
-    "rating": 3.9,
-    "reviewsCount": 1589,
-    "ratingDistribution": {
-      "1": 93,
-      "2": 76,
-      "3": 276,
-      "4": 552,
-      "5": 592
-    },
-    "checkInTime": "12:00 PM",
-    "checkOutTime": "12:00 PM",
-    "description": "Contemporary property offering relaxed rooms with free Wi-Fi, as well as a relaxed restaurant & bar.",
-    "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLccjrJsbPI8QERf3vH8AlVEcqs3gKNLL4yRBKeWVGmG438GK0EJ1Z71NhOygC9fWVV8S-X0jJrwV0bKOBxEoxr4y9APjmWsAEFD_l2_seippgBXi2eMThInA8KCNb_wrxJJnM3c765sHen7=s150-w92-h150-n-k-no",
-    "countryCode": "FR",
-    "address": "213 Rue Jean Jacques Rousseau, 92130 Issy-les-Moulineaux, France",
-    "phone": "<hidden in this sample>",
-    "website": "https://all.accor.com/lien_externe.svlt?goto=fiche_hotel&code_hotel=7848&merchantid=seo-maps-FR-7848&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
-    "isVacationRental": false,
-    "images": [
-      "https://lh3.googleusercontent.com/grass-cs/AABkmLccjrJsbPI8QERf3vH8AlVEcqs3gKNLL4yRBKeWVGmG438GK0EJ1Z71NhOygC9fWVV8S-X0jJrwV0bKOBxEoxr4y9APjmWsAEFD_l2_seippgBXi2eMThInA8KCNb_wrxJJnM3c765sHen7=s287-w287-h192-n-k-no-v1",
-      "https://lh3.googleusercontent.com/grass-cs/AABkmLfj6pOZuqfldnIa9XzZTw9pvuNdvnsOvRyWxDgo_h8wJp1hNO1fpxGGjRjIw1rKYMqNHjfZ0cRDaKy9Gb962cvmSzaajXoi8U-xfPINDIgXJsH8G3IE8ZOK3JHvUnukVpExguWLkQ=s287-w287-h192-n-k-no-v1",
-      "https://lh3.googleusercontent.com/grass-cs/AABkmLe_zRUrVVDMmhmoDFr21FzZ-eGJAlcKUeqF1WNzNdkM5KaqMqytWhsU6_sWyRIWh5eInmkTCvJfNWuMEwgxuX82KeJRrV1OnxUS0xdgfHLjx29oYVT4NVtUUioHheiZX5Ygxx8VKacdoCY=s287-w287-h192-n-k-no-v1"
-    ],
-    "deal": "25% less than usual",
-    "dealPercentBelowUsual": 25,
-    "isGreatDeal": false,
-    "lowestPriceWithTaxesText": "$101",
-    "lowestTotalPriceWithTaxes": 201.94,
-    "taxesAndFees": 23.76,
-    "reviewAspects": [
-      {
-        "aspect": "Breakfast",
-        "mentions": 33,
-        "positive": 15,
-        "negative": 16
-      },
-      {
-        "aspect": "Bathroom and toiletries",
-        "mentions": 25,
-        "positive": 4,
-        "negative": 19
-      },
-      {
-        "aspect": "Business",
-        "mentions": 8,
-        "positive": 5,
-        "negative": 0
-      }
-    ],
-    "nearbyPlaces": [
-      {
-        "name": "Eiffel Tower",
-        "time": "17 min"
-      },
-      {
-        "name": "Arc de Triomphe",
-        "time": "18 min"
+        "name": "Basilique du Sacré-Cœur de Montmartre",
+        "time": "12 min"
       },
       {
         "name": "Musée d'Orsay",
-        "time": "25 min"
+        "time": "19 min"
       }
     ],
-    "lowestPricePerNight": 89.09,
-    "lowestPriceText": "$89",
+    "lowestPricePerNight": 239.56,
+    "lowestPriceText": "$240",
     "currency": "USD",
-    "placeId": "ChIJZ-1W_ot65kcRyaqLdxZk_AE",
+    "placeId": "ChIJJeO9FQlv5kcRBdgS_zc7H-Q",
     "prices": [
       {
-        "provider": "Vio.com",
-        "pricePerNight": 89.09,
-        "totalPrice": 178.18,
-        "pricePerNightText": "$89",
-        "totalPriceText": "$178",
-        "pricePerNightWithTaxes": 100.97,
-        "totalPriceWithTaxes": 201.94,
+        "provider": "Super.com",
+        "pricePerNight": 239.56,
+        "totalPrice": 479.13,
+        "pricePerNightText": "$240",
+        "totalPriceText": "$479",
+        "pricePerNightWithTaxes": 261.63,
+        "totalPriceWithTaxes": 523.26,
         "isOfficialSite": false,
-        "url": "https://deals.vio.com/?sig=73aca13c7f952d2641c156f3e69125e1eb497c325f122828ee5aa8797168b9a12d32303331333438363233&turl=https%3A%2F%2Fwww.vio.com%2FHotel%2FSearch%3FcheckIn%3D2026-12-29%26checkOut%3D2026-12-31%26currency%3DUSD%26forceCurrenc…"
+        "url": "https://www.super.com/travel/transition/?data=price=406.25%26total_price=446.88%26retail_price=708.19%26retail_total_price=779.02%26surcharge=34.82%26request_id=9639116520186269696%26ps=1666741866%26pb=0-slAkZlDjP06IhVxwa_7Dc3c67nIZGcL4_Q3q…"
+      },
+      {
+        "provider": "Vio.com",
+        "pricePerNight": 261.77,
+        "totalPrice": 523.53,
+        "pricePerNightText": "$262",
+        "totalPriceText": "$524",
+        "pricePerNightWithTaxes": 287.94,
+        "totalPriceWithTaxes": 575.88,
+        "isOfficialSite": false,
+        "url": "https://deals.vio.com/?sig=73aca13c7f952d2641c156f3e69125e1eb497c325f122828ee5aa8797168b9a12d32303331333438363233&turl=https%3A%2F%2Fwww.vio.com%2FHotel%2FSearch%3FcheckIn%3D2026-12-30%26checkOut%3D2027-01-01%26currency%3DUSD%26forceCurrenc…"
       },
       {
         "provider": "goseek.com",
-        "pricePerNight": 89.09,
-        "totalPrice": 178.18,
-        "pricePerNightText": "$89",
-        "totalPriceText": "$178",
-        "pricePerNightWithTaxes": 100.97,
-        "totalPriceWithTaxes": 201.94,
+        "pricePerNight": 261.77,
+        "totalPrice": 523.53,
+        "pricePerNightText": "$262",
+        "totalPriceText": "$524",
+        "pricePerNightWithTaxes": 287.94,
+        "totalPriceWithTaxes": 575.88,
         "isOfficialSite": false,
-        "url": "https://deals.goseek.com/?sig=34c47a49c3e8320dca5a5dda0da2a460c1bc23afde972e2894a4ff0b6052fb53383131303836353931&turl=https%3A%2F%2Fwww.goseek.com%2FHotel%2FSearch%3FcheckIn%3D2026-12-29%26checkOut%3D2026-12-31%26currency%3DUSD%26forceCurre…"
-      },
-      {
-        "provider": "Etrip.net",
-        "pricePerNight": 89.09,
-        "totalPrice": 178.18,
-        "pricePerNightText": "$89",
-        "totalPriceText": "$178",
-        "pricePerNightWithTaxes": 100.97,
-        "totalPriceWithTaxes": 201.94,
-        "isOfficialSite": false,
-        "url": "https://deals.etrip.net/?sig=e9cc68956712e1e5d60f579a67e54afadd83f5d631dc9782cc50d47864de2f2c2d32303330363031313335&turl=https%3A%2F%2Fsearch.etrip.net%2FHotel%2FSearch%3FcheckIn%3D2026-12-29%26checkOut%3D2026-12-31%26currency%3DUSD%26force…"
+        "url": "https://deals.goseek.com/?sig=34c47a49c3e8320dca5a5dda0da2a460c1bc23afde972e2894a4ff0b6052fb53383131303836353931&turl=https%3A%2F%2Fwww.goseek.com%2FHotel%2FSearch%3FcheckIn%3D2026-12-30%26checkOut%3D2027-01-01%26currency%3DUSD%26forceCurre…"
       }
     ],
-    "providersCount": 27,
-    "cheapestProvider": "Vio.com",
-    "cheapestPrice": 89.09,
-    "cheapestTotalPrice": 178.18,
+    "providersCount": 16,
+    "cheapestProvider": "Super.com",
+    "cheapestPrice": 239.56,
+    "cheapestTotalPrice": 479.13,
     "amenities": [
-      "Buffet breakfast featuring fresh, locally sourced produce",
-      "Private parking with limited bays, no reservation, subject to availability"
+      "If you prefer the comfort of your room, opt for an in-room continental breakfast."
     ],
-    "about": "A 3-minute walk from eateries, this contemporary hotel is a 5-minute walk from the Jacques-Henri Lartigue tramway station, 5 km from the Eiffel Tower and 8 km from the Louvre. Laid-back, minimalist rooms include free Wi-Fi and flat-screen T…",
+    "about": null,
     "otherRatings": [
       {
-        "source": "all.accor.com",
-        "rating": 4,
-        "maxRating": 5,
-        "reviewsCount": 691
-      },
-      {
-        "source": "all.accor.com",
-        "rating": 4,
-        "maxRating": 5,
-        "reviewsCount": 686
-      },
-      {
         "source": "Trip.com",
-        "rating": 4.1,
+        "rating": 4.4,
         "maxRating": 5,
-        "reviewsCount": 103
+        "reviewsCount": 137
       }
     ],
-    "checkIn": "2026-12-29",
-    "checkOut": "2026-12-31",
+    "checkIn": "2026-12-30",
+    "checkOut": "2027-01-01",
     "nights": 2,
     "adults": 2,
     "searchLocation": "Paris",
-    "googleUrl": "https://www.google.com/travel/hotels/entity/ChcIydWuvOeCmf4BGgsvZy8xdG14ZHduaBAB/prices?hl=en-US&gl=us&ts=CAESCgoCCAMKAggDEAAaIAoCGgASGhIUCgcI6g8QDBgdEgcI6g8QDBgfGAIyAhAAKgkKBToDVVNEGgA",
-    "scrapedAt": "2026-12-08T05:31:57Z"
+    "googleUrl": "https://www.google.com/travel/hotels/entity/ChoIhbDL-P_mzo_kARoNL2cvMTF0c3QxZzA3chAB/prices?hl=en-US&gl=us&ts=CAESCgoCCAMKAggDEAAaIAoCGgASGhIUCgcI6g8QDBgeEgcI6w8QARgBGAIyAhAAKgkKBToDVVNEGgA",
+    "scrapedAt": "2026-12-09T05:32:28Z"
   }
 ]

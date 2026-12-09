@@ -100,7 +100,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "privacy@37signals.com": "https://37signals.com/policies/privacy"
   },
   "pagesCrawled": 6,
-  "crawlSeconds": 0.6,
+  "crawlSeconds": 0.7,
   "error": null
 }
 ```

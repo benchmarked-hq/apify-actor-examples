@@ -45,11 +45,11 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "reviewId": "12845b7e90b9aecc",
+  "reviewId": "9904649f032b5f92",
   "hotelId": 280149,
   "hotelName": "The Savoy",
   "hotelUrl": "https://www.booking.com/hotel/gb/the-savoy.html",
-  "score": 10,
+  "score": 9,
   "title": null,
   "positiveText": null,
   "negativeText": null,
@@ -57,29 +57,29 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "reviewerName": "<hidden in this sample>",
   "reviewerCountry": "<hidden in this sample>",
   "reviewerCountryCode": "<hidden in this sample>",
-  "travelerType": "Couple",
-  "roomType": "Luxury King Room",
+  "travelerType": "Solo traveler",
+  "roomType": "Deluxe King Room",
   "nights": 1,
-  "checkinDate": "2026-12-03",
-  "checkoutDate": "2026-12-04",
-  "reviewDate": "2026-12-06T12:49:41Z",
+  "checkinDate": "2026-12-07",
+  "checkoutDate": "2026-12-08",
+  "reviewDate": "2026-12-09T07:46:05Z",
   "hotelResponse": null,
   "helpfulVotes": null,
   "photoUrls": [],
   "resolvedFrom": null,
-  "travelerTypeCode": "COUPLES",
+  "travelerTypeCode": "SOLO_TRAVELLERS",
   "stayMonth": "2026-12",
   "stayStatus": "stayed",
   "photoCount": 0,
   "hotelScore": 9.39,
-  "hotelReviewCount": 1379,
+  "hotelReviewCount": 1380,
   "hotelScoreStaff": 9.68,
   "hotelScoreFacilities": 9.55,
-  "hotelScoreCleanliness": 9.73,
+  "hotelScoreCleanliness": 9.74,
   "hotelScoreComfort": 9.79,
-  "hotelScoreValue": 8.48,
+  "hotelScoreValue": 8.49,
   "hotelScoreLocation": 9.74,
-  "hotelScoreWifi": 9.09
+  "hotelScoreWifi": 9.08
 }
 ```
 

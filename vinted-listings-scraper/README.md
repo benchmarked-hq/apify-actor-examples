@@ -44,31 +44,31 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "id": 11133369248,
-  "title": "Nike AF1 40",
-  "price": 14,
+  "id": 11146443488,
+  "title": "Felpa Nike da bambino",
+  "price": 5,
   "currency": "EUR",
-  "buyerProtectionFee": 1.4,
-  "totalPrice": 15.4,
+  "buyerProtectionFee": 0.95,
+  "totalPrice": 5.95,
   "brand": "Nike",
   "brandId": null,
-  "size": "40",
+  "size": "15 years / 170 cm",
   "condition": "Very good",
   "favourites": 0,
-  "photo": "https://images1.vinted.net/t/06_002ec_SqwGGvNXtpexgJEQstsvyR8K/f800/a8ae4419.webp?s=88cdeb96e30053a0c3ce754802ddb34ae433de5f",
+  "photo": "https://images1.vinted.net/t/04_01914_VZQshx8yjD5yVZj4v7sZnhJL/f800/039ac440.webp?s=946d4b1fea8f8ce8a39eee1b9c05ffe79caa2fa0",
   "photos": [
-    "https://images1.vinted.net/t/06_002ec_SqwGGvNXtpexgJEQstsvyR8K/f800/a8ae4419.webp?s=88cdeb96e30053a0c3ce754802ddb34ae433de5f"
+    "https://images1.vinted.net/t/04_01914_VZQshx8yjD5yVZj4v7sZnhJL/f800/039ac440.webp?s=946d4b1fea8f8ce8a39eee1b9c05ffe79caa2fa0"
   ],
-  "sellerId": 287560037,
+  "sellerId": 53994622,
   "sellerIsBusiness": false,
   "sellerProfileUrl": "<hidden in this sample>",
   "isPromoted": false,
   "isSold": false,
-  "url": "https://www.vinted.fr/items/11133369248-nike-af1-40",
+  "url": "https://www.vinted.fr/items/11146443488-felpa-nike-da-bambino",
   "country": "fr",
   "site": "www.vinted.fr",
   "search": "nike | fr",
-  "scrapedAt": "2026-12-08T05:36:58Z"
+  "scrapedAt": "2026-12-09T05:40:02Z"
 }
 ```
 

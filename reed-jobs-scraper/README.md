@@ -56,7 +56,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "contractType": "Permanent",
   "fullTime": true,
   "partTime": false,
-  "workingOption": null,
+  "workingOption": "on-site",
   "remote": false,
   "postedAt": "2026-12-07T09:46:30",
   "createdAt": "2026-12-07T09:46:30",
@@ -82,7 +82,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "salaryYearlyEstimateMin": 40000,
   "salaryYearlyEstimateMax": 55000,
   "postedAtUtc": "2026-12-07T09:46:30Z",
-  "postedAgo": "1 day ago",
+  "postedAgo": "2 days ago",
   "updatedAt": "2026-12-07T09:46:30"
 }
 ```

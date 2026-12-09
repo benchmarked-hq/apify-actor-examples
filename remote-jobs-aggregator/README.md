@@ -43,13 +43,13 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "title": "Sr Counsel",
-  "company": "AECOM",
+  "title": "Engineering Manager – Backend",
+  "company": "Jitterbit",
   "source": "Remote OK",
   "sourceId": "remoteok",
-  "jobKey": "aecom|srcounsel",
-  "url": "https://remoteOK.com/remote-jobs/remote-sr-counsel-aecom-1138698",
-  "applyUrl": "https://remoteOK.com/remote-jobs/remote-sr-counsel-aecom-1138698",
+  "jobKey": "jitterbit|engineeringmanagerbackend",
+  "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-backend-jitterbit-1138748",
+  "applyUrl": "https://remoteOK.com/remote-jobs/remote-engineering-manager-backend-jitterbit-1138748",
   "location": "US Only",
   "locationRestrictions": [],
   "timezoneRestrictions": [],
@@ -57,30 +57,30 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "jobType": null,
   "employmentType": null,
   "seniority": null,
-  "experienceLevel": "senior",
+  "experienceLevel": null,
   "category": null,
-  "categoryNormalized": null,
+  "categoryNormalized": "software-development",
   "tags": [
-    "exec"
+    "programming"
   ],
-  "salaryMin": 240000,
-  "salaryMax": 280000,
-  "salaryCurrency": "USD",
-  "salaryPeriod": "yearly",
-  "postedAt": "2026-12-07T05:20:04.000Z",
+  "salaryMin": null,
+  "salaryMax": null,
+  "salaryCurrency": null,
+  "salaryPeriod": null,
+  "postedAt": "2026-12-08T05:00:16.000Z",
   "expiresAt": null,
   "companyLogo": null,
   "companyWebsite": null,
   "companyProfileUrl": null,
   "contactEmail": null,
   "excerpt": null,
-  "description": "Company Description\nWork with Us. Change the World.\nAt AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skylines, our work helps people and commu…",
-  "descriptionHtml": "<h3>Company Description</h3><p><strong>Work with Us. Change the World.</strong></p><p>At AECOM, we're delivering a better world. Whether improving your commute, keeping the lights on, providing access to clean water, or transforming skyline…",
+  "description": "Company Description\nJitterbit is a leading data, application, and process workflow automation solution. Rooted in iPaaS and fueled by an ambitious vision, we integrate critical business processes to deliver the experiences and insights need…",
+  "descriptionHtml": "<h3>Company Description</h3><p>Jitterbit is a leading data, application, and process workflow automation solution. Rooted in iPaaS and fueled by an ambitious vision, we integrate critical business processes to deliver the experiences and in…",
   "matchedKeywords": [],
   "alsoOn": [],
   "attribution": "Job from Remote OK (https://remoteok.com). Link back to the job URL when you show it.",
-  "sourceJobId": "1138698",
-  "scrapedAt": "2026-12-08T05:33:06.178Z"
+  "sourceJobId": "1138748",
+  "scrapedAt": "2026-12-09T05:33:57.889Z"
 }
 ```
 

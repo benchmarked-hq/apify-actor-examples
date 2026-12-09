@@ -49,6 +49,88 @@ Files: [`run.sh`](run.sh) · [`run.py`](run.py) · [`run.mjs`](run.mjs) · [`n8n
 - **Zapier:** the official Apify app, action "Run Actor", then this actor.
 Runs through the sync endpoint wait up to 5 minutes; for bigger runs start the run and read the dataset when it finishes.
 
+## Sample output
+
+One row from a real run. More rows: [`sample-output.json`](sample-output.json). Long texts are cut, lists stop at 3 items and names, emails and phone numbers are hidden in the sample only.
+
+```json
+{
+  "adArchiveId": "1057679207068133",
+  "adLibraryUrl": "https://www.facebook.com/ads/library/?id=1057679207068133",
+  "pageId": "15087023444",
+  "pageName": "Nike",
+  "pageProfileUrl": "<hidden in this sample>",
+  "pageProfilePictureUrl": "<hidden in this sample>",
+  "pageLikeCount": 39488804,
+  "pageCategories": [
+    "Sportswear"
+  ],
+  "isActive": true,
+  "startDate": "2026-08-31",
+  "endDate": "2026-12-08",
+  "daysRunning": 100,
+  "publisherPlatforms": [
+    "facebook",
+    "instagram",
+    "audience_network"
+  ],
+  "displayFormat": "DPA",
+  "body": "Bring sports more fully into your day with the Nike App.",
+  "title": "Nike Court Legacy Lift Women's Shoes",
+  "linkDescription": "PHP3,149",
+  "caption": "play.google.com",
+  "linkUrl": "http://play.google.com/store/apps/details?id=com.nike.omega",
+  "ctaText": "Install now",
+  "ctaType": "INSTALL_MOBILE_APP",
+  "imageUrls": [
+    "https://scontent.fcps3-1.fna.fbcdn.net/v/t39.35426-6/547456930_1829374971006796_2370816594421802497_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=oIuzS_7ofUwQ7kNvwFC-5sz&_nc_oc=AdrS2q7sdDBlkZaeoakZMOn1cBK6e5SMn8…",
+    "https://scontent.fcps4-1.fna.fbcdn.net/v/t39.35426-6/514248256_2007842006679167_738662925823509757_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Z7MyPn7BYBsQ7kNvwEPvFtV&_nc_oc=AdpzNLF24152JcJ6YX5jtu2oIeOHk4iXZB2…",
+    "https://scontent.fcps3-1.fna.fbcdn.net/v/t39.35426-6/547489510_2631332267217915_6290663163282196184_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=sweVEIfNUbMQ7kNvwGxd7dF&_nc_oc=AdqM7UXBkTh_33jXdSR_jDlFp5dRW0O41g…"
+  ],
+  "videoUrls": [],
+  "videoPreviewImageUrls": [],
+  "cards": [
+    {
+      "title": "Nike Court Legacy Lift Women's Shoes",
+      "body": "Bring sports more fully into your day with the Nike App.",
+      "linkUrl": "https://www.nike.com/ph/t/court-legacy-lift-shoes-1zLxsK/DM7590-101",
+      "ctaText": "Install Now",
+      "imageUrl": "https://scontent.fcps3-1.fna.fbcdn.net/v/t39.35426-6/547456930_1829374971006796_2370816594421802497_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=oIuzS_7ofUwQ7kNvwFC-5sz&_nc_oc=AdrS2q7sdDBlkZaeoakZMOn1cBK6e5SMn8…",
+      "videoUrl": null
+    },
+    {
+      "title": "Nike J Football Shinguards",
+      "body": "Bring sports more fully into your day with the Nike App.",
+      "linkUrl": "https://www.nike.com/ph/t/j-football-shinguards-8MpGrw/SP0040-419",
+      "ctaText": "Install Now",
+      "imageUrl": "https://scontent.fcps4-1.fna.fbcdn.net/v/t39.35426-6/514248256_2007842006679167_738662925823509757_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Z7MyPn7BYBsQ7kNvwEPvFtV&_nc_oc=AdpzNLF24152JcJ6YX5jtu2oIeOHk4iXZB2…",
+      "videoUrl": null
+    },
+    {
+      "title": "Nike Sportswear Club Essentials Women's T-Shirt",
+      "body": "Bring sports more fully into your day with the Nike App.",
+      "linkUrl": "https://www.nike.com/ph/t/sportswear-club-essentials-t-shirt-d4gKTP/DX7903-100",
+      "ctaText": "Install Now",
+      "imageUrl": "https://scontent.fcps3-1.fna.fbcdn.net/v/t39.35426-6/547489510_2631332267217915_6290663163282196184_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=sweVEIfNUbMQ7kNvwGxd7dF&_nc_oc=AdqM7UXBkTh_33jXdSR_jDlFp5dRW0O41g…",
+      "videoUrl": null
+    }
+  ],
+  "variantCount": 1,
+  "collationId": null,
+  "containsAiMedia": false,
+  "byline": null,
+  "spend": null,
+  "currency": null,
+  "impressionsText": null,
+  "reachEstimate": null,
+  "targetedOrReachedCountries": [],
+  "query": "nike",
+  "queryType": "name",
+  "country": "ALL",
+  "scrapedAt": "2026-12-09T08:12:26+00:00"
+}
+```
+
 ## Measured
 
 | Test (local, 8 Dec 2026) | Result | Time per 100 ads |

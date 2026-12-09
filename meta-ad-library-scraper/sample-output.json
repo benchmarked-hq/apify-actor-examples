@@ -1,0 +1,152 @@
+[
+  {
+    "adArchiveId": "1057679207068133",
+    "adLibraryUrl": "https://www.facebook.com/ads/library/?id=1057679207068133",
+    "pageId": "15087023444",
+    "pageName": "Nike",
+    "pageProfileUrl": "<hidden in this sample>",
+    "pageProfilePictureUrl": "<hidden in this sample>",
+    "pageLikeCount": 39488804,
+    "pageCategories": [
+      "Sportswear"
+    ],
+    "isActive": true,
+    "startDate": "2026-08-31",
+    "endDate": "2026-12-08",
+    "daysRunning": 100,
+    "publisherPlatforms": [
+      "facebook",
+      "instagram",
+      "audience_network"
+    ],
+    "displayFormat": "DPA",
+    "body": "Bring sports more fully into your day with the Nike App.",
+    "title": "Nike Court Legacy Lift Women's Shoes",
+    "linkDescription": "PHP3,149",
+    "caption": "play.google.com",
+    "linkUrl": "http://play.google.com/store/apps/details?id=com.nike.omega",
+    "ctaText": "Install now",
+    "ctaType": "INSTALL_MOBILE_APP",
+    "imageUrls": [
+      "https://scontent.fcps3-1.fna.fbcdn.net/v/t39.35426-6/547456930_1829374971006796_2370816594421802497_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=oIuzS_7ofUwQ7kNvwFC-5sz&_nc_oc=AdrS2q7sdDBlkZaeoakZMOn1cBK6e5SMn8…",
+      "https://scontent.fcps4-1.fna.fbcdn.net/v/t39.35426-6/514248256_2007842006679167_738662925823509757_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Z7MyPn7BYBsQ7kNvwEPvFtV&_nc_oc=AdpzNLF24152JcJ6YX5jtu2oIeOHk4iXZB2…",
+      "https://scontent.fcps3-1.fna.fbcdn.net/v/t39.35426-6/547489510_2631332267217915_6290663163282196184_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=sweVEIfNUbMQ7kNvwGxd7dF&_nc_oc=AdqM7UXBkTh_33jXdSR_jDlFp5dRW0O41g…"
+    ],
+    "videoUrls": [],
+    "videoPreviewImageUrls": [],
+    "cards": [
+      {
+        "title": "Nike Court Legacy Lift Women's Shoes",
+        "body": "Bring sports more fully into your day with the Nike App.",
+        "linkUrl": "https://www.nike.com/ph/t/court-legacy-lift-shoes-1zLxsK/DM7590-101",
+        "ctaText": "Install Now",
+        "imageUrl": "https://scontent.fcps3-1.fna.fbcdn.net/v/t39.35426-6/547456930_1829374971006796_2370816594421802497_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=oIuzS_7ofUwQ7kNvwFC-5sz&_nc_oc=AdrS2q7sdDBlkZaeoakZMOn1cBK6e5SMn8…",
+        "videoUrl": null
+      },
+      {
+        "title": "Nike J Football Shinguards",
+        "body": "Bring sports more fully into your day with the Nike App.",
+        "linkUrl": "https://www.nike.com/ph/t/j-football-shinguards-8MpGrw/SP0040-419",
+        "ctaText": "Install Now",
+        "imageUrl": "https://scontent.fcps4-1.fna.fbcdn.net/v/t39.35426-6/514248256_2007842006679167_738662925823509757_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Z7MyPn7BYBsQ7kNvwEPvFtV&_nc_oc=AdpzNLF24152JcJ6YX5jtu2oIeOHk4iXZB2…",
+        "videoUrl": null
+      },
+      {
+        "title": "Nike Sportswear Club Essentials Women's T-Shirt",
+        "body": "Bring sports more fully into your day with the Nike App.",
+        "linkUrl": "https://www.nike.com/ph/t/sportswear-club-essentials-t-shirt-d4gKTP/DX7903-100",
+        "ctaText": "Install Now",
+        "imageUrl": "https://scontent.fcps3-1.fna.fbcdn.net/v/t39.35426-6/547489510_2631332267217915_6290663163282196184_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=sweVEIfNUbMQ7kNvwGxd7dF&_nc_oc=AdqM7UXBkTh_33jXdSR_jDlFp5dRW0O41g…",
+        "videoUrl": null
+      }
+    ],
+    "variantCount": 1,
+    "collationId": null,
+    "containsAiMedia": false,
+    "byline": null,
+    "spend": null,
+    "currency": null,
+    "impressionsText": null,
+    "reachEstimate": null,
+    "targetedOrReachedCountries": [],
+    "query": "nike",
+    "queryType": "name",
+    "country": "ALL",
+    "scrapedAt": "2026-12-09T08:12:26+00:00"
+  },
+  {
+    "adArchiveId": "1495531918341011",
+    "adLibraryUrl": "https://www.facebook.com/ads/library/?id=1495531918341011",
+    "pageId": "15087023444",
+    "pageName": "Nike",
+    "pageProfileUrl": "<hidden in this sample>",
+    "pageProfilePictureUrl": "<hidden in this sample>",
+    "pageLikeCount": 39488804,
+    "pageCategories": [
+      "Sportswear"
+    ],
+    "isActive": true,
+    "startDate": "2025-09-24",
+    "endDate": "2026-12-08",
+    "daysRunning": 441,
+    "publisherPlatforms": [
+      "facebook",
+      "instagram",
+      "audience_network"
+    ],
+    "displayFormat": "DPA",
+    "body": "Bring sports more fully into your day with the Nike App.",
+    "title": "The Best of Nike - Personalized to You",
+    "linkDescription": "‎The Nike App is your personal guide to all things Nike. ​​Become a Member ​​​and​​ get​​ exclusive ​access ​to ​the latest from Nike and Jordan. Shop innovative and trending sneakers, sportswear, sports gear, and apparel products.​​ Unlock…",
+    "caption": "itunes.apple.com",
+    "linkUrl": "http://itunes.apple.com/app/id1095459556",
+    "ctaText": "Install now",
+    "ctaType": "INSTALL_MOBILE_APP",
+    "imageUrls": [
+      "https://scontent.fcps4-2.fna.fbcdn.net/v/t39.35426-6/551118208_1328110762238145_7594212916771624123_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=YorfEEV1mfQQ7kNvwFu8daP&_nc_oc=AdqGiqEi3GkAznaGQe-2t9M44gROeL_DP9…",
+      "https://scontent.fcps4-2.fna.fbcdn.net/v/t39.35426-6/552624620_1144883157151364_5327240282716873702_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=nJLLDbKCHRsQ7kNvwHlWOA1&_nc_oc=Adq5NeLhEBaLDxpAE5oU69q4pTqSXKHlso…",
+      "https://scontent.fcps4-1.fna.fbcdn.net/v/t39.35426-6/552378021_1338817507597131_1302276809374350418_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=xWsiyw2GPmYQ7kNvwFDfn-o&_nc_oc=AdrEQEwJg0NRbZl2KDxkVFtDnxxDwpnrMP…"
+    ],
+    "videoUrls": [],
+    "videoPreviewImageUrls": [],
+    "cards": [
+      {
+        "title": "The Best of Nike - Personalized to You",
+        "body": "Bring sports more fully into your day with the Nike App.",
+        "linkUrl": "https://www.nike.com/ph/t/court-legacy-lift-shoes-1zLxsK/DM7590-101",
+        "ctaText": "Install Now",
+        "imageUrl": "https://scontent.fcps4-2.fna.fbcdn.net/v/t39.35426-6/551118208_1328110762238145_7594212916771624123_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=YorfEEV1mfQQ7kNvwFu8daP&_nc_oc=AdqGiqEi3GkAznaGQe-2t9M44gROeL_DP9…",
+        "videoUrl": null
+      },
+      {
+        "title": "The Best of Nike - Personalized to You",
+        "body": "Bring sports more fully into your day with the Nike App.",
+        "linkUrl": "https://www.nike.com/ph/t/guard-stay-2-football-sleeve-3CHkLx/SE0047-001",
+        "ctaText": "Install Now",
+        "imageUrl": "https://scontent.fcps4-2.fna.fbcdn.net/v/t39.35426-6/552624620_1144883157151364_5327240282716873702_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=nJLLDbKCHRsQ7kNvwHlWOA1&_nc_oc=Adq5NeLhEBaLDxpAE5oU69q4pTqSXKHlso…",
+        "videoUrl": null
+      },
+      {
+        "title": "The Best of Nike - Personalized to You",
+        "body": "Bring sports more fully into your day with the Nike App.",
+        "linkUrl": "https://www.nike.com/ph/t/legend-dri-fit-fitness-t-shirt-NrPHV8/DX0996-068",
+        "ctaText": "Install Now",
+        "imageUrl": "https://scontent.fcps4-1.fna.fbcdn.net/v/t39.35426-6/552378021_1338817507597131_1302276809374350418_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=xWsiyw2GPmYQ7kNvwFDfn-o&_nc_oc=AdrEQEwJg0NRbZl2KDxkVFtDnxxDwpnrMP…",
+        "videoUrl": null
+      }
+    ],
+    "variantCount": 1,
+    "collationId": null,
+    "containsAiMedia": false,
+    "byline": null,
+    "spend": null,
+    "currency": null,
+    "impressionsText": null,
+    "reachEstimate": null,
+    "targetedOrReachedCountries": [],
+    "query": "nike",
+    "queryType": "name",
+    "country": "ALL",
+    "scrapedAt": "2026-12-09T08:12:26+00:00"
+  }
+]

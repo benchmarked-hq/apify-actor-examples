@@ -44,19 +44,19 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "jobId": "96346530",
+  "jobId": "96346772",
   "title": "Registered Nurse, Virtual Triage (work from home)",
   "advertiser": "uPaged Pty Ltd",
   "advertiserId": "41305318",
   "companyName": "Upaged Pty Ltd",
   "companyId": "174539297535977",
   "companyProfileUrl": "<hidden in this sample>",
-  "location": "Sydney NSW",
+  "location": "Melbourne VIC",
   "suburb": null,
-  "city": "Sydney",
-  "state": "NSW",
+  "city": "Melbourne",
+  "state": "VIC",
   "postcode": null,
-  "area": "New South Wales NSW",
+  "area": "Victoria VIC",
   "countryCode": "AU",
   "classification": "Healthcare & Medical",
   "classificationId": "1211",
@@ -75,21 +75,25 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "salaryMax": 68,
   "salaryPeriod": "hour",
   "salaryCurrency": "AUD",
-  "listingDate": "2026-12-08T01:05:19Z",
-  "listingDateDisplay": "4h ago",
-  "listedAtRelative": "4h ago",
+  "listingDate": "2026-12-08T01:07:50Z",
+  "listingDateDisplay": "1d ago",
+  "listedAtRelative": "1d ago",
   "teaser": "Use your clinical judgement from home. Triage callers by phone on Amplar Health's virtual service, on a 3-month contract",
-  "bulletPoints": [],
+  "bulletPoints": [
+    "Work from home",
+    "Full training and equipment provided",
+    "Permanent opportunity at the end of the contract"
+  ],
   "isFeatured": false,
   "adType": "ORGANIC",
   "tags": [],
   "badges": [],
-  "logoUrl": null,
-  "url": "https://www.seek.com.au/job/96346530",
-  "applyUrl": "https://www.seek.com.au/job/96346530/apply",
+  "logoUrl": "https://bx-branding-gateway.cloud.seek.com.au/4957f347-a288-f269-f47c-6cca02ef0d83.1/jdpLogo",
+  "url": "https://www.seek.com.au/job/96346772",
+  "applyUrl": "https://www.seek.com.au/job/96346772/apply",
   "searchKeyword": "nurse",
   "searchLocation": "All Australia",
-  "scrapedAt": "2026-12-08T05:33:53.017Z"
+  "scrapedAt": "2026-12-09T08:11:36.325Z"
 }
 ```
 

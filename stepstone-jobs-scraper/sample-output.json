@@ -13,7 +13,7 @@
     ],
     "postalCode": null,
     "postedAt": "2026-12-03T10:03:10.497Z",
-    "postedAgo": "4 days ago",
+    "postedAgo": "5 days ago",
     "validUntil": "2026-12-18T09:22:55.953Z",
     "salaryText": null,
     "salaryMin": null,
@@ -47,26 +47,26 @@
     "searchKeyword": "python",
     "searchLocation": "Berlin",
     "searchUrl": "https://www.stepstone.de/jobs/python/in-berlin?radius=30",
-    "scrapedAt": "2026-12-08T05:34:08.572Z"
+    "scrapedAt": "2026-12-09T08:11:41.157Z"
   },
   {
-    "jobId": "14538729",
-    "jobGlobalId": "e87b4b54-f17c-4a81-8bbe-011b983615c4",
-    "title": "Software Engineer (m/w/d) – Python-Services & Operations Research",
-    "companyName": "flaschenpost SE",
-    "companyId": "135518",
-    "companyUrl": "https://www.stepstone.de/cmp/de/flaschenpost-se-135518/jobs",
-    "companyLogo": "https://www.stepstone.de/upload_DE/logo/5/logoflaschenpost-SE-135518DE-2203221217.gif",
-    "location": "Münster, Berlin, Köln",
+    "jobId": "13818030",
+    "jobGlobalId": "fb0eddd4-e9fc-4db7-a845-5156b1d4ad06",
+    "title": "Backend Entwickler Python (m/w/d) - Data Engineer Python",
+    "companyName": "Ratbacher GmbH",
+    "companyId": "46710",
+    "companyUrl": "https://www.stepstone.de/cmp/de/ratbacher-gmbh-46710/jobs",
+    "companyLogo": "https://www.stepstone.de/upload_DE/logo/3/logoRatbacher-GmbH-46710DE-2604131050.gif",
+    "location": "Berlin, Mannheim, Frankfurt, Stuttgart, Karlsruhe",
     "locations": [
-      "Münster",
       "Berlin",
-      "Köln"
+      "Mannheim",
+      "Frankfurt"
     ],
     "postalCode": null,
-    "postedAt": "2026-11-23T02:32:09.66Z",
-    "postedAgo": "15 days ago",
-    "validUntil": "2026-12-23T02:32:09.66Z",
+    "postedAt": "2026-11-21T12:03:10.163Z",
+    "postedAgo": "17 days ago",
+    "validUntil": "2027-03-21T11:30:13.917Z",
     "salaryText": null,
     "salaryMin": null,
     "salaryMax": null,
@@ -84,22 +84,22 @@
     "quickApply": false,
     "applyType": null,
     "matchType": "main",
-    "snippet": "flaschenpost ist ein Sofortlieferdienst für Getränke und Lebensmittel in deutschen Metropolregionen. Gesucht wird ein Software Engineer (m/w/d) – Operations Research, um Python- und Julia-Services für die Last-Mile-Delivery zu entwickeln un…",
-    "benefits": "- Work-Life Balance – Gestalte deinen Arbeitstag flexibel nach deinen Vorstellungen und genieße die Freiheit des mobilen Arbeitens \n - Job-Ticket & Business-Bike – Damit nicht nur die Arbeitszeit flexibel ist  \n - Start-Up-Features – Genieß…",
+    "snippet": "Das Partnerunternehmen ist ein junges FinTech-Unternehmen, das SaaS-Lösungen für Risikomanagement im Finanzbereich entwickelt. Gesucht wird ein Backend Entwickler Python (m/w/d) zur Architektur und Entwicklung performanter Backend-Systeme a…",
+    "benefits": "- Ein attraktives Gehaltspaket von bis zu 85.000 € / Jahr je nach Berufserfahrung und Qualifikation \n - Dank modernster Technologien, einem dynamischen Arbeitsumfeld und hoher Eigenverantwortung, kannst Du Dich sowohl persönlich als auch fa…",
     "benefitsList": [
-      "Work-Life Balance – Gestalte deinen Arbeitstag flexibel nach deinen Vorstellungen und genieße die Freiheit des mobilen Arbeitens",
-      "Job-Ticket & Business-Bike – Damit nicht nur die Arbeitszeit flexibel ist",
-      "Start-Up-Features – Genieße Freigetränke und die ein oder andere Partie Kicker oder Tischtennis als Ausgleich zur Arbeit"
+      "Ein attraktives Gehaltspaket von bis zu 85.000 € / Jahr je nach Berufserfahrung und Qualifikation",
+      "Dank modernster Technologien, einem dynamischen Arbeitsumfeld und hoher Eigenverantwortung, kannst Du Dich sowohl persönlich als auch fachlich weiterentwickeln",
+      "Dich erwartet ein hybrides Arbeitsmodell mit einer flexiblen Homeoffice Gestaltung. Dabei kannst Du Deine Woche mit einem 80% Remote-Anteil organisieren"
     ],
     "isSponsored": false,
     "isTopJob": false,
     "isAnonymous": false,
     "searchRank": 2,
-    "jobUrl": "https://www.stepstone.de/stellenangebote--Software-Engineer-m-w-d-Python-Services-Operations-Research-Muenster-Berlin-Koeln-flaschenpost-SE--14538729-inline.html",
+    "jobUrl": "https://www.stepstone.de/stellenangebote--Backend-Entwickler-Python-m-w-d-Data-Engineer-Python-Berlin-Mannheim-Frankfurt-Stuttgart-Karlsruhe-Ratbacher-GmbH--13818030-inline.html",
     "country": "de",
     "searchKeyword": "python",
     "searchLocation": "Berlin",
     "searchUrl": "https://www.stepstone.de/jobs/python/in-berlin?radius=30",
-    "scrapedAt": "2026-12-08T05:34:08.572Z"
+    "scrapedAt": "2026-12-09T08:11:41.158Z"
   }
 ]

@@ -44,9 +44,21 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "input": "wireless earbuds",
+  "asin": "B0BQPNMXQV",
+  "title": "JBL Vibe Beam - True Wireless Earbuds - Black",
+  "price": 29.95,
+  "listPrice": 49.95,
+  "currency": "USD",
+  "rating": 4.2,
+  "ratingsCount": 42199,
+  "isSponsored": false,
+  "boughtPastMonth": "10K+ bought in past month",
+  "mainImage": "https://m.media-amazon.com/images/I/41+1Csr1pSL._AC_UY218_.jpg",
+  "url": "https://www.amazon.com/dp/B0BQPNMXQV",
+  "marketplace": "com",
   "searchKeyword": "wireless earbuds",
-  "error": "Search page did not load (blocked by Amazon); try again later or use a residential proxy"
+  "searchPage": 1,
+  "searchPosition": 1
 }
 ```
 
