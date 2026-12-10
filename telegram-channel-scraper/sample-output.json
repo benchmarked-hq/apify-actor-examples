@@ -1,0 +1,156 @@
+[
+  {
+    "type": "post",
+    "postId": 584,
+    "channel": "durov",
+    "url": "https://t.me/durov/584",
+    "date": "2026-12-09T19:30:05+00:00",
+    "dateUnix": 1796844605,
+    "isEdited": true,
+    "text": "AI lets you build an app in minutes.\nBut Apple can still take months to approve it.\nThat review process won't survive the AI age.\n\nOn Telegram, you can launch and update Mini Apps instantly.\nUsers don't need to sign up. Monetization and vir…",
+    "textHtml": "AI lets you build an app in minutes.<br>But Apple can still take months to approve it.<br>That review process won't survive the AI age.<br><br>On Telegram, you can launch and update Mini Apps instantly.<br>Users don't need to sign up. Monet…",
+    "mentions": [],
+    "views": 658000,
+    "viewsText": "658K",
+    "author": "<hidden in this sample>",
+    "mediaType": "photo",
+    "media": [
+      {
+        "type": "photo",
+        "url": "https://cdn4.telesco.pe/file/fDcWzFsk67nvdUAMxIdWnAPbF3mROpDfIJDzyqB09_83RuCWbcANqM7ch0iD-KLmGpfUByeg0yxrU_WzGV3i2rFh3oiAuAp-E-S3bRrJ5NP6iGp8KAdR8ANlfmn8ZZax3doIdjTovtCHWgf8kBGBLxJslsX7Waz5eQBSOqjzaK6ms-TNutYSly5BdmjqvQqyUS84LHA2XDdrLuF3e9w…",
+        "postUrl": "https://t.me/durov/584"
+      }
+    ],
+    "links": [],
+    "hashtags": [],
+    "linkPreview": null,
+    "forwardedFrom": null,
+    "replyTo": null,
+    "poll": null,
+    "location": null,
+    "reactions": [
+      {
+        "emoji": "star",
+        "count": 8280
+      },
+      {
+        "emoji": "custom:5334575279731909928",
+        "count": 16400
+      },
+      {
+        "emoji": "custom:5399847211989246390",
+        "count": 6670
+      }
+    ],
+    "reactionsTotal": 36260,
+    "reactionsByEmoji": {
+      "star": 8280,
+      "custom:5334575279731909928": 16400,
+      "custom:5399847211989246390": 6670,
+      "custom:5373223594484587136": 4910
+    },
+    "mediaTypes": [
+      "photo"
+    ],
+    "photoUrls": [
+      "https://cdn4.telesco.pe/file/fDcWzFsk67nvdUAMxIdWnAPbF3mROpDfIJDzyqB09_83RuCWbcANqM7ch0iD-KLmGpfUByeg0yxrU_WzGV3i2rFh3oiAuAp-E-S3bRrJ5NP6iGp8KAdR8ANlfmn8ZZax3doIdjTovtCHWgf8kBGBLxJslsX7Waz5eQBSOqjzaK6ms-TNutYSly5BdmjqvQqyUS84LHA2XDdrLuF3e9w…"
+    ],
+    "videoUrl": null,
+    "videoDurationSeconds": null,
+    "videoThumbnail": null,
+    "documentName": null,
+    "documentSize": null,
+    "pollQuestion": null,
+    "pollOptions": null,
+    "pollVoters": null,
+    "linkPreviewUrl": null,
+    "linkPreviewSite": null,
+    "linkPreviewTitle": null,
+    "linkPreviewDescription": null,
+    "linkPreviewImage": null,
+    "isForwarded": false,
+    "forwardedFromName": null,
+    "forwardedFromUrl": null,
+    "replyToPostId": null,
+    "groupedId": null,
+    "albumPostIds": null,
+    "channelTitle": "Pavel Durov",
+    "scrapedAt": "2026-12-10T18:42:03+00:00"
+  },
+  {
+    "type": "post",
+    "postId": 583,
+    "channel": "durov",
+    "url": "https://t.me/durov/583",
+    "date": "2026-12-08T15:54:31+00:00",
+    "dateUnix": 1796745271,
+    "isEdited": false,
+    "text": "Locked out of your Telegram account?\n\nWe’ve set up a recovery page to help you get back in:\n\nhttps://telegram.org/restore\n\nMy DMs can finally retire from account recovery. 😌",
+    "textHtml": "Locked out of your Telegram account?<br><br>We’ve set up a recovery page to help you get back in:<br><br><a href=\"https://telegram.org/restore\" target=\"_blank\" rel=\"noopener\">https://telegram.org/restore</a><br><br>My DMs can finally retire…",
+    "mentions": [],
+    "views": 1000000,
+    "viewsText": "1M",
+    "author": "<hidden in this sample>",
+    "mediaType": "text",
+    "media": [],
+    "links": [
+      "https://telegram.org/restore"
+    ],
+    "hashtags": [],
+    "linkPreview": {
+      "url": "https://telegram.org/restore",
+      "siteName": "Telegram",
+      "title": "Telegram Support",
+      "description": "Recover access to your Telegram account.",
+      "image": null
+    },
+    "forwardedFrom": null,
+    "replyTo": null,
+    "poll": null,
+    "location": null,
+    "reactions": [
+      {
+        "emoji": "star",
+        "count": 3650
+      },
+      {
+        "emoji": "custom:5334575279731909928",
+        "count": 20600
+      },
+      {
+        "emoji": "custom:5399847211989246390",
+        "count": 7730
+      }
+    ],
+    "reactionsTotal": 38070,
+    "reactionsByEmoji": {
+      "star": 3650,
+      "custom:5334575279731909928": 20600,
+      "custom:5399847211989246390": 7730,
+      "custom:5373223594484587136": 6090
+    },
+    "mediaTypes": [],
+    "photoUrls": [],
+    "videoUrl": null,
+    "videoDurationSeconds": null,
+    "videoThumbnail": null,
+    "documentName": null,
+    "documentSize": null,
+    "pollQuestion": null,
+    "pollOptions": null,
+    "pollVoters": null,
+    "linkPreviewUrl": "https://telegram.org/restore",
+    "linkPreviewSite": "Telegram",
+    "linkPreviewTitle": "Telegram Support",
+    "linkPreviewDescription": "Recover access to your Telegram account.",
+    "linkPreviewImage": null,
+    "isForwarded": false,
+    "forwardedFromName": null,
+    "forwardedFromUrl": null,
+    "replyToPostId": null,
+    "groupedId": null,
+    "albumPostIds": null,
+    "channelTitle": "Pavel Durov",
+    "scrapedAt": "2026-12-10T18:42:03+00:00"
+  }
+]

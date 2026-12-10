@@ -2,7 +2,9 @@
 
 <p><a href="https://apify.com/benchmarked/apple-maps-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-apple-maps-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-apple-maps-scraper-light.png" alt="Apple Maps Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Business leads from Apple Maps in any city: phone, website, address, Yelp/Tripadvisor stars, opening hours, photos, menu and booking links, for $0.99 per 1,000 places ($0.69 on Gold), vs $3.99 + a start fee for the most used alternative.
+Business leads from Apple Maps in any city (phone, website, address, Yelp/Tripadvisor stars, opening hours, photos, menu and booking links) for sales teams, agencies and market researchers: $0.99 per 1,000 places, against $3.99 plus a $0.02 start fee for the most used alternative, with no start fee.
+
+[![Apple Maps Scraper: Business Leads by City: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-apple-maps.png?signature=26G7if2wtaFIGPdzWCRj&v=2)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/apple-maps-scraper](https://apify.com/benchmarked/apple-maps-scraper)**
 
@@ -11,13 +13,7 @@ Business leads from Apple Maps in any city: phone, website, address, Yelp/Tripad
 Input ([`input.json`](input.json)):
 
 ```json
-{
-  "searchQueries": [
-    "pizza"
-  ],
-  "location": "New York, NY",
-  "maxItemsPerSearch": 25
-}
+{}
 ```
 
 Get your API token from Apify Console > Settings > API & Integrations, then:
@@ -44,119 +40,91 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "name": "Joe's Pizza",
-  "category": "Pizza Restaurant",
+  "name": "787 Coffee Co.",
+  "category": "Coffee Shop",
   "categories": [
     "Dining",
-    "Pizza Restaurant",
-    "Restaurant"
+    "Coffee Shop",
+    "Cafe"
   ],
-  "address": "124 Fulton St, New York, NY 10038",
-  "street": "124 Fulton St",
+  "address": "251 W 30th St, New York, NY 10001",
+  "street": "251 W 30th St",
   "city": "New York",
   "district": "Manhattan",
   "state": "New York",
   "stateCode": "NY",
-  "postalCode": "10038",
+  "postalCode": "10001",
   "country": "United States",
   "countryCode": "US",
-  "latitude": 40.7100401,
-  "longitude": -74.0076908,
+  "latitude": 40.7493561,
+  "longitude": -73.9942573,
   "phone": "<hidden in this sample>",
   "phoneFormatted": "<hidden in this sample>",
-  "altPhones": [
-    "<hidden in this sample>"
-  ],
-  "website": "https://www.joespizzanyc.com",
+  "altPhones": [],
+  "website": "https://www.787coffee.com",
   "rating": null,
   "ratingCount": null,
   "ratingSource": null,
   "ratingSourceUrl": null,
-  "appleRatingPercent": 87,
-  "appleRatingCount": 418,
+  "appleRatingPercent": 83,
+  "appleRatingCount": 63,
   "priceLevel": null,
   "openingHours": {
-    "Sunday": "10:00-03:00",
-    "Monday": "10:00-03:00",
-    "Tuesday": "10:00-03:00",
-    "Wednesday": "10:00-03:00",
-    "Thursday": "10:00-04:00",
-    "Friday": "10:00-05:00",
-    "Saturday": "10:00-05:00"
+    "Sunday": "08:00-19:00",
+    "Monday": "07:00-19:00",
+    "Tuesday": "07:00-19:00",
+    "Wednesday": "07:00-19:00",
+    "Thursday": "07:00-19:00",
+    "Friday": "07:00-19:00",
+    "Saturday": "07:00-19:00"
   },
   "openNow": true,
-  "photosCount": 38,
-  "photoUrl": "https://ir.4sqi.net/img/general/450x600/56045987_0cQOhMPyJUs7W242bGgF1mcmZkOUxlhyVmd7Osragh0.jpg",
+  "photosCount": 23,
+  "photoUrl": "https://is1-ssl.mzstatic.com/image/thumb/dZdOV0HZLD_NOZ6kZJSrdw/750x1000bb.jpg",
   "photoUrls": [
-    "https://ir.4sqi.net/img/general/450x600/56045987_0cQOhMPyJUs7W242bGgF1mcmZkOUxlhyVmd7Osragh0.jpg",
-    "https://ir.4sqi.net/img/general/600x450/3877069_yxXsv8rPYMNU7YAFlkSrZHMClGc5i5jIxBVx9bkicvU.jpg",
-    "https://ir.4sqi.net/img/general/450x600/14284262_U-EZGf1Ura1Ku7LIkc1WSxlQWPxDcQc-j6UEAVeRopA.jpg"
+    "https://is1-ssl.mzstatic.com/image/thumb/mFybkQAFVJoeLBmv-aJJkg/2064x1080bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/FEnjZu1w7zF4MkIbbM6tVQ/1136x2080bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/AMO1Zr0Z48LHOQFrsa7MMg/2007x2675bb.jpg"
   ],
   "amenities": [
     "accepts apple pay",
-    "accepts credit cards",
-    "wheelchair accessible"
+    "allows pets"
   ],
   "goodToKnow": [
     "Accepts Apple Pay",
     "Accepts Contactless Payments",
-    "Takeout"
+    "Parking Validated"
   ],
   "description": null,
-  "editorialSummary": "Joe’s is going to be the best slice shop wherever it’s located, and their location in FiDi is no exception. This outpost a block from the Fulton Street subway stop serves the same great New York-style pizza as the original, and it’s a good…",
-  "editorialSource": "The Infatuation",
+  "editorialSummary": null,
+  "editorialSource": null,
   "reviews": [],
-  "menuUrl": "https://www.yelp.com/menu/joes-pizza-new-york-152?utm_campaign=action_link_view_menu&utm_medium=feed_v2&utm_source=apple",
-  "orderUrl": "https://doordash.com/store/1558256?src=ac",
+  "menuUrl": "https://www.yelp.com/biz/787-coffee-new-york-19?utm_campaign=action_link_view_menu_photos&utm_medium=feed_v2&utm_source=apple#menu_photos",
+  "orderUrl": null,
   "reservationUrl": null,
   "actionLinks": {
-    "order_food": [
-      "https://doordash.com/store/1558256?src=ac",
-      "https://appclip.delivery.com/0e13c74281",
-      "https://www.ubereats.com/wrapper/apple-maps/joes-pizza-fulton-street-fidi/wFKzyP4ZRvqFbxQ9S7n23g"
-    ],
     "view_menu": [
-      "https://www.yelp.com/menu/joes-pizza-new-york-152?utm_campaign=action_link_view_menu&utm_medium=feed_v2&utm_source=apple"
-    ],
-    "pickup": [
-      "https://direct.chownow.com/order/11015/locations/19487?cn_channel=cn_apple&utm_source=cn_apple"
-    ],
-    "order_delivery": [
-      "https://direct.chownow.com/order/11015/locations/19487?cn_channel=cn_apple&utm_source=cn_apple&deliversToMe=1"
+      "https://www.yelp.com/biz/787-coffee-new-york-19?utm_campaign=action_link_view_menu_photos&utm_medium=feed_v2&utm_source=apple#menu_photos"
     ]
   },
-  "brandId": null,
+  "brandId": "17879942671501505186",
   "categoryIds": [
     "dining",
-    "pizza_restaurant",
-    "restaurant"
+    "coffee_shop",
+    "cafe"
   ],
-  "fullAddress": "124 Fulton St, New York, NY 10038, United States",
-  "claimable": true,
+  "fullAddress": "251 W 30th St, New York, NY 10001, United States",
+  "claimable": null,
   "timezone": "America/New_York",
-  "placeId": "ICB3E183B1325B5D",
-  "muid": "915323105016175453",
-  "appleMapsUrl": "https://maps.apple.com/place?auid=915323105016175453&q=Joe%27s%20Pizza&ll=40.7100401,-74.0076908",
-  "distanceFromCenterKm": 0.33,
+  "placeId": "I7F0377BAAC46AE58",
+  "muid": "9152290511384915544",
+  "appleMapsUrl": "https://maps.apple.com/place?auid=9152290511384915544&q=787%20Coffee%20Co.&ll=40.7493561,-73.9942573",
+  "distanceFromCenterKm": 4.19,
   "outsideAskedArea": false,
-  "matchedCategory": "Pizza Restaurant",
-  "search": "pizza @ New York, NY"
+  "matchedCategory": "Coffee Shop",
+  "search": "coffee shop @ New York, NY"
 }
 ```
-
-## Measured
-
-Runs on Apify, 3 Dec 2026, 256 MB memory, Apify datacenter proxy.
-
-| Tested | Input | Answered | Places | Run time | Time per 100 places | Cost to you per 1,000 |
-|---|---|---|---|---|---|---|
-| 3 Dec 2026 | 12 business types x 7 cities (Paris, Berlin, Tokyo, Sydney, London, Toronto, Bucharest) + 3 URLs | 85 / 85 (100%) | 193 | 225 s | 117 s (many tiny searches) | $0.99 |
-| 3 Dec 2026 | restaurant + coffee in Austin, 150 each | 2 / 2 (100%) | 300 | 220 s | 73 s | $0.99 |
-| 4 Dec 2026 | pizza, dentist, coworking, EV charging, bookstore in Seattle, 40 each | 5 / 5 (100%) | 200 | 35 s | 17 s | $0.99 |
-| 4 Dec 2026 | restaurant in Chicago, max 500 | 1 / 1 (100%) | 342 | 283 s | 83 s | $0.99 |
-| 4 Dec 2026 | 20 place URLs (3 link shapes) + 1 dead link | 20 / 20 (100%) | 20 | 18 s | 90 s | $0.99 |
-
-Wrong URLs and made-up locations come back as free rows.
 
 ## How it compares
 
@@ -171,11 +139,13 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 
 ## Pricing
 
-| Event | Price (Free plan) | When |
-|---|---|---|
-| Place | $0.00099 ($0.99 per 1,000) | One place returned with its details |
+| Event | Free plan | Bronze | Silver | Gold |
+|---|---|---|---|---|
+| Place returned with its details | $0.99 per 1,000 | $0.89 | $0.79 | $0.69 |
 
-Bronze, Silver and Gold plans pay less: $0.89 / $0.79 / $0.69 per 1,000. Free: error rows, unknown locations, wrong URLs, empty searches, filtered or duplicate places, places skipped in Only new mode; no start fee. Example: 1,000 places = $0.99 on the Free plan.
+Free: the run start, error rows, unknown locations, wrong URLs, empty searches, filtered or duplicate places, places skipped in Only new mode. Set a **max total charge** and the run stops cleanly when it is reached.
+
+Worked example: 1,000 places = $0.99 on the Free plan.
 
 ## What it can't do
 

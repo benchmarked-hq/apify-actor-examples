@@ -1,56 +1,33 @@
 [
   {
-    "id": 11146443488,
-    "title": "Felpa Nike da bambino",
-    "price": 5,
-    "currency": "EUR",
-    "buyerProtectionFee": 0.95,
-    "totalPrice": 5.95,
-    "brand": "Nike",
-    "brandId": null,
-    "size": "15 years / 170 cm",
-    "condition": "Very good",
-    "favourites": 0,
-    "photo": "https://images1.vinted.net/t/04_01914_VZQshx8yjD5yVZj4v7sZnhJL/f800/039ac440.webp?s=946d4b1fea8f8ce8a39eee1b9c05ffe79caa2fa0",
-    "photos": [
-      "https://images1.vinted.net/t/04_01914_VZQshx8yjD5yVZj4v7sZnhJL/f800/039ac440.webp?s=946d4b1fea8f8ce8a39eee1b9c05ffe79caa2fa0"
-    ],
-    "sellerId": 53994622,
-    "sellerIsBusiness": false,
-    "sellerProfileUrl": "<hidden in this sample>",
-    "isPromoted": false,
-    "isSold": false,
-    "url": "https://www.vinted.fr/items/11146443488-felpa-nike-da-bambino",
-    "country": "fr",
-    "site": "www.vinted.fr",
-    "search": "nike | fr",
-    "scrapedAt": "2026-12-09T05:40:02Z"
+    "search": "levis 501 | fr",
+    "error": "Vinted did not answer page 1 (HTTP 403)"
   },
   {
-    "id": 11143189254,
-    "title": "Nike Air Jordan",
-    "price": 50,
+    "id": 11165445518,
+    "title": "Adidas Samba OG Kids - maat 33",
+    "price": 25,
     "currency": "EUR",
-    "buyerProtectionFee": 3.2,
-    "totalPrice": 53.2,
-    "brand": "Nike",
-    "brandId": null,
-    "size": "44",
+    "buyerProtectionFee": 1.95,
+    "totalPrice": 26.95,
+    "brand": "adidas",
+    "brandId": "14",
+    "size": "33",
     "condition": "Very good",
     "favourites": 0,
-    "photo": "https://images1.vinted.net/t/05_01eca_ombNeTJPpWyM9db8hFafbjqB/f800/c2854bb4.webp?s=7048f14cdd45524d42e656840f7fdcf2b1955784",
+    "photo": "https://images1.vinted.net/t/05_0143b_ShfkGbB5XB8EkdKCmJv2B968/f800/0419ccab.webp?s=4f0fde617f05e255655191f69b9ef48a3a7ed41e",
     "photos": [
-      "https://images1.vinted.net/t/05_01eca_ombNeTJPpWyM9db8hFafbjqB/f800/c2854bb4.webp?s=7048f14cdd45524d42e656840f7fdcf2b1955784"
+      "https://images1.vinted.net/t/05_0143b_ShfkGbB5XB8EkdKCmJv2B968/f800/0419ccab.webp?s=4f0fde617f05e255655191f69b9ef48a3a7ed41e"
     ],
-    "sellerId": 68337868,
+    "sellerId": 3216814652,
     "sellerIsBusiness": false,
     "sellerProfileUrl": "<hidden in this sample>",
     "isPromoted": false,
     "isSold": false,
-    "url": "https://www.vinted.fr/items/11143189254-nike-air-jordan",
+    "url": "https://www.vinted.fr/items/11165445518-adidas-samba-og-kids-maat-33",
     "country": "fr",
     "site": "www.vinted.fr",
-    "search": "nike | fr",
-    "scrapedAt": "2026-12-09T05:40:02Z"
+    "search": "adidas samba | fr",
+    "scrapedAt": "2026-12-10T17:39:57Z"
   }
 ]

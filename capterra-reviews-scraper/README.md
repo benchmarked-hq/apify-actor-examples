@@ -2,7 +2,9 @@
 
 <p><a href="https://apify.com/benchmarked/capterra-reviews-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-capterra-reviews-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-capterra-reviews-scraper-light.png" alt="Capterra Reviews Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Capterra software reviews with rating, sub-ratings, pros, cons, full text, date, reviewer job title, country, industry, company size, review source and "switched from", for $0.70 per 1,000 reviews ($0.50 on Gold). That is 65% under the most used alternative on the Store ($1.99 per 1,000), and we charge no start fee.
+Capterra software reviews with rating, sub-ratings, pros, cons, full text, date, reviewer job title, country, industry, company size, review source and "switched from", for product marketers, SaaS founders and sales teams: $0.70 per 1,000 reviews, against $1.99 for the most used alternative, with no start fee.
+
+[![Capterra Reviews Scraper & New Review Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-g2-capterra.png?signature=1aDi14pjVFUH3LFpcin4c&v=2)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/capterra-reviews-scraper](https://apify.com/benchmarked/capterra-reviews-scraper)**
 
@@ -11,13 +13,7 @@ Capterra software reviews with rating, sub-ratings, pros, cons, full text, date,
 Input ([`input.json`](input.json)):
 
 ```json
-{
-  "startUrls": [
-    "https://www.capterra.com/p/135003/Slack/"
-  ],
-  "maxReviewsPerProduct": 20,
-  "sort": "most_recent"
-}
+{}
 ```
 
 Get your API token from Apify Console > Settings > API & Integrations, then:
@@ -44,43 +40,40 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "productId": "135003",
-  "type": "product",
+  "type": "review",
   "site": "capterra",
-  "name": "Slack",
-  "rating": 4.7,
-  "reviewCount": 24242,
-  "category": "Knowledge Management Software",
-  "vendor": "Salesforce",
-  "startingPrice": 8.75,
-  "priceCurrency": "USD",
-  "ratingBreakdown": {
-    "1": 48,
-    "2": 128,
-    "3": 913,
-    "4": 5757,
-    "5": 17396
-  },
-  "url": "https://www.capterra.co.uk/software/135003/slack",
-  "searchTerm": null,
-  "matchedProductName": null,
-  "matchConfidence": null
+  "reviewId": "7236713",
+  "productId": "186596",
+  "product": "Notion",
+  "rating": 4,
+  "title": "Notion can be brilliant, just don't fight it",
+  "text": "- Notion is great if you like organizing things and don’t mind putting in some time upfront. Once it’s set up the way you want, it’s hard to go back to scattered notes and spreadsheets - If you just want something simple to write grocery li…",
+  "pros": "- You can build pretty much anything. Pages, tables, boards and calendars all live in the same place, and you can link them together - Databases are the real selling point. The first time you set up a table and flip it into a Kanban board w…",
+  "cons": "- The learning curve is rather steep, as you need to discover a lot by yourself - It can get slow. Big pages with lots of databases take a second to load, and the mobile app sometimes lags behind the desktop version - Too much freedom can b…",
+  "date": "2026-11-03",
+  "reviewerName": "<hidden in this sample>",
+  "reviewerRole": "<hidden in this sample>",
+  "industry": "Information Services",
+  "companySize": "11–50",
+  "timeUsed": "1+ year",
+  "verifiedLinkedIn": false,
+  "incentivized": true,
+  "source": "This reviewer was invited by us to submit an honest review and offered a nominal incentive as a thank you.",
+  "easeOfUse": 5,
+  "customerService": null,
+  "features": 5,
+  "valueForMoney": 3,
+  "likelihoodToRecommend": 7,
+  "url": "https://www.capterra.co.uk/software/186596/notion?review=Capterra___7236713#highlighted-review",
+  "reviewerJobTitle": "<hidden in this sample>",
+  "reviewerCountry": "<hidden in this sample>",
+  "reviewSource": "capterra_invited",
+  "alternativesConsidered": [],
+  "switchedFrom": [],
+  "reasonsForChoosing": null,
+  "reasonsForSwitching": null
 }
 ```
-
-## Measured
-
-Runs on Apify, 256 MB memory, Apify datacenter proxy.
-
-| Tested | Inputs | Success | Results | Run time | Time per 100 | Cost to you per 1,000 |
-|---|---|---|---|---|---|---|
-| 4 Dec 2026 | 12 product URLs (/p/, /software/, /reviews/, query strings) from 7 Capterra sites | 12 / 12 | 120 reviews | 21 s | n/a | $0.70 |
-| 4 Dec 2026 | 20 product names, 1 review each | 20 / 20 found, 19 the main product | 20 reviews | 27 s | n/a | $0.70 |
-| 4 Dec 2026 | 2 products, 300 reviews each | 2 / 2 | 600 reviews, 600 unique ids | 56 s | 9 s | $0.70 |
-| 4 Dec 2026 | Slack + ClickUp, 1 to 2 stars only | 2 / 2 | 80 reviews, 80 with 1 or 2 stars | 9 s | 11 s | $0.70 |
-| 4 Dec 2026 | 6 products, 60 reviews each | 6 / 6 | 360 reviews | 30 s | 8 s | $0.70 |
-
-Sample: 5 runs, 42 product inputs, 1,180 reviews. On 3 Dec, 22 of 23 products in a 27-input run (1,020 reviews); wrong and G2 URLs came back as free error rows.
 
 ## How it compares
 
@@ -91,7 +84,7 @@ Sample: 5 runs, 42 product inputs, 1,180 reviews. On 3 Dec, 22 of 23 products in
 | 2nd most used alternative | $1.00 | $0.005 | 99.9% |
 | 3rd most used alternative | $0.80 | $0.005 | 96.0% |
 
-Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on the Free plan; paid plans are cheaper for everyone.
+Source: Apify Store public data, read 3 Dec 2026. Prices on the Free plan; paid plans are cheaper for everyone.
 
 ## Pricing
 
@@ -103,7 +96,7 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 
 Not charged: error rows, wrong or G2 URLs, blocked or empty products (no product row either), skipped or repeated reviews. Filters included, no start fee.
 
-Example: 1,000 reviews from 10 products on the Free plan cost $0.70 + $0.01 = $0.71.
+Worked example: 1,000 reviews from 10 products on the Free plan cost $0.70 + $0.01 = $0.71.
 
 ## What it can't do
 

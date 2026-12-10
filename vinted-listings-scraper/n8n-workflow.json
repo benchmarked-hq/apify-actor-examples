@@ -20,7 +20,7 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"search\": \"nike\",\n  \"country\": \"fr\",\n  \"maxItems\": 100,\n  \"sortBy\": \"newest_first\",\n  \"includeDetails\": false\n}",
+        "jsonBody": "{}",
         "options": {
           "timeout": 300000
         }

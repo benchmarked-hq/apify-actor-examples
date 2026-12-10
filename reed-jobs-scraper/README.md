@@ -2,7 +2,9 @@
 
 <p><a href="https://apify.com/benchmarked/reed-jobs-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-reed-jobs-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-reed-jobs-scraper-light.png" alt="Reed Jobs Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Reed.co.uk job listings with salary min/max and period, contract type, full/part time, remote/hybrid/on-site, posted and expiry dates, for $0.18 per 1,000 jobs ($0.12 on Gold). That is $0.18 vs $0.50 per 1,000 for the most used alternative on the Store, and we charge no start fee.
+Reed.co.uk job listings with salary min/max and period, contract type, full/part time, remote/hybrid/on-site, posted and expiry dates, for UK recruiters, agencies and salary analysts: $0.18 per 1,000 jobs ($0.12 on Gold), against $0.50 for the most used alternative, with no start fee.
+
+[![Reed Jobs Scraper (UK): New Jobs Only + Salary Stats: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-reed.png?signature=UWTtZWG8kY4Q1Uv7Iw1E&v=2)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/reed-jobs-scraper](https://apify.com/benchmarked/reed-jobs-scraper)**
 
@@ -11,11 +13,7 @@ Reed.co.uk job listings with salary min/max and period, contract type, full/part
 Input ([`input.json`](input.json)):
 
 ```json
-{
-  "keywords": "software engineer",
-  "location": "London",
-  "maxItems": 100
-}
+{}
 ```
 
 Get your API token from Apify Console > Settings > API & Integrations, then:
@@ -42,64 +40,50 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "jobId": 57655960,
-  "title": "Software Engineer",
-  "company": "Wissen Technology",
-  "companyUrl": "https://www.reed.co.uk/jobs/wissen-technology-114134/p114134",
-  "location": "London",
+  "jobId": 57672766,
+  "title": "Barista - Store# 15640, BROADWAY - LONDON",
+  "company": "Starbucks UK",
+  "companyUrl": "https://www.reed.co.uk/jobs/starbucks-uk/o704324",
+  "location": "Westminster",
   "county": "London",
-  "salaryMin": 40000,
-  "salaryMax": 55000,
-  "salaryPeriod": "year",
-  "salaryCurrency": "GBP",
-  "salaryText": "£40,000 - £55,000 per year",
+  "salaryMin": null,
+  "salaryMax": null,
+  "salaryPeriod": null,
+  "salaryCurrency": null,
+  "salaryText": "Competitive salary",
   "contractType": "Permanent",
   "fullTime": true,
   "partTime": false,
   "workingOption": "on-site",
   "remote": false,
-  "postedAt": "2026-12-07T09:46:30",
-  "createdAt": "2026-12-07T09:46:30",
-  "expiresAt": "2027-01-18T23:55:00",
-  "category": "Engineer",
-  "occupation": "Software Engineer",
-  "snippet": "The Wissen team continues to expand its footprint in the USA, Canada, UK, Australia, and India. More openings to come as we continue to grow the team Please read below for a brilliant career opportunity. Seeking a Java Developer with 3-7 ye…",
+  "postedAt": "2026-12-10T17:19:28",
+  "createdAt": "2026-12-10T17:19:28",
+  "expiresAt": "2027-01-07T17:17:26",
+  "category": "Barista",
+  "occupation": null,
+  "snippet": "Barista - Store# 15640 Location: Westminster - Broadway (Store# 15640) 17 Broadway, Westminister London SW1H 0AZ Take your place at the heart of ou...",
   "easyApply": false,
   "externalApply": false,
-  "applyUrl": "https://www.reed.co.uk/jobs/software-engineer/57655960",
-  "promoted": true,
+  "applyUrl": "https://www.reed.co.uk/jobs/barista-store-15640-broadway-london/57672766",
+  "promoted": false,
   "trainingJob": false,
   "ukEligibilityRequired": true,
-  "url": "https://www.reed.co.uk/jobs/software-engineer/57655960",
-  "search": "software engineer | London",
-  "employerId": 702673,
-  "employerProfileId": 114134,
+  "url": "https://www.reed.co.uk/jobs/barista-store-15640-broadway-london/57672766",
+  "search": "London",
+  "employerId": 704324,
+  "employerProfileId": null,
   "companyLogo": null,
   "recruiterType": "<hidden in this sample>",
-  "featured": true,
+  "featured": false,
   "hybrid": false,
-  "salaryHidden": null,
-  "salaryYearlyEstimateMin": 40000,
-  "salaryYearlyEstimateMax": 55000,
-  "postedAtUtc": "2026-12-07T09:46:30Z",
-  "postedAgo": "2 days ago",
-  "updatedAt": "2026-12-07T09:46:30"
+  "salaryHidden": "Competitive salary",
+  "salaryYearlyEstimateMin": null,
+  "salaryYearlyEstimateMax": null,
+  "postedAtUtc": "2026-12-10T17:19:28Z",
+  "postedAgo": "today",
+  "updatedAt": "2026-12-10T17:19:28"
 }
 ```
-
-## Measured
-
-Runs on Apify, 256 MB memory, Apify datacenter proxy.
-
-| Tested | Input | Searches answered | Jobs | Run time | Time per 100 jobs | Cost to you per 1,000 |
-|---|---|---|---|---|---|---|
-| 4 Dec 2026 | "manager" in London, up to 2,000 jobs | 1 / 1 (100%) | 2,000 (all unique) | 191 s | 9.5 s | $0.18 |
-| 4 Dec 2026 | 10 Reed search URLs, one filter each | 10 / 10 (100%) | 300 | 23 s | 7.8 s | $0.18 |
-| 4 Dec 2026 | Accountants in Birmingham with job page details | 1 / 1 (100%) | 60 (60 with description) | 33 s | 54 s | $0.24 |
-| 4 Dec 2026 | 3 overlapping keywords in London | 3 / 3 (100%) | 240 (56 repeats skipped) | 19 s | 8.0 s | $0.18 |
-| 4 Dec 2026 | `{}` (default search), 6 runs | 6 / 6 (100%) | 600 | 7–22 s each | 7–22 s | $0.18 |
-
-Sample: 32 runs on 3–4 Dec 2026, over 7,000 jobs. Wrong inputs came back as free error rows. In the default run, 92 of 100 jobs had salary numbers.
 
 ## How it compares
 

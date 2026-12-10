@@ -1,0 +1,180 @@
+[
+  {
+    "type": "product",
+    "storeDomain": "athleticbrewing.com",
+    "storeName": "Athletic Brewing Company",
+    "productId": 16514866741329,
+    "title": "Athletic Club 60-Day Free Trial",
+    "handle": "athletic-club-60-day-free-trial",
+    "url": "https://athleticbrewing.com/products/athletic-club-60-day-free-trial",
+    "vendor": "Athletic Brewing Company",
+    "productType": "Membership",
+    "tags": [
+      "club-trial",
+      "DISCOUNTEXCLUDE",
+      "exclude-from-merchant-feed"
+    ],
+    "price": 29,
+    "priceMin": 29,
+    "priceMax": 29,
+    "compareAtPrice": null,
+    "onSale": false,
+    "discountPercent": null,
+    "currency": "USD",
+    "storeCurrency": "USD",
+    "available": true,
+    "variantsCount": 1,
+    "variantsAvailable": 1,
+    "inventoryTotal": null,
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "variantId": 63768234983505,
+        "title": "Default Title",
+        "sku": "AB-US-AC-MEM-TRIAL60",
+        "barcode": null,
+        "price": 29,
+        "compareAtPrice": null,
+        "available": true,
+        "inventoryQuantity": null,
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "grams": 0,
+        "requiresShipping": false,
+        "taxable": false,
+        "position": 1,
+        "imageUrl": null,
+        "variantUrl": "https://athleticbrewing.com/products/athletic-club-60-day-free-trial?variant=63768234983505",
+        "updatedAt": "2026-12-10T14:03:40-05:00"
+      }
+    ],
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0079/3175/6625/files/club-badge_fc953762-363c-4ad8-bbdd-97e90c081904.png?v=1762440109",
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0079/3175/6625/files/club-badge_fc953762-363c-4ad8-bbdd-97e90c081904.png?v=1762440109"
+    ],
+    "imagesCount": 1,
+    "imagesDetailed": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0079/3175/6625/files/club-badge_fc953762-363c-4ad8-bbdd-97e90c081904.png?v=1762440109",
+        "width": 978,
+        "height": 1000,
+        "position": 1,
+        "variantIds": []
+      }
+    ],
+    "description": "Free 60-day Athletic Club membership with a qualifying order of 4 or more 6-packs or 4-packs. After 60 days, the membership renews at $29/year unless cancelled. Cancel anytime from your account.",
+    "createdAt": "2026-11-28T13:00:04-05:00",
+    "publishedAt": "2026-12-09T11:03:23-05:00",
+    "updatedAt": "2026-12-10T14:03:40-05:00",
+    "collection": null,
+    "storeUrl": "https://athleticbrewing.com",
+    "source": "products.json",
+    "inputUrl": "https://athleticbrewing.com",
+    "scrapedAt": "2026-12-10T19:03:42.599Z"
+  },
+  {
+    "type": "product",
+    "storeDomain": "athleticbrewing.com",
+    "storeName": "Athletic Brewing Company",
+    "productId": 16405990899793,
+    "title": "Espresso \"Martini\"",
+    "handle": "espresso-martini",
+    "url": "https://athleticbrewing.com/products/espresso-martini",
+    "vendor": "Athletic Brewing Company",
+    "productType": "",
+    "tags": [
+      "ACMemberOnly",
+      "app",
+      "AppBrews"
+    ],
+    "price": 12.99,
+    "priceMin": 12.99,
+    "priceMax": 12.99,
+    "compareAtPrice": null,
+    "onSale": false,
+    "discountPercent": null,
+    "currency": "USD",
+    "storeCurrency": "USD",
+    "available": true,
+    "variantsCount": 1,
+    "variantsAvailable": 1,
+    "inventoryTotal": null,
+    "options": [
+      {
+        "name": "Title",
+        "values": [
+          "Default Title"
+        ]
+      }
+    ],
+    "variants": [
+      {
+        "variantId": 63202693447761,
+        "title": "Default Title",
+        "sku": "AB-US-BR-ESMN-04PK-12C",
+        "barcode": null,
+        "price": 12.99,
+        "compareAtPrice": null,
+        "available": true,
+        "inventoryQuantity": null,
+        "option1": "Default Title",
+        "option2": null,
+        "option3": null,
+        "grams": 1510,
+        "requiresShipping": true,
+        "taxable": true,
+        "position": 1,
+        "imageUrl": null,
+        "variantUrl": "https://athleticbrewing.com/products/espresso-martini?variant=63202693447761",
+        "updatedAt": "2026-12-10T14:03:40-05:00"
+      }
+    ],
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0079/3175/6625/files/USA_Pilot_Espresso_22Martini_22_12oz_Website_102626_1.png?v=1793740114",
+    "images": [
+      "https://cdn.shopify.com/s/files/1/0079/3175/6625/files/USA_Pilot_Espresso_22Martini_22_12oz_Website_102626_1.png?v=1793740114",
+      "https://cdn.shopify.com/s/files/1/0079/3175/6625/files/image1_c0a94c01-0179-44fc-89c5-69321799be4a.jpg?v=1796244583",
+      "https://cdn.shopify.com/s/files/1/0079/3175/6625/files/pour.jpg?v=1796244645"
+    ],
+    "imagesCount": 3,
+    "imagesDetailed": [
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0079/3175/6625/files/USA_Pilot_Espresso_22Martini_22_12oz_Website_102626_1.png?v=1793740114",
+        "width": 1200,
+        "height": 1800,
+        "position": 1,
+        "variantIds": []
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0079/3175/6625/files/image1_c0a94c01-0179-44fc-89c5-69321799be4a.jpg?v=1796244583",
+        "width": 1500,
+        "height": 1500,
+        "position": 2,
+        "variantIds": []
+      },
+      {
+        "src": "https://cdn.shopify.com/s/files/1/0079/3175/6625/files/pour.jpg?v=1796244645",
+        "width": 1500,
+        "height": 1500,
+        "position": 3,
+        "variantIds": []
+      }
+    ],
+    "description": "Consider this your after-hours coffee break. Inspired by the classic cocktail, Espresso “Martini” layers bold coffee aromas, rich malt, and notes of chocolate, toffee, and subtle vanilla sweetness. Our take on this sophisticated bar staple…",
+    "createdAt": "2026-10-26T16:06:17-04:00",
+    "publishedAt": "2026-11-24T13:43:48-05:00",
+    "updatedAt": "2026-12-10T14:03:40-05:00",
+    "collection": null,
+    "storeUrl": "https://athleticbrewing.com",
+    "source": "products.json",
+    "inputUrl": "https://athleticbrewing.com",
+    "scrapedAt": "2026-12-10T19:03:42.697Z"
+  }
+]

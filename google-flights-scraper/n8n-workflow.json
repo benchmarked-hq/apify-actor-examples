@@ -20,7 +20,7 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"origin\": \"AMS\",\n  \"destination\": \"BCN\",\n  \"departureDate\": \"2027-02-04\",\n  \"dateRangeEnd\": \"2027-02-10\",\n  \"dateRangeMode\": \"allFlights\",\n  \"stops\": \"nonstop\",\n  \"currency\": \"EUR\"\n}",
+        "jsonBody": "{}",
         "options": {
           "timeout": 300000
         }

@@ -2,7 +2,9 @@
 
 <p><a href="https://apify.com/benchmarked/seek-jobs-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-seek-jobs-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-seek-jobs-scraper-light.png" alt="SEEK Jobs Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-SEEK Australia and New Zealand job listings with advertiser, location, classification, work type, salary (text and numbers) and optional full description, for $0.40 per 1,000 jobs: $2.00 plus a $0.01 start fee for the most used alternative.
+SEEK Australia and New Zealand job listings with advertiser, location, classification, work type, salary (text and numbers) and optional full description, for recruiters, job boards and salary researchers: $0.40 per 1,000 jobs, against $2.00 plus a $0.01 start fee for the most used alternative, with no start fee.
+
+[![SEEK Jobs Scraper (AU & NZ): New Jobs + Salary Stats: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-seek.png?signature=18Bq55S5rv116aVGXCryO&v=2)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/seek-jobs-scraper](https://apify.com/benchmarked/seek-jobs-scraper)**
 
@@ -11,13 +13,7 @@ SEEK Australia and New Zealand job listings with advertiser, location, classific
 Input ([`input.json`](input.json)):
 
 ```json
-{
-  "keywords": [
-    "nurse"
-  ],
-  "country": "AU",
-  "maxJobs": 100
-}
+{}
 ```
 
 Get your API token from Apify Console > Settings > API & Integrations, then:
@@ -44,79 +40,60 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "jobId": "96346772",
-  "title": "Registered Nurse, Virtual Triage (work from home)",
-  "advertiser": "uPaged Pty Ltd",
-  "advertiserId": "41305318",
-  "companyName": "Upaged Pty Ltd",
-  "companyId": "174539297535977",
-  "companyProfileUrl": "<hidden in this sample>",
-  "location": "Melbourne VIC",
-  "suburb": null,
+  "jobId": "96373203",
+  "title": "Software Engineer – Medical Device Applications",
+  "advertiser": "Control Bionics",
+  "advertiserId": "61573131",
+  "companyName": "Control Bionics",
+  "companyId": null,
+  "companyProfileUrl": null,
+  "location": "Cremorne, Melbourne VIC",
+  "suburb": "Cremorne",
   "city": "Melbourne",
   "state": "VIC",
-  "postcode": null,
-  "area": "Victoria VIC",
+  "postcode": "3121",
+  "area": "All Melbourne VIC",
   "countryCode": "AU",
-  "classification": "Healthcare & Medical",
-  "classificationId": "1211",
-  "subClassification": "Nursing - General Medical & Surgical",
-  "subClassificationId": "6342",
-  "roleId": "registered-nurse",
+  "classification": "Information & Communication Technology",
+  "classificationId": "6281",
+  "subClassification": "Engineering - Software",
+  "subClassificationId": "6290",
+  "roleId": "software-engineer",
   "workTypes": [
-    "Casual/Vacation"
+    "Full time"
   ],
-  "workArrangement": "Remote",
+  "workArrangement": "Hybrid",
   "workArrangements": [
-    "Remote"
+    "Hybrid"
   ],
-  "salary": "$56 – $68 per hour base + loading + super",
-  "salaryMin": 56,
-  "salaryMax": 68,
-  "salaryPeriod": "hour",
+  "salary": "$105,000 – $125,000 per year",
+  "salaryMin": 105000,
+  "salaryMax": 125000,
+  "salaryPeriod": "year",
   "salaryCurrency": "AUD",
-  "listingDate": "2026-12-08T01:07:50Z",
+  "listingDate": "2026-12-09T03:19:09Z",
   "listingDateDisplay": "1d ago",
   "listedAtRelative": "1d ago",
-  "teaser": "Use your clinical judgement from home. Triage callers by phone on Amplar Health's virtual service, on a 3-month contract",
-  "bulletPoints": [
-    "Work from home",
-    "Full training and equipment provided",
-    "Permanent opportunity at the end of the contract"
-  ],
+  "teaser": "Hiring a software engineer to build cross‑platform, BLE‑integrated medical device apps; strong fundamentals needed.",
+  "bulletPoints": [],
   "isFeatured": false,
   "adType": "ORGANIC",
   "tags": [],
   "badges": [],
-  "logoUrl": "https://bx-branding-gateway.cloud.seek.com.au/4957f347-a288-f269-f47c-6cca02ef0d83.1/jdpLogo",
-  "url": "https://www.seek.com.au/job/96346772",
-  "applyUrl": "https://www.seek.com.au/job/96346772/apply",
-  "searchKeyword": "nurse",
+  "logoUrl": "https://bx-branding-gateway.cloud.seek.com.au/0144f97e-c4d1-4c1a-96cd-d6efcd1ee68e.1/jdpLogo",
+  "url": "https://www.seek.com.au/job/96373203",
+  "applyUrl": "https://www.seek.com.au/job/96373203/apply",
+  "searchKeyword": "software engineer",
   "searchLocation": "All Australia",
-  "scrapedAt": "2026-12-09T08:11:36.325Z"
+  "scrapedAt": "2026-12-10T17:26:15.844Z"
 }
 ```
-
-## Measured
-
-| Measure | Result |
-|---|---|
-| Tested | 3 Dec 2026, on Apify (256 MB, no proxy) |
-| Sample | 100 inputs: 64 keywords (AU, NZ, nonsense, blank), 33 search URLs (all 30 classifications, 4 wrong), 1 filter set |
-| Inputs handled correctly | 99 of 100 first time; 100 of 100 after one fix; 492 requests, 0 failed |
-| Jobs collected | 1,624 (382 with full details) |
-| Time per 100 jobs | under 1 s (1,242 jobs in 9.1 s); with full details about 18 s |
-| Cost to you per 1,000 jobs | $0.40 ($0.80 with full details) |
-| Jobs that show a salary | 56% (903 of 1,624); parsed to numbers on 46% |
-| Re-test, 4 Dec 2026 | 7,874 jobs in 18 runs, 0 failed requests; filter checks in the FAQ |
-
-Wrong inputs (blank keyword, non-SEEK URL, made-up place, unknown job id) are skipped with a clear message, free.
 
 ## How it compares
 
 | Actor | Price per 1,000 (Free plan) | Start fee | Runs succeeded (30 days) |
 |---|---|---|---|
-| This actor | $0.40 | none | new (test: 99%) |
+| This actor | $0.40 | $0 | new (tests: 99%) |
 | Most used alternative | $2.00 + $0.01 start | $0.01 | 99.3% |
 | 2nd most used alternative | $2.50 | none | 99.2% |
 | 3rd most used alternative | $0.90 | none | 99.7% |

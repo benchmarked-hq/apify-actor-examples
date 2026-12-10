@@ -2,7 +2,9 @@
 
 <p><a href="https://apify.com/benchmarked/naukri-jobs-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-naukri-jobs-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-naukri-jobs-scraper-light.png" alt="Naukri Jobs Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Job listings from Naukri.com (India) with title, company, AmbitionBox rating, salary in INR, experience, skills, work mode and apply link, for $0.30 per 1,000 jobs. That is $0.30 vs $0.40 per 1,000 for the most used alternative on the Store, and we charge no start fee.
+Job listings from Naukri.com (India) with title, company, AmbitionBox rating, salary in INR, experience, skills, work mode and apply link, for recruiters, HR-tech products and salary researchers: $0.30 per 1,000 jobs, against $0.40 for the most used alternative, with no start fee.
+
+[![Naukri Jobs Scraper: New Jobs Only + Salary Stats: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-naukri.png?signature=HkZcBSGECSkMNXyYQvcm&v=2)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/naukri-jobs-scraper](https://apify.com/benchmarked/naukri-jobs-scraper)**
 
@@ -11,12 +13,7 @@ Job listings from Naukri.com (India) with title, company, AmbitionBox rating, sa
 Input ([`input.json`](input.json)):
 
 ```json
-{
-  "keywords": [
-    "python developer"
-  ],
-  "maxJobs": 100
-}
+{}
 ```
 
 Get your API token from Apify Console > Settings > API & Integrations, then:
@@ -43,21 +40,23 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "jobId": "071226500626",
-  "title": "Python developers",
-  "companyName": "Knowledgesprint Technologies",
-  "companyId": "4677414",
-  "companyRating": 4.7,
-  "companyReviewsCount": 20,
-  "companyReviewsUrl": "https://www.ambitionbox.com/reviews/knowledge-sprint-technologies-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri",
-  "companyLogo": "https://img.naukimg.com/logo_images/groups/v1/9065363.gif",
+  "jobId": "300826005147",
+  "title": "Java Developer",
+  "companyName": "Infosys",
+  "companyId": "410527",
+  "companyRating": 3.5,
+  "companyReviewsCount": 55986,
+  "companyReviewsUrl": "https://www.ambitionbox.com/reviews/infosys-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri",
+  "companyLogo": "https://img.naukimg.com/logo_images/groups/v1/13832.gif",
   "locations": [
-    "Hyderabad"
+    "Hyderabad",
+    "Bengaluru",
+    "Delhi / NCR"
   ],
   "workMode": null,
-  "experienceText": "0-3 Yrs",
-  "experienceMin": 0,
-  "experienceMax": 3,
+  "experienceText": "8-13 Yrs",
+  "experienceMin": 8,
+  "experienceMax": 13,
   "salaryText": "Not disclosed",
   "salaryMin": null,
   "salaryMax": null,
@@ -65,46 +64,35 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "salaryDisclosed": false,
   "salaryVariablePct": null,
   "skills": [
-    "Automation",
-    "Python",
-    "Bfsi"
+    "Java",
+    "Spring Boot",
+    "Microservices"
   ],
-  "descriptionSnippet": "BFSI and product engineering experience are preferred",
-  "postedAt": "2026-12-07T10:12:01.000Z",
-  "postedTimestamp": 1796638321000,
-  "postedLabel": "1 Day Ago",
-  "jobUrl": "https://www.naukri.com/job-listings-python-developers-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-071226500626",
-  "applyType": "company_site",
-  "applyUrl": "https://knowledgesprint.com/careers",
+  "descriptionSnippet": ". We are seeking a motivated Java Developer with 5-11 years of experience in designing,developing,and maintaining Java-based applications\nThe candidate should have strong knowledge of Core Java,object-oriented programming concepts,and web a…",
+  "postedAt": "2026-12-10T08:01:33.719Z",
+  "postedTimestamp": 1796889693719,
+  "postedLabel": "Today",
+  "jobUrl": "https://www.naukri.com/job-listings-java-developer-infosys-hyderabad-bengaluru-delhi-ncr-8-to-13-years-300826005147",
+  "applyType": "naukri",
+  "applyUrl": null,
   "walkIn": false,
   "walkInDetails": null,
-  "openings": null,
+  "openings": 30,
   "roleCategoryId": "1028",
   "roleCategory": "Software Development",
-  "companyGroupId": "9065363",
-  "companyPageUrl": "https://www.naukri.com/knowledgesprint-technologies-jobs-careers-4677414",
+  "companyGroupId": "13832",
+  "companyPageUrl": "https://www.naukri.com/infosys-jobs-careers-11244",
   "consultantJob": false,
   "hiringFor": null,
-  "tags": [],
-  "source": "crawled",
-  "searchKeyword": "python developer",
+  "tags": [
+    "women"
+  ],
+  "source": "jp",
+  "searchKeyword": "java developer",
   "searchLocation": null,
-  "scrapedAt": "2026-12-08T05:32:51.669Z"
+  "scrapedAt": "2026-12-10T17:18:22.366Z"
 }
 ```
-
-## Measured
-
-| Measure | Result |
-|---|---|
-| Searches that worked (3 Dec, Apify 256 MB, no proxy) | 101 of 101, 0 failed requests; 2,744 jobs |
-| Time per 100 jobs | about 3 s; with full details about 12 s |
-| Cost to you per 1,000 jobs | $0.30 ($0.80 with full details) |
-| Pasted URLs with filters (4 Dec) | 131 of 131 jobs matched; totals equal to the site's |
-| Asked 500 / Posted within 3 days (4 Dec) | 500 unique; 0 of 200 older than 72 hours |
-| Jobs that show a salary (4 Dec) | 259 of 700 (37%) |
-
-Wrong inputs (empty keyword, non-Naukri URL, a single job page) were skipped with a clear message.
 
 ## How it compares
 

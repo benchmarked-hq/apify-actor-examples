@@ -20,7 +20,7 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"searchQueries\": [\n    \"pizza\"\n  ],\n  \"location\": \"New York, NY\",\n  \"maxItemsPerSearch\": 25\n}",
+        "jsonBody": "{}",
         "options": {
           "timeout": 300000
         }

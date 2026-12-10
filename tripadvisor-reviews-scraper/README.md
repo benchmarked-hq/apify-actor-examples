@@ -2,7 +2,9 @@
 
 <p><a href="https://apify.com/benchmarked/tripadvisor-reviews-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-tripadvisor-reviews-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-tripadvisor-reviews-scraper-light.png" alt="Tripadvisor Reviews Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Tripadvisor reviews for hotels, restaurants and attractions, by place URL or by name + city, for 0.49 $ per 1,000 reviews on the Free plan: 90% under the most used alternative on the Store (5.00 $), with 44 fields per review, an optional 39-field place row and an only-new mode.
+Tripadvisor reviews for hotels, restaurants and attractions, by place URL or by name + city, for owners, agencies and analysts: $0.49 per 1,000 reviews, against $5.00 for the most used alternative, with no start fee, 44 fields per review, an optional 39-field place row and an only-new mode.
+
+[![Tripadvisor Reviews Scraper & New Review Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-tripadvisor.png?signature=MKZfa4WP0tiAUSPqkBPr&v=2)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/tripadvisor-reviews-scraper](https://apify.com/benchmarked/tripadvisor-reviews-scraper)**
 
@@ -11,14 +13,7 @@ Tripadvisor reviews for hotels, restaurants and attractions, by place URL or by 
 Input ([`input.json`](input.json)):
 
 ```json
-{
-  "startUrls": [
-    {
-      "url": "https://www.tripadvisor.com/Hotel_Review-g60763-d93450-Reviews-Hyatt_Grand_Central_New_York-New_York_City_New_York.html"
-    }
-  ],
-  "maxReviewsPerPlace": 20
-}
+{}
 ```
 
 Get your API token from Apify Console > Settings > API & Integrations, then:
@@ -45,80 +40,61 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "type": "place",
-  "placeId": 192285,
+  "type": "review",
+  "placeId": 211709,
+  "placeName": "Big Ben",
   "placeType": "attraction",
-  "name": "Colosseum",
-  "url": "https://www.tripadvisor.com/Attraction_Review-g187791-d192285-Reviews-Colosseum-Rome_Lazio.html",
-  "rating": 4.6,
-  "reviewCount": 151356,
-  "reviewsInLanguage": 71892,
-  "ranking": "#11 of 6,750 things to do in Rome",
-  "rankingPosition": 11,
-  "rankingTotal": 6750,
-  "address": "Piazza del Colosseo, 1, Rome, 00184",
-  "city": "Rome",
-  "country": "IT",
-  "priceLevel": null,
-  "phone": "<hidden in this sample>",
-  "latitude": 41.89021,
-  "longitude": 12.492231,
-  "website": "https://www.facebook.com/parcocolosseo",
-  "street": "Piazza del Colosseo, 1",
-  "postalCode": "00184",
-  "region": null,
-  "email": "<hidden in this sample>",
-  "ratingHistogram": {
-    "1": 990,
-    "2": 1273,
-    "3": 7707,
-    "4": 31876,
-    "5": 109510
-  },
+  "reviewId": 1087717584,
+  "reviewUrl": "https://www.tripadvisor.com/ShowUserReviews-g186338-d211709-r1087717584-Big_Ben-London_England.html",
+  "rating": 5,
+  "title": "best meeting point",
+  "text": "best meeting point for friends and old English friends .",
+  "publishedDate": "2026-12-04",
+  "visitDate": "2026-12",
+  "tripType": "Family",
+  "language": "en",
+  "translated": false,
+  "helpfulVotes": 0,
+  "photosCount": 0,
+  "photoUrls": [],
   "subRatings": null,
-  "photoCount": 100891,
-  "description": null,
-  "cuisines": null,
-  "diets": null,
-  "mealTypes": null,
-  "features": null,
-  "amenities": null,
-  "hotelClass": null,
-  "priceMin": null,
-  "priceMax": null,
-  "priceCurrency": null,
-  "neighborhoods": null,
-  "matchedPlaceName": "Colosseum",
-  "matchedPlaceUrl": "https://www.tripadvisor.com/Attraction_Review-g187791-d192285-Reviews-Colosseum-Rome_Lazio.html",
-  "searchQuery": "Colosseum Rome",
-  "searchCandidates": [
-    "Colosseum (0 reviews)",
-    "Colosseum (151356 reviews)",
-    "Holiday Colosseum Rome (0 reviews)"
-  ]
+  "authorName": "<hidden in this sample>",
+  "authorUsername": "<hidden in this sample>",
+  "authorLocation": "<hidden in this sample>",
+  "authorContributions": 3,
+  "authorProfileUrl": "<hidden in this sample>",
+  "ownerResponse": null,
+  "ownerResponseDate": null,
+  "ownerResponseBy": null,
+  "placeUrl": "https://www.tripadvisor.com/Attraction_Review-g186338-d211709-Reviews-Big_Ben-London_England.html",
+  "publishedAt": "2026-12-04T22:31:27.392Z",
+  "originalLanguage": "en",
+  "isPinned": false,
+  "roomTip": null,
+  "authorId": "<hidden in this sample>",
+  "authorAvatarUrl": null,
+  "authorHelpfulVotes": 0,
+  "ownerResponseRole": null,
+  "partnerName": null,
+  "ratingValue": null,
+  "ratingRooms": null,
+  "ratingLocation": null,
+  "ratingCleanliness": null,
+  "ratingService": null,
+  "ratingSleepQuality": null,
+  "ratingFood": null,
+  "ratingAtmosphere": null
 }
 ```
-
-## Measured
-
-| Date | Inputs | Success | Results | Run time | Time per 100 |
-|---|---|---|---|---|---|
-| 4 Dec 2026 | 1 hotel (Hyatt Grand Central), max 2,000 | 2,000 / 2,000 unique, newest first | 2,000 reviews | 352 s | 17.6 s |
-| 4 Dec 2026 | 1 restaurant + 1 attraction, max 300 each | 600 / 600 unique | 600 reviews | 147 s | 24.5 s |
-| 4 Dec 2026 | 3 places, reviews of the last 60 days | 0 rows older than the date | 112 reviews, 21 page loads | 10 s | - |
-| 3 Dec 2026 | 9 URLs (5 wrong) + 40 name searches | 4 / 4 good URLs, 5 / 5 wrong URLs gave free error rows | 469 reviews + 43 place rows | 184 s | ~39 s (searches included) |
-| 4 Dec 2026 | Default input `{}`, 5 runs in a row | 5 / 5 | 20 reviews + 1 place row each | 4-25 s | - |
-
-Cost is what Apify billed us (compute, storage, proxy), 256 MB memory.
 
 ## How it compares
 
 | Actor | Price per 1,000 (Free plan) | Start fee | Runs succeeded (30 days) |
 |---|---|---|---|
-| This actor | 0.49 $ | none | new (tests: 52 of 60 runs; 7 failed loudly while Tripadvisor blocked our IPs, 1 ran out of memory, fixed) |
-| Most used alternative | 5.00 $ | 0.00005 $ | 99.9% |
-| 2nd most used alternative | 5.00 $ | 0.00005 $ | 99.7% |
-| 3rd most used alternative | 0.50 $ | none | 99.8% |
+| This actor | $0.49 | none | new (tests: 52 of 60 runs; 7 failed loudly while Tripadvisor blocked our IPs, 1 ran out of memory, fixed) |
+| Most used alternative | $5.00 | $0.00005 | 99.9% |
+| 2nd most used alternative | $5.00 | $0.00005 | 99.7% |
+| 3rd most used alternative | $0.50 | none | 99.8% |
 
 Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on the Free plan; paid plans are cheaper for everyone.
 
@@ -126,17 +102,19 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 
 | Event | Free plan price |
 |---|---|
-| Review | 0.00049 $ (0.49 $ per 1,000) |
-| Place row | 0.001 $ per place |
+| Review | $0.00049 ($0.49 per 1,000) |
+| Place row | $0.001 per place |
 
-Bronze, Silver and Gold pay less: 0.45 / 0.40 / 0.35 $ per 1,000 reviews. Not charged: error rows, wrong or redirected URLs, searches with no match, reviews skipped by your filters, reviews seen before (only-new mode), duplicates. Example: 1,000 reviews of 10 hotels with place rows = 0.50 $.
+Bronze, Silver and Gold pay less: $0.45 / $0.40 / $0.35 per 1,000 reviews. Not charged: the run start, error rows, wrong or redirected URLs, searches with no match, reviews skipped by your filters, reviews seen before (only-new mode), duplicates.
+
+Worked example: 1,000 reviews of 10 hotels with place rows = $0.50 on the Free plan.
 
 ## What it can't do
 
 - **10 languages** (en, fr, de, it, es, pt, nl, ja, sv, da). Country sites mix in machine translations: 80% of the German and 60% of the French rows of a New York hotel were translated from English. `onlyOriginalLanguage` drops them (test: 30 / 30 written in German).
 - **Name search is best-effort.** 38 / 40 test searches picked the intended place (was 29 / 40). Tripadvisor's search box did not list Katz's Delicatessen at all; "Bellagio Las Vegas" gave the Fountains of Bellagio. Check `matchedPlaceName`, or paste the URL.
 - **Tripadvisor can block for a while.** After ~900 page loads in 5 minutes the datacenter IPs were blocked for 15+ minutes; the actor then uses a direct connection. If both are blocked, the run fails with a clear message, nothing charged.
-- Newest first only. Reviewer home town is empty on 44% of reviews. No Q&A.
+- Newest first only. Reviewer home town is empty on 44% of reviews (25% in the grade test). No Q&A.
 
 ---
 Full documentation, all input options and the changelog: [https://apify.com/benchmarked/tripadvisor-reviews-scraper](https://apify.com/benchmarked/tripadvisor-reviews-scraper) · How we measure: [github.com/benchmarked-hq](https://github.com/benchmarked-hq)

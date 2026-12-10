@@ -20,7 +20,7 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"queries\": [\n    \"artificial intelligence\"\n  ],\n  \"timeRange\": \"7d\",\n  \"maxArticles\": 50\n}",
+        "jsonBody": "{}",
         "options": {
           "timeout": 300000
         }

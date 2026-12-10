@@ -20,7 +20,7 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"appIds\": [\n    \"com.whatsapp\"\n  ],\n  \"maxReviewsPerApp\": 100,\n  \"sort\": \"newest\",\n  \"language\": \"en\",\n  \"country\": \"us\",\n  \"includeAppDetails\": true\n}",
+        "jsonBody": "{}",
         "options": {
           "timeout": 300000
         }

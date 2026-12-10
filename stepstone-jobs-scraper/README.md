@@ -2,7 +2,9 @@
 
 <p><a href="https://apify.com/benchmarked/stepstone-jobs-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-stepstone-jobs-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-stepstone-jobs-scraper-light.png" alt="StepStone Jobs Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Job listings from StepStone Germany, Austria, Belgium and the Netherlands (title, company, location, dates, home office, labels and, on request, the full description with contacts and coordinates) for $0.30 per 1,000 jobs. The most used alternative charges $0.40 plus a $0.001 start fee; we charge no start fee.
+Job listings from StepStone Germany, Austria, Belgium and the Netherlands (title, company, location, dates, home office, labels and, on request, the full description with contacts and coordinates), for recruiters, sales teams and labour-market analysts: $0.30 per 1,000 jobs, against $0.40 plus a $0.001 start fee for the most used alternative, with no start fee.
+
+[![StepStone Jobs Scraper & New Jobs Monitor (DE, AT, BE, NL): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-stepstone.png?signature=yEBYoL0TYqG4GJRqjaJ5&v=2)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/stepstone-jobs-scraper](https://apify.com/benchmarked/stepstone-jobs-scraper)**
 
@@ -11,15 +13,7 @@ Job listings from StepStone Germany, Austria, Belgium and the Netherlands (title
 Input ([`input.json`](input.json)):
 
 ```json
-{
-  "keywords": [
-    "python"
-  ],
-  "location": "Berlin",
-  "radius": 30,
-  "country": "de",
-  "maxJobs": 100
-}
+{}
 ```
 
 Get your API token from Apify Console > Settings > API & Integrations, then:
@@ -46,76 +40,68 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "jobId": "14764498",
-  "jobGlobalId": "89d5e9b4-abc5-43b8-a991-043c26aee62d",
-  "title": "Backend-Softwareentwickler Python (m/w/d)",
-  "companyName": "lekker Energie GmbH",
-  "companyId": "19266",
-  "companyUrl": "https://www.stepstone.de/cmp/de/lekker-energie-gmbh-19266/jobs",
-  "companyLogo": "https://www.stepstone.de/upload_DE/logo/L/logolekker-Energie-GmbH-Berlin-19266DE.gif",
-  "location": "Berlin",
+  "jobId": "14786190",
+  "jobGlobalId": "d4e196f8-8a67-4e59-b63d-63d456b4f7ac",
+  "title": "Python & AI Software Developer (m/w/d)",
+  "companyName": "Bank11 für Privatkunden und Handel GmbH",
+  "companyId": "76561",
+  "companyUrl": "https://www.stepstone.de/cmp/de/bank11-für-privatkunden-und-handel-gmbh-76561/jobs",
+  "companyLogo": "https://www.stepstone.de/upload_DE/logo/B/logoBank11-fur-Privatkunden-und-Handel-GmbH-76561DE-2202010919.gif",
+  "location": "Neuss",
   "locations": [
-    "Berlin"
+    "Neuss"
   ],
   "postalCode": null,
-  "postedAt": "2026-12-03T10:03:10.497Z",
-  "postedAgo": "5 days ago",
-  "validUntil": "2026-12-18T09:22:55.953Z",
+  "postedAt": "2026-12-08T10:03:06.52Z",
+  "postedAgo": "2 days ago",
+  "validUntil": "2026-12-23T09:49:41.873Z",
   "salaryText": null,
   "salaryMin": null,
   "salaryMax": null,
   "salaryCurrency": null,
   "salaryPeriod": null,
-  "workFromHome": null,
-  "homeOffice": null,
+  "workFromHome": "Partial home office",
+  "homeOffice": true,
   "employmentType": null,
   "labels": [
-    "Schnelle Bewerbung"
+    "Anschreiben nicht erforderlich"
   ],
   "labelTypes": [
-    "QUICK_APPLY"
+    "NO_COVER_LETTER"
   ],
-  "quickApply": true,
-  "applyType": "stepstone",
+  "quickApply": false,
+  "applyType": null,
   "matchType": "main",
-  "snippet": "lekker Energie ist ein Energieversorger mit etwa 230 Mitarbeitenden und rund 400.000 Kund*innen. Gesucht wird ein Backend-Softwareentwickler Python (m/w/d) zur Weiterentwicklung der zentralen API-Plattform mit Python und FastAPI. Fundierte…",
-  "benefits": "Arbeite bei einer Top Company\nZum fünften Mal in Folge sind wir Top Company bei kununu – weil wir das leben, was wir versprechen: Zusammenhalt, Vertrauen und Energie, die verbindet. Überzeuge dich selbst vom lekker Spirit.\n Erwarte eine fai…",
+  "snippet": "Bank11 für Privatkunden und Handel ist ein Finanzdienstleister, der Bankprozesse durch KI-Lösungen automatisiert. Gesucht wird ein Python & AI Software Developer (m/w/d) zur Entwicklung von Microservices, APIs und KI-Services sowie zum Debu…",
+  "benefits": "- Leistungsgerechte Vergütung\n - Gleitzeitregelung und über 30 Urlaubstage\n - Angebot der betrieblichen Altersvorsorge & VL\n - Kinderbetreuungszuschuss für Eltern\n - Regelmäßige Zusammenarbeit im Büro und Möglichkeit zum mobilen Arbeiten (1…",
   "benefitsList": [
-    "Arbeite bei einer Top Company",
-    "Genieße ein Team, das Persönlichkeit lebt"
+    "Leistungsgerechte Vergütung",
+    "Gleitzeitregelung und über 30 Urlaubstage",
+    "Angebot der betrieblichen Altersvorsorge & VL"
   ],
   "isSponsored": false,
   "isTopJob": false,
   "isAnonymous": false,
   "searchRank": 1,
-  "jobUrl": "https://www.stepstone.de/stellenangebote--Backend-Softwareentwickler-Python-m-w-d-Berlin-lekker-Energie-GmbH--14764498-inline.html",
+  "jobUrl": "https://www.stepstone.de/stellenangebote--Python-AI-Software-Developer-m-w-d-Neuss-Bank11-fuer-Privatkunden-und-Handel-GmbH--14786190-inline.html",
   "country": "de",
-  "searchKeyword": "python",
-  "searchLocation": "Berlin",
-  "searchUrl": "https://www.stepstone.de/jobs/python/in-berlin?radius=30",
-  "scrapedAt": "2026-12-09T08:11:41.157Z"
+  "searchKeyword": "Python",
+  "searchLocation": null,
+  "searchUrl": "https://www.stepstone.de/jobs/python",
+  "scrapedAt": "2026-12-10T17:44:19.168Z"
 }
 ```
-
-## Measured
-
-| Tested | Inputs | Search pages blocked | Time per 100 jobs |
-|---|---|---|---|
-| 3 Dec 2026, 6 runs, 256 MB, no proxy | 86 (keywords, URLs, 4 countries, filters, wrong inputs) | 0 of 91 | 2.4 to 9 s (list), 94 s (details) |
-| 4 Dec 2026, 31 runs, 256 MB, no proxy | 9 × one search, 1,000 jobs Germany-wide, umlauts, filters, 4 countries, details, only-new | 0 of 118 | 7.7 s (list), 44 s (details) |
-
-Sample: 1,016 jobs (3 Dec), 1,275 jobs + 125 full job pages, all 125 loaded (4 Dec); stepstone.de, .at, .be, .nl.
 
 ## How it compares
 
 | Actor | Price per 1,000 (Free plan) | Start fee | Runs succeeded (30 days) |
 |---|---|---|---|
 | This actor | $0.30 | none | new (test: 100%) |
-| Most used alternative | $0.40 + $0.001 start | $0.001 | 99.5% |
-| 2nd most used alternative | $1.00 + $0.005 start | $0.005 | 98.9% |
-| 3rd most used alternative | $0.70 + $0.004 start | $0.004 | 98.9% |
+| Most used alternative | $0.40 | $0.001 | 99.5% |
+| 2nd most used alternative | $1.00 | $0.005 | 98.9% |
+| 3rd most used alternative | $0.70 | $0.004 | 98.9% |
 
-Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on the Free plan; paid plans are cheaper for everyone.
+Source: Apify Store public data, read 3 Dec 2026. Prices on the Free plan; paid plans are cheaper for everyone.
 
 ## Pricing
 
@@ -126,7 +112,7 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 
 Gold pays $0.22 per 1,000 for each. Not charged: the run start, empty searches, wrong inputs, duplicates, look-alike jobs (unless asked for), known jobs in only-new mode, failed job pages.
 
-Example: 1,000 jobs on the Free plan cost $0.30; with full details for all of them, $0.60.
+Worked example: 1,000 jobs on the Free plan cost $0.30; with full details for all of them, $0.60.
 
 ## What it can't do
 

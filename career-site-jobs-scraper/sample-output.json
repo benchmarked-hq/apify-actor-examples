@@ -22,7 +22,7 @@
     "experienceLevel": null,
     "requisitionId": "REQ52611",
     "postedAt": "2026-11-10T09:49:33.000Z",
-    "updatedAt": "2026-12-08T02:20:27.000Z",
+    "updatedAt": "2026-12-09T20:52:56.000Z",
     "salaryMin": 63000,
     "salaryMax": 73000,
     "salaryCurrency": "EUR",
@@ -33,7 +33,7 @@
     "jobUrl": "https://careers.airbnb.com/positions/8365363?gh_jid=8365363",
     "applyUrl": "https://job-boards.greenhouse.io/embed/job_app?for=airbnb&token=8365363",
     "sourceUrl": "https://boards.greenhouse.io/airbnb",
-    "scrapedAt": "2026-12-09T08:11:35.571Z"
+    "scrapedAt": "2026-12-10T16:48:15.848Z"
   },
   {
     "jobId": "8345532",
@@ -58,7 +58,7 @@
     "experienceLevel": null,
     "requisitionId": "REQ53064",
     "postedAt": "2026-11-02T08:52:24.000Z",
-    "updatedAt": "2026-12-08T02:20:27.000Z",
+    "updatedAt": "2026-12-09T20:52:56.000Z",
     "salaryMin": null,
     "salaryMax": null,
     "salaryCurrency": null,
@@ -69,6 +69,6 @@
     "jobUrl": "https://careers.airbnb.com/positions/8345532?gh_jid=8345532",
     "applyUrl": "https://job-boards.greenhouse.io/embed/job_app?for=airbnb&token=8345532",
     "sourceUrl": "https://boards.greenhouse.io/airbnb",
-    "scrapedAt": "2026-12-09T08:11:35.572Z"
+    "scrapedAt": "2026-12-10T16:48:15.849Z"
   }
 ]

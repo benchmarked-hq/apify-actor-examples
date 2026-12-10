@@ -2,7 +2,9 @@
 
 <p><a href="https://apify.com/benchmarked/website-contact-details-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-website-contact-details-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-website-contact-details-scraper-light.png" alt="Website Contact Details Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Paste a list of websites and get one row per site with its emails, phones, social profiles, contact page and address, for $1.50 per 1,000 sites where contacts are found. Sites with nothing found, failed sites and invalid inputs are free, and there is no start fee. You pay per website, not per page: the most used scraper of this kind charges $2.00 per 1,000 pages.
+Paste a list of websites and get one row per site with its emails, phones, social profiles, contact page and address, for sales teams, agencies and researchers: $1.50 per 1,000 sites where contacts are found, against $2.00 per 1,000 pages for the most used alternative, which charges per page. Failed sites and sites with nothing found are free, with no start fee.
+
+[![Website Contact Details Scraper: Emails, Phones, Socials: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-contact-details.png?signature=1jRZ49sO69DC5QZBTmu7c&v=2)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/website-contact-details-scraper](https://apify.com/benchmarked/website-contact-details-scraper)**
 
@@ -11,13 +13,7 @@ Paste a list of websites and get one row per site with its emails, phones, socia
 Input ([`input.json`](input.json)):
 
 ```json
-{
-  "websites": [
-    "apify.com",
-    "basecamp.com",
-    "bellroy.com"
-  ]
-}
+{}
 ```
 
 Get your API token from Apify Console > Settings > API & Integrations, then:
@@ -44,46 +40,45 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "input": "basecamp.com",
-  "website": "https://basecamp.com/",
-  "domain": "basecamp.com",
-  "companyName": "Basecamp",
+  "input": "https://www.cucs.org/",
+  "website": "https://www.cucs.org/",
+  "domain": "cucs.org",
+  "companyName": "CUCS",
   "status": "contacts-found",
   "email": "<hidden in this sample>",
-  "phone": null,
-  "contactPageUrl": null,
-  "contactFormFound": false,
+  "phone": "<hidden in this sample>",
+  "contactPageUrl": "https://www.cucs.org/contact/",
+  "contactFormFound": true,
   "address": null,
   "emails": [
-    "<hidden in this sample>",
-    "<hidden in this sample>",
     "<hidden in this sample>"
   ],
   "emailsDetailed": [
     {
       "email": "<hidden in this sample>",
-      "sourceUrl": "https://basecamp.com/",
+      "sourceUrl": "https://www.cucs.org/contact/",
       "type": "personal",
       "sameDomain": true
-    },
-    {
-      "email": "<hidden in this sample>",
-      "sourceUrl": "https://basecamp.com/",
-      "type": "personal",
-      "sameDomain": false
-    },
-    {
-      "email": "<hidden in this sample>",
-      "sourceUrl": "https://37signals.com/policies/privacy",
-      "type": "role",
-      "sameDomain": false
     }
   ],
-  "phones": [],
-  "linkedin": [],
-  "facebook": [],
-  "instagram": [],
-  "twitter": [],
+  "phones": [
+    "<hidden in this sample>",
+    "<hidden in this sample>"
+  ],
+  "linkedin": [
+    "https://www.linkedin.com/company/spectrumnetworks",
+    "https://www.linkedin.com/in/dawn-pinnock-84a893123",
+    "https://www.linkedin.com/company/48672"
+  ],
+  "facebook": [
+    "https://www.facebook.com/CUCSnyc"
+  ],
+  "instagram": [
+    "https://www.instagram.com/cucs_nyc"
+  ],
+  "twitter": [
+    "https://x.com/CUCSnyc"
+  ],
   "youtube": [],
   "tiktok": [],
   "pinterest": [],
@@ -91,42 +86,25 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "whatsapp": [],
   "telegram": [],
   "discord": [],
-  "siteTitle": "Basecamp",
-  "metaDescription": "Trusted by millions, Basecamp puts everything you need to get work done in one place. It’s the calm, organized way to manage projects, work with clients, and communicate company-wide.",
-  "language": "en",
+  "siteTitle": "Center for Urban Community Services | CUCS",
+  "metaDescription": "CUCS provides integrated programs that link housing, health and social services for New York City's most vulnerable people.",
+  "language": "en-US",
   "sources": {
-    "jason@basecamp.com": "https://basecamp.com/",
-    "julie.young@hey.com": "https://basecamp.com/",
-    "privacy@37signals.com": "https://37signals.com/policies/privacy"
+    "(212) 801-3300": "https://www.cucs.org/",
+    "(212) 635-2191": "https://www.cucs.org/",
+    "devcom@cucs.org": "https://www.cucs.org/contact/",
+    "https://www.linkedin.com/company/spectrumnetworks": "https://www.cucs.org/",
+    "https://www.linkedin.com/in/dawn-pinnock-84a893123": "https://www.cucs.org/",
+    "https://www.linkedin.com/company/48672": "https://www.cucs.org/",
+    "https://www.facebook.com/CUCSnyc": "https://www.cucs.org/",
+    "https://www.instagram.com/cucs_nyc": "https://www.cucs.org/",
+    "https://x.com/CUCSnyc": "https://www.cucs.org/"
   },
-  "pagesCrawled": 6,
-  "crawlSeconds": 0.7,
+  "pagesCrawled": 2,
+  "crawlSeconds": 0.6,
   "error": null
 }
 ```
-
-## Measured
-
-Apify, default settings (1024 MB, no proxy), 99 real websites (agencies, shops, blogs, law firms; US, UK, DE, RO and others) plus 10 edge inputs (dead domain, 404 page, invalid strings, duplicates).
-
-| Tested | Inputs | Sites with contacts | Time per 100 sites | Cost to you per 1,000 |
-|---|---|---|---|---|
-| 3 Dec 2026 (v0.1) | 99 real sites + 10 edge inputs | 81 of 99 (82%) | 53 s | $1.50 per 1,000 sites with contacts (about $1.23 per 1,000 sites submitted at 82%) |
-| 4 Dec 2026 (v0.2) | same 109 inputs | 80 of 99 (81%) | 33 s | same price |
-
-Old and new version started side by side on Apify (4 Dec 2026), same list: sites with an email 63 → 75, run time 72 s → 33 s. From a home connection (fewer blocks): 72 → 88 of 99.
-
-| Found (4 Dec, 146 sites that opened) | Sites |
-|---|---|
-| `email` | 87% |
-| `phone` | 55% (81% of them in +international form) |
-| `contactPageUrl` | 70% |
-| Contact form seen | 42% |
-| Postal address | 27% |
-| Company name, title, description, language | 94-97% |
-| Edge inputs handled correctly | 10 of 10 |
-
-Sites without contacts are mostly sites that block servers (HTTP 403 or 429: 9-10 of 99 on Apify, changes from run to run), dead domains, and pages built only with JavaScript.
 
 ## How it compares
 
@@ -149,7 +127,7 @@ Bronze, Silver and Gold plans pay less: on Gold it is $1.00 per 1,000 sites.
 
 Free: sites with nothing found, failed sites (403, timeout, dead domain), invalid input, duplicates. No charge per page and no start fee.
 
-Example: 1,000 sites submitted with 82% having contacts = 820 charged = about $1.23.
+Worked example: 1,000 sites submitted with 82% having contacts = 820 charged = about $1.23.
 
 ## What it can't do
 

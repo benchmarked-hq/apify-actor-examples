@@ -2,7 +2,9 @@
 
 <p><a href="https://apify.com/benchmarked/amazon-bestsellers-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-amazon-bestsellers-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-amazon-bestsellers-scraper-light.png" alt="Amazon Best Sellers Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Amazon Best Sellers and New Releases top-100 lists, with every subcategory if you want them: rank, ASIN, title, price, offer count, rating, ratings count, image and category path, plus an optional rank tracking mode that tells you what moved since the last run. It costs $0.80 per 1,000 products, against $5.90 for the most used Amazon Best Sellers scraper, with no start fee and nothing charged for failed or empty lists.
+Amazon Best Sellers and New Releases top-100 lists, with every subcategory if you want them (rank, ASIN, title, price, rating, ratings count, image, category path) and an optional rank tracker, for product researchers and sellers: $0.80 per 1,000 products, against $5.90 for the most used alternative, with no start fee.
+
+[![Amazon Best Sellers Scraper & Rank Tracker: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-amazon-bestsellers.png?signature=1tWDRIFYC7u6e8YnL27nz&v=2)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/amazon-bestsellers-scraper](https://apify.com/benchmarked/amazon-bestsellers-scraper)**
 
@@ -11,15 +13,7 @@ Amazon Best Sellers and New Releases top-100 lists, with every subcategory if yo
 Input ([`input.json`](input.json)):
 
 ```json
-{
-  "categories": [
-    "Electronics"
-  ],
-  "listTypes": [
-    "bestsellers"
-  ],
-  "maxItems": 100
-}
+{}
 ```
 
 Get your API token from Apify Console > Settings > API & Integrations, then:
@@ -47,47 +41,30 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 ```json
 {
   "rank": 1,
-  "asin": "B08JHCVHTY",
-  "title": "blink plus plan with monthly auto-renewal",
-  "price": 11.99,
-  "priceText": "$11.99",
+  "asin": "B0GX4T18J1",
+  "title": "FAOGO 990,000 RPM Cordless Leaf Blower with 2 Batteries & Charger - Electric Handheld Blower, Lightweight, Double Run Time for Lawn, Yard, Patio, Garden Cleaning Green 1",
+  "price": 75.99,
+  "priceText": "$75.99",
   "currency": "USD",
   "offersCount": null,
-  "rating": 4.4,
-  "ratingsCount": 282566,
-  "image": "https://images-na.ssl-images-amazon.com/images/I/31YHGbJsldL.png",
-  "url": "https://www.amazon.com/dp/B08JHCVHTY",
-  "listType": "bestsellers",
-  "listTypeName": "Best Sellers",
-  "categoryName": "Electronics",
-  "categoryPath": "Electronics",
+  "rating": 4.7,
+  "ratingsCount": 1065,
+  "image": "https://images-na.ssl-images-amazon.com/images/I/71ced3J5uHL.jpg",
+  "url": "https://www.amazon.com/dp/B0GX4T18J1",
+  "listType": "new-releases",
+  "listTypeName": "New Releases",
+  "categoryName": "Home & Kitchen",
+  "categoryPath": "Home & Kitchen",
   "categoryBreadcrumbs": [
-    "Electronics"
+    "Home & Kitchen"
   ],
-  "categoryId": "electronics",
-  "categoryUrl": "https://www.amazon.com/gp/bestsellers/electronics",
+  "categoryId": "home-garden",
+  "categoryUrl": "https://www.amazon.com/gp/new-releases/home-garden",
   "marketplace": "amazon.com",
-  "input": "Electronics",
-  "scrapedAt": "2026-12-09T08:11:58+00:00"
+  "input": "https://www.amazon.com/gp/new-releases/home-garden",
+  "scrapedAt": "2026-12-10T16:43:18+00:00"
 }
 ```
-
-## Measured
-
-Measured on our own Apify runs, 3-4 Dec 2026 (Apify datacenter proxy, 256 MB, default settings).
-
-| What | Result |
-|---|---|
-| Inputs tested | 99 inputs in 3 runs on 3 Dec, 9 test runs on 4 Dec |
-| amazon.com Best Sellers and New Releases lists | 38 of 39 lists returned products (97%); the other one Amazon itself showed empty. 0 blocked |
-| Full top 100 per list | 5 departments x 100 on 4 Dec: 500 of 500, ranks 1-100 on every list |
-| Other marketplaces (4 Dec) | .co.uk, .de, .fr, .ca, .in: 15 of 15 lists returned products (3 per site) |
-| Movers & Shakers, Most Wished For, Gift Ideas | 0 of 6 lists had products on 4 Dec: Amazon shows these empty to logged-out visitors (free rows) |
-| Subcategories (depth 1 from Electronics) | the department + 18 sub-lists = 19 lists in 13.8 s |
-| Wrong inputs handled as free error rows | 8 of 8 (product URL, Google URL, amazon.xyz, plain text, 2 unknown names, fake node ID, Any Department page) |
-| Time per 100 products | about 5-6 s inside the run (500 products in 26 s); default input (100 products) 9-29 s in total |
-
-Fields filled (950 products, 4 Dec, 6 marketplaces): rank, ASIN, title, image, URL, rating, ratings count, category path, breadcrumbs and ID, list type 100%; price and currency 98.8% (was 91.7%: "N offers from" prices are now read); offersCount 18.8% (only cards that say "N offers from").
 
 ## How it compares
 
@@ -110,7 +87,7 @@ Bronze, Silver and Gold plans pay less: Gold is $0.40 per 1,000 products.
 
 Free: run start, wrong inputs, categories not found, lists Amazon shows empty, blocked pages, all filters (list type, depth, limits).
 
-Example: one full top-100 list = 100 products = $0.08 on the Free plan, $0.04 on Gold.
+Worked example: one full top-100 list = 100 products = $0.08 on the Free plan, $0.04 on Gold.
 
 ## What it can't do
 

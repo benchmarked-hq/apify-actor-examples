@@ -20,7 +20,7 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"startUrls\": [\n    {\n      \"url\": \"https://www.tripadvisor.com/Hotel_Review-g60763-d93450-Reviews-Hyatt_Grand_Central_New_York-New_York_City_New_York.html\"\n    }\n  ],\n  \"maxReviewsPerPlace\": 20\n}",
+        "jsonBody": "{}",
         "options": {
           "timeout": 300000
         }

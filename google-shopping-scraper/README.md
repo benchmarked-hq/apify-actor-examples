@@ -2,7 +2,9 @@
 
 <p><a href="https://apify.com/benchmarked/google-shopping-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-google-shopping-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-google-shopping-scraper-light.png" alt="Google Shopping Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Google Shopping products for any search and country: price, old price, seller, rating, reviews, delivery, brand and image. It costs $1.50 per 1,000 products plus $0.006 per results page (about $1.62 per 1,000 at 100 products per query), against $3.50 for the most used Google Shopping scraper. An optional add-on returns every seller with shipping and total price.
+Google Shopping products for any search and country, with price, old price, seller, rating, reviews, delivery, brand and image, for repricing teams, shops and market researchers: $1.50 per 1,000 products plus $0.006 per results page (about $1.62 per 1,000 at 100 products per query), against $3.50 for the most used alternative, with no start fee.
+
+[![Google Shopping Scraper & Price Tracker: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-google-shopping.png?signature=vnHGKbcdLQqDPAqzkb8h&v=2)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/google-shopping-scraper](https://apify.com/benchmarked/google-shopping-scraper)**
 
@@ -11,14 +13,7 @@ Google Shopping products for any search and country: price, old price, seller, r
 Input ([`input.json`](input.json)):
 
 ```json
-{
-  "queries": [
-    "wireless earbuds"
-  ],
-  "maxProductsPerQuery": 20,
-  "country": "us",
-  "language": "en"
-}
+{}
 ```
 
 Get your API token from Apify Console > Settings > API & Integrations, then:
@@ -45,48 +40,39 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "query": "wireless earbuds",
+  "query": "running",
   "position": 1,
-  "title": "JBL Vibe Beam 2 Noise Cancelling True Wireless Earbuds",
-  "price": 39.99,
+  "title": "New Balance Men's AC Runner",
+  "price": 115.49,
   "currency": "USD",
-  "priceText": "$39.99",
-  "oldPrice": 65,
-  "discountPercent": 38,
-  "merchant": "Target",
+  "priceText": "$115.49",
+  "oldPrice": 150,
+  "discountPercent": 23,
+  "merchant": "New Balance",
   "moreSellers": true,
-  "rating": 4.2,
-  "reviews": 1900,
-  "delivery": "Free delivery",
-  "freeDelivery": true,
-  "returns": null,
+  "rating": 4.6,
+  "reviews": 153,
+  "delivery": null,
+  "freeDelivery": null,
+  "freeDeliveryMinimum": null,
+  "returns": "60-day returns",
   "badges": [
-    "38% OFF"
+    "23% OFF"
   ],
   "condition": null,
-  "brand": "JBL",
-  "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTxk4D_LlWLl4n-ponPRc2ihvXVxc8LIg5CGbLCdzmKDbN8zVii50zLQ0tUpH6TwjuCdY2RS3wRw93no9--JdlU6yG_udswoQ",
-  "productId": "14235786926050003144",
-  "catalogId": "1749519698216963169",
-  "offerId": "17150769192943218458",
-  "groupId": "5295866786049939613",
+  "brand": "New Balance",
+  "thumbnail": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQnDcDjAQ6Bo3fQJz13dIXgW6IaSjI0zdLxu9qrhuE86w7DiHiiFx3xApHJQwSvcDaCCx92OCSRU-ez0AXhlydQZ8F1F24yJg",
+  "productId": "1445988166501514431",
+  "catalogId": "14028704990658368411",
+  "offerId": "1533474513965017763",
+  "groupId": "4048319781430128872",
   "googlePosition": 1,
-  "productUrl": "https://www.google.com/search?ibp=oshop&q=JBL+Vibe+Beam+2+Noise+Cancelling+True+Wireless+Earbuds&prds=catalogid:1749519698216963169,gpcid:5295866786049939613,headlineOfferDocid:17150769192943218458,productDocid:14235786926050003144,pvt:hg,p…",
+  "productUrl": "https://www.google.com/search?ibp=oshop&q=New+Balance+Men%27s+AC+Runner&prds=catalogid:14028704990658368411,gpcid:4048319781430128872,headlineOfferDocid:1533474513965017763,productDocid:1445988166501514431,pvt:a,pvo:3,rds:PC_404831978143012…",
   "country": "us",
   "language": "en",
-  "scrapedAt": "2026-12-09T19:19:08Z"
+  "scrapedAt": "2026-12-10T17:13:20Z"
 }
 ```
-
-## Measured
-
-| Tested | Inputs | Success | Time per 100 products | Cost to you per 1,000 products |
-|---|---|---|---|---|
-| 3 Dec 2026 | 20 queries in 8 runs (US, Germany; 1-100 products each, filters, a nonsense query) | 20 of 20 queries; 65 of 65 pages on the first try | ~13 s (269 in 35 s) | ~$1.62 at ~100 products per query |
-| 3 Dec 2026 | All sellers add-on: 13 products (8 US, 5 Germany) | US 8 of 8 with sellers, Germany 2 of 5 | ~5-8 min (8 products in 37 s) | + $10.00 per 1,000 products with sellers |
-| 4 Dec 2026 | 12 queries in 6 runs (US, UK, Germany; 60-100 products each; price range and both price sorts) | 6 of 6 runs, 12 of 12 queries; 29 of 29 pages on the first try, 0 blocked | ~20 s (817 products in 163 s of run time) | ~$1.70 at 60 products per query |
-
-Sample: 817 product rows (4 Dec). Fill rate: title, price, currency, seller, product id, position 100%; image 98%; brand 88%; rating and reviews 80%; returns 59%; delivery and free-delivery flag 50% (US and UK 70%, Germany 0%: Google shows no delivery line there); old price and discount 31%; badges 25%; condition 3%.
 
 ## How it compares
 
@@ -120,7 +106,7 @@ A run of 60 products from one query charges 60 `product` + 2 `search-page` event
 - A nonsense query still returns products: Google shows related items.
 - Sort and price range work on the products Google returns for the query (up to ~100), not on all of Google Shopping.
 - All sellers: about 3-5 sellers per product; the "More stores" list is not loaded. In Germany only 2 of 5 products had sellers matched (Google often opens a similar product there, which we drop rather than return wrong sellers); outside the US expect fewer. Unmatched products are not charged for the add-on.
-- Price tracking follows a search, and Google reshuffles it between runs, so some rows are `new` every run (see Price tracking mode).
+- Price tracking follows a search, and Google reshuffles it between runs, so some rows are `new` every run (see Use cases).
 - Reviews are Google's rounded numbers (11K = 11000).
 - It depends on Apify's Google SERP proxy rendering the page.
 

@@ -2,7 +2,9 @@
 
 <p><a href="https://apify.com/benchmarked/indeed-jobs-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-indeed-jobs-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-indeed-jobs-scraper-light.png" alt="Indeed Jobs Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Indeed jobs from 58 country sites with salary min/max, company rating, job type, remote flag and full description, for $0.08 per 1,000 jobs ($0.05 on Gold): 20% under the most used alternative, no start fee.
+Indeed jobs from 58 country sites with salary min/max, company rating, job type, remote flag and full description, for recruiters, job boards and salary analysts: $0.08 per 1,000 jobs ($0.05 on Gold), against $0.10 plus a start fee for the most used alternative, with no start fee.
+
+[![Indeed Jobs Scraper: New Jobs Only + Salary Stats: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-indeed.png?signature=m4txxkVzzSIE85Sorpf5&v=2)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/indeed-jobs-scraper](https://apify.com/benchmarked/indeed-jobs-scraper)**
 
@@ -11,12 +13,7 @@ Indeed jobs from 58 country sites with salary min/max, company rating, job type,
 Input ([`input.json`](input.json)):
 
 ```json
-{
-  "keywords": "software engineer",
-  "location": "New York, NY",
-  "country": "us",
-  "maxJobsPerSearch": 100
-}
+{}
 ```
 
 Get your API token from Apify Console > Settings > API & Integrations, then:
@@ -43,92 +40,77 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "jobKey": "177a2f345faeafd5",
-  "title": "Software Engineer I",
-  "company": "Indeed",
-  "companyRating": 4.2,
-  "companyReviewCount": 1796,
-  "companyUrl": "https://www.indeed.com/cmp/Indeed",
+  "jobKey": "2a6952813f754b06",
+  "title": "Software Engineering",
+  "company": "Valve Corporation",
+  "companyRating": 4.4,
+  "companyReviewCount": 5,
+  "companyUrl": "https://www.indeed.com/cmp/Valve-Corporation",
   "companyIndustry": null,
-  "companySize": "10,000+",
-  "companyRevenue": "$1B to $5B (USD)",
-  "companyWebsite": "https://www.indeed.com",
-  "companyLogo": "https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/ff794fb897747bee7ebc1325d4b7a7da",
-  "location": "Austin, TX",
-  "city": "Austin",
-  "region": "TX",
+  "companySize": "201 to 500",
+  "companyRevenue": "$25M to $100M (USD)",
+  "companyWebsite": "http://www.valvesoftware.com",
+  "companyLogo": null,
+  "location": "Bellevue, WA",
+  "city": "Bellevue",
+  "region": "WA",
   "postalCode": null,
   "countryCode": "US",
-  "latitude": 30.26715,
-  "longitude": -97.74306,
-  "salaryText": "USD 94,000 - 142,000 per year",
-  "salaryMin": 94000,
-  "salaryMax": 142000,
-  "salaryCurrency": "USD",
-  "salaryPeriod": "year",
-  "salaryIsEstimate": false,
-  "salaryYearlyMin": 94000,
-  "jobTypes": [
-    "Full-time"
-  ],
+  "latitude": 47.61038,
+  "longitude": -122.20068,
+  "salaryText": null,
+  "salaryMin": null,
+  "salaryMax": null,
+  "salaryCurrency": null,
+  "salaryPeriod": null,
+  "salaryIsEstimate": null,
+  "salaryYearlyMin": null,
+  "jobTypes": [],
   "remote": false,
-  "postedAt": "2026-09-15T13:03:11Z",
-  "firstPublishedAt": "2026-09-15T05:00:00Z",
-  "snippet": "Our Mission As the world’s number 1 job site*, our mission is to help people get jobs. We strive to cultivate an inclusive and accessible workplace where all people feel comfortable being themselves. We're looking to grow our teams with mor…",
+  "postedAt": "2026-02-26T21:00:22Z",
+  "firstPublishedAt": "2019-04-24T05:00:00Z",
+  "snippet": "We’re always looking to add talented individuals to our team. We are looking for highly skilled people to contribute to our collaborative, multi-disciplinary teams. Your talent and experience may be just what we need. If you have an entrepr…",
   "attributes": [
-    "Paid parental leave",
-    "Open paid time off",
-    "Quarterly bonus"
+    "Health insurance",
+    "Adoption assistance",
+    "Family leave"
   ],
   "occupations": [
     "Software Development Occupations",
     "Technology Occupations",
     "Software Development & Architecture Occupations"
   ],
-  "url": "https://www.indeed.com/viewjob?jk=177a2f345faeafd5",
-  "applyUrl": "https://careers-indeed.icims.com/jobs/47845/job",
-  "searchKeywords": "software engineer",
-  "searchLocation": "Austin, TX",
+  "url": "https://www.indeed.com/viewjob?jk=2a6952813f754b06",
+  "applyUrl": "https://www.valvesoftware.com/en/jobs?job_id=57",
+  "searchKeywords": "software",
+  "searchLocation": "",
   "searchCountry": "us",
   "workSetting": null,
   "hybrid": false,
   "experienceLevel": "Entry level",
   "benefits": [
-    "Paid parental leave",
-    "Open paid time off",
-    "Quarterly bonus"
+    "Health insurance",
+    "401(k) matching",
+    "Flexible schedule"
   ],
-  "easyApply": true,
-  "urgentlyHiring": true,
+  "easyApply": false,
+  "urgentlyHiring": false,
   "highVolumeHiring": false,
   "expired": false,
   "expiresAt": null,
-  "postedAtTimestamp": 1789477391087,
+  "postedAtTimestamp": 1772139622718,
   "normalizedTitle": "software engineer",
   "language": "en",
-  "jobSource": "Indeed",
+  "jobSource": "Valve Software",
   "countryName": "United States",
   "streetAddress": null,
-  "companyId": "a718462517070ed0",
-  "companyDescription": "We help people get jobs.",
-  "companyCeo": "Hisayuki \"Deko\" Idekoba",
-  "companyHeadquarters": "Austin, TX",
-  "description": "Our Mission\n\nAs the world’s number 1 job site*, our mission is to help people get jobs. We strive to cultivate an inclusive and accessible workplace where all people feel comfortable being themselves. We're looking to grow our teams with mo…"
+  "companyId": "be36e9e96cb43427",
+  "companyDescription": null,
+  "companyCeo": null,
+  "companyHeadquarters": "Bellevue, WA",
+  "description": "We’re always looking to add talented individuals to our team.\n\nWe are looking for highly skilled people to contribute to our collaborative, multi-disciplinary teams. Your talent and experience may be just what we need.\n\nIf you have an entre…"
 }
 ```
-
-## Measured
-
-Runs on Apify, 256 MB memory, Apify datacenter proxy.
-
-| Tested | Input | Searches answered | Jobs | Run time | Time per 100 jobs | Cost to you per 1,000 |
-|---|---|---|---|---|---|---|
-| 3 Dec 2026 | 3 New York keywords, 6 URLs (UK, DE, IN, CA, US, nonsense word), 1 Google URL | 9 / 9 (100%) | 737 | 46 s | 6.2 s | $0.08 |
-| 3 Dec 2026 | "engineer" on all 58 country sites, 6 more URLs | 62 / 62 (100%) | 1,229 | 80 s | 6.5 s | $0.08 |
-| 3 Dec 2026 | Filters: last 3 or 7 days, full-time, remote, min 40,000 a year | 4 / 4 (100%) | 203 | 39 s | 19 s (most filtered out) | $0.08 |
-| 4 Dec 2026 | 13 runs: UK / DE / IN, overlapping keywords, last 3 days, 300 and 1,000 per search, only-new | 19 / 19 (100%) | 3,076 | 3 to 69 s | 5.8 s | $0.08 |
-
-Sample: 94 searches, 5,245 jobs; wrong inputs gave free error rows.
 
 ## How it compares
 

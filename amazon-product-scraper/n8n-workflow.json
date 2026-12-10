@@ -20,7 +20,7 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"searchKeywords\": [\n    \"wireless earbuds\"\n  ],\n  \"marketplace\": \"com\",\n  \"maxItems\": 10\n}",
+        "jsonBody": "{}",
         "options": {
           "timeout": 300000
         }

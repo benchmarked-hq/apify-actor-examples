@@ -20,7 +20,7 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"store\": \"all\",\n  \"searchTerms\": [\n    \"milk\"\n  ],\n  \"maxItemsPerSearch\": 50\n}",
+        "jsonBody": "{}",
         "options": {
           "timeout": 300000
         }

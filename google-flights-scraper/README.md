@@ -2,7 +2,9 @@
 
 <p><a href="https://apify.com/benchmarked/google-flights-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-google-flights-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-google-flights-scraper-light.png" alt="Google Flights Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Get every itinerary Google Flights shows for a route and date: price, airlines, flight numbers, times, stops, layovers, aircraft, CO2 and a booking link, for $0.50 per 1,000 flights. That is half the $1.00 of the most used comparable scraper, with no start fee. Flights without a price, failed pages and wrong inputs are free.
+Every itinerary Google Flights shows for a route and date, with price, airlines, flight numbers, times, stops, layovers, aircraft, CO2 and a booking link, for travel agencies, deal sites and fare watchers: $0.50 per 1,000 flights, against $1.00 for the most used alternative, with no start fee. Flights without a price, failed pages and wrong inputs are free.
+
+[![Google Flights Scraper & Fare Tracker (Date Ranges): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-google-flights.png?signature=1gBqWkawjDNtowN6B5N6W&v=2)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/google-flights-scraper](https://apify.com/benchmarked/google-flights-scraper)**
 
@@ -11,15 +13,7 @@ Get every itinerary Google Flights shows for a route and date: price, airlines, 
 Input ([`input.json`](input.json)):
 
 ```json
-{
-  "origin": "AMS",
-  "destination": "BCN",
-  "departureDate": "2027-02-04",
-  "dateRangeEnd": "2027-02-10",
-  "dateRangeMode": "allFlights",
-  "stops": "nonstop",
-  "currency": "EUR"
-}
+{}
 ```
 
 Get your API token from Apify Console > Settings > API & Integrations, then:
@@ -47,89 +41,93 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 ```json
 {
   "type": "flight",
+  "origin": "LHR,LGW,STN,LTN,LCY,SEN",
+  "destination": "AMS",
+  "tripType": "one_way",
+  "cabinClass": "economy",
   "rank": 1,
   "bestFlight": true,
-  "price": 310,
+  "price": 41,
   "airlines": [
-    "Virgin Atlantic"
+    "easyJet"
   ],
   "flightNumbers": [
-    "VS26"
+    "U25707"
   ],
-  "departure": "2027-01-20T08:00",
-  "arrival": "2027-01-20T20:10",
-  "from": "JFK",
-  "to": "LHR",
+  "departure": "2027-01-09T07:50",
+  "arrival": "2027-01-09T09:50",
+  "from": "SEN",
+  "to": "AMS",
   "arrivalDayOffset": 0,
-  "durationMinutes": 430,
+  "durationMinutes": 60,
   "stops": 0,
   "layovers": [],
-  "co2Grams": 444000,
-  "co2TypicalGrams": 474000,
-  "co2DiffPercent": -6,
+  "co2Grams": 56000,
+  "co2TypicalGrams": 63000,
+  "co2DiffPercent": -11,
   "selfTransfer": null,
   "legs": [
     {
-      "from": "JFK",
-      "fromName": "John F. Kennedy International Airport",
-      "to": "LHR",
-      "toName": "Heathrow Airport",
-      "departure": "2027-01-20T08:00",
-      "arrival": "2027-01-20T20:10",
-      "durationMinutes": 430,
-      "airlineCode": "VS",
-      "flightNumber": "VS26",
-      "airline": "Virgin Atlantic",
+      "from": "SEN",
+      "fromName": "London Southend Airport",
+      "to": "AMS",
+      "toName": "Amsterdam Airport Schiphol",
+      "departure": "2027-01-09T07:50",
+      "arrival": "2027-01-09T09:50",
+      "durationMinutes": 60,
+      "airlineCode": "U2",
+      "flightNumber": "U25707",
+      "airline": "easyJet",
       "operatedBy": null,
-      "aircraft": "Airbus A330-900neo",
-      "legroom": "31 in"
+      "aircraft": "Airbus A320",
+      "legroom": null
     }
   ],
-  "firstAirline": "Virgin Atlantic",
-  "lastAirline": "Virgin Atlantic",
+  "firstAirline": "easyJet",
+  "lastAirline": "easyJet",
   "stopAirports": "",
   "layoverMinutesTotal": 0,
   "overnightLayover": false,
   "airportChange": false,
-  "co2Kg": 444,
-  "co2TypicalKg": 474,
-  "carryOnIncluded": true,
+  "co2Kg": 56,
+  "co2TypicalKg": 63,
+  "carryOnIncluded": false,
   "priceCurrency": "USD",
-  "aircraft": "Airbus A330-900neo",
+  "aircraft": "Airbus A320",
   "segments": [
     {
-      "from": "JFK",
-      "fromName": "John F. Kennedy International Airport",
-      "to": "LHR",
-      "toName": "Heathrow Airport",
-      "departure": "2027-01-20T08:00",
-      "arrival": "2027-01-20T20:10",
-      "durationMinutes": 430,
-      "airlineCode": "VS",
-      "flightNumber": "VS26",
-      "airline": "Virgin Atlantic",
+      "from": "SEN",
+      "fromName": "London Southend Airport",
+      "to": "AMS",
+      "toName": "Amsterdam Airport Schiphol",
+      "departure": "2027-01-09T07:50",
+      "arrival": "2027-01-09T09:50",
+      "durationMinutes": 60,
+      "airlineCode": "U2",
+      "flightNumber": "U25707",
+      "airline": "easyJet",
       "operatedBy": null,
-      "aircraft": "Airbus A330-900neo",
-      "legroom": "31 in",
-      "legroomInches": 31,
-      "wifi": "paid",
-      "power": "plug_and_usb",
-      "co2Grams": 443883
+      "aircraft": "Airbus A320",
+      "legroom": null,
+      "legroomInches": null,
+      "wifi": null,
+      "power": null,
+      "co2Grams": 56272
     }
   ],
   "priceType": "one_way",
   "currency": "USD",
   "priceLevel": "typical",
-  "typicalPriceLow": 205,
-  "typicalPriceHigh": 315,
-  "bookingUrl": "https://www.google.com/travel/flights/booking?tfs=CBwQAho-EgoyMDI3LTAxLTIwIh4KA0pGSxIKMjAyNy0wMS0yMBoDTEhSKgJWUzICMjZqBwgBEgNKRktyBwgBEgNMSFJAAUgBcAGCAQsI____________AZgBAg&hl=en&curr=USD",
-  "googleFlightsUrl": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTIwagcIARIDSkZLcgcIARIDTEhSQAFIAXABmAEC&hl=en&gl=US&curr=USD",
-  "departureDate": "2027-01-20",
+  "typicalPriceLow": 25,
+  "typicalPriceHigh": 55,
+  "bookingUrl": "https://www.google.com/travel/flights/booking?tfs=CBwQAhpAEgoyMDI3LTAxLTA5IiAKA1NFThIKMjAyNy0wMS0wORoDQU1TKgJVMjIENTcwN2oHCAESA1NFTnIHCAESA0FNU0ABSAFwAYIBCwj___________8BmAEC&hl=en&curr=USD",
+  "googleFlightsUrl": "https://www.google.com/travel/flights/search?tfs=CBwQAhpLEgoyMDI3LTAxLTA5agcIARIDTEhSagcIARIDTEdXagcIARIDU1ROagcIARIDTFROagcIARIDTENZagcIARIDU0VOcgcIARIDQU1TQAFIAXABmAEC&hl=en&gl=US&curr=USD",
+  "departureDate": "2027-01-09",
   "returnDate": null,
   "search": {
-    "origin": "JFK",
-    "destination": "LHR",
-    "departureDate": "2027-01-20",
+    "origin": "LHR,LGW,STN,LTN,LCY,SEN",
+    "destination": "AMS",
+    "departureDate": "2027-01-09",
     "returnDate": null,
     "tripType": "one_way",
     "cabinClass": "economy",
@@ -139,17 +137,10 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "infantsInSeat": 0,
     "stopsFilter": "any"
   },
-  "searchIndex": 0,
-  "scrapedAt": "2026-12-09T08:12:17.567789Z"
+  "searchIndex": 4,
+  "scrapedAt": "2026-12-10T17:51:27.545570Z"
 }
 ```
-
-## Measured
-
-| Tested | Inputs | Success | Time | Cost to you |
-|---|---|---|---|---|
-| 3 Dec 2026, Apify datacenter proxy, 256 MB | 100 mixed inputs: 84 route searches (one-way, round trip, 4 cabins, nonstop, families, 5 currencies), 5 date grids, 11 wrong inputs | 115 of 115 pages loaded (4 after a retry). 77 of 84 searches returned flights; the other 7 have none on Google either (e.g. premium economy on short routes). 25 of 25 date prices. Wrong inputs stopped with a message, free | 95 s (1,173 rows) | $0.50 per 1,000 flights |
-| 4 Dec 2026, same setup | 19 searches: round trips, an 8-day nonstop date range, EUR, 5 filters | 19 of 19 answered, 346 priced flights + 8 date prices; every filter 100% matching | 24 s | $0.50 per 1,000 flights |
 
 ## How it compares
 

@@ -1,116 +1,120 @@
 [
   {
-    "id": "1726260032744677789",
-    "name": "Lisbon Heart Pulse Stays",
-    "title": "Apartment in Lisbon",
-    "roomType": "Apartment",
-    "area": "Lisbon",
-    "rating": 4.95,
-    "reviewsCount": 40,
+    "id": "1715771757335222794",
+    "name": "Villa Dorothea",
+    "title": "Villa Dorothea",
+    "roomType": null,
+    "area": null,
+    "rating": 4.98,
+    "reviewsCount": 43,
     "isNew": false,
-    "priceShown": "$332",
+    "priceShown": "$545",
     "priceQualifier": "for 2 nights",
-    "pricePerNight": 166,
-    "totalPrice": 332,
-    "nightlyRate": 165.68,
+    "pricePerNight": 272.5,
+    "totalPrice": 545,
+    "nightlyRate": 272.27,
     "originalPrice": null,
     "discount": null,
     "discountPct": null,
     "priceBreakdown": [
       {
-        "label": "2 nights x $165.68",
-        "amount": 331.36
+        "label": "2 nights x $272.27",
+        "amount": 544.54
       }
     ],
     "priceNote": null,
     "currency": "USD",
-    "checkIn": "2026-12-30",
-    "checkOut": "2027-01-01",
+    "checkIn": "2026-12-31",
+    "checkOut": "2027-01-02",
     "nights": 2,
     "adults": 2,
     "bedrooms": null,
-    "beds": 1,
-    "bathrooms": 1,
-    "roomsText": "1 double bed · 1 bath",
-    "latitude": 38.7138,
-    "longitude": -9.1439,
+    "beds": null,
+    "bathrooms": null,
+    "roomsText": null,
+    "latitude": 38.7093,
+    "longitude": -9.1577,
     "isSuperhost": false,
-    "isGuestFavorite": true,
+    "isGuestFavorite": false,
     "freeCancellation": true,
     "payNothingUpfront": true,
     "badges": [
-      "Guest favorite"
+      "Featured hotel"
     ],
     "badgeTypes": [
-      "GUEST_FAVORITE"
+      "FEATURED_HOTEL"
     ],
     "nameLanguage": "en",
-    "thumbnail": "https://a0.muscache.com/im/pictures/airflow/Hosting-1726260032744677789/original/541ade30-349b-4b87-be5c-56bf2b590c6e.jpg",
+    "thumbnail": "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1706549732212193201/original/985f680a-9c12-4ef8-af6e-fe1874647b9b.jpeg",
     "photos": [
-      "https://a0.muscache.com/im/pictures/airflow/Hosting-1726260032744677789/original/541ade30-349b-4b87-be5c-56bf2b590c6e.jpg",
-      "https://a0.muscache.com/im/pictures/airflow/Hosting-1726260032744677789/original/984b03c4-4278-41f2-961e-5925db9ee6a3.jpg",
-      "https://a0.muscache.com/im/pictures/airflow/Hosting-1726260032744677789/original/670e4cf3-c01d-4df9-80e2-022671d43252.jpg"
+      "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1706549732212193201/original/985f680a-9c12-4ef8-af6e-fe1874647b9b.jpeg",
+      "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1706549732212193201/original/69ea1183-6789-4612-bba3-f923fc08fbb4.png",
+      "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1706549732212193201/original/f454541b-9cf9-487e-bff0-1f92f06ff262.png"
     ],
-    "url": "https://www.airbnb.com/rooms/1726260032744677789?check_in=2026-12-30&check_out=2027-01-01&adults=2",
+    "url": "https://www.airbnb.com/rooms/1715771757335222794?check_in=2026-12-31&check_out=2027-01-02&adults=2",
     "searchQuery": "Lisbon",
-    "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2026-12-30&checkout=2027-01-01&adults=2&currency=USD&locale=en&query=Lisbon",
+    "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2026-12-31&checkout=2027-01-02&adults=2&currency=USD&locale=en&query=Lisbon",
     "matchedLocation": "Lisbon, Portugal",
     "position": 1,
-    "scrapedAt": "2026-12-09T05:36:29+00:00"
+    "scrapedAt": "2026-12-10T16:46:47+00:00"
   },
   {
-    "id": "4182671",
-    "name": "BICYCLE APARTMENT - BY MAYORAL",
+    "id": "16951897",
+    "name": "Alfama Photography House 3",
     "title": "Apartment in Lisbon",
     "roomType": "Apartment",
     "area": "Lisbon",
-    "rating": 4.76,
-    "reviewsCount": 707,
+    "rating": 4.95,
+    "reviewsCount": 382,
     "isNew": false,
-    "priceShown": "$298",
+    "priceShown": "$326",
     "priceQualifier": "for 2 nights",
-    "pricePerNight": 149,
-    "totalPrice": 298,
-    "nightlyRate": 148.84,
-    "originalPrice": 378,
-    "discount": 80,
-    "discountPct": 21.2,
+    "pricePerNight": 163,
+    "totalPrice": 326,
+    "nightlyRate": 162.87,
+    "originalPrice": 404,
+    "discount": 78,
+    "discountPct": 19.3,
     "priceBreakdown": [
       {
-        "label": "2 nights x $148.84",
-        "amount": 297.68
+        "label": "2 nights x $162.87",
+        "amount": 325.74
       }
     ],
-    "priceNote": "Alexandre recently lowered the price for these dates (from the average rate for the past 60 nights).",
+    "priceNote": "Maria João & Filipe recently lowered the price for these dates (from the average rate for the past 60 nights).",
     "currency": "USD",
-    "checkIn": "2026-12-30",
-    "checkOut": "2027-01-01",
+    "checkIn": "2026-12-31",
+    "checkOut": "2027-01-02",
     "nights": 2,
     "adults": 2,
     "bedrooms": 1,
     "beds": 1,
     "bathrooms": 1,
     "roomsText": "1 bedroom · 1 double bed · 1 bath",
-    "latitude": 38.70946,
-    "longitude": -9.1283,
+    "latitude": 38.71178,
+    "longitude": -9.12838,
     "isSuperhost": false,
-    "isGuestFavorite": false,
-    "freeCancellation": true,
-    "payNothingUpfront": true,
-    "badges": [],
-    "badgeTypes": [],
-    "nameLanguage": "en",
-    "thumbnail": "https://a0.muscache.com/im/pictures/53170113/07f3afeb_original.jpg",
-    "photos": [
-      "https://a0.muscache.com/im/pictures/53170113/07f3afeb_original.jpg",
-      "https://a0.muscache.com/im/pictures/53169972/27ff2326_original.jpg",
-      "https://a0.muscache.com/im/pictures/53170043/fca168e8_original.jpg"
+    "isGuestFavorite": true,
+    "freeCancellation": false,
+    "payNothingUpfront": false,
+    "badges": [
+      "Guest favorite"
     ],
-    "url": "https://www.airbnb.com/rooms/4182671?check_in=2026-12-30&check_out=2027-01-01&adults=2",
+    "badgeTypes": [
+      "TOP_X_GUEST_FAVORITE"
+    ],
+    "nameLanguage": "en",
+    "thumbnail": "https://a0.muscache.com/im/pictures/miso/Hosting-16951897/original/4804c04c-2438-4a37-93f2-67d5a55f19b5.jpeg",
+    "photos": [
+      "https://a0.muscache.com/im/pictures/miso/Hosting-16951897/original/4804c04c-2438-4a37-93f2-67d5a55f19b5.jpeg",
+      "https://a0.muscache.com/im/pictures/miso/Hosting-16951897/original/bb26e781-b15a-4161-bf57-83c91c47310c.jpeg",
+      "https://a0.muscache.com/im/pictures/miso/Hosting-16951897/original/5ce0df13-5081-4895-9fab-064fbc2c1f1e.jpeg"
+    ],
+    "url": "https://www.airbnb.com/rooms/16951897?check_in=2026-12-31&check_out=2027-01-02&adults=2",
     "searchQuery": "Lisbon",
-    "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2026-12-30&checkout=2027-01-01&adults=2&currency=USD&locale=en&query=Lisbon",
+    "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2026-12-31&checkout=2027-01-02&adults=2&currency=USD&locale=en&query=Lisbon",
     "matchedLocation": "Lisbon, Portugal",
     "position": 2,
-    "scrapedAt": "2026-12-09T05:36:29+00:00"
+    "scrapedAt": "2026-12-10T16:46:47+00:00"
   }
 ]

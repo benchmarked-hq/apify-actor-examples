@@ -20,7 +20,7 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"startUrls\": [\n    \"https://www.capterra.com/p/135003/Slack/\"\n  ],\n  \"maxReviewsPerProduct\": 20,\n  \"sort\": \"most_recent\"\n}",
+        "jsonBody": "{}",
         "options": {
           "timeout": 300000
         }

@@ -2,7 +2,7 @@
 
 <p><a href="https://apify.com/benchmarked/remote-jobs-aggregator"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-remote-jobs-aggregator-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-remote-jobs-aggregator-light.png" alt="Remote Jobs Aggregator on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Remote jobs from five boards in one run (Himalayas, Jobicy, Remote OK, We Work Remotely, Working Nomads), with salary as numbers, allowed countries, time zones and the full description, for $0.50 per 1,000 jobs. That is $0.50 vs $1.99 per 1,000 for the most used alternative on the Store, and neither of us charges a start fee.
+Remote jobs from five boards in one run (Himalayas, Jobicy, Remote OK, We Work Remotely, Working Nomads), with salary as numbers, allowed countries, time zones and the full description, for job boards, newsletters and job seekers: $0.50 per 1,000 jobs, against $1.99 for the most used alternative, and neither of us charges a start fee.
 
 **Run it on Apify: [benchmarked/remote-jobs-aggregator](https://apify.com/benchmarked/remote-jobs-aggregator)**
 
@@ -11,12 +11,7 @@ Remote jobs from five boards in one run (Himalayas, Jobicy, Remote OK, We Work R
 Input ([`input.json`](input.json)):
 
 ```json
-{
-  "keywords": [
-    "python"
-  ],
-  "maxJobs": 50
-}
+{}
 ```
 
 Get your API token from Apify Console > Settings > API & Integrations, then:
@@ -43,58 +38,54 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "title": "Engineering Manager – Backend",
-  "company": "Jitterbit",
-  "source": "Remote OK",
-  "sourceId": "remoteok",
-  "jobKey": "jitterbit|engineeringmanagerbackend",
-  "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-backend-jitterbit-1138748",
-  "applyUrl": "https://remoteOK.com/remote-jobs/remote-engineering-manager-backend-jitterbit-1138748",
-  "location": "US Only",
+  "title": "VP, Counsel",
+  "company": "Foodsmart",
+  "source": "We Work Remotely",
+  "sourceId": "weworkremotely",
+  "jobKey": "foodsmart|vpcounsel",
+  "url": "https://weworkremotely.com/remote-jobs/foodsmart-vp-counsel?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+  "applyUrl": "https://weworkremotely.com/remote-jobs/foodsmart-vp-counsel?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+  "location": "USA Only",
   "locationRestrictions": [],
   "timezoneRestrictions": [],
   "worldwide": false,
-  "jobType": null,
-  "employmentType": null,
+  "jobType": "Full-Time",
+  "employmentType": "full-time",
   "seniority": null,
-  "experienceLevel": null,
-  "category": null,
-  "categoryNormalized": "software-development",
-  "tags": [
-    "programming"
-  ],
+  "experienceLevel": "executive",
+  "category": "All Other Remote",
+  "categoryNormalized": null,
+  "tags": [],
   "salaryMin": null,
   "salaryMax": null,
   "salaryCurrency": null,
   "salaryPeriod": null,
-  "postedAt": "2026-12-08T05:00:16.000Z",
-  "expiresAt": null,
-  "companyLogo": null,
+  "postedAt": "2026-12-10T17:00:20.000Z",
+  "expiresAt": "2027-01-09T17:00:14.000Z",
+  "companyLogo": "https://wwr-pro.s3.amazonaws.com/logos/0171/7093/logo.gif",
   "companyWebsite": null,
   "companyProfileUrl": null,
   "contactEmail": null,
   "excerpt": null,
-  "description": "Company Description\nJitterbit is a leading data, application, and process workflow automation solution. Rooted in iPaaS and fueled by an ambitious vision, we integrate critical business processes to deliver the experiences and insights need…",
-  "descriptionHtml": "<h3>Company Description</h3><p>Jitterbit is a leading data, application, and process workflow automation solution. Rooted in iPaaS and fueled by an ambitious vision, we integrate critical business processes to deliver the experiences and in…",
-  "matchedKeywords": [],
+  "description": "Headquarters: Remote (US)\n\nAbout Foodsmart:\nFoodsmart is the leading Foodcare platform in the U.S., built to deliver nutrition-driven healthcare at scale. Powered by a national network of Registered Dietitians, Foodsmart combines personaliz…",
+  "descriptionHtml": "<img src=\"https://we-work-remotely.imgix.net/logos/0171/7093/logo.gif?ixlib=rails-4.0.0&w=50&h=50&dpr=2&fit=fill&auto=compress\" />\n\n<p>\n  <strong>Headquarters:</strong> Remote (US)\n</p>\n\n<div>\n<p><strong>About Foodsmart:</strong><br>Foodsma…",
+  "matchedKeywords": [
+    "customer support",
+    "marketing",
+    "sales"
+  ],
+  "searchQuery": "python, designer, customer support, data engineer, marketing, product manager, devops, react, technical writer, sales, machine learning, ruby, golang, content, recruiter, accountant, security, ios, qa, wordpress, javascript, typescript, nod…",
+  "searchSources": [
+    "himalayas",
+    "jobicy",
+    "remoteok"
+  ],
   "alsoOn": [],
-  "attribution": "Job from Remote OK (https://remoteok.com). Link back to the job URL when you show it.",
-  "sourceJobId": "1138748",
-  "scrapedAt": "2026-12-09T05:33:57.889Z"
+  "attribution": "Job from We Work Remotely (https://weworkremotely.com). Link back to the job URL when you show it.",
+  "sourceJobId": "foodsmart-vp-counsel?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+  "scrapedAt": "2026-12-10T17:34:34.742Z"
 }
 ```
-
-## Measured
-
-| Measure | Result |
-|---|---|
-| Tested | 3 and 4 Dec 2026, Apify runs (256 MB, no proxy) |
-| Sample | 100 keywords in one run: 40 common, 40 niche (c++, nurse, lawyer...), 20 wrong or odd on purpose |
-| Real keywords that returned jobs | 80 of 80 (100%); nonsense matched 0 jobs and cost nothing |
-| Jobs saved | 2,000 of 2,000 asked, with 100 keywords and with none |
-| Time | 2,000 jobs with no keyword in 106 s (5.3 s per 100); 100 keywords in 233 s; `{}` in 7 s |
-| Cost to you per 1,000 jobs | $0.50 |
-| Jobs with a salary | 48% with keywords, 31% of the 2,000 newest; 100% have a description |
 
 ## How it compares
 
@@ -102,10 +93,10 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 |---|---|---|---|
 | This actor | $0.50 | none | new (test: 100%) |
 | Most used alternative | $1.99 | none | 97.8% |
-| 2nd most used alternative | $5.00 + $0.001 start | $0.001 | 99.9% |
-| 3rd most used alternative | $4.50 + $0.00005 start | $0.00005 | 99.1% |
+| 2nd most used alternative | $5.00 | $0.001 | 99.9% |
+| 3rd most used alternative | $4.50 | $0.00005 | 99.1% |
 
-Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on the Free plan; paid plans are cheaper for everyone.
+Source: Apify Store public data, read 3 Dec 2026. Prices on the Free plan; paid plans are cheaper for everyone.
 
 ## Pricing
 

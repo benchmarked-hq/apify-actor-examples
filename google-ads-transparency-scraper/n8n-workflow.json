@@ -20,7 +20,7 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"queries\": [\n    \"nike.com\",\n    \"AR16735076323512287233\"\n  ],\n  \"region\": \"anywhere\",\n  \"format\": \"ALL\",\n  \"maxAdsPerQuery\": 100,\n  \"includeDetails\": false,\n  \"includeText\": false\n}",
+        "jsonBody": "{}",
         "options": {
           "timeout": 300000
         }

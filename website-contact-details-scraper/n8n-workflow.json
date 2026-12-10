@@ -20,7 +20,7 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"websites\": [\n    \"apify.com\",\n    \"basecamp.com\",\n    \"bellroy.com\"\n  ]\n}",
+        "jsonBody": "{}",
         "options": {
           "timeout": 300000
         }

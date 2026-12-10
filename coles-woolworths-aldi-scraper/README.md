@@ -2,7 +2,9 @@
 
 <p><a href="https://apify.com/benchmarked/coles-woolworths-aldi-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-coles-woolworths-aldi-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-coles-woolworths-aldi-scraper-light.png" alt="Coles, Woolworths & ALDI Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Australian supermarket prices from Coles, Woolworths and ALDI in one run: price, unit price per kg or litre, was-price, multi-buy offers, category, stock, nutrition and ingredients (Woolworths), plus price-change tracking, for 0.50 $ per 1,000 products (0.35 $ on Gold). That is 66% under the most used alternative on the Store (1.49 $ per 1,000, one store only), with no start fee.
+Australian supermarket prices from Coles, Woolworths and ALDI in one run: price, unit price per kg or litre, was-price, multi-buy offers, category, stock, nutrition and ingredients (Woolworths), plus price-change tracking, for price-comparison apps, brands and researchers: $0.50 per 1,000 products ($0.35 on Gold), against $1.49 for the most used alternative (one store only), with no start fee.
+
+[![Coles, Woolworths & ALDI Scraper with Price Tracking: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-au-supermarkets.png?signature=1Rg7XmD867UACYJt8OyoE&v=2)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/coles-woolworths-aldi-scraper](https://apify.com/benchmarked/coles-woolworths-aldi-scraper)**
 
@@ -11,13 +13,7 @@ Australian supermarket prices from Coles, Woolworths and ALDI in one run: price,
 Input ([`input.json`](input.json)):
 
 ```json
-{
-  "store": "all",
-  "searchTerms": [
-    "milk"
-  ],
-  "maxItemsPerSearch": 50
-}
+{}
 ```
 
 Get your API token from Apify Console > Settings > API & Integrations, then:
@@ -98,30 +94,18 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "position": 1,
   "search": "milk",
   "currency": "AUD",
-  "scrapedAt": "2026-12-09T05:38:10Z"
+  "scrapedAt": "2026-12-10T16:52:42Z"
 }
 ```
-
-## Measured
-
-Runs on Apify, 256 MB memory. Woolworths and ALDI on the Apify datacenter proxy, Coles on Australian residential IPs.
-
-| Tested | Inputs | Inputs answered | Products | Run time | Time per 100 products | Cost to you per 1,000 |
-|---|---|---|---|---|---|---|
-| 3 Dec 2026 | 102: 30 search terms on all 3 stores, 12 URLs (search, category and product pages of each store, 3 wrong) | 102 / 102 (100%), 0 blocked | 1,780 (Coles 625, Woolworths 616, ALDI 539) | 116 s | 6.5 s | 0.50 $ |
-| 4 Dec 2026 | 10 search terms on all 3 stores + 3 Coles URLs, 12 each | 33 / 33 | 374 (12 per term per store; ALDI has 1 "tim tam") | 41 s | 10.9 s | 0.50 $ |
-| 4 Dec 2026 | Woolworths and ALDI "chocolate", ALDI Pantry, 500 each | 3 / 3 | 1,258 (ALDI has 258 chocolate) | 86 s | 6.8 s | 0.50 $ |
-
-Sample: everyday groceries, a nonsense word and wrong URLs (free error rows). 98% of products had a unit price.
 
 ## How it compares
 
 | Actor | Price per 1,000 (Free plan) | Start fee | Runs succeeded (30 days) |
 |---|---|---|---|
-| This actor (3 stores) | 0.50 $ | none | new (test: 102 of 102 inputs) |
-| Most used alternative (1 store) | 1.49 $ | 0.005 $ | 99.7% |
-| 2nd most used alternative (1 store) | 0.60 $ | 0.008 $ | 99.9% |
-| 3rd most used alternative (1 store) | 3.00 $ | 0.005 $ | 100.0% |
+| This actor (3 stores) | $0.50 | none | new (test: 102 of 102 inputs) |
+| Most used alternative (1 store) | $1.49 | $0.005 | 99.7% |
+| 2nd most used alternative (1 store) | $0.60 | $0.008 | 99.9% |
+| 3rd most used alternative (1 store) | $3.00 | $0.005 | 100.0% |
 
 Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on the Free plan; paid plans are cheaper for everyone.
 

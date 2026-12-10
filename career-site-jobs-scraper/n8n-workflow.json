@@ -20,7 +20,7 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"companies\": [\n    \"https://boards.greenhouse.io/airbnb\",\n    \"https://jobs.lever.co/spotify\",\n    \"https://jobs.ashbyhq.com/ramp\"\n  ],\n  \"maxJobsPerCompany\": 20\n}",
+        "jsonBody": "{}",
         "options": {
           "timeout": 300000
         }

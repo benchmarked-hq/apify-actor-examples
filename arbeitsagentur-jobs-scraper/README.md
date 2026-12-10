@@ -2,7 +2,9 @@
 
 <p><a href="https://apify.com/benchmarked/arbeitsagentur-jobs-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-arbeitsagentur-jobs-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-arbeitsagentur-jobs-scraper-light.png" alt="Arbeitsagentur Jobs Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Jobs from the Bundesagentur für Arbeit Jobbörse (about 1 million German job ads) with employer, salary, address with GPS, working time, contract, start date and the full description, for $0.50 per 1,000 jobs ($0.35 on Gold). That is $0.50 vs $0.79 per 1,000 for the most used alternative on the Store, with the full description included and no start fee.
+Jobs from the Bundesagentur für Arbeit Jobbörse (about 1 million German job ads) with employer, salary, address with GPS, working time, contract, start date and the full description, for recruiters, job boards and labour-market researchers: $0.50 per 1,000 jobs, against $0.79 for the most used alternative, with no start fee and the description included.
+
+[![Arbeitsagentur Jobs Scraper & New Jobs Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-arbeitsagentur.png?signature=JywQnwSomfOyGBOsdlIn&v=2)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/arbeitsagentur-jobs-scraper](https://apify.com/benchmarked/arbeitsagentur-jobs-scraper)**
 
@@ -11,12 +13,7 @@ Jobs from the Bundesagentur für Arbeit Jobbörse (about 1 million German job ad
 Input ([`input.json`](input.json)):
 
 ```json
-{
-  "keywords": "Pflegefachkraft",
-  "location": "Berlin",
-  "radiusKm": 25,
-  "maxItems": 100
-}
+{}
 ```
 
 Get your API token from Apify Console > Settings > API & Integrations, then:
@@ -43,82 +40,103 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "refnr": "12122-988259507-S",
+  "refnr": "20342-412-1796886061-S",
   "title": "Pflegefachkraft (m/w/d)",
-  "employer": "persona service AG & Co. KG Berlin-Mitte",
+  "employer": "DRK-Region Hannover e.V.",
   "occupation": "Pflegefachmann/-frau (Altenpflege)",
   "allOccupations": [
+    "Pflegefachkraft",
+    "Pflegefachkraft in der ambulanten Pflege",
     "Pflegefachmann/-frau (Altenpflege)"
   ],
   "offerType": "arbeit",
-  "location": "10179, Berlin",
-  "city": "Berlin",
-  "postalCode": "10179",
-  "street": null,
-  "region": "Berlin",
+  "location": "30982, Pattensen bei Hannover",
+  "city": "Pattensen bei Hannover",
+  "postalCode": "30982",
+  "street": "Auf der Burg 1",
+  "region": "Niedersachsen",
   "country": "Deutschland",
-  "latitude": 52.513227933001,
-  "longitude": 13.415723718,
-  "otherLocations": [],
-  "distanceKm": 1,
-  "salaryText": "EUR 28 - 30 per hour",
-  "salaryMin": 28,
-  "salaryMax": 30,
-  "salaryCurrency": "EUR",
-  "salaryPeriod": "hour",
-  "salarySource": "employer field",
+  "latitude": 52.263088144001,
+  "longitude": 9.76337099,
+  "otherLocations": [
+    {
+      "city": "Seelze",
+      "postalCode": "30926",
+      "street": "Weizenkamp 5a",
+      "region": "Niedersachsen",
+      "country": "Deutschland",
+      "latitude": 52.394883848,
+      "longitude": 9.581355364
+    },
+    {
+      "city": "Hannover",
+      "postalCode": "30559",
+      "street": "Trautenauer Hof 13",
+      "region": "Niedersachsen",
+      "country": "Deutschland",
+      "latitude": 52.350214423,
+      "longitude": 9.824584364
+    },
+    {
+      "city": "Springe, Deister",
+      "postalCode": "31832",
+      "street": "Hauptstraße 12",
+      "region": "Niedersachsen",
+      "country": "Deutschland",
+      "latitude": 52.239353276,
+      "longitude": 9.667049427
+    }
+  ],
+  "distanceKm": null,
+  "salaryText": null,
+  "salaryMin": null,
+  "salaryMax": null,
+  "salaryCurrency": null,
+  "salaryPeriod": null,
+  "salarySource": null,
   "workingTime": [
-    "full-time"
+    "full-time",
+    "part-time morning",
+    "part-time afternoon"
   ],
   "fullTime": true,
-  "partTime": false,
+  "partTime": true,
   "miniJob": false,
   "homeOffice": false,
-  "contract": null,
+  "contract": "permanent",
   "contractMonths": null,
-  "startDate": "2026-12-03",
-  "publishedAt": "2026-12-03",
-  "onlineSince": "2026-12-03",
-  "updatedAt": "2026-12-03T17:47:15.715",
+  "startDate": "2026-12-10",
+  "publishedAt": "2026-12-10",
+  "onlineSince": "2026-12-10",
+  "updatedAt": "2026-12-10T08:02:35.060",
   "careerChangersWelcome": false,
   "privateAgency": false,
-  "tempAgency": true,
+  "tempAgency": false,
   "disabilityRequired": false,
-  "cipherNumber": "JN-10212026-144611",
-  "partnerName": "persona service",
-  "partnerUrl": "www.persona.de",
+  "cipherNumber": null,
+  "partnerName": "DRK-Region Hannover e.V.",
+  "partnerUrl": "www.drk-hannover.de",
   "externalUrl": null,
-  "employerHash": "ulLm11xcbKrgOf6O5rIdxb5B5ymdj1a-NIVQQcsEEis=",
-  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/12122-988259507-S",
+  "employerHash": "MMr0ISjW9nSwNoNA3Rz2k0d_D0QeVL3RMDE8K9D32g8=",
+  "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/20342-412-1796886061-S",
+  "search": "was=Pflegefachkraft",
   "searchKeywords": "Pflegefachkraft",
-  "searchLocation": "Berlin",
-  "scrapedAt": "2026-12-09T08:11:43Z",
+  "searchLocation": null,
+  "scrapedAt": "2026-12-10T16:43:28Z",
   "detailsMissing": false,
-  "emails": [],
-  "phones": [],
-  "websites": [],
-  "drivingLicence": false,
-  "drivingLicenceClasses": [],
-  "languages": [
-    "German"
+  "emails": [
+    "<hidden in this sample>"
   ],
-  "description": "#### ​\n\nDu suchst den perfekten Job? Wir haben ihn! Spannende Stellen mit tariflich garantierten Löhnen und persönlicher Betreuung ab dem ersten Tag – das ist unser Versprechen an dich. Wir gestalten deine Arbeit flexibel nach deinen Bedürf…"
+  "phones": [
+    "<hidden in this sample>"
+  ],
+  "websites": [],
+  "drivingLicence": true,
+  "drivingLicenceClasses": [],
+  "languages": [],
+  "description": "## Was den Job auszeichnet\n\n**Pflegen mit Sinn!**\n\nWertegeleitete Arbeit mit Herz und Kompetenz - bei den Menschen zuhause in verschiedenen Lebenslagen zu unterstützen. Eingebunden in ein starkes, multiprofessionelles Team - DRK eben.\n\nStru…"
 }
 ```
-
-## Measured
-
-Runs on Apify, 256 MB memory, no proxy (the Jobbörse API is public).
-
-| Tested | Inputs | Searches answered | Jobs | Run time | Time per 100 jobs | Cost to you per 1,000 |
-|---|---|---|---|---|---|---|
-| 3 Dec 2026 | 99: 21 keywords in Berlin, 60 keyword + city URLs, 15 filter URLs, 3 wrong URLs | 96 / 96 (100%) | 1,693 | 124 s | 7.3 s | $0.50 |
-| 4 Dec 2026 | Tischler, Leipzig, 25 km (Jobbörse total 95) | 1 / 1 | 95 of 95 | 7 s | 7.4 s | $0.50 |
-| 4 Dec 2026 | Lagerhelfer, all of Germany, max 500, with descriptions | 1 / 1 | 500 of 500 | 41 s | 8.3 s | $0.50 |
-| 4 Dec 2026 | Verkäufer, all of Germany (85,872 jobs), max 3,000, no descriptions | 1 / 1 | 3,000 of 3,000 | 121 s | 4.0 s | $0.50 |
-| 4 Dec 2026 | 3 overlapping keywords, Berlin 10 km | 3 / 3 | 1,418 unique (963 found twice, free) | 77 s | 5.4 s | $0.50 |
-
-On 4 Dec: 6,260 jobs, 0 duplicates. Filters checked row by row: published within 3 days 300/300, part-time 40/40, fixed-term 8/8, apprenticeship 40/40, employer 40/40, no temp agencies 28/28; radius 10 km: 141 jobs, all within 11.3 km of Hamburg's centre (50 km: 327).
 
 ## How it compares
 
@@ -133,11 +151,13 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 
 ## Pricing
 
-| Event | Price (Free plan) | When |
+| Event | Free plan | Gold |
 |---|---|---|
-| Job | $0.0005 ($0.50 per 1,000) | One job returned, full description included |
+| Job returned, full description included | $0.50 per 1,000 | $0.35 per 1,000 |
 
-Bronze, Silver and Gold pay less: $0.35 per 1,000 on Gold. No start fee. Free: error rows, empty searches, jobs found twice, filters. Example: 1,000 jobs with descriptions = $0.50.
+Bronze and Silver pay between the two. Free: the run start, error rows, empty searches, jobs found twice, every filter, the salary summary. Set a **max total charge** and the run stops cleanly when it is reached.
+
+Worked example: 1,000 jobs with descriptions = $0.50 on the Free plan.
 
 ## What it can't do
 

@@ -2,7 +2,9 @@
 
 <p><a href="https://apify.com/benchmarked/airbnb-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-airbnb-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-airbnb-scraper-light.png" alt="Airbnb Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Airbnb listings for any place, Airbnb search URL or listing URL, with the price per night and the total for your dates, discount, rating, reviews, beds and coordinates, for $1.00 per 1,000 listings: a quarter of the $4.00 of the most used Airbnb scraper, no start fee. Price tracking mode returns only what changed since the last run.
+Airbnb listings for any place or search URL, with the price for your dates, rating, beds and coordinates, for property managers, analysts and price trackers: $1.00 per 1,000 listings, against $4.00 for the most used alternative, with no start fee.
+
+[![Airbnb Scraper & Price Tracker (Any Currency): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-airbnb.png?signature=aMML1vxKZu9V33FDnUdR&v=2)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/airbnb-scraper](https://apify.com/benchmarked/airbnb-scraper)**
 
@@ -11,13 +13,7 @@ Airbnb listings for any place, Airbnb search URL or listing URL, with the price 
 Input ([`input.json`](input.json)):
 
 ```json
-{
-  "locations": [
-    "Lisbon"
-  ],
-  "maxListings": 50,
-  "adults": 2
-}
+{}
 ```
 
 Get your API token from Apify Console > Settings > API & Integrations, then:
@@ -44,100 +40,86 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "id": "1726260032744677789",
-  "name": "Lisbon Heart Pulse Stays",
-  "title": "Apartment in Lisbon",
-  "roomType": "Apartment",
-  "area": "Lisbon",
-  "rating": 4.95,
-  "reviewsCount": 40,
+  "id": "1715771757335222794",
+  "name": "Villa Dorothea",
+  "title": "Villa Dorothea",
+  "roomType": null,
+  "area": null,
+  "rating": 4.98,
+  "reviewsCount": 43,
   "isNew": false,
-  "priceShown": "$332",
+  "priceShown": "$545",
   "priceQualifier": "for 2 nights",
-  "pricePerNight": 166,
-  "totalPrice": 332,
-  "nightlyRate": 165.68,
+  "pricePerNight": 272.5,
+  "totalPrice": 545,
+  "nightlyRate": 272.27,
   "originalPrice": null,
   "discount": null,
   "discountPct": null,
   "priceBreakdown": [
     {
-      "label": "2 nights x $165.68",
-      "amount": 331.36
+      "label": "2 nights x $272.27",
+      "amount": 544.54
     }
   ],
   "priceNote": null,
   "currency": "USD",
-  "checkIn": "2026-12-30",
-  "checkOut": "2027-01-01",
+  "checkIn": "2026-12-31",
+  "checkOut": "2027-01-02",
   "nights": 2,
   "adults": 2,
   "bedrooms": null,
-  "beds": 1,
-  "bathrooms": 1,
-  "roomsText": "1 double bed · 1 bath",
-  "latitude": 38.7138,
-  "longitude": -9.1439,
+  "beds": null,
+  "bathrooms": null,
+  "roomsText": null,
+  "latitude": 38.7093,
+  "longitude": -9.1577,
   "isSuperhost": false,
-  "isGuestFavorite": true,
+  "isGuestFavorite": false,
   "freeCancellation": true,
   "payNothingUpfront": true,
   "badges": [
-    "Guest favorite"
+    "Featured hotel"
   ],
   "badgeTypes": [
-    "GUEST_FAVORITE"
+    "FEATURED_HOTEL"
   ],
   "nameLanguage": "en",
-  "thumbnail": "https://a0.muscache.com/im/pictures/airflow/Hosting-1726260032744677789/original/541ade30-349b-4b87-be5c-56bf2b590c6e.jpg",
+  "thumbnail": "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1706549732212193201/original/985f680a-9c12-4ef8-af6e-fe1874647b9b.jpeg",
   "photos": [
-    "https://a0.muscache.com/im/pictures/airflow/Hosting-1726260032744677789/original/541ade30-349b-4b87-be5c-56bf2b590c6e.jpg",
-    "https://a0.muscache.com/im/pictures/airflow/Hosting-1726260032744677789/original/984b03c4-4278-41f2-961e-5925db9ee6a3.jpg",
-    "https://a0.muscache.com/im/pictures/airflow/Hosting-1726260032744677789/original/670e4cf3-c01d-4df9-80e2-022671d43252.jpg"
+    "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1706549732212193201/original/985f680a-9c12-4ef8-af6e-fe1874647b9b.jpeg",
+    "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1706549732212193201/original/69ea1183-6789-4612-bba3-f923fc08fbb4.png",
+    "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1706549732212193201/original/f454541b-9cf9-487e-bff0-1f92f06ff262.png"
   ],
-  "url": "https://www.airbnb.com/rooms/1726260032744677789?check_in=2026-12-30&check_out=2027-01-01&adults=2",
+  "url": "https://www.airbnb.com/rooms/1715771757335222794?check_in=2026-12-31&check_out=2027-01-02&adults=2",
   "searchQuery": "Lisbon",
-  "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2026-12-30&checkout=2027-01-01&adults=2&currency=USD&locale=en&query=Lisbon",
+  "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2026-12-31&checkout=2027-01-02&adults=2&currency=USD&locale=en&query=Lisbon",
   "matchedLocation": "Lisbon, Portugal",
   "position": 1,
-  "scrapedAt": "2026-12-09T05:36:29+00:00"
+  "scrapedAt": "2026-12-10T16:46:47+00:00"
 }
 ```
-
-## Measured
-
-Runs on Apify, 3–4 Dec 2026, 256 MB memory, no proxy.
-
-| Input | Listings returned | With a price | Run time | Time per 100 | Cost to you per 1,000 |
-|---|---|---|---|---|---|
-| Paris, 400 listings (past the ~270 cap, map splitting) | 400 of 400, all unique | 100% | 37 s | 9 s | $1.00 |
-| 31 searches: 20 cities in 20 countries + 8 URLs + 3 wrong inputs | 580 (28 of 28 real searches) | 90% per night, 96% total (fixed: 100%) | 135 s | 23 s | $1.00 |
-| 4 pasted search URLs (price filter, dates + 4 guests, 2 map areas) + Paris, 100 each | 500 of 500 | 100% | 59 s | 12 s | $1.00 |
-| 6 places in EUR, JPY, USD, with and without dates, 50 each | 300 of 300, right currency 300 | 100% | 10–11 s per run | 7 s | $1.00 |
-| 100 listing URLs (`/rooms/<id>`) + 1 removed id | 100 of 100, same id | none (listing page) | 53 s | 53 s | $1.00 |
-
-2,960 listings in 21 runs, 0 requests blocked. Wrong inputs (Booking.com URL, invented places, removed listing ids) came back as free error rows.
 
 ## How it compares
 
 | Actor | Price per 1,000 (Free plan) | Start fee | Runs succeeded (30 days) |
 |---|---|---|---|
-| This actor | $1.00 | $0 | new (test: 100%) |
+| This actor | $1.00 | $0 | new (tests: 100%) |
 | Most used alternative | $4.00 | $0.0001 | 95.9% |
 | 2nd most used alternative | $5.00 | $0.0001 | 99.9% |
 | 3rd most used alternative | $1.00 | $0.005 | 99.9% |
 
-Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on the Free plan; paid plans are cheaper for everyone.
+Source: Apify Store public data, read 3 Dec 2026. Prices on the Free plan; paid plans are cheaper for everyone.
 
 ## Pricing
 
-| Event | Price (Free plan) |
-|---|---|
-| Listing returned with data | $0.001 ($1.00 per 1,000) |
+| Event | Free plan | Bronze | Silver | Gold |
+|---|---|---|---|---|
+| Listing read with data | $1.00 per 1,000 | $0.80 | $0.65 | $0.50 |
 
-Bronze $0.80 per 1,000, Silver $0.65, Gold $0.50. Free: the run start, wrong URLs, removed listings, searches with no listings, every filter, map splitting.
+Free: the run start, wrong URLs, removed listings, searches with no listings, every filter, currencies, map splitting. A listing URL is one listing. Price tracking adds no events, but every listing checked is charged, also when it is hidden as unchanged. Set a **max total charge** and the run stops cleanly when it is reached.
 
-Worked example: 400 listings in Paris = $0.40 on the Free plan. A listing URL is one listing. Price tracking adds no events: every listing checked is charged, returned or hidden as unchanged.
+Worked example: 400 listings in Paris = $0.40 on the Free plan.
 
 ## What it can't do
 

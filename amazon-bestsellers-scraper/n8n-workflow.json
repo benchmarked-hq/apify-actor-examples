@@ -20,7 +20,7 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"categories\": [\n    \"Electronics\"\n  ],\n  \"listTypes\": [\n    \"bestsellers\"\n  ],\n  \"maxItems\": 100\n}",
+        "jsonBody": "{}",
         "options": {
           "timeout": 300000
         }

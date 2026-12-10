@@ -20,7 +20,7 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"queries\": [\n    \"wireless earbuds\"\n  ],\n  \"maxProductsPerQuery\": 20,\n  \"country\": \"us\",\n  \"language\": \"en\"\n}",
+        "jsonBody": "{}",
         "options": {
           "timeout": 300000
         }

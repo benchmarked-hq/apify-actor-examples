@@ -1,0 +1,40 @@
+[
+  {
+    "keyword": "coffee maker with grinder",
+    "seed": "coffee maker",
+    "source": "google",
+    "query": "coffee maker",
+    "expansionType": "seed",
+    "expansion": "",
+    "position": 1,
+    "relevance": 601,
+    "wordCount": 4,
+    "language": "en",
+    "country": "us",
+    "scrapedAt": "2026-12-10T18:42:07+00:00",
+    "modifierType": "plain",
+    "modifier": "",
+    "parentKeyword": "coffee maker",
+    "depth": 0,
+    "isQuestion": false
+  },
+  {
+    "keyword": "coffee maker walmart",
+    "seed": "coffee maker",
+    "source": "google",
+    "query": "coffee maker",
+    "expansionType": "seed",
+    "expansion": "",
+    "position": 2,
+    "relevance": 600,
+    "wordCount": 3,
+    "language": "en",
+    "country": "us",
+    "scrapedAt": "2026-12-10T18:42:07+00:00",
+    "modifierType": "plain",
+    "modifier": "",
+    "parentKeyword": "coffee maker",
+    "depth": 0,
+    "isQuestion": false
+  }
+]

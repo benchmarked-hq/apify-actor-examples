@@ -1,10 +1,1 @@
-{
-  "appIds": [
-    "com.whatsapp"
-  ],
-  "maxReviewsPerApp": 100,
-  "sort": "newest",
-  "language": "en",
-  "country": "us",
-  "includeAppDetails": true
-}
+{}

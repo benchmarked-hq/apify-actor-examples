@@ -2,7 +2,9 @@
 
 <p><a href="https://apify.com/benchmarked/google-hotels-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-google-hotels-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-google-hotels-scraper-light.png" alt="Google Hotels Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Hotel prices from Google Hotels for any city and dates, with the price from every booking site (Booking.com, Expedia, Agoda, the official site and more) in one row per hotel, for $2.50 per 1,000 hotels: half the $4.99 of the most used Google Hotels scraper, no start fee, all booking-site prices included.
+Hotel prices from Google Hotels for any city and dates, with the price from every booking site (Booking.com, Expedia, Agoda, the official site and more) in one row per hotel, for travel agencies, hotels and revenue managers: $2.50 per 1,000 hotels, against $4.99 for the most used alternative, with no start fee and all booking-site prices included.
+
+[![Google Hotels Scraper & Hotel Price Tracker: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-google-hotels.png?signature=8vokCOeoNUxr84hQ9ZuW&v=2)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/google-hotels-scraper](https://apify.com/benchmarked/google-hotels-scraper)**
 
@@ -11,10 +13,7 @@ Hotel prices from Google Hotels for any city and dates, with the price from ever
 Input ([`input.json`](input.json)):
 
 ```json
-{
-  "location": "Paris",
-  "maxHotels": 3
-}
+{}
 ```
 
 Get your API token from Apify Console > Settings > API & Integrations, then:
@@ -41,161 +40,148 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "name": "Le Grand Quartier",
-  "entityId": "ChoInqekxery_b3NARoNL2cvMTFoMTBydHZnaBAB",
-  "googleHotelId": "11065083817447023241",
-  "featureId": "0x47e66fcd3ec11807:0xcd7bf796a8a9139e",
-  "latitude": 48.8722917,
-  "longitude": 2.3585917999999997,
-  "hotelClass": 4,
-  "hotelClassText": "4-star tourist hotel",
-  "rating": 4.5,
-  "reviewsCount": 658,
+  "name": "Corinthia London",
+  "entityId": "ChcIybbozq6GjcvGARoKL20vMDRnMDB4dxAB",
+  "googleHotelId": "13020252030738454084",
+  "featureId": "0x487604cf2f3ad5d1:0xc6963432e9da1b49",
+  "latitude": 51.506144000000006,
+  "longitude": -0.12469569999999999,
+  "hotelClass": 5,
+  "hotelClassText": "5-star hotel",
+  "rating": 4.7,
+  "reviewsCount": 3824,
   "ratingDistribution": {
-    "1": 34,
-    "2": 28,
-    "3": 25,
-    "4": 51,
-    "5": 520
+    "1": 96,
+    "2": 57,
+    "3": 113,
+    "4": 444,
+    "5": 3114
   },
   "checkInTime": "3:00 PM",
   "checkOutTime": "12:00 PM",
-  "description": "Modern quarters in a laid-back hotel with a cool cafe & a bar, plus a garden & a rooftop terrace.",
-  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcRGwJFr1xWKejUut-5rmMbJj7ocGL34zQ8h9iHMX6i9lMGg-aTiMtTG9zuXy9Sq5KSmkvPiiJB9EWgjR5O3Hut_MW7bAaF1MBHVEow_AlGco5quISZtmldkda_G7mb4ZkUhNLbuiYuR17u=s150-w92-h150-n-k-no",
-  "countryCode": "FR",
-  "address": "15 Rue de Nancy, 75010 Paris, France",
+  "description": "Posh hotel with chic quarters, dining and an elegant bar, plus a spa, an indoor pool and a gym.",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe0NwhhikeS_QhgYkun1VJbSTUVw51zqN-8aaAJGQoDG7PWitcnE7QfGw5xzlPyChqUAPSesNDeFhi8ZnKbY5YTi5278flbyK0G0a17e7_NmGVthlc0EGaBOE0nTmP8sOmENQ=s150-w92-h150-n-k-no",
+  "countryCode": "GB",
+  "address": "Corinthia Hotel, Whitehall Pl, London SW1A 2BD, United Kingdom",
   "phone": "<hidden in this sample>",
-  "website": "https://www.legrandquartier.com/",
+  "website": "https://www.corinthia.com/london/?utm_source=gmb&utm_medium=seo&utm_campaign=londonlisting",
   "isVacationRental": false,
   "images": [
-    "https://lh3.googleusercontent.com/grass-cs/AABkmLcRGwJFr1xWKejUut-5rmMbJj7ocGL34zQ8h9iHMX6i9lMGg-aTiMtTG9zuXy9Sq5KSmkvPiiJB9EWgjR5O3Hut_MW7bAaF1MBHVEow_AlGco5quISZtmldkda_G7mb4ZkUhNLbuiYuR17u=s287-w287-h192-n-k-no-v1",
-    "https://lh3.googleusercontent.com/grass-cs/AABkmLeOGpgYKKGwsmir6Z-x8EBve-o-W0SZobr7MZxHhBFkUkEUOHB-rNhXUmWy8Mn6l5m7DDdWGYHGX4cW_SDxH6cBnO8JNHJrxjUL6RqVlC0LrJakpteq4suSUnONa0KNykaZJSam=s287-w287-h192-n-k-no-v1",
-    "https://lh3.googleusercontent.com/grass-cs/AABkmLeawPdxe0Hh_T5gUwtEj0yQaSnWoRmCF4_YnsBex5mueJnhnZMcpO7Jh8HdGWdTHgiuvsH1SeyD4dhUioDCVX-Acs1PUiMDZ101iIfZu-r9ruQpfXUUN9tT64UZFSw1UN5w_mDj=s287-w287-h192-n-k-no-v1"
+    "https://lh3.googleusercontent.com/grass-cs/AABkmLe0NwhhikeS_QhgYkun1VJbSTUVw51zqN-8aaAJGQoDG7PWitcnE7QfGw5xzlPyChqUAPSesNDeFhi8ZnKbY5YTi5278flbyK0G0a17e7_NmGVthlc0EGaBOE0nTmP8sOmENQ=s287-w287-h192-n-k-no-v1",
+    "https://lh3.googleusercontent.com/grass-cs/AABkmLfou3HqshqlmKEBylYBArnAaABz_s29s_IMUt6QZza-_3vAie5nxpgfvl_NWkjOiAj3-vQ14cRMmwhAgLKiJPn29EP-ehW84ueGoRnxJbNenbL1xo-xxHYb3u-iifiCzf5r8QxO1w=s287-w287-h192-n-k-no-v1",
+    "https://lh3.googleusercontent.com/grass-cs/AABkmLdbdmIt1HJQxT9XWNz15_JDy1qGq_UYzy200WYlyW8njyqiEXL81Ifm271LUrAHS0SUetgdgheHEcR1_uTKKNcMPv7kHGhciQsCSlsdwttpA1pOBmmmZT2E85gvrhmqzWZUgIFI5A=s287-w287-h192-n-k-no-v1"
   ],
-  "deal": "26% less than usual",
-  "dealPercentBelowUsual": 26,
-  "isGreatDeal": true,
-  "lowestPriceWithTaxesText": "$233",
-  "lowestTotalPriceWithTaxes": 465.5,
-  "taxesAndFees": 42.33,
+  "deal": null,
+  "dealPercentBelowUsual": null,
+  "isGreatDeal": null,
+  "lowestPriceWithTaxesText": "$862",
+  "lowestTotalPriceWithTaxes": 1723.93,
+  "taxesAndFees": 287.32,
   "reviewAspects": [
     {
-      "aspect": "Safety",
-      "mentions": 8,
-      "positive": 5,
-      "negative": 2
+      "aspect": "Wellness",
+      "mentions": 179,
+      "positive": 162,
+      "negative": 10
     },
     {
-      "aspect": "Property",
-      "mentions": 54,
-      "positive": 48,
-      "negative": 3
+      "aspect": "Spa",
+      "mentions": 158,
+      "positive": 141,
+      "negative": 11
     },
     {
-      "aspect": "Atmosphere",
-      "mentions": 24,
-      "positive": 23,
-      "negative": 1
+      "aspect": "Bar or lounge",
+      "mentions": 360,
+      "positive": 301,
+      "negative": 24
     }
   ],
   "nearbyPlaces": [
     {
-      "name": "The Centre Pompidou",
-      "time": "9 min"
-    },
-    {
-      "name": "Strasbourg - Saint-Denis",
+      "name": "The National Gallery",
       "time": "8 min"
     },
     {
-      "name": "Aéroport de Paris-Charles de Gaulle",
-      "time": "37 min"
+      "name": "London Eye",
+      "time": "12 min"
+    },
+    {
+      "name": "Big Ben",
+      "time": "9 min"
     }
   ],
-  "lowestPricePerNight": 211.6,
-  "lowestPriceText": "$212",
+  "placeId": "ChIJ0dU6L88EdkgRSRva6TI0lsY",
   "currency": "USD",
-  "placeId": "ChIJBxjBPs1v5kcRnhOpqJb3e80",
+  "lowestPricePerNight": 718.3,
+  "lowestPriceText": "$718",
   "prices": [
     {
-      "provider": "Agoda",
-      "pricePerNight": 211.6,
-      "totalPrice": 423.2,
-      "pricePerNightText": "$212",
-      "totalPriceText": "$423",
-      "pricePerNightWithTaxes": 232.75,
-      "totalPriceWithTaxes": 465.5,
+      "provider": "Super.com",
+      "pricePerNight": 718.3,
+      "totalPrice": 1436.61,
+      "pricePerNightText": "$718",
+      "totalPriceText": "$1,437",
+      "pricePerNightWithTaxes": 861.96,
+      "totalPriceWithTaxes": 1723.93,
       "isOfficialSite": false,
-      "url": "https://www.agoda.com/partners/partnersearch.aspx?site_id=1917614&CkInDay=30&CkInMonth=12&CkInYear=2026&CkOutDay=01&campaignid=&CkOutMonth=01&CkOutYear=2027&SearchDateType=default&NumberOfAdults=2&LT=21&NumberOfChildren=0&childages=&NumberO…"
+      "url": "https://www.super.com/travel/transition/?data=price=1109.43%26total_price=1331.31%26retail_price=1357.62%26retail_total_price=1629.14%26request_id=11457032121382502400%26ps=296306%26pb=0-slAkZlDjP06IhVxwa_7CBGcARPoeIM2SmroQX-qO-elIFw50-006B…"
     },
     {
-      "provider": "trivago DEALS",
-      "pricePerNight": 213.3,
-      "totalPrice": 426.61,
-      "pricePerNightText": "$213",
-      "totalPriceText": "$427",
-      "pricePerNightWithTaxes": 253,
-      "totalPriceWithTaxes": 506,
+      "provider": "Vio.com",
+      "pricePerNight": 755.88,
+      "totalPrice": 1511.75,
+      "pricePerNightText": "$756",
+      "totalPriceText": "$1,512",
+      "pricePerNightWithTaxes": 900.53,
+      "totalPriceWithTaxes": 1801.06,
       "isOfficialSite": false,
-      "url": "https://www.trivago.deals/hotels/france_75_paris/4292263_le-grand-quartier?checkIn=2026-12-30&checkOut=2027-01-01&placeId=H4292263&campaignName=TrivagoDeals_Google_US&currencyCode=USD&dealKey=CAIQjQYiCwjksOPYBhDkpIxDKksNAAB9QxUAAPVDJdejKkIt…"
+      "url": "https://deals.vio.com/?sig=73aca13c7f952d2641c156f3e69125e1eb497c325f122828ee5aa8797168b9a12d32303331333438363233&turl=https%3A%2F%2Fwww.vio.com%2FHotel%2FSearch%3FcheckIn%3D2027-02-10%26checkOut%3D2027-02-12%26currency%3DUSD%26forceCurrenc…"
     },
     {
-      "provider": "Priceline",
-      "pricePerNight": 228.74,
-      "totalPrice": 457.49,
-      "pricePerNightText": "$229",
-      "totalPriceText": "$457",
-      "pricePerNightWithTaxes": 250.47,
-      "totalPriceWithTaxes": 500.94,
+      "provider": "Etrip.net",
+      "pricePerNight": 755.88,
+      "totalPrice": 1511.75,
+      "pricePerNightText": "$756",
+      "totalPriceText": "$1,512",
+      "pricePerNightWithTaxes": 900.53,
+      "totalPriceWithTaxes": 1801.06,
       "isOfficialSite": false,
-      "url": "https://www.priceline.com/r/?channel=meta&product=hotel&theme=Google-L&refid=PLGOOGLEMSS&refclickid=US_HP%7C96507403_localuniversal_2%7C20261230%7Cdesktop%7Cdefaultdate|17317038|||21%7C2%7C0|0|EN&hotelid=96507403&checkin=20261230&checkout=2…"
+      "url": "https://deals.etrip.net/?sig=e9cc68956712e1e5d60f579a67e54afadd83f5d631dc9782cc50d47864de2f2c2d32303330363031313335&turl=https%3A%2F%2Fsearch.etrip.net%2FHotel%2FSearch%3FcheckIn%3D2027-02-10%26checkOut%3D2027-02-12%26currency%3DUSD%26force…"
     }
   ],
-  "providersCount": 18,
-  "cheapestProvider": "Agoda",
-  "cheapestPrice": 211.6,
-  "cheapestTotalPrice": 423.2,
+  "providersCount": 26,
+  "cheapestProvider": "Super.com",
+  "cheapestPrice": 718.3,
+  "cheapestTotalPrice": 1436.61,
   "amenities": [
-    "This offer includes a full buffet breakfast in the restaurant with a Stokke baby high chair.",
-    "Pets are welcome at the Hotel provided they are kept on a lead or in a carrier in the Hotel's common areas."
+    "Breakfast is served in Mezzogiorno between 6:30 to 10:30am from Monday to Friday, and 7to 11am on Saturday and Sunday."
   ],
-  "about": "Set in the 10th arr., this warm hotel with an artsy vibe is 4 minutes on foot from the Château d'Eau metro station, and 3 km from both the Tuileries Garden and the iconic Louvre Museum. Modern rooms offer Wi-Fi and smart TVs, plus safes, an…",
+  "about": "Occupying an ornate building with a glass-domed lobby, this luxury spa hotel is a 2-minute walk from Embankment tube station and 6 minutes' walk from Trafalgar Square. The chic, upscale rooms come with free Wi-Fi, flat-screen TVs and Nespre…",
   "otherRatings": [
     {
       "source": "Tripadvisor",
-      "rating": 4.6,
+      "rating": 4.8,
       "maxRating": 5,
-      "reviewsCount": 125
+      "reviewsCount": 4332
     },
     {
       "source": "Trip.com",
-      "rating": 4.5,
+      "rating": 4.7,
       "maxRating": 5,
-      "reviewsCount": 86
+      "reviewsCount": 126
     }
   ],
-  "checkIn": "2026-12-30",
-  "checkOut": "2027-01-01",
+  "inputHotel": "Corinthia London",
+  "checkIn": "2027-02-10",
+  "checkOut": "2027-02-12",
   "nights": 2,
   "adults": 2,
-  "searchLocation": "Paris",
-  "googleUrl": "https://www.google.com/travel/hotels/entity/ChoInqekxery_b3NARoNL2cvMTFoMTBydHZnaBAB/prices?hl=en-US&gl=us&ts=CAESCgoCCAMKAggDEAAaIAoCGgASGhIUCgcI6g8QDBgeEgcI6w8QARgBGAIyAhAAKgkKBToDVVNEGgA",
-  "scrapedAt": "2026-12-09T05:32:27Z"
+  "searchLocation": null,
+  "googleUrl": "https://www.google.com/travel/hotels/entity/ChcIybbozq6GjcvGARoKL20vMDRnMDB4dxAB/prices?hl=en-US&gl=us&ts=CAESCgoCCAMKAggDEAAaIAoCGgASGhIUCgcI6w8QAhgKEgcI6w8QAhgMGAIyAhAAKgkKBToDVVNEGgA",
+  "scrapedAt": "2026-12-10T16:52:42Z"
 }
 ```
-
-## Measured
-
-Runs on Apify, 3–4 Dec 2026, 256 MB memory, Apify datacenter proxy.
-
-| Input | Hotels with booking-site prices | Run time | Time per 100 hotels | Cost to you per 1,000 |
-|---|---|---|---|---|
-| Paris, 100 hotels, 2 adults, EUR | 100 of 100 (100%), avg 20.2 sites each | 179 s | 179 s | $2.50 |
-| Lisbon, 300 hotels, EUR, January | 292 of 300 different hotels (97%) | 572 s | 191 s | $2.50 |
-| Paris, 60 hotels, GBP | 60 of 60 (100%), all prices in £ | 119 s | 198 s | $2.50 |
-| 5 cities × 20 hotels, 5 currencies | 100 of 100, 5 of 5 runs succeeded | 38–64 s each | too small to measure | $2.50 |
-
-Without booking-site prices (`includeProviderPrices: false`): Paris 500 of 500 different hotels in 133 s, Lisbon 500 of 500 in 284 s. The 8 Lisbon misses were pages Google kept blocking; they were returned free, with an error note.
 
 ## How it compares
 
@@ -206,7 +192,7 @@ Without booking-site prices (`includeProviderPrices: false`): Paris 500 of 500 d
 | 2nd most used alternative | $4.00 | $0 | 99.5% |
 | 3rd most used alternative | n/a (charges per page) | $0.02005 | 99.9% |
 
-Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on the Free plan; paid plans are cheaper for everyone.
+Source: Apify Store public data, read 3 Dec 2026. Prices on the Free plan; paid plans are cheaper for everyone.
 
 ## Pricing
 
@@ -222,7 +208,7 @@ Worked example: 100 hotels in Paris = $0.25 on the Free plan.
 
 - Google shows about 20 hotels per search and its "next page" cannot be replayed without a browser. The scraper combines related searches, then "hotels near <place>" for sights and stations around the hotels found. Measured: Lisbon 861 different hotels in 748 s with booking-site prices off (still finding new ones when we stopped the test), Paris 500 of 500 in 54 searches.
 - Small places return fewer hotels than `maxHotels`; the status message says how many and why.
-- Speed is set by Google's patience: about 180–200 s per 100 hotels with all prices. 10 parallel requests instead of 5 made Google block 52% of requests and the run slower, so 5 stays the default.
+- Speed: about 45–50 s per 100 hotels with all prices (1,000 hotels in about 8 minutes), measured on Apify on 10 Dec 2026 at 256 MB. Set a run timeout of 10 minutes or more for 1,000 hotels.
 - No child guests, per-room rates, price calendar or review texts. `amenities` is filled for 35% of hotels. No neighbourhood field: Google gives only the city.
 - Booking sites per hotel depend on Google: Paris in December about 20, New York with 3 adults in February about 3. Some hotels have 0 (sold out).
 

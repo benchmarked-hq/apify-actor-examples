@@ -2,7 +2,9 @@
 
 <p><a href="https://apify.com/benchmarked/google-ads-transparency-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-google-ads-transparency-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-google-ads-transparency-scraper-light.png" alt="Google Ads Transparency Center Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Get every public Google ad of an advertiser or website from the Google Ads Transparency Center (format, images, first/last shown, regions) for $0.80 per 1,000 ads, against $2.00 for the most used scraper of this kind, with no start fee. It reads Google's own data API over plain HTTP: 2,000 ads took 3.2 seconds in our test, with no browser and no proxy.
+Every public Google ad of an advertiser or website from the Google Ads Transparency Center (format, images, first/last shown, regions), for marketers, agencies and brand protection teams: $0.80 per 1,000 ads, against $2.00 for the most used alternative, with no start fee.
+
+[![Google Ads Transparency Center Scraper & New Ads Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-google-ads-transparency.png?signature=capsLsUT29JTwpU0KjWs&v=2)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/google-ads-transparency-scraper](https://apify.com/benchmarked/google-ads-transparency-scraper)**
 
@@ -11,17 +13,7 @@ Get every public Google ad of an advertiser or website from the Google Ads Trans
 Input ([`input.json`](input.json)):
 
 ```json
-{
-  "queries": [
-    "nike.com",
-    "AR16735076323512287233"
-  ],
-  "region": "anywhere",
-  "format": "ALL",
-  "maxAdsPerQuery": 100,
-  "includeDetails": false,
-  "includeText": false
-}
+{}
 ```
 
 Get your API token from Apify Console > Settings > API & Integrations, then:
@@ -48,41 +40,28 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "advertiserId": "AR16735076323512287233",
-  "advertiserName": "Nike, Inc.",
-  "advertiserLegalName": "Nike, Inc.",
+  "advertiserId": "AR14017378248766259201",
+  "advertiserName": "Adidas America, Inc",
+  "advertiserLegalName": "Adidas America, Inc",
   "advertiserCountry": "US",
-  "creativeId": "CR03508287247680012289",
+  "creativeId": "CR00968810447199272961",
   "format": "TEXT",
-  "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/5473608121343068777",
-  "previewUrl": null,
+  "imageUrl": null,
+  "previewUrl": "https://displayads-formats.googleusercontent.com/ads/preview/content.js?client=ads-integrity-transparency&obfuscatedCustomerId=3126712041&creativeId=702227586872&uiFeatures=12,54&adGroupId=163786187455&versionId=14&overlay=%3DH4sIAAAAAAAAAO…",
   "html": null,
-  "width": 348,
-  "height": 497,
-  "firstShown": "2026-12-06T05:02:58.000Z",
-  "lastShown": "2026-12-09T07:40:04.000Z",
-  "daysShown": 4,
-  "landingDomain": "nike.com",
-  "adUrl": "https://adstransparency.google.com/advertiser/AR16735076323512287233/creative/CR03508287247680012289",
-  "advertiserUrl": "https://adstransparency.google.com/advertiser/AR16735076323512287233",
-  "query": "nike.com",
+  "width": null,
+  "height": null,
+  "firstShown": "2024-07-04T13:05:47.000Z",
+  "lastShown": "2026-12-10T16:35:31.000Z",
+  "daysShown": 860,
+  "landingDomain": "adidas.com",
+  "adUrl": "https://adstransparency.google.com/advertiser/AR14017378248766259201/creative/CR00968810447199272961",
+  "advertiserUrl": "https://adstransparency.google.com/advertiser/AR14017378248766259201",
+  "query": "adidas.com",
   "queryType": "domain",
   "region": "anywhere"
 }
 ```
-
-## Measured
-
-| Test (Apify, 3-4 Dec 2026) | Result | Time per 100 ads |
-|---|---|---|
-| Default input (`{}`) | 200 / 200 ads | 0.5 s (run 5.5 s) |
-| Big run | 2,000 / 2,000, 0 HTTP 429 | 0.16 s |
-| Ads vs Google's own count | 52 of 52; 472 (Google: 400-500); 2,356 (Google: 2,000-3,000); 0 duplicates in 3,880 | 0.12 s |
-| 3 advertisers x US and DE | 6 / 6 non-zero | |
-| Query types: domain, name, ID, Transparency URL, website URL | 5 / 5 returned ads | |
-| Date filter 1-31 Oct 2026 | 376 ads, 0 outside October | |
-| Details + text on, 180 ads | 0 errors, 79 / 79 previews loaded | ~55 s |
-| Mixed queries (local) | 89 / 90 valid returned ads (the other has none public), 10 / 10 invalid handled | 2.8 s |
 
 ## How it compares
 
@@ -105,9 +84,9 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 
 Bronze, Silver and Gold plans pay less: on Gold an ad is $0.60 per 1,000, an ad with details $1.10, ad text $0.70.
 
-Free: the run start, failed or invalid queries, advertisers with no ads, ads without text, filters.
+Free: the run start, failed or invalid queries, advertisers with no ads, ads without text, filters, ads already seen in only-new mode. Set a **max total charge** and the run stops cleanly when it is reached.
 
-Example: 1,000 ads = $0.80. 1,000 ads with details = $1.50.
+Worked example: 1,000 ads = $0.80. 1,000 ads with details = $1.50.
 
 ## What it can't do
 

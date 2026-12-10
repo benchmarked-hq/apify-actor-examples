@@ -2,7 +2,9 @@
 
 <p><a href="https://apify.com/benchmarked/discord-server-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-discord-server-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-discord-server-scraper-light.png" alt="Discord Server Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Public Discord servers for a keyword, category or tag, with invite link, member and online counts, tags, category, language and created date, from Discord's own Discover directory and from disboard.org, for $0.35 per 1,000 servers ($0.25 on Gold). That is $0.35 vs $3.99 per 1,000 for the most used alternative on the Store, and we charge no start fee.
+Public Discord servers for a keyword, category or tag, with invite link, member and online counts, tags, category, language and created date, from Discord's own Discover directory and from disboard.org, for community managers, game studios and marketers: $0.35 per 1,000 servers, against $3.99 plus $0.09 per run for the most used alternative, with no start fee.
+
+[![Discord Server Scraper & New Server Finder: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-discord-servers.png?signature=12ob85XjbjkoFHd3juyvN&v=2)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/discord-server-scraper](https://apify.com/benchmarked/discord-server-scraper)**
 
@@ -11,13 +13,7 @@ Public Discord servers for a keyword, category or tag, with invite link, member 
 Input ([`input.json`](input.json)):
 
 ```json
-{
-  "searchQueries": [
-    "minecraft"
-  ],
-  "source": "both",
-  "maxResultsPerInput": 30
-}
+{}
 ```
 
 Get your API token from Apify Console > Settings > API & Integrations, then:
@@ -52,8 +48,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "description": "The official Minecraft Discord!",
   "inviteUrl": "https://discord.gg/minecraft",
   "vanityCode": "minecraft",
-  "memberCount": 4380362,
-  "onlineCount": 380171,
+  "memberCount": 4390159,
+  "onlineCount": 520563,
   "tags": [
     "minecraft",
     "mc",
@@ -67,7 +63,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "createdAt": "2017-04-13T14:56:54Z",
   "verified": true,
   "partnered": false,
-  "boosts": 542,
+  "boosts": 555,
   "bumpedAt": null,
   "rating": null,
   "reviews": null,
@@ -90,23 +86,9 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "description",
     "tags"
   ],
-  "scrapedAt": "2026-12-09T05:48:26Z"
+  "scrapedAt": "2026-12-10T17:07:09Z"
 }
 ```
-
-## Measured
-
-Runs on Apify, 256 MB memory. Discord is read directly; disboard through the Apify datacenter proxy.
-
-| Tested | Input | Inputs answered | Servers | Run time | Time per 100 servers | Cost to you per 1,000 |
-|---|---|---|---|---|---|---|
-| 3 Dec 2026 | 60 inputs: 25 keywords in 5 languages on both sources, 10 disboard tags, 12 each | 60 / 60 (100%) | 679 | 222 s | 32.5 s | $0.35 |
-| 3 Dec 2026 | `{}` (default input: "minecraft" on both sources, 30 each) | 2 / 2 | 60 | 43 s | 72 s (start included) | $0.35 |
-| 4 Dec 2026 | `{}` five times in a row (version 0.2) | 10 / 10 | 5 × 60 | 25 to 47 s | 42 to 78 s (start included) | $0.35 |
-| 4 Dec 2026 | 5 keywords on both sources, 30 each | 10 / 10 | 300 | 100 s | 33 s | $0.35 |
-| 4 Dec 2026 | "anime" + category Gaming, 300 each | 3 / 3 | 650 | 157 s | 24 s | $0.35 |
-
-disboard sometimes blocks a run of proxy IPs: we retry with new IPs (12 tries); in 1 of 16 runs on 4 Dec one disboard input still failed (free error row, the Discord half was saved).
 
 ## How it compares
 
@@ -121,14 +103,13 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 
 ## Pricing
 
-| Event | Price |
-|---|---|
-| Server returned, Free plan | $0.35 per 1,000 ($0.00035 each) |
-| Server returned, Bronze / Silver / Gold | $0.30 / $0.27 / $0.25 per 1,000 |
+| Event | Free plan | Bronze | Silver | Gold |
+|---|---|---|---|---|
+| Server returned | $0.35 per 1,000 | $0.30 | $0.27 | $0.25 |
 
-Not charged: inputs with no servers, error rows, servers your filters skip, servers found twice (by another keyword or on the other source), servers already seen in only-new mode. Filters and the full details for Discord keyword results are included in the server price. No start fee.
+Not charged: the run start, inputs with no servers, error rows, servers your filters skip, servers found twice (by another keyword or on the other source), servers already seen in only-new mode. Filters and the full details for Discord keyword results are included in the server price. Set a **max total charge** and the run stops cleanly when it is reached.
 
-Example: 1,000 servers on the Free plan cost $0.35.
+Worked example: 1,000 servers on the Free plan cost $0.35.
 
 ## What it can't do
 

@@ -1,0 +1,130 @@
+[
+  {
+    "type": "track",
+    "source": "search: Bohemian Rhapsody Queen",
+    "position": 1,
+    "trackName": "Bohemian Rhapsody",
+    "artists": "Queen",
+    "albumName": "A Night At The Opera",
+    "releaseDate": "1975-11-21",
+    "duration": "5:54",
+    "durationMs": 354321,
+    "playcount": 3358971134,
+    "popularity": 89,
+    "isrc": "GBUM71029604",
+    "explicit": false,
+    "addedAt": null,
+    "addedBy": null,
+    "trackNumber": 11,
+    "bpm": null,
+    "musicalKey": null,
+    "camelotKey": null,
+    "playable": true,
+    "trackId": "2JiDi0qAXsPwhPqA2qaKGt",
+    "trackUrl": "https://open.spotify.com/track/2JiDi0qAXsPwhPqA2qaKGt",
+    "artistIds": [
+      "1dfeR4HaWDbWqFHLkxsg1d"
+    ],
+    "albumId": "1TkbyIkf6GSrO5e7gWS4AM",
+    "albumUrl": "https://open.spotify.com/album/1TkbyIkf6GSrO5e7gWS4AM",
+    "coverUrl": "https://i.scdn.co/image/ab67616d0000b273fdab4a163ab9f6db72c952ee",
+    "trackUri": "spotify:track:2JiDi0qAXsPwhPqA2qaKGt",
+    "shareUrl": "https://open.spotify.com/track/2JiDi0qAXsPwhPqA2qaKGt?si=dBVXCdxYTPe8XDbPB7SPqA",
+    "artistList": [
+      {
+        "name": "Queen",
+        "id": "1dfeR4HaWDbWqFHLkxsg1d",
+        "url": "https://open.spotify.com/artist/1dfeR4HaWDbWqFHLkxsg1d"
+      }
+    ],
+    "albumType": "ALBUM",
+    "albumLabel": "Columbia",
+    "albumCopyright": "(P) 1975 Queen Productions Ltd. (ROW)/Hollywood Records, Inc. (USA & Can)",
+    "releaseDatePrecision": "DAY",
+    "albumTotalTracks": 12,
+    "languages": [
+      "en"
+    ],
+    "coverImages": [
+      {
+        "url": "https://i.scdn.co/image/ab67616d0000b273fdab4a163ab9f6db72c952ee",
+        "width": 640,
+        "height": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616d00001e02fdab4a163ab9f6db72c952ee",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616d00004851fdab4a163ab9f6db72c952ee",
+        "width": 64,
+        "height": 64
+      }
+    ]
+  },
+  {
+    "type": "track",
+    "source": "search: Bohemian Rhapsody Queen",
+    "position": 2,
+    "trackName": "Bohemian Rhapsody - Remastered",
+    "artists": "Queen",
+    "albumName": "Greatest Hits - We Will Rock You Edition",
+    "releaseDate": "2010-06-15",
+    "duration": "5:55",
+    "durationMs": 354600,
+    "playcount": 3358971134,
+    "popularity": 51,
+    "isrc": "GBCEE0100112",
+    "explicit": false,
+    "addedAt": null,
+    "addedBy": null,
+    "trackNumber": 1,
+    "bpm": null,
+    "musicalKey": null,
+    "camelotKey": null,
+    "playable": true,
+    "trackId": "6vLaKD0HUJ5UtIADG61Fa9",
+    "trackUrl": "https://open.spotify.com/track/6vLaKD0HUJ5UtIADG61Fa9",
+    "artistIds": [
+      "1dfeR4HaWDbWqFHLkxsg1d"
+    ],
+    "albumId": "4Qcy60knPmSHjWmOsVVwhL",
+    "albumUrl": "https://open.spotify.com/album/4Qcy60knPmSHjWmOsVVwhL",
+    "coverUrl": "https://i.scdn.co/image/ab67616d0000b273ba84c3e2d930822ae1c3ce22",
+    "trackUri": "spotify:track:6vLaKD0HUJ5UtIADG61Fa9",
+    "shareUrl": "https://open.spotify.com/track/6vLaKD0HUJ5UtIADG61Fa9?si=_6qeaenFQAOOZXU_hFczJg",
+    "artistList": [
+      {
+        "name": "Queen",
+        "id": "1dfeR4HaWDbWqFHLkxsg1d",
+        "url": "https://open.spotify.com/artist/1dfeR4HaWDbWqFHLkxsg1d"
+      }
+    ],
+    "albumType": "COMPILATION",
+    "albumLabel": "Hollywood Records",
+    "albumCopyright": "(C) 2004 Hollywood Records, Inc.; (P) 2004 Hollywood Records, Inc.",
+    "releaseDatePrecision": "DAY",
+    "albumTotalTracks": 19,
+    "languages": [
+      "en"
+    ],
+    "coverImages": [
+      {
+        "url": "https://i.scdn.co/image/ab67616d0000b273ba84c3e2d930822ae1c3ce22",
+        "width": 640,
+        "height": 640
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616d00001e02ba84c3e2d930822ae1c3ce22",
+        "width": 300,
+        "height": 300
+      },
+      {
+        "url": "https://i.scdn.co/image/ab67616d00004851ba84c3e2d930822ae1c3ce22",
+        "width": 64,
+        "height": 64
+      }
+    ]
+  }
+]

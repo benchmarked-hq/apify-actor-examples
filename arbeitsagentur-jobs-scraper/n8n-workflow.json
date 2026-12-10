@@ -20,7 +20,7 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"keywords\": \"Pflegefachkraft\",\n  \"location\": \"Berlin\",\n  \"radiusKm\": 25,\n  \"maxItems\": 100\n}",
+        "jsonBody": "{}",
         "options": {
           "timeout": 300000
         }

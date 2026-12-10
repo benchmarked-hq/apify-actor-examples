@@ -2,7 +2,9 @@
 
 <p><a href="https://apify.com/benchmarked/autoscout24-car-listings-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-autoscout24-car-listings-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-autoscout24-car-listings-scraper-light.png" alt="AutoScout24 Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-AutoScout24 car listings from 9 country sites (.de, .at, .it, .fr, .nl, .be, .es, .lu, .com): up to 101 fields per car (price, net price, price rating, mileage, registration, power, consumption, equipment, inspection, owners, seller and photos) for $0.39 per 1,000 cars ($0.27 on Gold). That is $0.39 vs $0.49 per 1,000 for the most used alternative on the Store, car-page details included, no start fee, and an "only new cars" mode with price changes.
+AutoScout24 car listings from 9 country sites (.de, .at, .it, .fr, .nl, .be, .es, .lu, .com): up to 101 fields per car (price, net price, price rating, mileage, registration, power, equipment, inspection, owners, seller and photos), for car dealers, price trackers and finance teams: $0.39 per 1,000 cars, against $0.49 for the most used alternative, car-page details included, with no start fee.
+
+[![AutoScout24 Scraper: New Listings & Price Changes: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-autoscout24.png?signature=1tJOuXflNV20kCFufWGue&v=2)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/autoscout24-car-listings-scraper](https://apify.com/benchmarked/autoscout24-car-listings-scraper)**
 
@@ -11,11 +13,7 @@ AutoScout24 car listings from 9 country sites (.de, .at, .it, .fr, .nl, .be, .es
 Input ([`input.json`](input.json)):
 
 ```json
-{
-  "site": "de",
-  "maxItems": 20,
-  "includeDetails": true
-}
+{}
 ```
 
 Get your API token from Apify Console > Settings > API & Integrations, then:
@@ -42,153 +40,59 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "id": "05feb27c-cba1-4f89-b1a7-6d94c5498376",
-  "url": "https://www.autoscout24.de/angebote/renault-clio-luxe-1-2-automatik-120-ps-benzin-schwarz-cat_ma60gr201266ge1125va4610mt3848tr490557-05feb27c-cba1-4f89-b1a7-6d94c5498376",
-  "title": "Renault Clio Luxe 1.2 Automatik 120 PS",
-  "make": "Renault",
-  "model": "Clio",
-  "modelGroup": "Clio",
-  "version": "Luxe 1.2 Automatik 120 PS",
-  "variant": "5-Türer",
-  "motorType": "120 TCe",
-  "price": 7900,
+  "id": "ea22b143-9c64-4301-874c-e7468b570faa",
+  "url": "https://www.autoscout24.de/angebote/bmw-3er-320d-edition-sport-diesel-schwarz-cat_ma13gr100038ge24va105mt118tr189-ea22b143-9c64-4301-874c-e7468b570faa",
+  "title": "BMW 320 320d Edition Sport",
+  "make": "BMW",
+  "model": "320",
+  "modelGroup": "3er",
+  "version": "320d Edition Sport",
+  "variant": "Limousine",
+  "motorType": "320d",
+  "price": 2999,
   "currency": "EUR",
-  "priceFormatted": "€ 7.900",
+  "priceFormatted": "€ 2.999",
   "priceLabel": "top-price",
   "priceBeforeReduction": null,
-  "mileageKm": 69000,
-  "firstRegistration": "2015-05",
-  "firstRegistrationYear": 2015,
-  "firstRegistrationMonth": 5,
-  "fuel": "Benzin",
-  "gearbox": "Automatik",
-  "powerKw": 88,
-  "powerHp": 120,
-  "engineCcm": 1197,
-  "consumptionL100km": 5.2,
-  "co2GPerKm": 123,
+  "mileageKm": 181170,
+  "firstRegistration": "2004-07",
+  "firstRegistrationYear": 2004,
+  "firstRegistrationMonth": 7,
+  "fuel": "Diesel",
+  "gearbox": "Schaltgetriebe",
+  "powerKw": 110,
+  "powerHp": 150,
+  "engineCcm": 1995,
+  "consumptionL100km": 5.7,
+  "co2GPerKm": null,
   "offerType": "used",
   "sellerType": "dealer",
-  "sellerName": "David. Automobile",
-  "sellerId": "64248711",
-  "sellerContactName": "David Cirpaci",
-  "sellerUrl": "https://www.autoscout24.de/haendler/david-automobile-nidderau?atype=C",
+  "sellerName": "M.K. Automobile",
+  "sellerId": "46173641",
+  "sellerContactName": "Mohammed Khanafer",
+  "sellerUrl": "https://www.autoscout24.de/haendler/m-k-automobile-baindt-schachen?atype=C",
   "sellerPhones": [
     "<hidden in this sample>"
   ],
-  "sellerRating": 5,
-  "sellerReviewCount": 1,
-  "street": "Drei Eichen Hof .",
-  "city": "Nidderau",
-  "zip": "61130",
+  "sellerRating": 3.5,
+  "sellerReviewCount": 2,
+  "street": "Mehlisstraße 15",
+  "city": "Baindt-Schachen",
+  "zip": "88255",
   "countryCode": "DE",
-  "highlights": "HU/AU neu, Ambientebeleuchtung, Sitzheizung, Einparkhilfe Sensoren vorne, Regensensor, Navigationssystem, Alufelgen, Klimaautomatik",
+  "highlights": "Scheckheftgepflegt, Sportfahrwerk, Sportsitze, Navigationssystem, Kurvenlicht, Sitzheizung, Alufelgen, Spoiler",
   "sponsored": false,
   "onlinePurchase": false,
   "photos": [
-    "https://prod.pictures.autoscout24.net/listing-images/05feb27c-cba1-4f89-b1a7-6d94c5498376_3b7c6faf-6b54-4fc2-a069-2c5b2f0c0fb6.jpg/1280x960.webp",
-    "https://prod.pictures.autoscout24.net/listing-images/05feb27c-cba1-4f89-b1a7-6d94c5498376_6fcbf85e-ebd9-4193-a4c6-bbe243075b8e.jpg/1280x960.webp",
-    "https://prod.pictures.autoscout24.net/listing-images/05feb27c-cba1-4f89-b1a7-6d94c5498376_c08aaebd-ef77-4d65-ada4-8b1e96a735fb.jpg/1280x960.webp"
+    "https://prod.pictures.autoscout24.net/listing-images/ea22b143-9c64-4301-874c-e7468b570faa_ac36a0c2-9d15-44ae-8ff8-ab47774dbaac.jpg/1280x960.webp",
+    "https://prod.pictures.autoscout24.net/listing-images/ea22b143-9c64-4301-874c-e7468b570faa_f9595ee3-2e31-4d5f-a7e1-6dc952bd0b9c.jpg/1280x960.webp",
+    "https://prod.pictures.autoscout24.net/listing-images/ea22b143-9c64-4301-874c-e7468b570faa_7c8cf47b-61da-4521-911e-96489aa86a21.jpg/1280x960.webp"
   ],
-  "photoCount": 15,
-  "search": "https://www.autoscout24.de/lst?atype=C&damaged_listing=exclude&sort=standard&desc=0",
-  "scrapedAt": "2026-12-09T05:38:48+00:00",
-  "bodyType": "Kleinwagen",
-  "bodyTypeCode": "Compact",
-  "colour": "Schwarz",
-  "colourOriginal": "STERNEN-SCHWARZ",
-  "colourCode": "Black",
-  "paintType": "Metallisch",
-  "upholstery": "Stoff",
-  "upholsteryColour": "Schwarz",
-  "generation": "4",
-  "hsnTsn": null,
-  "originalMarket": "Deutsche Ausführung",
-  "doors": 5,
-  "seats": 5,
-  "previousOwners": 1,
-  "hadAccident": false,
-  "accidentFree": true,
-  "fullServiceHistory": true,
-  "nonSmoking": true,
-  "nextInspection": null,
-  "newInspection": true,
-  "warranty": null,
-  "hasWarranty": false,
-  "gears": 6,
-  "cylinders": 4,
-  "driveTrain": null,
-  "weightKg": null,
-  "primaryFuel": "Super 95",
-  "emissionClass": "Euro 5",
-  "emissionSticker": "4 (Grün)",
-  "particleFilter": false,
-  "electricRangeKm": null,
-  "electricRangeCityKm": null,
-  "batteryOwnership": null,
-  "vatDeductible": false,
-  "marketMedianPrice": 9900,
-  "netPrice": 6638,
-  "vatRate": 19,
-  "priceNegotiable": true,
-  "priceRatingCategory": 1,
-  "equipment": [
-    "Airbag hinten",
-    "Alufelgen",
-    "Ambientebeleuchtung"
-  ],
-  "equipmentByGroup": {
-    "Komfort": [
-      "Armlehne",
-      "Beheizbare Frontscheibe",
-      "Berganfahrassistent"
-    ],
-    "Unterhaltung/Media": [
-      "Bluetooth",
-      "Bordcomputer",
-      "Freisprecheinrichtung"
-    ],
-    "Extras": [
-      "Alufelgen",
-      "Ambientebeleuchtung",
-      "Reserverad"
-    ],
-    "Sicherheit": [
-      "Airbag hinten",
-      "Antiblockiersystem",
-      "Beifahrerairbag"
-    ]
-  },
-  "description": "Renault Clio Luxe 1.2 Automatik – ein 5-türiger Kleinwagen mit Automatikgetriebe, niedriger Laufleistung Das Auto hat eine Beule auf dem Haube, sonst das Auto ist alles in Ordnung. Das Fahrzeug ist betriebssicher und bietet solide Ausstattu…",
-  "latitude": 50.25728,
-  "longitude": 8.90772,
-  "postedAt": "2026-12-01T19:34:46.095Z",
-  "status": "Active",
-  "dealerStockNumber": null,
-  "views": 2308,
-  "favorites": 119,
-  "has360": false,
-  "sellerWebsite": null,
-  "sellerCustomerSince": 2026,
-  "sellerRatingAverage": 4.6,
-  "sellerRecommendPercent": 100,
-  "sellerWhatsapp": null,
-  "detailsError": null
+  "photoCount": 14,
+  "search": "https://www.autoscout24.de/lst/bmw?cy=D",
+  "scrapedAt": "2026-12-10T19:04:18+00:00"
 }
 ```
-
-## Measured
-
-Runs on Apify, 256 MB memory, Apify datacenter proxy.
-
-| Tested | Input | Inputs answered | Cars | Run time | Time per 100 cars | Cost to you per 1,000 |
-|---|---|---|---|---|---|---|
-| 4 Dec 2026 | Volkswagen, 6,000 cars asked, details off | 1 / 1 | 6,000 (all different) | 381 s | 6.4 s | $0.39 |
-| 4 Dec 2026 | BMW 3 Series, 100 cars, details on | 1 / 1 | 100 | 34 s | 34 s | $0.39 |
-| 4 Dec 2026 | `{}` five times in a row | 5 / 5 | 20 each | 5-8 s | | $0.39 |
-| 3 Dec 2026 | 12 inputs: 9 country search URLs, 1 empty search, 1 dead car page, 1 mobile.de URL; details on | 11 / 12 (.be bug, fixed and re-tested) | 200 | 87 s | 43 s | $0.39 |
-
-Also on 4 Dec: 9 filters (price, year, mileage, power, fuel, gearbox, seller type and country, make + model), 100 cars each: 0 outside the filter. All 9 sites: 20/20 cars from the right domain, prices in EUR.
 
 ## How it compares
 
@@ -199,7 +103,7 @@ Also on 4 Dec: 9 filters (price, year, mileage, power, fuel, gearbox, seller typ
 | 2nd most used alternative | $0.99 | none | 100.0% |
 | 3rd most used alternative | $4.00 | none | 99.9% |
 
-Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on the Free plan; paid plans are cheaper for everyone.
+Source: Apify Store public data, read 3 Dec 2026. Prices on the Free plan; paid plans are cheaper for everyone.
 
 ## Pricing
 
@@ -207,7 +111,9 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 |---|---|---|
 | Car | $0.00039 ($0.39 per 1,000) | One car returned, car-page details included |
 
-Bronze, Silver and Gold plans pay less: $0.27 per 1,000 on Gold. Free: error rows, searches with no cars, wrong or dead URLs, cars found twice (two pages, two price bands or two searches), repeated promoted cars, all filters, and the details. A car whose page fails to open is still returned with its search-card fields and `detailsError` set; it is one Car event like any other. In "Only new" mode a price change is one Car event; unchanged cars are free. No start fee. Example: 1,000 cars with full details = $0.39.
+Bronze, Silver and Gold plans pay less: $0.27 per 1,000 on Gold. Free: error rows, searches with no cars, wrong or dead URLs, cars found twice (two pages, two price bands or two searches), repeated promoted cars, all filters, and the details. A car whose page fails to open is still returned with its search-card fields and `detailsError` set; it is one Car event like any other. In "Only new" mode a price change is one Car event; unchanged cars are free. No start fee.
+
+Worked example: 1,000 cars with full details = $0.39.
 
 ## What it can't do
 

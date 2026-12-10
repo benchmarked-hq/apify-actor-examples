@@ -20,7 +20,7 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"urls\": [\n    \"apify.com\"\n  ],\n  \"matchType\": \"exact\",\n  \"collapse\": \"digest\",\n  \"order\": \"oldest\",\n  \"statusFilter\": \"any\",\n  \"maxItemsPerUrl\": 100,\n  \"fetchContent\": false\n}",
+        "jsonBody": "{}",
         "options": {
           "timeout": 300000
         }

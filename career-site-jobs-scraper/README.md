@@ -2,7 +2,9 @@
 
 <p><a href="https://apify.com/benchmarked/career-site-jobs-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-career-site-jobs-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-career-site-jobs-scraper-light.png" alt="Career Site Jobs Scraper (Greenhouse, Lever, Ashby, Workday) on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Open jobs straight from company career sites on Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Workday, Recruitee, Personio and Teamtailor, in one schema with salary and plain-text description, for $0.50 per 1,000 jobs. That is $0.50 vs $12.00 per 1,000 for the most used alternative on the Store, and we charge no start fee.
+Open jobs straight from company career sites on Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Workday, Recruitee, Personio and Teamtailor, in one schema with salary and plain-text description, for job boards, recruiters and sales teams: $0.50 per 1,000 jobs, against $12.00 for the most used alternative, with no start fee.
+
+[![Career Site Jobs Scraper & Hiring Tracker (9 ATS): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-career-sites.png?signature=1LcmRiRUZkHFmP8yh78Tp&v=2)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/career-site-jobs-scraper](https://apify.com/benchmarked/career-site-jobs-scraper)**
 
@@ -11,14 +13,7 @@ Open jobs straight from company career sites on Greenhouse, Lever, Ashby, Workab
 Input ([`input.json`](input.json)):
 
 ```json
-{
-  "companies": [
-    "https://boards.greenhouse.io/airbnb",
-    "https://jobs.lever.co/spotify",
-    "https://jobs.ashbyhq.com/ramp"
-  ],
-  "maxJobsPerCompany": 20
-}
+{}
 ```
 
 Get your API token from Apify Console > Settings > API & Integrations, then:
@@ -67,7 +62,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "experienceLevel": null,
   "requisitionId": "REQ52611",
   "postedAt": "2026-11-10T09:49:33.000Z",
-  "updatedAt": "2026-12-08T02:20:27.000Z",
+  "updatedAt": "2026-12-09T20:52:56.000Z",
   "salaryMin": 63000,
   "salaryMax": 73000,
   "salaryCurrency": "EUR",
@@ -78,34 +73,20 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "jobUrl": "https://careers.airbnb.com/positions/8365363?gh_jid=8365363",
   "applyUrl": "https://job-boards.greenhouse.io/embed/job_app?for=airbnb&token=8365363",
   "sourceUrl": "https://boards.greenhouse.io/airbnb",
-  "scrapedAt": "2026-12-09T08:11:35.571Z"
+  "scrapedAt": "2026-12-10T16:48:15.848Z"
 }
 ```
-
-## Measured
-
-| Measure | Result |
-|---|---|
-| Tested | 3 and 4 Dec 2026, on Apify (512 MB, no proxy) and locally |
-| Sample | 100 inputs on 6 ATSs (3 Dec), then 30 boards on 9 ATSs (4 Dec); 11 wrong inputs on purpose |
-| Real boards read | 78 of 80 (97.5%). Misses: 1 careers page that loads jobs with JavaScript, 1 Workday board blocked on an early build (fixed since) |
-| Wrong inputs | 11 of 11 gave a clear free error row; the run did not fail |
-| Links | 154 of 154 job and apply links opened the right job (103 jobs, 9 ATSs) |
-| Max 500 per company | 500 unique jobs on each of 5 big boards, 98 s for 2,500 jobs with descriptions |
-| Time per 100 jobs | about 4 to 6 s (105 jobs from 15 companies in 6.5 s) |
-| Cost to you per 1,000 jobs | $0.50, description and salary included |
-| Jobs with a salary | 29.9% (Ashby 53%, Lever 50%, Workday 43%, SmartRecruiters 20%, Greenhouse 18%, Workable 0%) |
 
 ## How it compares
 
 | Actor | Price per 1,000 (Free plan) | Start fee | Runs succeeded (30 days) |
 |---|---|---|---|
-| This actor | $0.50 | none | new (test: 97.5%) |
-| Most used alternative | $12.00 + $0.01 start | $0.01 | 99.9% |
-| 2nd most used alternative | $4.00 + $0.00005 start | $0.00005 | 99.9% |
-| 3rd most used alternative | $2.50 + $0.10 start | $0.10 | 99.8% |
+| This actor | $0.50 | $0 | new (tests: 97.5%) |
+| Most used alternative | $12.00 | $0.01 | 99.9% |
+| 2nd most used alternative | $4.00 | $0.00005 | 99.9% |
+| 3rd most used alternative | $2.50 | $0.10 | 99.8% |
 
-Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on the Free plan; paid plans are cheaper for everyone.
+Source: Apify Store public data, read 3 Dec 2026. Prices on the Free plan; paid plans are cheaper for everyone.
 
 ## Pricing
 

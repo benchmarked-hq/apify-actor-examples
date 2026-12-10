@@ -2,7 +2,9 @@
 
 <p><a href="https://apify.com/benchmarked/chrome-web-store-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-chrome-web-store-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-chrome-web-store-scraper-light.png" alt="Chrome Web Store Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Chrome Web Store extensions by keyword, category or URL, with full details on every row: users, rating, version, last update, developer email, permissions and optional latest reviews, for 0.80 $ per 1,000 extensions. That is 33% under the listing price of the most used alternative on the Store (1.20 $), with no start fee.
+Chrome Web Store extensions by keyword, category or URL, with full details on every row: users, rating, version, last update, developer email, permissions and optional latest reviews, for developers, product teams and market researchers: $0.80 per 1,000 extensions, against $1.20 for the most used alternative, with no start fee.
+
+[![Chrome Web Store Scraper: Extensions, Reviews, Changes: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-chrome-web-store.png?signature=sQsx8XSk2xP5xPnmKRhl&v=2)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/chrome-web-store-scraper](https://apify.com/benchmarked/chrome-web-store-scraper)**
 
@@ -104,37 +106,31 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "danljjhmjagcpepjgboijniakfmkmbjp"
   ],
   "source": "search: pdf editor",
-  "scrapedAt": "2026-12-09T05:37:51Z"
+  "scrapedAt": "2026-12-10T16:57:12Z"
 }
 ```
-
-## Measured
-
-| Date | Inputs | Success | Results | Run time | Time per 100 |
-|---|---|---|---|---|---|
-| 3 Dec 2026 | 63 (57 real, 6 wrong or removed on purpose) | 57 of 57 real inputs (100%) | 1,571 rows (1,565 extensions, 6 free error rows, 1,423 reviews) | 4 runs, 262 s in total | 12–20 s (4.5 s for the default 20) |
-| 4 Dec 2026 | 21 runs: searches, a 500-item category, 30 mixed links, 500 reviews, German, only-new | 21 of 21 runs | 1,043 extensions in the 3 big runs, 500 of 500 reviews asked | 108 s for the 3 big runs | 9.4–12.4 s |
 
 ## How it compares
 
 | Actor | Price per 1,000 (Free plan) | Start fee | Runs succeeded (30 days) |
 |---|---|---|---|
-| This actor | 0.80 $ (full details) | none | new (test: 57 of 57 inputs) |
-| Most used alternative | 1.20 $ | 0.001 $ | 99.6% |
-| 2nd most used alternative | 1.06 $ | 0.005 $ | 99.4% |
+| This actor | $0.80 (full details) | none | new (test: 57 of 57 inputs) |
+| Most used alternative | $1.20 | $0.001 | 99.6% |
+| 2nd most used alternative | $1.06 | $0.005 | 99.4% |
 | 3rd most used alternative | n/a (no pricing set, you pay compute) | none | 25.9% |
 
-Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on the Free plan; paid plans are cheaper for everyone.
+Source: Apify Store public data, read 3 Dec 2026. Prices on the Free plan; paid plans are cheaper for everyone.
 
 ## Pricing
 
-| Event | Price (Free plan) | Per 1,000 |
+| Event | Free plan | Per 1,000 |
 |---|---|---|
-| Extension (full details) | 0.0008 $ | 0.80 $ |
-| Review (only with "Include latest reviews") | 0.00008 $ | 0.08 $ |
+| Extension (full details) | $0.0008 | $0.80 |
+| Review (only with "Include latest reviews") | $0.00008 | $0.08 |
 
-Bronze, Silver and Gold plans pay less (Gold: 0.50 $ per 1,000 extensions, 0.05 $ per 1,000 reviews). Free: error rows (wrong URL, removed or unknown extension, the Store did not answer), searches or categories with no results, duplicates across your inputs, and there is no start fee.
-Example: 1,000 extensions with 10 reviews each = 0.80 $ + 0.80 $ = 1.60 $; without reviews 0.80 $.
+Bronze, Silver and Gold plans pay less (Gold: $0.50 per 1,000 extensions, $0.05 per 1,000 reviews). Free: error rows (wrong URL, removed or unknown extension, the Store did not answer), searches or categories with no results, duplicates across your inputs, and there is no start fee.
+
+Worked example: 1,000 extensions with 10 reviews each = $0.80 + $0.80 = $1.60; without reviews $0.80.
 
 ## What it can't do
 

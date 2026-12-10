@@ -1,7 +1,1 @@
-{
-  "companies": [
-    "www.apify.com"
-  ],
-  "maxReviewsPerCompany": 100,
-  "sort": "recency"
-}
+{}

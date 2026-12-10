@@ -20,7 +20,7 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"keywords\": [\n    \"python\"\n  ],\n  \"maxJobs\": 50\n}",
+        "jsonBody": "{}",
         "options": {
           "timeout": 300000
         }

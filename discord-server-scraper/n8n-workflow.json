@@ -20,7 +20,7 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"searchQueries\": [\n    \"minecraft\"\n  ],\n  \"source\": \"both\",\n  \"maxResultsPerInput\": 30\n}",
+        "jsonBody": "{}",
         "options": {
           "timeout": 300000
         }

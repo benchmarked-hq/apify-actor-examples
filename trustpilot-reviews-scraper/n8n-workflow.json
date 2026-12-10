@@ -20,7 +20,7 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"companies\": [\n    \"www.apify.com\"\n  ],\n  \"maxReviewsPerCompany\": 100,\n  \"sort\": \"recency\"\n}",
+        "jsonBody": "{}",
         "options": {
           "timeout": 300000
         }

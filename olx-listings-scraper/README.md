@@ -2,7 +2,9 @@
 
 <p><a href="https://apify.com/benchmarked/olx-listings-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-olx-listings-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-olx-listings-scraper-light.png" alt="OLX Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-OLX listings from olx.pl, olx.ro, olx.pt, olx.bg, olx.ua, olx.kz and olx.uz with price, seller, photos, every param (brand, model, year, mileage, area, rooms…) and the full description, for $0.50 per 1,000 listings ($0.35 on Gold). That is half the $1.00 per 1,000 of the most used alternative covering the same sites, with the description included and no start fee.
+OLX listings from olx.pl, olx.ro, olx.pt, olx.bg, olx.ua, olx.kz and olx.uz with price, seller, photos, every param (brand, model, year, mileage, area, rooms…) and the full description, for resellers, property analysts and buyers watching a search: $0.50 per 1,000 listings, against $1.00 for the most used alternative covering the same sites, with no start fee.
+
+[![OLX Scraper & New Listings Monitor (7 Countries): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-olx.png?signature=jbrE5d8E9wHDfYTr8qdy&v=2)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/olx-listings-scraper](https://apify.com/benchmarked/olx-listings-scraper)**
 
@@ -11,11 +13,7 @@ OLX listings from olx.pl, olx.ro, olx.pt, olx.bg, olx.ua, olx.kz and olx.uz with
 Input ([`input.json`](input.json)):
 
 ```json
-{
-  "keyword": "iphone",
-  "country": "pl",
-  "maxItems": 50
-}
+{}
 ```
 
 Get your API token from Apify Console > Settings > API & Integrations, then:
@@ -42,40 +40,40 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "id": 1115217091,
-  "url": "https://www.olx.pl/d/oferta/iphone-13-128-gb-czarny-bateria-80-CID99-ID1dtkUr.html",
-  "title": "iPhone 13 128 GB, czarny, bateria 80%",
-  "price": 650,
+  "id": 1117792363,
+  "url": "https://www.olx.pl/d/oferta/iphone-13-128gb-87-czarny-midnight-oryginalne-pudelko-etui-szklo-bez-blokad-CID99-ID1dE8R5.html",
+  "title": "iPhone 13 128GB - 87% | Czarny / Midnight | Oryginalne pudełko + Etui + Szkło | Bez blokad",
+  "price": 690,
   "currency": "PLN",
-  "negotiable": false,
-  "priceType": "price",
+  "negotiable": true,
+  "priceType": "arranged",
   "previousPrice": null,
-  "priceLabel": "650 zł",
+  "priceLabel": "690 zł",
   "country": "pl",
   "categoryId": 2298,
   "category": "iPhone",
   "categoryPath": "elektronika/telefony/smartfony-telefony-komorkowe/iphone",
   "categoryType": "electronics",
-  "city": "Krzywiec",
+  "city": "Prudnik",
   "district": null,
-  "region": "Łódzkie",
-  "latitude": 51.7769,
-  "longitude": 19.28808,
-  "createdAt": "2026-11-27T12:47:07+01:00",
-  "refreshedAt": "2026-11-27T12:51:24+01:00",
-  "validTo": "2026-12-27T12:47:08+01:00",
+  "region": "Opolskie",
+  "latitude": 50.32856,
+  "longitude": 17.57751,
+  "createdAt": "2026-12-09T12:09:38+01:00",
+  "refreshedAt": "2026-12-09T12:14:02+01:00",
+  "validTo": "2027-01-08T12:09:38+01:00",
   "promoted": true,
   "topAd": true,
-  "highlighted": false,
+  "highlighted": true,
   "urgent": false,
   "status": "active",
   "condition": "Używane",
-  "sellerName": "Marek",
+  "sellerName": "Leon",
   "sellerType": "private",
   "sellerCompany": null,
-  "sellerId": 15158689,
-  "sellerMemberSince": "2013-08-07T15:08:09+02:00",
-  "sellerLastSeen": "2026-12-05T12:03:39+01:00",
+  "sellerId": 803301349,
+  "sellerMemberSince": "2021-03-31T11:08:58+02:00",
+  "sellerLastSeen": "2026-12-10T11:10:32+01:00",
   "sellerOnline": false,
   "sellerAbout": null,
   "sellerLogo": null,
@@ -83,8 +81,9 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "hasChat": true,
   "courierDelivery": false,
   "photos": [
-    "https://ireland.apollo.olxcdn.com:443/v1/files/kfsx2jpnpynk3-PL/image;s=563x1000",
-    "https://ireland.apollo.olxcdn.com:443/v1/files/bbqkm0vhk27m1-PL/image;s=563x1000"
+    "https://ireland.apollo.olxcdn.com:443/v1/files/ui3flgs7jyju2-PL/image;s=563x1000",
+    "https://ireland.apollo.olxcdn.com:443/v1/files/ire8pc0qgdq83-PL/image;s=563x1000",
+    "https://ireland.apollo.olxcdn.com:443/v1/files/dqj7yp1senx6-PL/image;s=563x1000"
   ],
   "params": [
     {
@@ -106,15 +105,13 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "valueKey": "128gb"
     }
   ],
-  "description": "Sprzedam iPhone’a 13 128 GB w kolorze czarnym (Midnight). Telefon jest w moje ocenie wbardzo dobrym stanie wizualnym. Był noszony w etui i ze szkłem ochronnym na ekranie caly czas.\n\nKondycja baterii wynosi 80%. Nie mam już oryginalnego pude…",
-  "search": "iphone | pl",
+  "description": null,
+  "search": "iphone 13 | pl",
   "attributes": {
     "state": "Używane",
     "phonemodel": "<hidden in this sample>",
     "builtinmemory_phones": "<hidden in this sample>",
-    "coloriphone": "<hidden in this sample>",
-    "phonecharger": "<hidden in this sample>",
-    "sim_options": "Dual SIM (SIM + eSIM)"
+    "phonecharger": "<hidden in this sample>"
   },
   "brand": null,
   "model": "iPhone 13",
@@ -125,40 +122,25 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "transmission": null,
   "areaM2": null,
   "rooms": null,
-  "color": "Czarny",
-  "photoCount": 2,
+  "color": null,
+  "photoCount": 8,
   "exchange": false,
   "free": false,
   "previousPriceLabel": null,
   "pushedUpAt": null,
   "offerType": "offer",
-  "cityId": 84477,
+  "cityId": 93641,
   "districtId": null,
-  "regionId": 7,
+  "regionId": 12,
   "isBusiness": false,
-  "sellerUuid": "9639e1a7-806f-4d17-a619-4e16b2d8d384",
+  "sellerUuid": "f4419857-c522-425f-a171-46e92777f148",
   "sellerOtherAds": true,
   "deliveryAvailable": false,
   "externalUrl": null,
-  "descriptionHtml": "Sprzedam iPhone’a 13 128 GB w kolorze czarnym (Midnight). Telefon jest w moje ocenie wbardzo dobrym stanie wizualnym. Był noszony w etui i ze szkłem ochronnym na ekranie caly czas.<br />\n<br />\nKondycja baterii wynosi 80%. Nie mam już orygi…",
-  "scrapedAt": "2026-12-09T05:46:50+00:00"
+  "descriptionHtml": null,
+  "scrapedAt": "2026-12-10T17:25:03+00:00"
 }
 ```
-
-## Measured
-
-Runs on Apify, 256 MB memory, Apify datacenter proxy.
-
-| Tested | Input | Searches answered | Listings | Run time | Time per 100 listings | Cost to you per 1,000 |
-|---|---|---|---|---|---|---|
-| 4 Dec 2026 | `{}` (default input), 10 runs in a row | 10 / 10 | 50 each | 6–32 s | 12–64 s (start-up) | $0.50 |
-| 4 Dec 2026 | "iphone", olx.pl, max 3,000 (past the 1,000 cap) | 1 / 1 | 3,000 unique | 266 s | 8.9 s | $0.50 |
-| 4 Dec 2026 | 8 searches, 7 countries, 20 each | 7 / 8 (olx.ro fixed, re-test 3 / 3) | 200 | 10–20 s | — | $0.50 |
-| 4 Dec 2026 | 12 car and flat category URLs in 7 countries, 50 each | 12 / 12 | 600 | 49 s | 8.2 s | $0.50 |
-| 4 Dec 2026 | 2 keywords, Warsaw, phones, 1,000–2,000 PLN, private, newest | 2 / 2 | 200 | 23 s | 12 s | $0.50 |
-| 3 Dec 2026 | 25 inputs: keywords with filters, 20 search URLs in 6 countries | 20 / 21 | 1,200 | 88 s | 7.4 s | $0.50 |
-
-Sample: 4,000 listings in 7 countries. City and seller 100%, price and description 99.9%, params 99.6%, photos 99.2%.
 
 ## How it compares
 

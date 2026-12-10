@@ -2,7 +2,9 @@
 
 <p><a href="https://apify.com/benchmarked/zillow-listings-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-zillow-listings-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-zillow-listings-scraper-light.png" alt="Zillow Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Zillow listings for sale, by owner, for rent and sold, by city, ZIP, map URL or property URL: price, sold date, Zestimate, beds, baths, days on Zillow, price cuts, broker, and with details agent phone and description, for $1.00 per 1,000 listings ($0.70 on Gold). That is 72% under the most used alternative on the Store ($3.60), with no start fee.
+Zillow listings for sale, by owner, for rent and sold, by city, ZIP, map URL or property URL: price, sold date, Zestimate, beds, baths, days on Zillow, price cuts, broker, and with details agent phone and description, for investors, agents and analysts: $1.00 per 1,000 listings ($0.70 on Gold), against $3.60 for the most used alternative, with no start fee.
+
+[![Zillow Scraper: For Sale, Rent, Sold + New Listings: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-zillow.png?signature=cEck5N9XZj45RE2Slt6H&v=2)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/zillow-listings-scraper](https://apify.com/benchmarked/zillow-listings-scraper)**
 
@@ -11,13 +13,7 @@ Zillow listings for sale, by owner, for rent and sold, by city, ZIP, map URL or 
 Input ([`input.json`](input.json)):
 
 ```json
-{
-  "locations": [
-    "Austin, TX"
-  ],
-  "listingType": "forSale",
-  "maxItems": 100
-}
+{}
 ```
 
 Get your API token from Apify Console > Settings > API & Integrations, then:
@@ -44,85 +40,10 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "zpid": "29434579",
-  "url": "https://www.zillow.com/homedetails/1101-Silverton-Ct-Austin-TX-78753/29434579_zpid/",
-  "isBuilding": false,
-  "address": "1101 Silverton Ct, Austin, TX 78753",
-  "street": "1101 Silverton Ct",
-  "city": "Austin",
-  "state": "TX",
-  "zipcode": "78753",
-  "latitude": 30.384905,
-  "longitude": -97.66158,
-  "price": 312000,
-  "priceText": "$312,000",
-  "currency": "USD",
-  "zestimate": 307500,
-  "rentZestimate": 2121,
-  "beds": 3,
-  "baths": 3,
-  "livingArea": 1328,
-  "lotAreaValue": 7840.8,
-  "lotAreaUnit": "sqft",
-  "homeType": "SINGLE_FAMILY",
-  "status": "FOR_SALE",
-  "statusText": "Active",
-  "daysOnZillow": 88,
-  "broker": "Sprout Realty",
-  "taxAssessedValue": 315112,
-  "priceReduction": "$7,900 (Nov 12)",
-  "datePriceChanged": 1794470400000,
-  "dateSold": null,
-  "buildingName": null,
-  "unitCount": null,
-  "builderName": null,
-  "units": null,
-  "imgSrc": "https://photos.zillowstatic.com/fp/8c39775c61383a44fe29c4878a34efbf-p_e.jpg",
-  "has3DModel": true,
   "search": "Austin, TX",
-  "scrapedAt": "2026-12-09T05:46:23+00:00",
-  "listingType": "forSale",
-  "statusType": "FOR_SALE",
-  "listingSubType": "For Sale by Agent",
-  "soldPrice": null,
-  "pricePerSquareFoot": 235,
-  "listedDate": "2026-09-11",
-  "priceChange": -7900,
-  "priceChangeDate": "2026-11-12",
-  "openHouse": "Sat. 11am-1pm",
-  "openHouseShowings": [
-    {
-      "start": "2026-12-12T19:00+00:00",
-      "end": "2026-12-12T21:00+00:00"
-    }
-  ],
-  "highlight": "Open: Sat 11am-1pm (12/12)",
-  "isForSaleByOwner": false,
-  "isNewConstruction": false,
-  "isForeclosure": false,
-  "isComingSoon": false,
-  "isAuction": false,
-  "isOpenHouse": true,
-  "isShowcase": true,
-  "unit": null,
-  "newConstructionType": null,
-  "mlsId": "7104193"
+  "error": "Zillow did not answer (blocked or down), not charged"
 }
 ```
-
-## Measured
-
-Runs on Apify, 256 MB memory, datacenter proxy.
-
-| Tested | Input | Searches answered | Listings | Run time | Time per 100 | Cost to you per 1,000 |
-|---|---|---|---|---|---|---|
-| 4 Dec 2026 | Austin for sale, 1,000 (map split into tiles) | 1 / 1 | 1,000 unique | 5 s | 0.5 s | $1.00 |
-| 4 Dec 2026 | Phoenix + Columbus for sale, 100 each | 2 / 2 | 200 | 6 s | 3.1 s | $1.00 |
-| 4 Dec 2026 | ZIP 03820 + Denver: for rent, sold, by owner in one run | 6 / 6 | 308 | 8 s | 2.7 s | $1.00 |
-| 4 Dec 2026 | Property details on: Miami for sale | 1 / 1 | 100 | 44 s | 44 s | $2.00 |
-| 3 Dec 2026 | 25 US cities, ZIPs, a county and a state, with filters, 50 each | 25 / 25 | 1,101 | 39 s | 3.5 s | $1.00 |
-
-Sample: 7 runs on 3 Dec (41 searches, 3,861 listings) and 15 runs on 4 Dec, 0 blocked calls. Unknown places and non-Zillow URLs came back as free error rows.
 
 ## How it compares
 
@@ -133,7 +54,7 @@ Sample: 7 runs on 3 Dec (41 searches, 3,861 listings) and 15 runs on 4 Dec, 0 bl
 | 2nd most used alternative | $2.30 | none | 98.6% |
 | 3rd most used alternative | $2.40 | none | 99.9% |
 
-Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on the Free plan; paid plans are cheaper for everyone. A less used alternative charges $0.90 per 1,000 plus a start fee.
+Source: Apify Store public data, read 3 Dec 2026. Prices on the Free plan; paid plans are cheaper for everyone. A less used alternative charges $0.90 per 1,000 plus a start fee.
 
 ## Pricing
 

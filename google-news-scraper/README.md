@@ -2,7 +2,9 @@
 
 <p><a href="https://apify.com/benchmarked/google-news-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-google-news-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-google-news-scraper-light.png" alt="Google News Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Google News articles by keyword, topic or publisher, in any language and country, for $1.50 per 1,000 articles, against $4.00 for the most used comparable scraper, with no start fee. Every article comes with the publisher's real URL, decoded from Google's `news.google.com/rss/articles/CBMi...` links, included in the price.
+Google News articles by keyword, topic or publisher, in any language and country, each with the publisher's real article URL, for PR teams, analysts and news monitors: $1.50 per 1,000 articles, against $4.00 for the most used alternative, with no start fee.
+
+[![Google News Scraper & News Monitor (Real Article URLs): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-google-news.png?signature=1kdZE9THZXv5PUDJUvKZT&v=2)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/google-news-scraper](https://apify.com/benchmarked/google-news-scraper)**
 
@@ -11,13 +13,7 @@ Google News articles by keyword, topic or publisher, in any language and country
 Input ([`input.json`](input.json)):
 
 ```json
-{
-  "queries": [
-    "artificial intelligence"
-  ],
-  "timeRange": "7d",
-  "maxArticles": 50
-}
+{}
 ```
 
 Get your API token from Apify Console > Settings > API & Integrations, then:
@@ -44,39 +40,26 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "input": "artificial intelligence",
+  "input": "artificial",
   "inputType": "query",
   "position": 1,
-  "title": "CIA is sharing secret economic intelligence with top AI companies, officials say",
-  "publisher": "The Washington Post",
-  "publisherUrl": "https://www.washingtonpost.com",
-  "publishedAt": "2026-12-09T07:32:09Z",
-  "url": "https://www.washingtonpost.com/national-security/2026/12/08/cia-is-sharing-secret-economic-intelligence-with-top-ai-companies-officials-say/",
+  "title": "Rules for Artificial Intelligence-Assisted Police Reports Go Before Oversight Commission Thursday \n\nPasadena police officers who use artificial intelligence to help write reports would have to label each such report as AI-assisted and sign…",
+  "publisher": "Facebook",
+  "publisherUrl": "https://www.facebook.com",
+  "publishedAt": "2026-12-10T15:45:16Z",
+  "url": "https://www.facebook.com/pasadena.now/photos/rules-for-artificial-intelligence-assisted-police-reports-go-before-oversight-co/1824905422338214/",
   "urlResolved": true,
-  "googleNewsUrl": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMXlTZ2xDcVFWNTJNS3Mwcnl3emV3dENNdDAxZS10cGZNc21tZDFxNkVkZjNPYXVDTFBCeVVBRjFlVkY3VUV2c2NWRjlRTHdnbnF3b0NXeGtQYU1XOTEyX3JPbWhNTmk2VVdJZlRnT05HMVFTdVlROUpGcDlhOWZoUjlFQXJWSDRsQlFIdWltQTZfRUp…",
+  "googleNewsUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNY1BlMExJMHdGMFpqckZ1enNxcW5ERS1GUEd2WTJpMEhpTm9uZ2RwWEIteW4yWFVmUG85dUo2LUliWndZdXZMRjZBRVhpYmtGdzBBRmVEVS00czZKYzg2aFRNQ2tZdUs1dTN3enNlZkdoQ0hKUERLQnhYZ1ZBdDNST3NjdWdHeC1oTFpYcXpjUkNPY3J…",
   "relatedArticles": [],
-  "articleId": "CBMi1wFBVV95cUxNMXlTZ2xDcVFWNTJNS3Mwcnl3emV3dENNdDAxZS10cGZNc21tZDFxNkVkZjNPYXVDTFBCeVVBRjFlVkY3VUV2c2NWRjlRTHdnbnF3b0NXeGtQYU1XOTEyX3JPbWhNTmk2VVdJZlRnT05HMVFTdVlROUpGcDlhOWZoUjlFQXJWSDRsQlFIdWltQTZfRUpaOXZsVXdnbFBab3VCbkRRU0xYSWxYV0x6bnBn…",
+  "articleId": "CBMi2wFBVV95cUxNY1BlMExJMHdGMFpqckZ1enNxcW5ERS1GUEd2WTJpMEhpTm9uZ2RwWEIteW4yWFVmUG85dUo2LUliWndZdXZMRjZBRVhpYmtGdzBBRmVEVS00czZKYzg2aFRNQ2tZdUs1dTN3enNlZkdoQ0hKUERLQnhYZ1ZBdDNST3NjdWdHeC1oTFpYcXpjUkNPY3JFc05ZWmZXRC1QOGJmY29KeWlMTGpTak42RHJy…",
   "language": "en-US",
   "country": "US",
-  "scrapedAt": "2026-12-09T08:12:10Z",
-  "publisherDomain": "washingtonpost.com",
-  "ageHours": 0.7,
-  "query": "artificial intelligence when:7d"
+  "scrapedAt": "2026-12-10T17:13:22Z",
+  "publisherDomain": "facebook.com",
+  "ageHours": 1.5,
+  "query": "artificial when:7d"
 }
 ```
-
-## Measured
-
-Runs on Apify, Apify datacenter proxy. Since version 0.2 the default memory is 1,024 MB: the same 500 articles took 292 s at 256 MB and 73 s at 1,024 MB, for the same price.
-
-| Tested | Input | Articles | Real URL decoded | Run time | Time per 100 | Cost to you per 1,000 |
-|---|---|---|---|---|---|---|
-| 3 Dec 2026 | German edition, 1 query + 1 topic, 30 each, details add-on, 256 MB | 60 | 60 / 60 (100%); details 43 / 60 (72%) | 36 s | 60 s | $1.50 + $1.00 for the 43 with details |
-| 4 Dec 2026 | "bitcoin", past 30 days, 500 articles (split by day), 1,024 MB | 500 unique, 0 older than 30 days | 500 / 500 (100%) | 73 s | 15 s | $1.50 |
-| 4 Dec 2026 | 3 queries, past 7 days, 20 each, 256 MB | 60 (20 + 20 + 20) | 60 / 60 (100%) | 9 s | 15 s | $1.50 |
-| 4 Dec 2026 | "interest rates", past 7 days, 50, details add-on, 256 MB | 50 | 50 / 50 (100%); full text 35 / 50 (70%) | 42 s | 84 s | $1.50 + $1.00 for the 35 with details |
-
-Sample: 2,285 articles in 20 runs (3 and 4 Dec), all with the real URL decoded. Google answered 20 of 2,589 requests with "too many requests"; all worked on retry. No run was blocked.
 
 ## How it compares
 
@@ -87,7 +70,7 @@ Sample: 2,285 articles in 20 runs (3 and 4 Dec), all with the real URL decoded. 
 | 2nd most used alternative | $2.00 | $0.005 | 99.8% |
 | 3rd most used alternative | $2.30 | $0.005 | 99.5% |
 
-Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on the Free plan; paid plans are cheaper for everyone.
+18 fields per article with the add-on, against 8 to 12 for the three alternatives. Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on the Free plan; paid plans are cheaper for everyone.
 
 ## Pricing
 

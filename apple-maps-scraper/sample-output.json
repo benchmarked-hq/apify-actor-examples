@@ -1,198 +1,191 @@
 [
   {
-    "name": "Joe's Pizza",
-    "category": "Pizza Restaurant",
+    "name": "787 Coffee Co.",
+    "category": "Coffee Shop",
     "categories": [
       "Dining",
-      "Pizza Restaurant",
-      "Restaurant"
+      "Coffee Shop",
+      "Cafe"
     ],
-    "address": "124 Fulton St, New York, NY 10038",
-    "street": "124 Fulton St",
+    "address": "251 W 30th St, New York, NY 10001",
+    "street": "251 W 30th St",
     "city": "New York",
     "district": "Manhattan",
     "state": "New York",
     "stateCode": "NY",
-    "postalCode": "10038",
+    "postalCode": "10001",
     "country": "United States",
     "countryCode": "US",
-    "latitude": 40.7100401,
-    "longitude": -74.0076908,
-    "phone": "<hidden in this sample>",
-    "phoneFormatted": "<hidden in this sample>",
-    "altPhones": [
-      "<hidden in this sample>"
-    ],
-    "website": "https://www.joespizzanyc.com",
-    "rating": null,
-    "ratingCount": null,
-    "ratingSource": null,
-    "ratingSourceUrl": null,
-    "appleRatingPercent": 87,
-    "appleRatingCount": 418,
-    "priceLevel": null,
-    "openingHours": {
-      "Sunday": "10:00-03:00",
-      "Monday": "10:00-03:00",
-      "Tuesday": "10:00-03:00",
-      "Wednesday": "10:00-03:00",
-      "Thursday": "10:00-04:00",
-      "Friday": "10:00-05:00",
-      "Saturday": "10:00-05:00"
-    },
-    "openNow": true,
-    "photosCount": 38,
-    "photoUrl": "https://ir.4sqi.net/img/general/450x600/56045987_0cQOhMPyJUs7W242bGgF1mcmZkOUxlhyVmd7Osragh0.jpg",
-    "photoUrls": [
-      "https://ir.4sqi.net/img/general/450x600/56045987_0cQOhMPyJUs7W242bGgF1mcmZkOUxlhyVmd7Osragh0.jpg",
-      "https://ir.4sqi.net/img/general/600x450/3877069_yxXsv8rPYMNU7YAFlkSrZHMClGc5i5jIxBVx9bkicvU.jpg",
-      "https://ir.4sqi.net/img/general/450x600/14284262_U-EZGf1Ura1Ku7LIkc1WSxlQWPxDcQc-j6UEAVeRopA.jpg"
-    ],
-    "amenities": [
-      "accepts apple pay",
-      "accepts credit cards",
-      "wheelchair accessible"
-    ],
-    "goodToKnow": [
-      "Accepts Apple Pay",
-      "Accepts Contactless Payments",
-      "Takeout"
-    ],
-    "description": null,
-    "editorialSummary": "Joe’s is going to be the best slice shop wherever it’s located, and their location in FiDi is no exception. This outpost a block from the Fulton Street subway stop serves the same great New York-style pizza as the original, and it’s a good…",
-    "editorialSource": "The Infatuation",
-    "reviews": [],
-    "menuUrl": "https://www.yelp.com/menu/joes-pizza-new-york-152?utm_campaign=action_link_view_menu&utm_medium=feed_v2&utm_source=apple",
-    "orderUrl": "https://doordash.com/store/1558256?src=ac",
-    "reservationUrl": null,
-    "actionLinks": {
-      "order_food": [
-        "https://doordash.com/store/1558256?src=ac",
-        "https://appclip.delivery.com/0e13c74281",
-        "https://www.ubereats.com/wrapper/apple-maps/joes-pizza-fulton-street-fidi/wFKzyP4ZRvqFbxQ9S7n23g"
-      ],
-      "view_menu": [
-        "https://www.yelp.com/menu/joes-pizza-new-york-152?utm_campaign=action_link_view_menu&utm_medium=feed_v2&utm_source=apple"
-      ],
-      "pickup": [
-        "https://direct.chownow.com/order/11015/locations/19487?cn_channel=cn_apple&utm_source=cn_apple"
-      ],
-      "order_delivery": [
-        "https://direct.chownow.com/order/11015/locations/19487?cn_channel=cn_apple&utm_source=cn_apple&deliversToMe=1"
-      ]
-    },
-    "brandId": null,
-    "categoryIds": [
-      "dining",
-      "pizza_restaurant",
-      "restaurant"
-    ],
-    "fullAddress": "124 Fulton St, New York, NY 10038, United States",
-    "claimable": true,
-    "timezone": "America/New_York",
-    "placeId": "ICB3E183B1325B5D",
-    "muid": "915323105016175453",
-    "appleMapsUrl": "https://maps.apple.com/place?auid=915323105016175453&q=Joe%27s%20Pizza&ll=40.7100401,-74.0076908",
-    "distanceFromCenterKm": 0.33,
-    "outsideAskedArea": false,
-    "matchedCategory": "Pizza Restaurant",
-    "search": "pizza @ New York, NY"
-  },
-  {
-    "name": "Lucia",
-    "category": "Pizza Restaurant",
-    "categories": [
-      "Dining",
-      "Pizza Restaurant",
-      "Restaurant"
-    ],
-    "address": "375 Canal St, New York, NY 10013",
-    "street": "375 Canal St",
-    "city": "New York",
-    "district": "Manhattan",
-    "state": "New York",
-    "stateCode": "NY",
-    "postalCode": "10013",
-    "country": "United States",
-    "countryCode": "US",
-    "latitude": 40.7214597,
-    "longitude": -74.0043254,
+    "latitude": 40.7493561,
+    "longitude": -73.9942573,
     "phone": "<hidden in this sample>",
     "phoneFormatted": "<hidden in this sample>",
     "altPhones": [],
-    "website": "https://lucia.pizza/",
+    "website": "https://www.787coffee.com",
     "rating": null,
     "ratingCount": null,
     "ratingSource": null,
     "ratingSourceUrl": null,
-    "appleRatingPercent": 96,
-    "appleRatingCount": 104,
+    "appleRatingPercent": 83,
+    "appleRatingCount": 63,
     "priceLevel": null,
     "openingHours": {
-      "Sunday": "12:00-22:00",
-      "Monday": "11:00-22:00",
-      "Tuesday": "11:00-22:00",
-      "Wednesday": "11:00-22:00",
-      "Thursday": "11:00-00:00",
-      "Friday": "11:00-00:00",
-      "Saturday": "11:00-00:00"
+      "Sunday": "08:00-19:00",
+      "Monday": "07:00-19:00",
+      "Tuesday": "07:00-19:00",
+      "Wednesday": "07:00-19:00",
+      "Thursday": "07:00-19:00",
+      "Friday": "07:00-19:00",
+      "Saturday": "07:00-19:00"
     },
-    "openNow": false,
-    "photosCount": 20,
-    "photoUrl": "https://is1-ssl.mzstatic.com/image/thumb/7DaNRrV7Au0NIMKRvCunQQ/1920x1080bb.jpg",
+    "openNow": true,
+    "photosCount": 23,
+    "photoUrl": "https://is1-ssl.mzstatic.com/image/thumb/dZdOV0HZLD_NOZ6kZJSrdw/750x1000bb.jpg",
     "photoUrls": [
-      "https://is1-ssl.mzstatic.com/image/thumb/7DaNRrV7Au0NIMKRvCunQQ/1920x1080bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/jCdkmrys8ykfPZaOT0CWDQ/1920x1080bb.jpg",
-      "https://is1-ssl.mzstatic.com/image/thumb/H9kkYEbv6U33y0nzVnjVfQ/1920x1080bb.jpg"
+      "https://is1-ssl.mzstatic.com/image/thumb/mFybkQAFVJoeLBmv-aJJkg/2064x1080bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/FEnjZu1w7zF4MkIbbM6tVQ/1136x2080bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/AMO1Zr0Z48LHOQFrsa7MMg/2007x2675bb.jpg"
     ],
     "amenities": [
       "accepts apple pay",
-      "has free wifi",
-      "accepts credit cards"
+      "allows pets"
     ],
     "goodToKnow": [
       "Accepts Apple Pay",
       "Accepts Contactless Payments",
-      "Takeout"
+      "Parking Validated"
     ],
     "description": null,
-    "editorialSummary": "Lucia Alimentari was never supposed to exist. Okay, that’s a little dramatic, but this tiny, personal pie-slinging, natural wine-pouring spot, tucked behind Lucia Pizza’s Soho location wasn’t part of the pizzeria’s original plan. The people…",
-    "editorialSource": "The Infatuation",
+    "editorialSummary": null,
+    "editorialSource": null,
     "reviews": [],
-    "menuUrl": "https://www.yelp.com/menu/lucia-pizza-of-soho-new-york?utm_campaign=action_link_view_menu&utm_medium=feed_v2&utm_source=apple",
-    "orderUrl": "https://m.yelp.com/opportunity/lucia-of-soho-new-york?vertical=food&_version=v1",
+    "menuUrl": "https://www.yelp.com/biz/787-coffee-new-york-19?utm_campaign=action_link_view_menu_photos&utm_medium=feed_v2&utm_source=apple#menu_photos",
+    "orderUrl": null,
     "reservationUrl": null,
     "actionLinks": {
-      "order_food": [
-        "https://m.yelp.com/opportunity/lucia-of-soho-new-york?vertical=food&_version=v1",
-        "https://www.ubereats.com/wrapper/apple-maps/lucia-pizza-of-soho/R6TF6enkU-eCZB6uZm751A",
-        "https://slicelife.com/restaurants/ny/new-york/10013/lucia-pizza-of-soho/menu?utm_source=apple_maps_partner"
-      ],
       "view_menu": [
-        "https://www.yelp.com/menu/lucia-pizza-of-soho-new-york?utm_campaign=action_link_view_menu&utm_medium=feed_v2&utm_source=apple"
-      ],
-      "pickup": [
-        "https://direct.chownow.com/order/38692/locations/58899?cn_channel=cn_apple&utm_source=cn_apple"
-      ],
-      "order_delivery": [
-        "https://direct.chownow.com/order/38692/locations/58899?cn_channel=cn_apple&utm_source=cn_apple&deliversToMe=1"
+        "https://www.yelp.com/biz/787-coffee-new-york-19?utm_campaign=action_link_view_menu_photos&utm_medium=feed_v2&utm_source=apple#menu_photos"
       ]
     },
-    "brandId": null,
+    "brandId": "17879942671501505186",
     "categoryIds": [
       "dining",
-      "pizza_restaurant",
-      "restaurant"
+      "coffee_shop",
+      "cafe"
     ],
-    "fullAddress": "375 Canal St, New York, NY 10013, United States",
-    "claimable": true,
+    "fullAddress": "251 W 30th St, New York, NY 10001, United States",
+    "claimable": null,
     "timezone": "America/New_York",
-    "placeId": "I79FFACE23C067229",
-    "muid": "8790935085320139305",
-    "appleMapsUrl": "https://maps.apple.com/place?auid=8790935085320139305&q=Lucia&ll=40.7214597,-74.0043254",
-    "distanceFromCenterKm": 0.97,
+    "placeId": "I7F0377BAAC46AE58",
+    "muid": "9152290511384915544",
+    "appleMapsUrl": "https://maps.apple.com/place?auid=9152290511384915544&q=787%20Coffee%20Co.&ll=40.7493561,-73.9942573",
+    "distanceFromCenterKm": 4.19,
     "outsideAskedArea": false,
-    "matchedCategory": "Pizza Restaurant",
-    "search": "pizza @ New York, NY"
+    "matchedCategory": "Coffee Shop",
+    "search": "coffee shop @ New York, NY"
+  },
+  {
+    "name": "Birch Coffee",
+    "category": "Coffee Shop",
+    "categories": [
+      "Dining",
+      "Coffee Shop",
+      "Cafe"
+    ],
+    "address": "Moynihan Train Hall, New York, NY 10001",
+    "street": "Moynihan Train Hall",
+    "city": "New York",
+    "district": "Manhattan",
+    "state": "New York",
+    "stateCode": "NY",
+    "postalCode": "10001",
+    "country": "United States",
+    "countryCode": "US",
+    "latitude": 40.7506445,
+    "longitude": -73.9948113,
+    "phone": "<hidden in this sample>",
+    "phoneFormatted": "<hidden in this sample>",
+    "altPhones": [],
+    "website": "http://shop.birchcoffee.com",
+    "rating": 4.5,
+    "ratingCount": 29,
+    "ratingSource": "Yelp",
+    "ratingSourceUrl": "http://yelp.com/biz/PcZO462uvXdH6FGUWS0ZRw",
+    "appleRatingPercent": null,
+    "appleRatingCount": null,
+    "priceLevel": null,
+    "openingHours": {
+      "Sunday": "07:30-19:00",
+      "Monday": "06:30-19:00",
+      "Tuesday": "06:30-19:00",
+      "Wednesday": "06:30-19:00",
+      "Thursday": "06:30-19:00",
+      "Friday": "06:30-19:00",
+      "Saturday": "07:30-19:00"
+    },
+    "openNow": true,
+    "photosCount": 12,
+    "photoUrl": "https://is1-ssl.mzstatic.com/image/thumb/U0xUNyzVVUPB0Z1lwyCL9g/750x1000bb.jpg",
+    "photoUrls": [
+      "https://is1-ssl.mzstatic.com/image/thumb/jH6Yr33wbathy90TeITWRg/320x320bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Hnic8LQemvvspA4naROZAQ/750x1000bb.jpg",
+      "https://is1-ssl.mzstatic.com/image/thumb/Fi0fJWZuEJrpuFMr1dLSlw/750x1000bb.jpg"
+    ],
+    "amenities": [
+      "accepts apple pay",
+      "allows pets"
+    ],
+    "goodToKnow": [
+      "Accepts Apple Pay",
+      "Accepts Contactless Payments",
+      "Pets Welcome"
+    ],
+    "description": null,
+    "editorialSummary": null,
+    "editorialSource": null,
+    "reviews": [
+      {
+        "text": "If you're looking for a better coffee option than the multile Dunkin locations in the area you can't go wrong with a cup of hot java from Birch Coffee, aling with a scone or pastry to take on board yo",
+        "rating": 4,
+        "author": "<hidden in this sample>",
+        "date": "2026-12-01"
+      },
+      {
+        "text": "What a treat after getting off a train in Penn Station! This is a cute shop in the bustle of it all. They make a great cappuccino and were super friendly!",
+        "rating": 5,
+        "author": "<hidden in this sample>",
+        "date": "2026-11-10"
+      },
+      {
+        "text": "Pretty decent coffee for the train station. Friendly and fast, which are almost as important when traveling (or at least the latter is). I had an Americano + oat milk",
+        "rating": 4,
+        "author": "<hidden in this sample>",
+        "date": "2026-11-09"
+      }
+    ],
+    "menuUrl": "https://www.yelp.com/biz/birch-coffee-new-york-23?utm_campaign=action_link_view_menu_photos&utm_medium=feed_v2&utm_source=apple#menu_photos",
+    "orderUrl": null,
+    "reservationUrl": null,
+    "actionLinks": {
+      "view_menu": [
+        "https://www.yelp.com/biz/birch-coffee-new-york-23?utm_campaign=action_link_view_menu_photos&utm_medium=feed_v2&utm_source=apple#menu_photos"
+      ]
+    },
+    "brandId": "18441793812971670529",
+    "categoryIds": [
+      "dining",
+      "coffee_shop",
+      "cafe"
+    ],
+    "fullAddress": "Moynihan Train Hall, New York, NY 10001, United States",
+    "claimable": null,
+    "timezone": "America/New_York",
+    "placeId": "IA61A8937096FB3E7",
+    "muid": "11969029829165036519",
+    "appleMapsUrl": "https://maps.apple.com/place?auid=11969029829165036519&q=Birch%20Coffee&ll=40.7506445,-73.9948113",
+    "distanceFromCenterKm": 4.32,
+    "outsideAskedArea": false,
+    "matchedCategory": "Coffee Shop",
+    "search": "coffee shop @ New York, NY"
   }
 ]

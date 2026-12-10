@@ -2,7 +2,9 @@
 
 <p><a href="https://apify.com/benchmarked/vinted-listings-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-vinted-listings-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-vinted-listings-scraper-light.png" alt="Vinted Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Vinted listings from 23 country sites with price, total with buyer protection, brand, size, condition, photo and favourites, for 0.80 $ per 1,000 listings. That is 0.70 $ under the most used alternative on the Store (1.50 $ + start fee) and 20% under the 2nd most used (1.00 $), with no start fee. Filter by brand name, get more than Vinted's 960 per search, or only the listings that are new since your last run.
+Vinted listings from 23 country sites with price, total with buyer protection, brand, size, condition, photo and favourites, for resellers, price trackers and market researchers: $0.80 per 1,000 listings, against $1.50 plus a start fee for the most used alternative, with no start fee.
+
+[![Vinted Scraper: New Listings & Price Drops (23 Countries): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-vinted.png?signature=2BarWbN3ENcv2t9Fj2ca&v=2)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/vinted-listings-scraper](https://apify.com/benchmarked/vinted-listings-scraper)**
 
@@ -11,13 +13,7 @@ Vinted listings from 23 country sites with price, total with buyer protection, b
 Input ([`input.json`](input.json)):
 
 ```json
-{
-  "search": "nike",
-  "country": "fr",
-  "maxItems": 100,
-  "sortBy": "newest_first",
-  "includeDetails": false
-}
+{}
 ```
 
 Get your API token from Apify Console > Settings > API & Integrations, then:
@@ -44,73 +40,38 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "id": 11146443488,
-  "title": "Felpa Nike da bambino",
-  "price": 5,
-  "currency": "EUR",
-  "buyerProtectionFee": 0.95,
-  "totalPrice": 5.95,
-  "brand": "Nike",
-  "brandId": null,
-  "size": "15 years / 170 cm",
-  "condition": "Very good",
-  "favourites": 0,
-  "photo": "https://images1.vinted.net/t/04_01914_VZQshx8yjD5yVZj4v7sZnhJL/f800/039ac440.webp?s=946d4b1fea8f8ce8a39eee1b9c05ffe79caa2fa0",
-  "photos": [
-    "https://images1.vinted.net/t/04_01914_VZQshx8yjD5yVZj4v7sZnhJL/f800/039ac440.webp?s=946d4b1fea8f8ce8a39eee1b9c05ffe79caa2fa0"
-  ],
-  "sellerId": 53994622,
-  "sellerIsBusiness": false,
-  "sellerProfileUrl": "<hidden in this sample>",
-  "isPromoted": false,
-  "isSold": false,
-  "url": "https://www.vinted.fr/items/11146443488-felpa-nike-da-bambino",
-  "country": "fr",
-  "site": "www.vinted.fr",
-  "search": "nike | fr",
-  "scrapedAt": "2026-12-09T05:40:02Z"
+  "search": "levis 501 | fr",
+  "error": "Vinted did not answer page 1 (HTTP 403)"
 }
 ```
-
-## Measured
-
-| Date | Inputs | Success | Results | Run time | Time per 100 |
-|---|---|---|---|---|---|
-| 3 Dec 2026 | 10 searches on 10 sites + 2 wrong URLs | 10/10 searches, 2 free error rows | 400 listings | 55 s | 14 s |
-| 3 Dec 2026 | 2 searches with price, brand and condition filters, item details on | 149/150 item pages (1 sold) | 150 listings | 167 s | 111 s |
-| 4 Dec 2026 | "nike", 3,000 wanted (over Vinted's 960 cap) | 1/1 | 3,000 unique listings | 213 s | 7.1 s |
-| 4 Dec 2026 | "nike" on all 23 sites, 20 each | 23/23, right site and currency on 460/460 | 460 listings | 157 s | 34 s |
-| 4 Dec 2026 | empty input `{}`, 5 runs in a row | 5/5 | 500 listings | 9–17 s each | 9–17 s |
-
-Sample: real searches in 10 languages, 9 currencies; every price and condition filter checked on the returned rows (0 outside).
 
 ## How it compares
 
 | Actor | Price per 1,000 (Free plan) | Start fee | Runs succeeded (30 days) |
 |---|---|---|---|
-| This actor | 0.80 $ (2.00 $ with details) | none | new (test: 40 of 40 searches) |
-| Most used alternative | 1.50 $ | 0.05 $ | 99.7% |
-| 2nd most used alternative | 1.00 $ | none | 95.8% |
-| 3rd most used alternative | 1.89 $ | 0.005 $ | 93.1% |
+| This actor | $0.80 ($2.00 with details) | $0 | new (test: 40 of 40 searches) |
+| Most used alternative | $1.50 | $0.05 | 99.7% |
+| 2nd most used alternative | $1.00 | $0 | 95.8% |
+| 3rd most used alternative | $1.89 | $0.005 | 93.1% |
 
 Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on the Free plan; paid plans are cheaper for everyone.
 
 ## Pricing
 
-| Event | Price on the Free plan | Per 1,000 |
-|---|---|---|
-| Listing | 0.0008 $ | 0.80 $ |
-| Item details (add-on, only when on and the page loaded) | 0.0012 $ | 1.20 $ |
+| Event | Free plan | Bronze | Silver | Gold |
+|---|---|---|---|---|
+| Listing | $0.80 per 1,000 | $0.70 | $0.60 | $0.50 |
+| Item details (add-on, only when on and the page loaded) | $1.20 per 1,000 | $1.00 | $0.90 | $0.80 |
 
-Bronze, Silver and Gold plans pay less: on Gold a listing costs 0.0005 $ and details 0.0008 $. Free: searches with no listings, error rows, wrong URLs, failed item pages, duplicates, all filters, no start fee.
+Free: the run start, searches with no listings, error rows, wrong URLs, failed or sold item pages, duplicates, all filters. Set a **max total charge** and the run stops cleanly when it is reached; the details add-on is charged only for listings that fit under it.
 
-Example: 1,000 listings = 0.80 $; 1,000 listings with details = 2.00 $.
+Worked example: 1,000 listings = $0.80 on the Free plan; 1,000 listings with details = $2.00.
 
 ## What it can't do
 
 - Above 960 per search the listings come band by band (by price), not in one global order. A single price and condition with more than 960 listings (e.g. 1 € Nike items) still stops at 960.
 - Posting time is approximate ("3 hours ago" turned into a time) and only with item details. Vinted's public pages show no view count, shipping price, discount or seller city.
-- Seller login, rating and reviews need the item details add-on (one page per listing). `brandId` on a plain search (no brand filter) needs details too.
+- Seller login, rating and reviews need the item details add-on (one page per listing). `brandId` on a plain search is filled for about 96% of listings; the rest (rare brands) need details.
 - Sizes take Vinted size IDs or a pasted URL; sizes by name are not supported (the same "M" has different IDs per category).
 - Sold or deleted items cannot be read; they come back marked (`isSold` or `detailsError`) and their details are not charged.
 

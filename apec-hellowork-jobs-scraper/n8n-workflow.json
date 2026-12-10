@@ -20,7 +20,7 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"site\": \"both\",\n  \"keywords\": \"data analyst\",\n  \"location\": \"Paris\",\n  \"maxItems\": 50\n}",
+        "jsonBody": "{}",
         "options": {
           "timeout": 300000
         }

@@ -1,79 +1,27 @@
 [
   {
-    "jobId": "14764498",
-    "jobGlobalId": "89d5e9b4-abc5-43b8-a991-043c26aee62d",
-    "title": "Backend-Softwareentwickler Python (m/w/d)",
-    "companyName": "lekker Energie GmbH",
-    "companyId": "19266",
-    "companyUrl": "https://www.stepstone.de/cmp/de/lekker-energie-gmbh-19266/jobs",
-    "companyLogo": "https://www.stepstone.de/upload_DE/logo/L/logolekker-Energie-GmbH-Berlin-19266DE.gif",
-    "location": "Berlin",
+    "jobId": "14786190",
+    "jobGlobalId": "d4e196f8-8a67-4e59-b63d-63d456b4f7ac",
+    "title": "Python & AI Software Developer (m/w/d)",
+    "companyName": "Bank11 für Privatkunden und Handel GmbH",
+    "companyId": "76561",
+    "companyUrl": "https://www.stepstone.de/cmp/de/bank11-für-privatkunden-und-handel-gmbh-76561/jobs",
+    "companyLogo": "https://www.stepstone.de/upload_DE/logo/B/logoBank11-fur-Privatkunden-und-Handel-GmbH-76561DE-2202010919.gif",
+    "location": "Neuss",
     "locations": [
-      "Berlin"
+      "Neuss"
     ],
     "postalCode": null,
-    "postedAt": "2026-12-03T10:03:10.497Z",
-    "postedAgo": "5 days ago",
-    "validUntil": "2026-12-18T09:22:55.953Z",
+    "postedAt": "2026-12-08T10:03:06.52Z",
+    "postedAgo": "2 days ago",
+    "validUntil": "2026-12-23T09:49:41.873Z",
     "salaryText": null,
     "salaryMin": null,
     "salaryMax": null,
     "salaryCurrency": null,
     "salaryPeriod": null,
-    "workFromHome": null,
-    "homeOffice": null,
-    "employmentType": null,
-    "labels": [
-      "Schnelle Bewerbung"
-    ],
-    "labelTypes": [
-      "QUICK_APPLY"
-    ],
-    "quickApply": true,
-    "applyType": "stepstone",
-    "matchType": "main",
-    "snippet": "lekker Energie ist ein Energieversorger mit etwa 230 Mitarbeitenden und rund 400.000 Kund*innen. Gesucht wird ein Backend-Softwareentwickler Python (m/w/d) zur Weiterentwicklung der zentralen API-Plattform mit Python und FastAPI. Fundierte…",
-    "benefits": "Arbeite bei einer Top Company\nZum fünften Mal in Folge sind wir Top Company bei kununu – weil wir das leben, was wir versprechen: Zusammenhalt, Vertrauen und Energie, die verbindet. Überzeuge dich selbst vom lekker Spirit.\n Erwarte eine fai…",
-    "benefitsList": [
-      "Arbeite bei einer Top Company",
-      "Genieße ein Team, das Persönlichkeit lebt"
-    ],
-    "isSponsored": false,
-    "isTopJob": false,
-    "isAnonymous": false,
-    "searchRank": 1,
-    "jobUrl": "https://www.stepstone.de/stellenangebote--Backend-Softwareentwickler-Python-m-w-d-Berlin-lekker-Energie-GmbH--14764498-inline.html",
-    "country": "de",
-    "searchKeyword": "python",
-    "searchLocation": "Berlin",
-    "searchUrl": "https://www.stepstone.de/jobs/python/in-berlin?radius=30",
-    "scrapedAt": "2026-12-09T08:11:41.157Z"
-  },
-  {
-    "jobId": "13818030",
-    "jobGlobalId": "fb0eddd4-e9fc-4db7-a845-5156b1d4ad06",
-    "title": "Backend Entwickler Python (m/w/d) - Data Engineer Python",
-    "companyName": "Ratbacher GmbH",
-    "companyId": "46710",
-    "companyUrl": "https://www.stepstone.de/cmp/de/ratbacher-gmbh-46710/jobs",
-    "companyLogo": "https://www.stepstone.de/upload_DE/logo/3/logoRatbacher-GmbH-46710DE-2604131050.gif",
-    "location": "Berlin, Mannheim, Frankfurt, Stuttgart, Karlsruhe",
-    "locations": [
-      "Berlin",
-      "Mannheim",
-      "Frankfurt"
-    ],
-    "postalCode": null,
-    "postedAt": "2026-11-21T12:03:10.163Z",
-    "postedAgo": "17 days ago",
-    "validUntil": "2027-03-21T11:30:13.917Z",
-    "salaryText": null,
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryPeriod": null,
-    "workFromHome": null,
-    "homeOffice": null,
+    "workFromHome": "Partial home office",
+    "homeOffice": true,
     "employmentType": null,
     "labels": [
       "Anschreiben nicht erforderlich"
@@ -84,22 +32,73 @@
     "quickApply": false,
     "applyType": null,
     "matchType": "main",
-    "snippet": "Das Partnerunternehmen ist ein junges FinTech-Unternehmen, das SaaS-Lösungen für Risikomanagement im Finanzbereich entwickelt. Gesucht wird ein Backend Entwickler Python (m/w/d) zur Architektur und Entwicklung performanter Backend-Systeme a…",
-    "benefits": "- Ein attraktives Gehaltspaket von bis zu 85.000 € / Jahr je nach Berufserfahrung und Qualifikation \n - Dank modernster Technologien, einem dynamischen Arbeitsumfeld und hoher Eigenverantwortung, kannst Du Dich sowohl persönlich als auch fa…",
+    "snippet": "Bank11 für Privatkunden und Handel ist ein Finanzdienstleister, der Bankprozesse durch KI-Lösungen automatisiert. Gesucht wird ein Python & AI Software Developer (m/w/d) zur Entwicklung von Microservices, APIs und KI-Services sowie zum Debu…",
+    "benefits": "- Leistungsgerechte Vergütung\n - Gleitzeitregelung und über 30 Urlaubstage\n - Angebot der betrieblichen Altersvorsorge & VL\n - Kinderbetreuungszuschuss für Eltern\n - Regelmäßige Zusammenarbeit im Büro und Möglichkeit zum mobilen Arbeiten (1…",
     "benefitsList": [
-      "Ein attraktives Gehaltspaket von bis zu 85.000 € / Jahr je nach Berufserfahrung und Qualifikation",
-      "Dank modernster Technologien, einem dynamischen Arbeitsumfeld und hoher Eigenverantwortung, kannst Du Dich sowohl persönlich als auch fachlich weiterentwickeln",
-      "Dich erwartet ein hybrides Arbeitsmodell mit einer flexiblen Homeoffice Gestaltung. Dabei kannst Du Deine Woche mit einem 80% Remote-Anteil organisieren"
+      "Leistungsgerechte Vergütung",
+      "Gleitzeitregelung und über 30 Urlaubstage",
+      "Angebot der betrieblichen Altersvorsorge & VL"
+    ],
+    "isSponsored": false,
+    "isTopJob": false,
+    "isAnonymous": false,
+    "searchRank": 1,
+    "jobUrl": "https://www.stepstone.de/stellenangebote--Python-AI-Software-Developer-m-w-d-Neuss-Bank11-fuer-Privatkunden-und-Handel-GmbH--14786190-inline.html",
+    "country": "de",
+    "searchKeyword": "Python",
+    "searchLocation": null,
+    "searchUrl": "https://www.stepstone.de/jobs/python",
+    "scrapedAt": "2026-12-10T17:44:19.168Z"
+  },
+  {
+    "jobId": "14721037",
+    "jobGlobalId": "db543ce6-675c-48d5-9bd1-4246c55e3c14",
+    "title": "Dozent für Python und  Künstliche Intelligenz (KI) (m/w/d)",
+    "companyName": "Münchner Coding Akademie GmbH",
+    "companyId": "438112",
+    "companyUrl": "https://www.stepstone.de/cmp/de/münchner-coding-akademie-gmbh-438112/jobs",
+    "companyLogo": "https://recruit.stepstone.com/media-library/logo/602a4263-a24a-471a-b26c-1bcbb0d7a2c3.png",
+    "location": "München",
+    "locations": [
+      "München"
+    ],
+    "postalCode": null,
+    "postedAt": "2026-12-06T01:03:11.353Z",
+    "postedAgo": "4 days ago",
+    "validUntil": "2029-07-31T22:04:59.343Z",
+    "salaryText": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryPeriod": null,
+    "workFromHome": "Partial home office",
+    "homeOffice": true,
+    "employmentType": null,
+    "labels": [
+      "Schnelle Bewerbung"
+    ],
+    "labelTypes": [
+      "QUICK_APPLY"
+    ],
+    "quickApply": true,
+    "applyType": "stepstone",
+    "matchType": "main",
+    "snippet": "Münchner Coding Akademie GmbH ist spezialisiert auf praxisorientierte IT- und KI-Weiterbildungen mit Fokus auf Machine Learning und generative KI. Gesucht wird ein Dozent für Python und Künstliche Intelligenz (KI) (m/w/d) zur Vermittlung pr…",
+    "benefits": "- Weiterbildung: Vielfältige Möglichkeiten zur fachlichen und persönlichen Entwicklung.\n- Remote-Arbeit: Bis zu 100 % Homeoffice möglich.\n- Attraktive Vergütung: Faire und leistungsgerechte Bezahlung.\n- Moderne Ausstattung: Laptop und Firme…",
+    "benefitsList": [
+      "Weiterbildung: Vielfältige Möglichkeiten zur fachlichen und persönlichen Entwicklung.",
+      "Remote-Arbeit: Bis zu 100 % Homeoffice möglich.",
+      "Attraktive Vergütung: Faire und leistungsgerechte Bezahlung."
     ],
     "isSponsored": false,
     "isTopJob": false,
     "isAnonymous": false,
     "searchRank": 2,
-    "jobUrl": "https://www.stepstone.de/stellenangebote--Backend-Entwickler-Python-m-w-d-Data-Engineer-Python-Berlin-Mannheim-Frankfurt-Stuttgart-Karlsruhe-Ratbacher-GmbH--13818030-inline.html",
+    "jobUrl": "https://www.stepstone.de/stellenangebote--Dozent-fuer-Python-und-Kuenstliche-Intelligenz-KI-m-w-d-Muenchen-Muenchner-Coding-Akademie-GmbH--14721037-inline.html",
     "country": "de",
-    "searchKeyword": "python",
-    "searchLocation": "Berlin",
-    "searchUrl": "https://www.stepstone.de/jobs/python/in-berlin?radius=30",
-    "scrapedAt": "2026-12-09T08:11:41.158Z"
+    "searchKeyword": "Python",
+    "searchLocation": null,
+    "searchUrl": "https://www.stepstone.de/jobs/python",
+    "scrapedAt": "2026-12-10T17:44:19.169Z"
   }
 ]

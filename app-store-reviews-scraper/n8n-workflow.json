@@ -20,7 +20,7 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"apps\": [\n    \"https://apps.apple.com/us/app/facebook/id284882215\"\n  ],\n  \"countries\": [\n    \"us\"\n  ],\n  \"maxReviewsPerApp\": 100,\n  \"sort\": \"mostRecent\"\n}",
+        "jsonBody": "{}",
         "options": {
           "timeout": 300000
         }

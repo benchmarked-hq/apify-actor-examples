@@ -1,9 +1,1 @@
-{
-  "origin": "AMS",
-  "destination": "BCN",
-  "departureDate": "2027-02-04",
-  "dateRangeEnd": "2027-02-10",
-  "dateRangeMode": "allFlights",
-  "stops": "nonstop",
-  "currency": "EUR"
-}
+{}

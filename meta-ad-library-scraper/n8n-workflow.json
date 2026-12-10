@@ -20,7 +20,7 @@
         "genericAuthType": "httpHeaderAuth",
         "sendBody": true,
         "specifyBody": "json",
-        "jsonBody": "{\n  \"advertisers\": [\n    \"nike\"\n  ],\n  \"keywords\": [],\n  \"country\": \"ALL\",\n  \"activeStatus\": \"active\",\n  \"mediaType\": \"all\",\n  \"sortBy\": \"newest\",\n  \"maxAds\": 100,\n  \"includeEuDetails\": false,\n  \"proxyConfiguration\": {\n    \"useApifyProxy\": true,\n    \"apifyProxyGroups\": [\n      \"RESIDENTIAL\"\n    ]\n  }\n}",
+        "jsonBody": "{}",
         "options": {
           "timeout": 300000
         }

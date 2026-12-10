@@ -2,7 +2,9 @@
 
 <p><a href="https://apify.com/benchmarked/amazon-product-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-amazon-product-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-amazon-product-scraper-light.png" alt="Amazon Product Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Amazon product details by ASIN, product URL or search keyword: price, discount, rating and star breakdown, seller, badges, variants with colors and sizes, Best Sellers Rank, Amazon's review summary and more (47 fields). It costs $1.50 per 1,000 products, against $5.00 for the most used Amazon product scraper on the Store, with no start fee and nothing charged for failed or blocked pages.
+Amazon product details by ASIN, product URL or search keyword: price, discount, rating and star breakdown, seller, badges, variants, Best Sellers Rank and Amazon's review summary (47 fields), for sellers, price trackers and market researchers: $1.50 per 1,000 products, against $5.00 for the most used alternative, with no start fee and nothing charged for failed or blocked pages.
+
+[![Amazon Product Scraper & Price Tracker: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-amazon-product.png?signature=om0AnLedxRjToV4bO4BQ&v=2)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/amazon-product-scraper](https://apify.com/benchmarked/amazon-product-scraper)**
 
@@ -11,13 +13,7 @@ Amazon product details by ASIN, product URL or search keyword: price, discount, 
 Input ([`input.json`](input.json)):
 
 ```json
-{
-  "searchKeywords": [
-    "wireless earbuds"
-  ],
-  "marketplace": "com",
-  "maxItems": 10
-}
+{}
 ```
 
 Get your API token from Apify Console > Settings > API & Integrations, then:
@@ -44,37 +40,12 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "asin": "B0BQPNMXQV",
-  "title": "JBL Vibe Beam - True Wireless Earbuds - Black",
-  "price": 29.95,
-  "listPrice": 49.95,
-  "currency": "USD",
-  "rating": 4.2,
-  "ratingsCount": 42199,
-  "isSponsored": false,
-  "boughtPastMonth": "10K+ bought in past month",
-  "mainImage": "https://m.media-amazon.com/images/I/41+1Csr1pSL._AC_UY218_.jpg",
-  "url": "https://www.amazon.com/dp/B0BQPNMXQV",
-  "marketplace": "com",
-  "searchKeyword": "wireless earbuds",
-  "searchPage": 1,
-  "searchPosition": 1
+  "input": "coffee maker",
+  "asin": "B00EI7DPPI",
+  "url": "https://www.amazon.com/dp/B00EI7DPPI",
+  "error": "Not a product page (removed or redirected)"
 }
 ```
-
-## Measured
-
-Measured on our own Apify runs, 3-4 Dec 2026 (Apify datacenter proxy, default settings).
-
-| What | amazon.com | .co.uk / .de / .fr / .ca (4 Dec) |
-|---|---|---|
-| Inputs tested | 3 Dec: 413 products, 7 wrong inputs; 4 Dec: 100 by keyword, 33 listed ASINs | 10 product URLs per site |
-| Pages returned (valid inputs) | 100% | 9/9, 10/10, 10/10, 9/9 |
-| Price filled | 96 of 100 | 6/9 (in USD), 0/10, 5/10, 9/9 |
-| 10 ASINs through `run-sync` (like Zapier) | 14.9 s | - |
-| Time per 100 products | 261 s at 512 MB | - |
-
-Fields filled on 100 amazon.com products (4 Dec): title, rating, images, star breakdown 100%; seller, breadcrumbs, delivery 99%; variants 98%; price 96%; review summary 95%; Best Sellers Rank, model, manufacturer 90%; dimensions, bought past month 86%; brand 77%; discount 76%; bullets 75%; Amazon's Choice 66%; list price 63%; weight 60%; date first available 42%; description 41%; coupon 15%; Best Seller badge 7%.
 
 ## How it compares
 
@@ -100,7 +71,7 @@ Free: wrong inputs, products not found, pages Amazon blocked, searches with no r
 
 Example: 1,000 products = $1.50 on the Free plan, $0.90 on Gold. 1,000 search rows = $0.50.
 
-Price tracking adds no events and no extra cost: every product checked is charged as a normal product, returned or hidden as unchanged. Error rows stay free.
+Price tracking adds no events and no extra cost: every product checked is charged as a normal product, returned or hidden as unchanged. Error rows stay free. Set a **max total charge** and the run stops cleanly when it is reached.
 
 ## What it can't do
 
