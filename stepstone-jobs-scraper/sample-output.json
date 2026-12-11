@@ -1,78 +1,27 @@
 [
   {
-    "jobId": "14786190",
-    "jobGlobalId": "d4e196f8-8a67-4e59-b63d-63d456b4f7ac",
-    "title": "Python & AI Software Developer (m/w/d)",
-    "companyName": "Bank11 für Privatkunden und Handel GmbH",
-    "companyId": "76561",
-    "companyUrl": "https://www.stepstone.de/cmp/de/bank11-für-privatkunden-und-handel-gmbh-76561/jobs",
-    "companyLogo": "https://www.stepstone.de/upload_DE/logo/B/logoBank11-fur-Privatkunden-und-Handel-GmbH-76561DE-2202010919.gif",
-    "location": "Neuss",
+    "jobId": "14764498",
+    "jobGlobalId": "89d5e9b4-abc5-43b8-a991-043c26aee62d",
+    "title": "Backend-Softwareentwickler Python (m/w/d)",
+    "companyName": "lekker Energie GmbH",
+    "companyId": "19266",
+    "companyUrl": "https://www.stepstone.de/cmp/de/lekker-energie-gmbh-19266/jobs",
+    "companyLogo": "https://www.stepstone.de/upload_DE/logo/L/logolekker-Energie-GmbH-Berlin-19266DE.gif",
+    "location": "Berlin",
     "locations": [
-      "Neuss"
+      "Berlin"
     ],
     "postalCode": null,
-    "postedAt": "2026-12-08T10:03:06.52Z",
-    "postedAgo": "2 days ago",
-    "validUntil": "2026-12-23T09:49:41.873Z",
+    "postedAt": "2026-12-03T10:03:10.497Z",
+    "postedAgo": "7 days ago",
+    "validUntil": "2026-12-18T09:22:55.953Z",
     "salaryText": null,
     "salaryMin": null,
     "salaryMax": null,
     "salaryCurrency": null,
     "salaryPeriod": null,
-    "workFromHome": "Partial home office",
-    "homeOffice": true,
-    "employmentType": null,
-    "labels": [
-      "Anschreiben nicht erforderlich"
-    ],
-    "labelTypes": [
-      "NO_COVER_LETTER"
-    ],
-    "quickApply": false,
-    "applyType": null,
-    "matchType": "main",
-    "snippet": "Bank11 für Privatkunden und Handel ist ein Finanzdienstleister, der Bankprozesse durch KI-Lösungen automatisiert. Gesucht wird ein Python & AI Software Developer (m/w/d) zur Entwicklung von Microservices, APIs und KI-Services sowie zum Debu…",
-    "benefits": "- Leistungsgerechte Vergütung\n - Gleitzeitregelung und über 30 Urlaubstage\n - Angebot der betrieblichen Altersvorsorge & VL\n - Kinderbetreuungszuschuss für Eltern\n - Regelmäßige Zusammenarbeit im Büro und Möglichkeit zum mobilen Arbeiten (1…",
-    "benefitsList": [
-      "Leistungsgerechte Vergütung",
-      "Gleitzeitregelung und über 30 Urlaubstage",
-      "Angebot der betrieblichen Altersvorsorge & VL"
-    ],
-    "isSponsored": false,
-    "isTopJob": false,
-    "isAnonymous": false,
-    "searchRank": 1,
-    "jobUrl": "https://www.stepstone.de/stellenangebote--Python-AI-Software-Developer-m-w-d-Neuss-Bank11-fuer-Privatkunden-und-Handel-GmbH--14786190-inline.html",
-    "country": "de",
-    "searchKeyword": "Python",
-    "searchLocation": null,
-    "searchUrl": "https://www.stepstone.de/jobs/python",
-    "scrapedAt": "2026-12-10T17:44:19.168Z"
-  },
-  {
-    "jobId": "14721037",
-    "jobGlobalId": "db543ce6-675c-48d5-9bd1-4246c55e3c14",
-    "title": "Dozent für Python und  Künstliche Intelligenz (KI) (m/w/d)",
-    "companyName": "Münchner Coding Akademie GmbH",
-    "companyId": "438112",
-    "companyUrl": "https://www.stepstone.de/cmp/de/münchner-coding-akademie-gmbh-438112/jobs",
-    "companyLogo": "https://recruit.stepstone.com/media-library/logo/602a4263-a24a-471a-b26c-1bcbb0d7a2c3.png",
-    "location": "München",
-    "locations": [
-      "München"
-    ],
-    "postalCode": null,
-    "postedAt": "2026-12-06T01:03:11.353Z",
-    "postedAgo": "4 days ago",
-    "validUntil": "2029-07-31T22:04:59.343Z",
-    "salaryText": null,
-    "salaryMin": null,
-    "salaryMax": null,
-    "salaryCurrency": null,
-    "salaryPeriod": null,
-    "workFromHome": "Partial home office",
-    "homeOffice": true,
+    "workFromHome": null,
+    "homeOffice": null,
     "employmentType": null,
     "labels": [
       "Schnelle Bewerbung"
@@ -83,22 +32,73 @@
     "quickApply": true,
     "applyType": "stepstone",
     "matchType": "main",
-    "snippet": "Münchner Coding Akademie GmbH ist spezialisiert auf praxisorientierte IT- und KI-Weiterbildungen mit Fokus auf Machine Learning und generative KI. Gesucht wird ein Dozent für Python und Künstliche Intelligenz (KI) (m/w/d) zur Vermittlung pr…",
-    "benefits": "- Weiterbildung: Vielfältige Möglichkeiten zur fachlichen und persönlichen Entwicklung.\n- Remote-Arbeit: Bis zu 100 % Homeoffice möglich.\n- Attraktive Vergütung: Faire und leistungsgerechte Bezahlung.\n- Moderne Ausstattung: Laptop und Firme…",
+    "snippet": "lekker Energie ist ein Energieversorger mit etwa 230 Mitarbeitenden und rund 400.000 Kund*innen. Gesucht wird ein Backend-Softwareentwickler Python (m/w/d) zur Weiterentwicklung der zentralen API-Plattform mit Python und FastAPI. Fundierte…",
+    "benefits": "Arbeite bei einer Top Company\nZum fünften Mal in Folge sind wir Top Company bei kununu – weil wir das leben, was wir versprechen: Zusammenhalt, Vertrauen und Energie, die verbindet. Überzeuge dich selbst vom lekker Spirit.\n Erwarte eine fai…",
     "benefitsList": [
-      "Weiterbildung: Vielfältige Möglichkeiten zur fachlichen und persönlichen Entwicklung.",
-      "Remote-Arbeit: Bis zu 100 % Homeoffice möglich.",
-      "Attraktive Vergütung: Faire und leistungsgerechte Bezahlung."
+      "Arbeite bei einer Top Company",
+      "Genieße ein Team, das Persönlichkeit lebt"
+    ],
+    "isSponsored": false,
+    "isTopJob": false,
+    "isAnonymous": false,
+    "searchRank": 1,
+    "jobUrl": "https://www.stepstone.de/stellenangebote--Backend-Softwareentwickler-Python-m-w-d-Berlin-lekker-Energie-GmbH--14764498-inline.html",
+    "country": "de",
+    "searchKeyword": "python",
+    "searchLocation": "Berlin",
+    "searchUrl": "https://www.stepstone.de/jobs/python/in-berlin?radius=30",
+    "scrapedAt": "2026-12-11T05:37:07.719Z"
+  },
+  {
+    "jobId": "14858333",
+    "jobGlobalId": "808dfd5e-9307-4f18-afea-850e0aa0e6c8",
+    "title": "Senior Fullstack Developer (m/w/d) – Python & TypeScript",
+    "companyName": "HAPEKO Deutschland GmbH",
+    "companyId": "22545",
+    "companyUrl": "https://www.stepstone.de/cmp/de/hapeko-deutschland-gmbh-22545/jobs",
+    "companyLogo": "https://www.stepstone.de/upload_DE/logo/F/logoHAPEKO-Hanseatisches-Personalkontor-GmbH-22545DE-2207151306.gif",
+    "location": "Hamburg, Kiel, Bremen, Hannover, Berlin, Schwerin, Lübeck",
+    "locations": [
+      "Hamburg",
+      "Kiel",
+      "Bremen"
+    ],
+    "postalCode": null,
+    "postedAt": "2026-12-09T11:36:40.6Z",
+    "postedAgo": "1 day ago",
+    "validUntil": "2027-01-08T11:36:40.6Z",
+    "salaryText": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryPeriod": null,
+    "workFromHome": null,
+    "homeOffice": null,
+    "employmentType": null,
+    "labels": [
+      "Anschreiben nicht erforderlich"
+    ],
+    "labelTypes": [
+      "NO_COVER_LETTER"
+    ],
+    "quickApply": false,
+    "applyType": null,
+    "matchType": "main",
+    "snippet": "HAPEKO ist eine führende deutsche Personalberatung mit 230 Mitarbeitenden, die ihre digitale Plattform mit KI und modernen Technologien ausbaut. Gesucht wird ein Senior Fullstack Developer (m/w/d) zur Weiterentwicklung der Python- und TypeS…",
+    "benefits": "- Sicherheit und Perspektive: Ein langfristig angelegter Arbeitsplatz in einem wirtschaftlich stabilen Unternehmen, das seit über 20 Jahren erfolgreich am Markt ist und kontinuierlich in seine technologische Zukunft investiert.\n- Flexibilit…",
+    "benefitsList": [
+      "Flexibilität und Vertrauen: Bis zu 95 % Remote-Arbeit, wenn du möchtest, Vertrauensarbeitszeit und viel Eigenverantwortung bei der Gestaltung deines Arbeitsalltags.",
+      "Zeit für dich: 28 Urlaubstage plus zwei zusätzliche freie Tage für deine persönliche Erholung und eine gute Vereinbarkeit von Beruf und Privatleben."
     ],
     "isSponsored": false,
     "isTopJob": false,
     "isAnonymous": false,
     "searchRank": 2,
-    "jobUrl": "https://www.stepstone.de/stellenangebote--Dozent-fuer-Python-und-Kuenstliche-Intelligenz-KI-m-w-d-Muenchen-Muenchner-Coding-Akademie-GmbH--14721037-inline.html",
+    "jobUrl": "https://www.stepstone.de/stellenangebote--Senior-Fullstack-Developer-m-w-d-Python-TypeScript-Hamburg-Kiel-Bremen-Hannover-Berlin-Schwerin-Luebeck-HAPEKO-Deutschland-GmbH--14858333-inline.html",
     "country": "de",
-    "searchKeyword": "Python",
-    "searchLocation": null,
-    "searchUrl": "https://www.stepstone.de/jobs/python",
-    "scrapedAt": "2026-12-10T17:44:19.169Z"
+    "searchKeyword": "python",
+    "searchLocation": "Berlin",
+    "searchUrl": "https://www.stepstone.de/jobs/python/in-berlin?radius=30",
+    "scrapedAt": "2026-12-11T05:37:07.720Z"
   }
 ]

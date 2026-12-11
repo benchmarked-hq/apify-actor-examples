@@ -40,82 +40,25 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "type": "post",
-  "postId": 584,
-  "channel": "durov",
-  "url": "https://t.me/durov/584",
-  "date": "2026-12-09T19:30:05+00:00",
-  "dateUnix": 1796844605,
-  "isEdited": true,
-  "text": "AI lets you build an app in minutes.\nBut Apple can still take months to approve it.\nThat review process won't survive the AI age.\n\nOn Telegram, you can launch and update Mini Apps instantly.\nUsers don't need to sign up. Monetization and vir…",
-  "textHtml": "AI lets you build an app in minutes.<br>But Apple can still take months to approve it.<br>That review process won't survive the AI age.<br><br>On Telegram, you can launch and update Mini Apps instantly.<br>Users don't need to sign up. Monet…",
-  "mentions": [],
-  "views": 658000,
-  "viewsText": "658K",
-  "author": "<hidden in this sample>",
-  "mediaType": "photo",
-  "media": [
-    {
-      "type": "photo",
-      "url": "https://cdn4.telesco.pe/file/fDcWzFsk67nvdUAMxIdWnAPbF3mROpDfIJDzyqB09_83RuCWbcANqM7ch0iD-KLmGpfUByeg0yxrU_WzGV3i2rFh3oiAuAp-E-S3bRrJ5NP6iGp8KAdR8ANlfmn8ZZax3doIdjTovtCHWgf8kBGBLxJslsX7Waz5eQBSOqjzaK6ms-TNutYSly5BdmjqvQqyUS84LHA2XDdrLuF3e9w…",
-      "postUrl": "https://t.me/durov/584"
-    }
-  ],
-  "links": [],
-  "hashtags": [],
-  "linkPreview": null,
-  "forwardedFrom": null,
-  "replyTo": null,
-  "poll": null,
-  "location": null,
-  "reactions": [
-    {
-      "emoji": "star",
-      "count": 8280
-    },
-    {
-      "emoji": "custom:5334575279731909928",
-      "count": 16400
-    },
-    {
-      "emoji": "custom:5399847211989246390",
-      "count": 6670
-    }
-  ],
-  "reactionsTotal": 36260,
-  "reactionsByEmoji": {
-    "star": 8280,
-    "custom:5334575279731909928": 16400,
-    "custom:5399847211989246390": 6670,
-    "custom:5373223594484587136": 4910
-  },
-  "mediaTypes": [
-    "photo"
-  ],
-  "photoUrls": [
-    "https://cdn4.telesco.pe/file/fDcWzFsk67nvdUAMxIdWnAPbF3mROpDfIJDzyqB09_83RuCWbcANqM7ch0iD-KLmGpfUByeg0yxrU_WzGV3i2rFh3oiAuAp-E-S3bRrJ5NP6iGp8KAdR8ANlfmn8ZZax3doIdjTovtCHWgf8kBGBLxJslsX7Waz5eQBSOqjzaK6ms-TNutYSly5BdmjqvQqyUS84LHA2XDdrLuF3e9w…"
-  ],
-  "videoUrl": null,
-  "videoDurationSeconds": null,
-  "videoThumbnail": null,
-  "documentName": null,
-  "documentSize": null,
-  "pollQuestion": null,
-  "pollOptions": null,
-  "pollVoters": null,
-  "linkPreviewUrl": null,
-  "linkPreviewSite": null,
-  "linkPreviewTitle": null,
-  "linkPreviewDescription": null,
-  "linkPreviewImage": null,
-  "isForwarded": false,
-  "forwardedFromName": null,
-  "forwardedFromUrl": null,
-  "replyToPostId": null,
-  "groupedId": null,
-  "albumPostIds": null,
-  "channelTitle": "Pavel Durov",
-  "scrapedAt": "2026-12-10T18:42:03+00:00"
+  "type": "channel",
+  "channel": "telegram",
+  "url": "https://t.me/telegram",
+  "title": "Telegram News",
+  "description": "The official Telegram on Telegram. Much recursion. Very Telegram. Wow.",
+  "subscribers": 8969971,
+  "photos": 16,
+  "videos": 228,
+  "files": null,
+  "links": 378,
+  "verified": true,
+  "photo": "https://cdn1.telesco.pe/file/R2eicIkYXHmneb8DCH-81osW31D0pWsfjMaGJpmlMIvPQ7KMl7N7bbGcIPOq6MzENmOUwDi5R9rN4amVZpNqMJg_19CC-LY7d-qrTCDdPZkEVol9pdc4CTIxvXRvActmwSxq-UNDAMJ8llWd_0tx6lQ_QXSm01p2g0V2ikeFGg3t49GXzLvS7vm0BQPjQAHbkz7H_hyoCR8-n9_IbS8…",
+  "avatarUrl": "<hidden in this sample>",
+  "isScam": false,
+  "isFake": false,
+  "latestPostId": 460,
+  "latestPostDate": "2026-08-26T19:12:34+00:00",
+  "input": "telegram",
+  "scrapedAt": "2026-12-11T05:36:52+00:00"
 }
 ```
 

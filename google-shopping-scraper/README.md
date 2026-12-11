@@ -40,37 +40,37 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "query": "running",
+  "query": "wireless earbuds",
   "position": 1,
-  "title": "New Balance Men's AC Runner",
-  "price": 115.49,
+  "title": "Beats Solo Buds True Wireless Earbuds",
+  "price": 69.99,
   "currency": "USD",
-  "priceText": "$115.49",
-  "oldPrice": 150,
-  "discountPercent": 23,
-  "merchant": "New Balance",
+  "priceText": "$69.99",
+  "oldPrice": 80,
+  "discountPercent": 12,
+  "merchant": "Best Buy",
   "moreSellers": true,
-  "rating": 4.6,
-  "reviews": 153,
-  "delivery": null,
-  "freeDelivery": null,
+  "rating": 4.2,
+  "reviews": 78,
+  "delivery": "Free delivery by Sun",
+  "freeDelivery": true,
   "freeDeliveryMinimum": null,
-  "returns": "60-day returns",
+  "returns": null,
   "badges": [
-    "23% OFF"
+    "12% OFF"
   ],
   "condition": null,
-  "brand": "New Balance",
-  "thumbnail": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQnDcDjAQ6Bo3fQJz13dIXgW6IaSjI0zdLxu9qrhuE86w7DiHiiFx3xApHJQwSvcDaCCx92OCSRU-ez0AXhlydQZ8F1F24yJg",
-  "productId": "1445988166501514431",
-  "catalogId": "14028704990658368411",
-  "offerId": "1533474513965017763",
-  "groupId": "4048319781430128872",
+  "brand": "Beats",
+  "thumbnail": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQixi8Ex7JeurU0u4QA4Sredy6twf-YvNp7AWmsa5fKadRbYr3ZKh5UDRJMxi__blty6Fk7NqDBbGALUH37QFbVjyV9DJYkXMXi-lFitAo",
+  "productId": "15343015041157131791",
+  "catalogId": "13779134234928508851",
+  "offerId": "10917583021213266035",
+  "groupId": "549048356659243400",
   "googlePosition": 1,
-  "productUrl": "https://www.google.com/search?ibp=oshop&q=New+Balance+Men%27s+AC+Runner&prds=catalogid:14028704990658368411,gpcid:4048319781430128872,headlineOfferDocid:1533474513965017763,productDocid:1445988166501514431,pvt:a,pvo:3,rds:PC_404831978143012…",
+  "productUrl": "https://www.google.com/search?ibp=oshop&q=Beats+Solo+Buds+True+Wireless+Earbuds&prds=catalogid:13779134234928508851,gpcid:549048356659243400,headlineOfferDocid:10917583021213266035,productDocid:15343015041157131791,pvt:hg,pvo:3,rds:PC_46507…",
   "country": "us",
   "language": "en",
-  "scrapedAt": "2026-12-10T17:13:20Z"
+  "scrapedAt": "2026-12-11T05:40:27Z"
 }
 ```
 

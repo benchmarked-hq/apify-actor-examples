@@ -48,8 +48,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "description": "The official Minecraft Discord!",
   "inviteUrl": "https://discord.gg/minecraft",
   "vanityCode": "minecraft",
-  "memberCount": 4390159,
-  "onlineCount": 520563,
+  "memberCount": 4392542,
+  "onlineCount": 385729,
   "tags": [
     "minecraft",
     "mc",
@@ -63,7 +63,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "createdAt": "2017-04-13T14:56:54Z",
   "verified": true,
   "partnered": false,
-  "boosts": 555,
+  "boosts": 557,
   "bumpedAt": null,
   "rating": null,
   "reviews": null,
@@ -86,7 +86,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "description",
     "tags"
   ],
-  "scrapedAt": "2026-12-10T17:07:09Z"
+  "scrapedAt": "2026-12-11T05:48:16Z"
 }
 ```
 

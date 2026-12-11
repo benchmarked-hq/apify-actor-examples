@@ -1,44 +1,45 @@
 [
   {
-    "input": "https://www.cucs.org/",
-    "website": "https://www.cucs.org/",
-    "domain": "cucs.org",
-    "companyName": "CUCS",
+    "input": "basecamp.com",
+    "website": "https://basecamp.com/",
+    "domain": "basecamp.com",
+    "companyName": "Basecamp",
     "status": "contacts-found",
     "email": "<hidden in this sample>",
-    "phone": "<hidden in this sample>",
-    "contactPageUrl": "https://www.cucs.org/contact/",
-    "contactFormFound": true,
+    "phone": null,
+    "contactPageUrl": null,
+    "contactFormFound": false,
     "address": null,
     "emails": [
+      "<hidden in this sample>",
+      "<hidden in this sample>",
       "<hidden in this sample>"
     ],
     "emailsDetailed": [
       {
         "email": "<hidden in this sample>",
-        "sourceUrl": "https://www.cucs.org/contact/",
+        "sourceUrl": "https://basecamp.com/",
         "type": "personal",
         "sameDomain": true
+      },
+      {
+        "email": "<hidden in this sample>",
+        "sourceUrl": "https://basecamp.com/",
+        "type": "personal",
+        "sameDomain": false
+      },
+      {
+        "email": "<hidden in this sample>",
+        "sourceUrl": "https://37signals.com/policies/privacy",
+        "type": "role",
+        "sameDomain": false
       }
     ],
-    "phones": [
-      "<hidden in this sample>",
-      "<hidden in this sample>"
-    ],
-    "linkedin": [
-      "https://www.linkedin.com/company/spectrumnetworks",
-      "https://www.linkedin.com/in/dawn-pinnock-84a893123",
-      "https://www.linkedin.com/company/48672"
-    ],
-    "facebook": [
-      "https://www.facebook.com/CUCSnyc"
-    ],
-    "instagram": [
-      "https://www.instagram.com/cucs_nyc"
-    ],
-    "twitter": [
-      "https://x.com/CUCSnyc"
-    ],
+    "phones": [],
+    "linkedin": [],
+    "facebook": [],
+    "instagram": [],
+    "twitter": [],
     "youtube": [],
     "tiktok": [],
     "pinterest": [],
@@ -46,96 +47,111 @@
     "whatsapp": [],
     "telegram": [],
     "discord": [],
-    "siteTitle": "Center for Urban Community Services | CUCS",
-    "metaDescription": "CUCS provides integrated programs that link housing, health and social services for New York City's most vulnerable people.",
-    "language": "en-US",
+    "siteTitle": "Basecamp",
+    "metaDescription": "Trusted by millions, Basecamp puts everything you need to get work done in one place. It’s the calm, organized way to manage projects, work with clients, and communicate company-wide.",
+    "language": "en",
     "sources": {
-      "(212) 801-3300": "https://www.cucs.org/",
-      "(212) 635-2191": "https://www.cucs.org/",
-      "devcom@cucs.org": "https://www.cucs.org/contact/",
-      "https://www.linkedin.com/company/spectrumnetworks": "https://www.cucs.org/",
-      "https://www.linkedin.com/in/dawn-pinnock-84a893123": "https://www.cucs.org/",
-      "https://www.linkedin.com/company/48672": "https://www.cucs.org/",
-      "https://www.facebook.com/CUCSnyc": "https://www.cucs.org/",
-      "https://www.instagram.com/cucs_nyc": "https://www.cucs.org/",
-      "https://x.com/CUCSnyc": "https://www.cucs.org/"
+      "jason@basecamp.com": "https://basecamp.com/",
+      "julie.young@hey.com": "https://basecamp.com/",
+      "privacy@37signals.com": "https://37signals.com/policies/privacy"
     },
-    "pagesCrawled": 2,
-    "crawlSeconds": 0.6,
+    "pagesCrawled": 6,
+    "crawlSeconds": 0.7,
     "error": null
   },
   {
-    "input": "http://jobs.nyulangone.org",
-    "website": "https://jobs.nyulangone.org/",
-    "domain": "jobs.nyulangone.org",
-    "companyName": "NYUL",
+    "input": "bellroy.com",
+    "website": "https://bellroy.com/",
+    "domain": "bellroy.com",
+    "companyName": "Bellroy",
     "status": "contacts-found",
     "email": "<hidden in this sample>",
-    "phone": "<hidden in this sample>",
-    "contactPageUrl": null,
-    "contactFormFound": true,
+    "phone": null,
+    "contactPageUrl": "https://bellroy.com/customer-care/contact-us",
+    "contactFormFound": false,
     "address": null,
     "emails": [
+      "<hidden in this sample>",
       "<hidden in this sample>",
       "<hidden in this sample>"
     ],
     "emailsDetailed": [
       {
         "email": "<hidden in this sample>",
-        "sourceUrl": "https://jobs.nyulangone.org/",
+        "sourceUrl": "https://bellroy.com/",
+        "type": "role",
+        "sameDomain": true
+      },
+      {
+        "email": "<hidden in this sample>",
+        "sourceUrl": "https://bellroy.com/customer-care/contact-us",
         "type": "personal",
         "sameDomain": true
       },
       {
         "email": "<hidden in this sample>",
-        "sourceUrl": "https://jobs.nyulangone.org/",
+        "sourceUrl": "https://bellroy.com/customer-care/privacy-policy",
         "type": "personal",
-        "sameDomain": false
+        "sameDomain": true
       }
     ],
-    "phones": [
-      "<hidden in this sample>"
-    ],
+    "phones": [],
     "linkedin": [
-      "https://www.linkedin.com/company/nyulangonehealth"
+      "https://www.linkedin.com/company/bellroy"
     ],
     "facebook": [
-      "https://www.facebook.com/NYULangone"
+      "https://www.facebook.com/bellroy.official",
+      "https://facebook.com/bellroy.official",
+      "https://facebook.com/carryology"
     ],
     "instagram": [
-      "https://www.instagram.com/nyulangone"
+      "https://www.instagram.com/bellroy",
+      "https://instagram.com/bellroy",
+      "https://instagram.com/carryology"
     ],
     "twitter": [
-      "https://x.com/nyulangone"
+      "https://x.com/bellroy",
+      "https://x.com/carryology"
     ],
     "youtube": [
-      "https://www.youtube.com/c/NYULangoneHealth"
+      "https://www.youtube.com/channel/UCy6VOdC_Wyzj4RLSlIXgP1Q"
     ],
-    "tiktok": [],
-    "pinterest": [],
+    "tiktok": [
+      "https://www.tiktok.com/@bellroy_official"
+    ],
+    "pinterest": [
+      "https://pinterest.com/bellroy"
+    ],
     "github": [],
     "whatsapp": [],
     "telegram": [],
     "discord": [],
-    "siteTitle": "Exceptional Health Care Careers | NYU Langone Health Home",
-    "metaDescription": "We are a forward-thinking, collaborative organization committed to helping you reach your full potential.",
-    "language": "en-US",
+    "siteTitle": "Bellroy | Considered Carry Goods: Wallets, Bags, Phone Cases & More",
+    "metaDescription": "Bellroy puts its heart, soul and countless design hours into helping the world carry with simplicity and ease. Every piece has been deeply considered, for the best of life's little moments.",
+    "language": "en",
     "sources": {
-      "8556989989": "https://jobs.nyulangone.org/",
-      "openhire-applicationissues@nyulangone.org": "https://jobs.nyulangone.org/",
-      "us@855-698-9989.for": "https://jobs.nyulangone.org/",
-      "https://www.linkedin.com/company/nyulangonehealth": "https://jobs.nyulangone.org/",
-      "https://www.facebook.com/NYULangone": "https://jobs.nyulangone.org/",
-      "https://www.instagram.com/nyulangone": "https://jobs.nyulangone.org/",
-      "https://x.com/nyulangone": "https://jobs.nyulangone.org/",
-      "https://www.youtube.com/c/NYULangoneHealth": "https://jobs.nyulangone.org/",
-      "https://github.com/newrelic": "https://jobs.nyulangone.org/"
+      "support@bellroy.com": "https://bellroy.com/",
+      "corporatesales@bellroy.com": "https://bellroy.com/customer-care/contact-us",
+      "press@bellroy.com": "https://bellroy.com/customer-care/contact-us",
+      "uk-privacy@bellroy.co.uk": "https://bellroy.com/customer-care/privacy-policy",
+      "eu-privacy@bellroy.com": "https://bellroy.com/customer-care/privacy-policy",
+      "cal-privacy@bellroy.com": "https://bellroy.com/customer-care/privacy-policy",
+      "privacy@bellroy.com": "https://bellroy.com/customer-care/privacy-policy",
+      "https://www.linkedin.com/company/bellroy": "https://bellroy.com/",
+      "https://www.facebook.com/bellroy.official": "https://bellroy.com/",
+      "https://facebook.com/bellroy.official": "https://bellroy.com/customer-care/contact-us",
+      "https://facebook.com/carryology": "https://bellroy.com/customer-care/contact-us",
+      "https://www.instagram.com/bellroy": "https://bellroy.com/",
+      "https://instagram.com/bellroy": "https://bellroy.com/customer-care/contact-us",
+      "https://instagram.com/carryology": "https://bellroy.com/customer-care/contact-us",
+      "https://www.youtube.com/channel/UCy6VOdC_Wyzj4RLSlIXgP1Q": "https://bellroy.com/",
+      "https://www.tiktok.com/@bellroy_official": "https://bellroy.com/",
+      "https://pinterest.com/bellroy": "https://bellroy.com/",
+      "https://x.com/bellroy": "https://bellroy.com/customer-care/contact-us",
+      "https://x.com/carryology": "https://bellroy.com/customer-care/contact-us"
     },
-    "pagesCrawled": 1,
-    "crawlSeconds": 1.1,
-    "error": null,
-    "githubOther": [
-      "https://github.com/newrelic"
-    ]
+    "pagesCrawled": 6,
+    "crawlSeconds": 1.2,
+    "error": null
   }
 ]

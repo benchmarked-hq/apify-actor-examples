@@ -40,146 +40,146 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "name": "Corinthia London",
-  "entityId": "ChcIybbozq6GjcvGARoKL20vMDRnMDB4dxAB",
-  "googleHotelId": "13020252030738454084",
-  "featureId": "0x487604cf2f3ad5d1:0xc6963432e9da1b49",
-  "latitude": 51.506144000000006,
-  "longitude": -0.12469569999999999,
-  "hotelClass": 5,
-  "hotelClassText": "5-star hotel",
-  "rating": 4.7,
-  "reviewsCount": 3824,
+  "name": "Hôtel B55 Paris by Collection Vesper (Butte aux Cailles - Parc Montsouris - Cité U)",
+  "entityId": "ChoI2Yi9jbbdgoCZARoNL2cvMTFnMnh6aDBrYxAB",
+  "googleHotelId": "17886109781990217425",
+  "featureId": "0x47e6715ed7dbd98f:0x99000aeb61af4459",
+  "latitude": 48.825921699999995,
+  "longitude": 2.3421295,
+  "hotelClass": 4,
+  "hotelClassText": "4-star tourist hotel",
+  "rating": 4.5,
+  "reviewsCount": 553,
   "ratingDistribution": {
-    "1": 96,
-    "2": 57,
-    "3": 113,
-    "4": 444,
-    "5": 3114
+    "1": 26,
+    "2": 12,
+    "3": 25,
+    "4": 102,
+    "5": 388
   },
   "checkInTime": "3:00 PM",
   "checkOutTime": "12:00 PM",
-  "description": "Posh hotel with chic quarters, dining and an elegant bar, plus a spa, an indoor pool and a gym.",
-  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLe0NwhhikeS_QhgYkun1VJbSTUVw51zqN-8aaAJGQoDG7PWitcnE7QfGw5xzlPyChqUAPSesNDeFhi8ZnKbY5YTi5278flbyK0G0a17e7_NmGVthlc0EGaBOE0nTmP8sOmENQ=s150-w92-h150-n-k-no",
-  "countryCode": "GB",
-  "address": "Corinthia Hotel, Whitehall Pl, London SW1A 2BD, United Kingdom",
+  "description": "Polished hotel offering an indoor pool, a sauna & city views, plus a lounge with a wine dispenser.",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfkmy6NxR77kqaA_D-r2ce1TvwvTR8AwqWfQsVXABt3ZazNKRn7LJcoHqDQwRpf0gwk4AU-Z6XV9_50ic-au9QM8X4DJSub7Z-g_RjUZ8QKEe4Ze-6K3ppSfb1ciCX0DFEq79jK=s150-w92-h150-n-k-no",
+  "countryCode": "FR",
+  "address": "55 Rue Boussingault, 75013 Paris, France",
   "phone": "<hidden in this sample>",
-  "website": "https://www.corinthia.com/london/?utm_source=gmb&utm_medium=seo&utm_campaign=londonlisting",
+  "website": "https://www.hotelb55.com/",
   "isVacationRental": false,
   "images": [
-    "https://lh3.googleusercontent.com/grass-cs/AABkmLe0NwhhikeS_QhgYkun1VJbSTUVw51zqN-8aaAJGQoDG7PWitcnE7QfGw5xzlPyChqUAPSesNDeFhi8ZnKbY5YTi5278flbyK0G0a17e7_NmGVthlc0EGaBOE0nTmP8sOmENQ=s287-w287-h192-n-k-no-v1",
-    "https://lh3.googleusercontent.com/grass-cs/AABkmLfou3HqshqlmKEBylYBArnAaABz_s29s_IMUt6QZza-_3vAie5nxpgfvl_NWkjOiAj3-vQ14cRMmwhAgLKiJPn29EP-ehW84ueGoRnxJbNenbL1xo-xxHYb3u-iifiCzf5r8QxO1w=s287-w287-h192-n-k-no-v1",
-    "https://lh3.googleusercontent.com/grass-cs/AABkmLdbdmIt1HJQxT9XWNz15_JDy1qGq_UYzy200WYlyW8njyqiEXL81Ifm271LUrAHS0SUetgdgheHEcR1_uTKKNcMPv7kHGhciQsCSlsdwttpA1pOBmmmZT2E85gvrhmqzWZUgIFI5A=s287-w287-h192-n-k-no-v1"
+    "https://lh3.googleusercontent.com/grass-cs/AABkmLfkmy6NxR77kqaA_D-r2ce1TvwvTR8AwqWfQsVXABt3ZazNKRn7LJcoHqDQwRpf0gwk4AU-Z6XV9_50ic-au9QM8X4DJSub7Z-g_RjUZ8QKEe4Ze-6K3ppSfb1ciCX0DFEq79jK=s287-w287-h192-n-k-no-v1",
+    "https://lh3.googleusercontent.com/grass-cs/AABkmLcF-X1H-yopikCFbbwURB3sq6GHpw2kXYK6x5XJO1BwWhYM-j_OTrS9w-zy72eMmz6I-_Q5AeL428s6jzE5f9PQilY8e69UxmYNUAvMztCvU-OPKCg3A4KcA2CMGUd7t-KJ3YiG=s287-w287-h192-n-k-no-v1",
+    "https://lh3.googleusercontent.com/grass-cs/AABkmLdBvBnuegY9VgSy4oUlHIMHgM-_jCiqsp8vWvjBGE9_13h7OexprOz3SiNmkSXo5ehe9Hwl8qoA7zC83a6Z9hfnOtp0RSaOwlkAmEHTNBc8YiuTBHwKdFfzRXtUfA7bKAqWMZTIY5N8o6k=s287-w287-h192-n-k-no-v1"
   ],
-  "deal": null,
-  "dealPercentBelowUsual": null,
-  "isGreatDeal": null,
-  "lowestPriceWithTaxesText": "$862",
-  "lowestTotalPriceWithTaxes": 1723.93,
-  "taxesAndFees": 287.32,
+  "deal": "29% less than usual",
+  "dealPercentBelowUsual": 29,
+  "isGreatDeal": true,
+  "lowestPriceWithTaxesText": "$110",
+  "lowestTotalPriceWithTaxes": 219.15,
+  "taxesAndFees": 52.4,
   "reviewAspects": [
     {
+      "aspect": "Fitness",
+      "mentions": 13,
+      "positive": 11,
+      "negative": 1
+    },
+    {
+      "aspect": "Pool",
+      "mentions": 9,
+      "positive": 8,
+      "negative": 1
+    },
+    {
       "aspect": "Wellness",
-      "mentions": 179,
-      "positive": 162,
-      "negative": 10
-    },
-    {
-      "aspect": "Spa",
-      "mentions": 158,
-      "positive": 141,
-      "negative": 11
-    },
-    {
-      "aspect": "Bar or lounge",
-      "mentions": 360,
-      "positive": 301,
-      "negative": 24
+      "mentions": 9,
+      "positive": 8,
+      "negative": 1
     }
   ],
   "nearbyPlaces": [
     {
-      "name": "The National Gallery",
-      "time": "8 min"
+      "name": "Notre-Dame Cathedral of Paris",
+      "time": "18 min"
     },
     {
-      "name": "London Eye",
+      "name": "Louvre Museum",
+      "time": "21 min"
+    },
+    {
+      "name": "Jardin du Luxembourg",
       "time": "12 min"
-    },
-    {
-      "name": "Big Ben",
-      "time": "9 min"
     }
   ],
-  "placeId": "ChIJ0dU6L88EdkgRSRva6TI0lsY",
+  "lowestPricePerNight": 83.38,
+  "lowestPriceText": "$83",
   "currency": "USD",
-  "lowestPricePerNight": 718.3,
-  "lowestPriceText": "$718",
+  "placeId": "ChIJj9nb115x5kcRWUSvYesKAJk",
   "prices": [
     {
-      "provider": "Super.com",
-      "pricePerNight": 718.3,
-      "totalPrice": 1436.61,
-      "pricePerNightText": "$718",
-      "totalPriceText": "$1,437",
-      "pricePerNightWithTaxes": 861.96,
-      "totalPriceWithTaxes": 1723.93,
-      "isOfficialSite": false,
-      "url": "https://www.super.com/travel/transition/?data=price=1109.43%26total_price=1331.31%26retail_price=1357.62%26retail_total_price=1629.14%26request_id=11457032121382502400%26ps=296306%26pb=0-slAkZlDjP06IhVxwa_7CBGcARPoeIM2SmroQX-qO-elIFw50-006B…"
-    },
-    {
       "provider": "Vio.com",
-      "pricePerNight": 755.88,
-      "totalPrice": 1511.75,
-      "pricePerNightText": "$756",
-      "totalPriceText": "$1,512",
-      "pricePerNightWithTaxes": 900.53,
-      "totalPriceWithTaxes": 1801.06,
+      "pricePerNight": 83.38,
+      "totalPrice": 166.75,
+      "pricePerNightText": "$83",
+      "totalPriceText": "$167",
+      "pricePerNightWithTaxes": 109.57,
+      "totalPriceWithTaxes": 219.15,
       "isOfficialSite": false,
-      "url": "https://deals.vio.com/?sig=73aca13c7f952d2641c156f3e69125e1eb497c325f122828ee5aa8797168b9a12d32303331333438363233&turl=https%3A%2F%2Fwww.vio.com%2FHotel%2FSearch%3FcheckIn%3D2027-02-10%26checkOut%3D2027-02-12%26currency%3DUSD%26forceCurrenc…"
+      "url": "https://deals.vio.com/?sig=73aca13c7f952d2641c156f3e69125e1eb497c325f122828ee5aa8797168b9a12d32303331333438363233&turl=https%3A%2F%2Fwww.vio.com%2FHotel%2FSearch%3FcheckIn%3D2027-01-01%26checkOut%3D2027-01-03%26currency%3DUSD%26forceCurrenc…"
     },
     {
-      "provider": "Etrip.net",
-      "pricePerNight": 755.88,
-      "totalPrice": 1511.75,
-      "pricePerNightText": "$756",
-      "totalPriceText": "$1,512",
-      "pricePerNightWithTaxes": 900.53,
-      "totalPriceWithTaxes": 1801.06,
+      "provider": "goseek.com",
+      "pricePerNight": 83.43,
+      "totalPrice": 166.86,
+      "pricePerNightText": "$83",
+      "totalPriceText": "$167",
+      "pricePerNightWithTaxes": 109.63,
+      "totalPriceWithTaxes": 219.26,
       "isOfficialSite": false,
-      "url": "https://deals.etrip.net/?sig=e9cc68956712e1e5d60f579a67e54afadd83f5d631dc9782cc50d47864de2f2c2d32303330363031313335&turl=https%3A%2F%2Fsearch.etrip.net%2FHotel%2FSearch%3FcheckIn%3D2027-02-10%26checkOut%3D2027-02-12%26currency%3DUSD%26force…"
+      "url": "https://deals.goseek.com/?sig=34c47a49c3e8320dca5a5dda0da2a460c1bc23afde972e2894a4ff0b6052fb53383131303836353931&turl=https%3A%2F%2Fwww.goseek.com%2FHotel%2FSearch%3FcheckIn%3D2027-01-01%26checkOut%3D2027-01-03%26currency%3DUSD%26forceCurre…"
+    },
+    {
+      "provider": "Booking.com",
+      "pricePerNight": 89.23,
+      "totalPrice": 178.45,
+      "pricePerNightText": "$89",
+      "totalPriceText": "$178",
+      "pricePerNightWithTaxes": 117.13,
+      "totalPriceWithTaxes": 234.26,
+      "isOfficialSite": false,
+      "url": "https://www.booking.com/searchresults.en.html?dest_id=3938193&highlighted_hotels=3938193&dest_type=hotel&checkin=2027-01-01&checkout=2027-01-03&group_adults=2&req_adults=2&show_room=393819302_122716780_0_2_0&lang=en&selected_currency=USD&ex…"
     }
   ],
-  "providersCount": 26,
-  "cheapestProvider": "Super.com",
-  "cheapestPrice": 718.3,
-  "cheapestTotalPrice": 1436.61,
+  "providersCount": 18,
+  "cheapestProvider": "Vio.com",
+  "cheapestPrice": 83.38,
+  "cheapestTotalPrice": 166.75,
   "amenities": [
-    "Breakfast is served in Mezzogiorno between 6:30 to 10:30am from Monday to Friday, and 7to 11am on Saturday and Sunday."
+    "Gourmet and copious breakfast buffet;",
+    "Spa and relaxation area, with indoor swimming pool and sauna;"
   ],
-  "about": "Occupying an ornate building with a glass-domed lobby, this luxury spa hotel is a 2-minute walk from Embankment tube station and 6 minutes' walk from Trafalgar Square. The chic, upscale rooms come with free Wi-Fi, flat-screen TVs and Nespre…",
+  "about": "In the 13th arr., this contemporary hotel is 6 minutes' walk from Parc Montsouris, which has a lake and walking trails, 9 minutes' walk from a metro station and 5 km from the Louvre Museum. Polished rooms provide complimentary Wi-Fi, flat-s…",
   "otherRatings": [
     {
       "source": "Tripadvisor",
-      "rating": 4.8,
+      "rating": 4.6,
       "maxRating": 5,
-      "reviewsCount": 4332
+      "reviewsCount": 470
     },
     {
       "source": "Trip.com",
-      "rating": 4.7,
+      "rating": 4.5,
       "maxRating": 5,
-      "reviewsCount": 126
+      "reviewsCount": 117
     }
   ],
-  "inputHotel": "Corinthia London",
-  "checkIn": "2027-02-10",
-  "checkOut": "2027-02-12",
+  "checkIn": "2027-01-01",
+  "checkOut": "2027-01-03",
   "nights": 2,
   "adults": 2,
-  "searchLocation": null,
-  "googleUrl": "https://www.google.com/travel/hotels/entity/ChcIybbozq6GjcvGARoKL20vMDRnMDB4dxAB/prices?hl=en-US&gl=us&ts=CAESCgoCCAMKAggDEAAaIAoCGgASGhIUCgcI6w8QAhgKEgcI6w8QAhgMGAIyAhAAKgkKBToDVVNEGgA",
-  "scrapedAt": "2026-12-10T16:52:42Z"
+  "searchLocation": "Paris",
+  "googleUrl": "https://www.google.com/travel/hotels/entity/ChoI2Yi9jbbdgoCZARoNL2cvMTFnMnh6aDBrYxAB/prices?hl=en-US&gl=us&ts=CAESCgoCCAMKAggDEAAaIAoCGgASGhIUCgcI6w8QARgBEgcI6w8QARgDGAIyAhAAKgkKBToDVVNEGgA",
+  "scrapedAt": "2026-12-11T05:32:36Z"
 }
 ```
 

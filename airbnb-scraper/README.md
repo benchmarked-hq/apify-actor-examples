@@ -40,63 +40,63 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "id": "1715771757335222794",
-  "name": "Villa Dorothea",
-  "title": "Villa Dorothea",
-  "roomType": null,
-  "area": null,
-  "rating": 4.98,
-  "reviewsCount": 43,
+  "id": "29928338",
+  "name": "Tram 28 - Amazing Balcony & Tagus River Views 3B",
+  "title": "Apartment in Graça",
+  "roomType": "Apartment",
+  "area": "Graça",
+  "rating": 4.93,
+  "reviewsCount": 723,
   "isNew": false,
-  "priceShown": "$545",
+  "priceShown": "$214",
   "priceQualifier": "for 2 nights",
-  "pricePerNight": 272.5,
-  "totalPrice": 545,
-  "nightlyRate": 272.27,
-  "originalPrice": null,
-  "discount": null,
-  "discountPct": null,
+  "pricePerNight": 107,
+  "totalPrice": 214,
+  "nightlyRate": 106.54,
+  "originalPrice": 410,
+  "discount": 196,
+  "discountPct": 47.8,
   "priceBreakdown": [
     {
-      "label": "2 nights x $272.27",
-      "amount": 544.54
+      "label": "2 nights x $106.54",
+      "amount": 213.08
     }
   ],
-  "priceNote": null,
+  "priceNote": "Ernest recently lowered the price for these dates (from the average rate for the past 60 nights).",
   "currency": "USD",
-  "checkIn": "2026-12-31",
-  "checkOut": "2027-01-02",
+  "checkIn": "2027-01-01",
+  "checkOut": "2027-01-03",
   "nights": 2,
   "adults": 2,
-  "bedrooms": null,
-  "beds": null,
+  "bedrooms": 1,
+  "beds": 2,
   "bathrooms": null,
-  "roomsText": null,
-  "latitude": 38.7093,
-  "longitude": -9.1577,
+  "roomsText": "1 bedroom · 2 beds",
+  "latitude": 38.71613,
+  "longitude": -9.13022,
   "isSuperhost": false,
-  "isGuestFavorite": false,
+  "isGuestFavorite": true,
   "freeCancellation": true,
   "payNothingUpfront": true,
   "badges": [
-    "Featured hotel"
+    "Guest favorite"
   ],
   "badgeTypes": [
-    "FEATURED_HOTEL"
+    "GUEST_FAVORITE"
   ],
   "nameLanguage": "en",
-  "thumbnail": "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1706549732212193201/original/985f680a-9c12-4ef8-af6e-fe1874647b9b.jpeg",
+  "thumbnail": "https://a0.muscache.com/im/pictures/2dc4bc27-9d56-498e-82ee-3295cdae3efd.jpg",
   "photos": [
-    "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1706549732212193201/original/985f680a-9c12-4ef8-af6e-fe1874647b9b.jpeg",
-    "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1706549732212193201/original/69ea1183-6789-4612-bba3-f923fc08fbb4.png",
-    "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1706549732212193201/original/f454541b-9cf9-487e-bff0-1f92f06ff262.png"
+    "https://a0.muscache.com/im/pictures/2dc4bc27-9d56-498e-82ee-3295cdae3efd.jpg",
+    "https://a0.muscache.com/im/pictures/c7997236-c8cb-4308-b85d-3353257552de.jpg",
+    "https://a0.muscache.com/im/pictures/af8aed37-de8f-435b-b0e0-2c92fd71e9be.jpg"
   ],
-  "url": "https://www.airbnb.com/rooms/1715771757335222794?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+  "url": "https://www.airbnb.com/rooms/29928338?check_in=2027-01-01&check_out=2027-01-03&adults=2",
   "searchQuery": "Lisbon",
-  "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2026-12-31&checkout=2027-01-02&adults=2&currency=USD&locale=en&query=Lisbon",
+  "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2027-01-01&checkout=2027-01-03&adults=2&currency=USD&locale=en&query=Lisbon",
   "matchedLocation": "Lisbon, Portugal",
   "position": 1,
-  "scrapedAt": "2026-12-10T16:46:47+00:00"
+  "scrapedAt": "2026-12-11T05:39:13+00:00"
 }
 ```
 

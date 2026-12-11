@@ -40,45 +40,46 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "input": "https://www.cucs.org/",
-  "website": "https://www.cucs.org/",
-  "domain": "cucs.org",
-  "companyName": "CUCS",
+  "input": "basecamp.com",
+  "website": "https://basecamp.com/",
+  "domain": "basecamp.com",
+  "companyName": "Basecamp",
   "status": "contacts-found",
   "email": "<hidden in this sample>",
-  "phone": "<hidden in this sample>",
-  "contactPageUrl": "https://www.cucs.org/contact/",
-  "contactFormFound": true,
+  "phone": null,
+  "contactPageUrl": null,
+  "contactFormFound": false,
   "address": null,
   "emails": [
+    "<hidden in this sample>",
+    "<hidden in this sample>",
     "<hidden in this sample>"
   ],
   "emailsDetailed": [
     {
       "email": "<hidden in this sample>",
-      "sourceUrl": "https://www.cucs.org/contact/",
+      "sourceUrl": "https://basecamp.com/",
       "type": "personal",
       "sameDomain": true
+    },
+    {
+      "email": "<hidden in this sample>",
+      "sourceUrl": "https://basecamp.com/",
+      "type": "personal",
+      "sameDomain": false
+    },
+    {
+      "email": "<hidden in this sample>",
+      "sourceUrl": "https://37signals.com/policies/privacy",
+      "type": "role",
+      "sameDomain": false
     }
   ],
-  "phones": [
-    "<hidden in this sample>",
-    "<hidden in this sample>"
-  ],
-  "linkedin": [
-    "https://www.linkedin.com/company/spectrumnetworks",
-    "https://www.linkedin.com/in/dawn-pinnock-84a893123",
-    "https://www.linkedin.com/company/48672"
-  ],
-  "facebook": [
-    "https://www.facebook.com/CUCSnyc"
-  ],
-  "instagram": [
-    "https://www.instagram.com/cucs_nyc"
-  ],
-  "twitter": [
-    "https://x.com/CUCSnyc"
-  ],
+  "phones": [],
+  "linkedin": [],
+  "facebook": [],
+  "instagram": [],
+  "twitter": [],
   "youtube": [],
   "tiktok": [],
   "pinterest": [],
@@ -86,22 +87,16 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "whatsapp": [],
   "telegram": [],
   "discord": [],
-  "siteTitle": "Center for Urban Community Services | CUCS",
-  "metaDescription": "CUCS provides integrated programs that link housing, health and social services for New York City's most vulnerable people.",
-  "language": "en-US",
+  "siteTitle": "Basecamp",
+  "metaDescription": "Trusted by millions, Basecamp puts everything you need to get work done in one place. It’s the calm, organized way to manage projects, work with clients, and communicate company-wide.",
+  "language": "en",
   "sources": {
-    "(212) 801-3300": "https://www.cucs.org/",
-    "(212) 635-2191": "https://www.cucs.org/",
-    "devcom@cucs.org": "https://www.cucs.org/contact/",
-    "https://www.linkedin.com/company/spectrumnetworks": "https://www.cucs.org/",
-    "https://www.linkedin.com/in/dawn-pinnock-84a893123": "https://www.cucs.org/",
-    "https://www.linkedin.com/company/48672": "https://www.cucs.org/",
-    "https://www.facebook.com/CUCSnyc": "https://www.cucs.org/",
-    "https://www.instagram.com/cucs_nyc": "https://www.cucs.org/",
-    "https://x.com/CUCSnyc": "https://www.cucs.org/"
+    "jason@basecamp.com": "https://basecamp.com/",
+    "julie.young@hey.com": "https://basecamp.com/",
+    "privacy@37signals.com": "https://37signals.com/policies/privacy"
   },
-  "pagesCrawled": 2,
-  "crawlSeconds": 0.6,
+  "pagesCrawled": 6,
+  "crawlSeconds": 0.7,
   "error": null
 }
 ```

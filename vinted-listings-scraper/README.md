@@ -40,8 +40,31 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "search": "levis 501 | fr",
-  "error": "Vinted did not answer page 1 (HTTP 403)"
+  "id": 11170805486,
+  "title": "Nike LeBron James XXII",
+  "price": 45,
+  "currency": "EUR",
+  "buyerProtectionFee": 2.95,
+  "totalPrice": 47.95,
+  "brand": "Nike",
+  "brandId": "53",
+  "size": "44",
+  "condition": "Very good",
+  "favourites": 0,
+  "photo": "https://images1.vinted.net/t/05_00318_jXgvTK3imMSNUsffTj6agZkv/f800/9b5bb9c5.webp?s=c1ca8e558e4c7af600f21f785e04de666fd92aff",
+  "photos": [
+    "https://images1.vinted.net/t/05_00318_jXgvTK3imMSNUsffTj6agZkv/f800/9b5bb9c5.webp?s=c1ca8e558e4c7af600f21f785e04de666fd92aff"
+  ],
+  "sellerId": 73146376,
+  "sellerIsBusiness": false,
+  "sellerProfileUrl": "<hidden in this sample>",
+  "isPromoted": false,
+  "isSold": false,
+  "url": "https://www.vinted.fr/items/11170805486-nike-lebron-james-xxii",
+  "country": "fr",
+  "site": "www.vinted.fr",
+  "search": "nike | fr",
+  "scrapedAt": "2026-12-11T05:42:31Z"
 }
 ```
 

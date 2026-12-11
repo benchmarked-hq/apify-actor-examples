@@ -1,23 +1,23 @@
 [
   {
-    "input": "coffee maker",
-    "asin": "B00EI7DPPI",
-    "url": "https://www.amazon.com/dp/B00EI7DPPI",
+    "input": "wireless earbuds",
+    "asin": "B0BQPNMXQV",
+    "url": "https://www.amazon.com/dp/B0BQPNMXQV",
     "error": "Not a product page (removed or redirected)"
   },
   {
     "input": "wireless earbuds",
-    "asin": "B0HMRLDVQR",
-    "title": "HAOYUYAN Wireless Earbuds, Sports Bluetooth Headphones, 80Hrs Playtime Ear Buds with LED Power Display, Noise Canceling Headset, IPX7 Waterproof Earphones for Workout/Running（Blue）",
-    "brand": "HAOYUYAN",
-    "price": 23.98,
-    "listPrice": 299.99,
+    "asin": "B0HPKG1NFG",
+    "title": "Wireless Earbuds, Bluetooth 6.0 Headphones HiFi Stereo 50H Playback LED Digital Display Ear Buds with ENC Noise Canceling Headset, IPX7 Waterproof Earphones for Gym/Running/Work（White）",
+    "brand": "Fhumsh",
+    "price": 19.98,
+    "listPrice": 249.99,
     "currency": "USD",
-    "rating": 4.6,
-    "ratingsCount": 238,
+    "rating": 4.7,
+    "ratingsCount": 283,
     "availability": "Only 1 left in stock - order soon.",
     "inStock": true,
-    "seller": "HAOYUYAN-US",
+    "seller": "Fhumsh-JW US",
     "shipsFrom": "Amazon",
     "breadcrumbs": [
       "Electronics",
@@ -25,71 +25,142 @@
       "Headphones & Earbuds"
     ],
     "bulletPoints": [
-      "【Sports Comfort & IPX7 Waterproof】BX17 Wireless Earbuds are crafted with elastic soft ear hooks, offering a snug and comfortable fit during extended workout sessions. Accompanied by three different sizes of ear tips, these earbuds ensure an…",
-      "【Noise Canceling & Immersive Stereo】Featuring powerful 14.3mm speaker drivers and an advanced acoustic design, BX17 headsets deliver rich bass alongside clear treble. Their unique structure balances internal and external air pressure to min…",
-      "【Upgraded 80H Playtime & LED Display】With an upgraded battery life, these Bluetooth earphones boast up to 80 hours of continuous listening time. Each earbud lasts for 15 hours of playback on a single charge, and an additional 8 full charges…"
+      "Smart LED Display & 50H Sport Headphones: The A10 Bluetooth 6.0 earbuds feature an LED screen that shows real-time power levels for both the case and each earbud (0-100%). With 8 hours of playtime per charge and an IPX7 waterproof case, the…",
+      "HiFi Stereo with ENC Noise Cancelling: New 13mm drivers deliver cinema-grade sound under 0.05s latency for gaming/movies. Ear buds wireless bluetooth earbuds signal is much stronger and more stable. There is almost no delay in the gaming/wa…",
+      "Ergonomic Wireless Earbuds for All-Day Wear: 3-size medical-grade gel tips (S/M/L) conform to 99% ear contours, including small ear canals. Reinforced earhooks with 8G vibration resistance secure during High-Intensity Interval Training work…"
     ],
     "description": null,
     "images": [
-      "https://m.media-amazon.com/images/I/61bXJtqnxzL._AC_SL1080_.jpg",
-      "https://m.media-amazon.com/images/I/71DTbZz0nRL._AC_SL1500_.jpg",
-      "https://m.media-amazon.com/images/I/81lIPxJCSGL._AC_SL1500_.jpg"
+      "https://m.media-amazon.com/images/I/618n7fFdFXL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/71Hs6pWAEpL._AC_SL1500_.jpg",
+      "https://m.media-amazon.com/images/I/719Jd-RV7SL._AC_SL1500_.jpg"
     ],
-    "imagesCount": 15,
-    "mainImage": "https://m.media-amazon.com/images/I/61bXJtqnxzL._AC_SL1080_.jpg",
+    "imagesCount": 9,
+    "mainImage": "https://m.media-amazon.com/images/I/618n7fFdFXL._AC_SL1500_.jpg",
     "variantAsins": [
-      "B0H985C4DX",
-      "B0HL8MTNHB",
-      "B0HL8TCWDL"
+      "B0HPKG1NFG",
+      "B0HPKHYNHK",
+      "B0HPKMSTLJ"
     ],
-    "variantsCount": 9,
-    "parentAsin": "B0HSL784SQ",
-    "bestSellersRank": [],
-    "details": {},
-    "url": "https://www.amazon.com/dp/B0HMRLDVQR",
+    "variantsCount": 3,
+    "parentAsin": "B0HG8W3HDM",
+    "bestSellersRank": [
+      {
+        "rank": 93,
+        "category": "Electronics"
+      },
+      {
+        "rank": 12,
+        "category": "Earbud & In-Ear Headphones"
+      }
+    ],
+    "details": {
+      "Brand Name": "Fhumsh",
+      "Model Number": "A10",
+      "Model Name": "A10",
+      "Built-In Media": "User Manual",
+      "Age Range Description": "Adult",
+      "Warranty Description": "90 days",
+      "Customer Package Type": "iPhone, Andriod, Cellphones, Desktops, Laptops, Tablets",
+      "Number of Items": "1",
+      "Number of Packs": "1",
+      "Manufacturer": "Fhumsh",
+      "ASIN": "B0HPKG1NFG",
+      "Headphones Ear Placement": "<hidden in this sample>",
+      "Headphone Folding Features": "<hidden in this sample>",
+      "Earpiece Shape": "in-ear",
+      "Control Type": "Touch Control",
+      "Control Method": "Touch",
+      "Noise Control": "Environmental Noise Cancellation",
+      "Audio Driver Type": "Dynamic Driver",
+      "Audio Driver Size": "13 millimeters",
+      "Noise Control Features": "Wind Noise Reduction",
+      "Enclosure Material": "Plastic",
+      "Specific Uses For Product": "Business, Sports, Workouts, Running, Fitness, Travel, Cycling, Gym, Outdoor, Music, Entertainment, TV Series, Gaming, Office Meetings, Professional, School",
+      "Antenna Location": "Business, Sports, Workouts, Running, Fitness, Travel, Cycling, Gym, Outdoor, Music, Entertainment, TV Series, Gaming, Office Meetings, Professional, School",
+      "Compatible Devices": "Cellphones",
+      "Water Resistance Level": "Waterproof",
+      "Additional Features": "Fast Charging, Lightweight, Noise Cancellation, Portable, Waterproof",
+      "Headphone Jack": "<hidden in this sample>",
+      "Connectivity Technology": "Wireless",
+      "Wireless Technology": "Bluetooth",
+      "Bluetooth Version": "6",
+      "Hardware Interface": "USB Type C",
+      "Color": "White",
+      "Style Name": "Sporty"
+    },
+    "url": "https://www.amazon.com/dp/B0HPKG1NFG",
     "marketplace": "com",
-    "soldBy": "HAOYUYAN-US",
-    "categoryPath": "Electronics > Headphones, Earbuds & Accessories > Headphones & Earbuds",
+    "soldBy": "Fhumsh-JW US",
+    "categoryPath": "Electronics > Headphones, Earbuds & Accessories > Headphones & Earbuds > Earbud Headphones",
     "dimensions": null,
     "weight": null,
-    "modelNumber": null,
-    "manufacturer": null,
+    "modelNumber": "A10",
+    "manufacturer": "Fhumsh",
     "dateFirstAvailable": null,
     "discountPercent": 92,
     "coupon": null,
-    "starBreakdown": null,
+    "starBreakdown": {
+      "1": 2,
+      "2": 2,
+      "3": 2,
+      "4": 10,
+      "5": 84
+    },
     "boughtPastMonth": null,
     "isAmazonsChoice": false,
     "isBestSeller": false,
     "badges": [],
-    "delivery": "FREE delivery Thursday, December 31. Details",
-    "secondaryDelivery": "Or fastest delivery Monday, December 14. Order within 12 hrs 7 mins. Details",
-    "videoCount": 0,
+    "delivery": "FREE delivery Tuesday, December 15. Order within 21 mins",
+    "secondaryDelivery": null,
+    "videoCount": 6,
     "variants": [
       {
-        "asin": "B0HR5X86DS",
+        "asin": "B0HPKG1NFG",
+        "attributes": {
+          "Color": "White"
+        },
+        "selected": true
+      },
+      {
+        "asin": "B0HPKHYNHK",
         "attributes": {
           "Color": "Black"
         },
         "selected": false
       },
       {
-        "asin": "B0HMRLDVQR",
+        "asin": "B0HPKMSTLJ",
         "attributes": {
-          "Color": "Light Blue"
-        },
-        "selected": true
-      },
-      {
-        "asin": "B0H985C4DX",
-        "attributes": {
-          "Color": "Dark Purple"
+          "Color": "Rose Gold"
         },
         "selected": false
       }
     ],
-    "reviewSummary": null,
-    "reviewAspects": [],
+    "reviewSummary": "Customers are blown away by the quality of these wireless earbuds, highlighting clear sound, great battery life with quick charging, and a handy digital battery display on the case. They find them comfortable, with one customer noting they…",
+    "reviewAspects": [
+      {
+        "name": "quality",
+        "sentiment": "positive",
+        "mentions": 28,
+        "sentimentMentions": 27,
+        "summary": "Customers are blown away by the quality of these wireless earbuds and are really happy with them."
+      },
+      {
+        "name": "sound quality",
+        "sentiment": "positive",
+        "mentions": 23,
+        "sentimentMentions": 23,
+        "summary": "Customers find the earbuds' sound quality clear, with one noting excellent clarity."
+      },
+      {
+        "name": "value for money",
+        "sentiment": "positive",
+        "mentions": 11,
+        "sentimentMentions": 11,
+        "summary": "Customers consider these earbuds a great purchase, highlighting the quality for the price."
+      }
+    ],
     "topReviews": [],
     "searchKeyword": "wireless earbuds"
   }

@@ -1,6 +1,6 @@
 # Apify actor examples by Benchmarked
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/examples-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/examples-light.png" alt="Apify actor examples: 39 actors in 7 categories, curl, Python and JavaScript" width="920"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/examples-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/examples-light.png" alt="Apify actor examples: 42 actors in 7 categories, curl, Python and JavaScript" width="920"></picture></p>
 
 Copy-paste examples for the [Benchmarked actors on the Apify Store](https://apify.com/benchmarked): a working input, a sample of the output and the call in curl, Python and JavaScript.
 
@@ -20,7 +20,7 @@ You pay per result, on your own Apify account; the price is in each folder and o
 
 ## Find an actor
 
-39 actors in 7 categories. Open a category, then the actor's folder: `input.json`, `sample-output.json`, `run.sh` / `run.py` / `run.mjs`, an `n8n-workflow.json` to import, and a README with the measured numbers, the price, the limits and the Make / Zapier steps.
+42 actors in 7 categories. Open a category, then the actor's folder: `input.json`, `sample-output.json`, `run.sh` / `run.py` / `run.mjs`, an `n8n-workflow.json` to import, and a README with the measured numbers, the price, the limits and the Make / Zapier steps.
 
 <details>
 <summary><b>Jobs</b> · 9 actors</summary>
@@ -40,10 +40,11 @@ You pay per result, on your own Apify account; the price is in each folder and o
 </details>
 
 <details>
-<summary><b>E-commerce</b> · 8 actors</summary>
+<summary><b>E-commerce</b> · 9 actors</summary>
 
 | Actor | What you get | Price per 1,000 | vs most used alternative |
 |---|---|---|---|
+| [AliExpress Product Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/aliexpress-product-scraper) | Price, original price, discount, rating, sold count, images. Add-on: variants, shipping, store. | $0.50 | −80% |
 | [Amazon Best Sellers Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/amazon-bestsellers-scraper) | Best Sellers, New Releases, Movers & Shakers, Most Wished For: rank, ASIN, price, rating, top 100, subcategories. | $0.80 | −86% |
 | [Amazon Product Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/amazon-product-scraper) | Price, list price, rating, seller, bullets, images, variants, Best Sellers Rank by ASIN, URL or keyword. | $1.50 | −70% |
 | [AutoScout24 Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/autoscout24-car-listings-scraper) | Car listings with price, mileage, year, fuel, power, body, colour, equipment, seller, photos, posted date. 9 sites. | $0.39 | −20% |
@@ -83,7 +84,7 @@ You pay per result, on your own Apify account; the price is in each folder and o
 </details>
 
 <details>
-<summary><b>Social, video & news</b> · 4 actors</summary>
+<summary><b>Social, video & news</b> · 5 actors</summary>
 
 | Actor | What you get | Price per 1,000 | vs most used alternative |
 |---|---|---|---|
@@ -91,6 +92,19 @@ You pay per result, on your own Apify account; the price is in each folder and o
 | [Google News Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/google-news-scraper) | Articles by keyword, topic or publisher with the real article URL (not Google redirect links), date, publisher. | $1.50 | −62% |
 | [Spotify Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/spotify-scraper) | Playlists, artists, albums, podcasts, search. Play counts, monthly listeners, ISRC, popularity. | $0.80 | −80% |
 | [Telegram Channel Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/telegram-channel-scraper) | Public posts with text, views, reactions, media URLs, forwards, exact subscribers. No login. | $0.50 | −43% |
+| [Video to Text: YouTube, TikTok, Instagram, Facebook Transcripts](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/video-to-text-transcripts) | Video to text transcripts from YouTube, TikTok, Instagram Reels and Facebook. Failures free. | $2.00 | −27% |
+
+</details>
+
+<details>
+<summary><b>Leads & business</b> · 4 actors</summary>
+
+| Actor | What you get | Price per 1,000 | vs most used alternative |
+|---|---|---|---|
+| [Apple Maps Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/apple-maps-scraper) | Name, category, address, phone, website, Yelp/Apple ratings, opening hours, photos, lat/lng. Any city. | $0.99 | −75% |
+| [Capterra Reviews Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/capterra-reviews-scraper) | Rating, pros, cons, full text, date, reviewer role, industry, company size, incentivized flag, sub-ratings. | $0.70 | −65% |
+| [Website Contact Details Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/website-contact-details-scraper) | Emails, phones, social profiles and address from any list of websites. One row per site, contact pages first. | $1.50 | – |
+| [Yahoo Finance Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/yahoo-finance-scraper) | Stock, ETF, crypto, FX, index quotes, OHLC price history, profiles and key statistics. | $0.40 | −60% |
 
 </details>
 
@@ -103,17 +117,6 @@ You pay per result, on your own Apify account; the price is in each folder and o
 | [Google Autocomplete Keyword Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/google-autocomplete-keywords) | A-z and question ideas from Google, YouTube, Amazon and Bing suggestions. | $0.10 | −89% |
 | [Google Images Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/google-images-scraper) | Full-size image URL, width, height, source page, site, title, filters for size, color, type, time, license. | $0.40 | −89% |
 | [Wayback Machine Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/wayback-machine-scraper) | Every archived snapshot of a URL or domain with date, status, type, size, digest, archive link; optional page text. | $0.50 | −86% |
-
-</details>
-
-<details>
-<summary><b>Leads & business</b> · 3 actors</summary>
-
-| Actor | What you get | Price per 1,000 | vs most used alternative |
-|---|---|---|---|
-| [Apple Maps Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/apple-maps-scraper) | Name, category, address, phone, website, Yelp/Apple ratings, opening hours, photos, lat/lng. Any city. | $0.99 | −75% |
-| [Capterra Reviews Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/capterra-reviews-scraper) | Rating, pros, cons, full text, date, reviewer role, industry, company size, incentivized flag, sub-ratings. | $0.70 | −65% |
-| [Website Contact Details Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/website-contact-details-scraper) | Emails, phones, social profiles and address from any list of websites. One row per site, contact pages first. | $1.50 | – |
 
 </details>
 

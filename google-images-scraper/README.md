@@ -40,22 +40,22 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "query": "golden retriever puppy",
+  "query": "red fox",
   "position": 1,
-  "title": "Golden Retriever: Pros, Cons & Diet Guide | Ollie",
-  "imageUrl": "https://blog.ollie.com/wp-content/uploads/250506_Livingroom_SHOT-10_0173_FR-scaled.jpg",
-  "imageWidth": 2560,
-  "imageHeight": 1707,
-  "thumbnailUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSe1mLcW_M8xRI0J5UcnG6soPw9kd8XQOgz7Y4sOLFZoA&s=10",
-  "thumbnailWidth": 678,
-  "thumbnailHeight": 452,
-  "sourcePageUrl": "https://blog.ollie.com/breed-deets-golden-retriever/",
-  "sourceDomain": "blog.ollie.com",
-  "sourceName": "Ollie Blog",
-  "fileSize": "522KB",
-  "dominantColor": "rgb(89,124,121)",
-  "credit": null,
-  "imageId": "eYoKU9jW-eRT6M",
+  "title": "Species Spotlight - Red Fox (U.S. National Park Service)",
+  "imageUrl": "https://www.nps.gov/articles/images/red-fox_Ed-Sharron-copy.jpg",
+  "imageWidth": 582,
+  "imageHeight": 605,
+  "thumbnailUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBZuN_zTO6CR1z57yMEY69BA14kIfrWCH3qnrqAv_XSw&s=10",
+  "thumbnailWidth": 438,
+  "thumbnailHeight": 456,
+  "sourcePageUrl": "https://www.nps.gov/articles/species-spotlight-red-fox.htm",
+  "sourceDomain": "www.nps.gov",
+  "sourceName": "National Park Service",
+  "fileSize": "212KB",
+  "dominantColor": "rgb(144,80,29)",
+  "credit": "Ed Sharron",
+  "imageId": "ELtbArEhSxawjM",
   "imageFormat": "jpg",
   "isProduct": false,
   "licenseUrl": null,
@@ -65,8 +65,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "fromRelatedSearch": false,
   "duplicateOfQuery": null,
   "page": 1,
-  "searchUrl": "https://www.google.com/search?q=golden+retriever+puppy&tbm=isch&hl=en&gl=us",
-  "scrapedAt": "2026-12-10T18:50:44Z"
+  "searchUrl": "https://www.google.com/search?q=red+fox&tbm=isch&hl=en&gl=us",
+  "scrapedAt": "2026-12-11T05:39:33Z"
 }
 ```
 

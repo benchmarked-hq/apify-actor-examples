@@ -1,33 +1,56 @@
 [
   {
-    "search": "levis 501 | fr",
-    "error": "Vinted did not answer page 1 (HTTP 403)"
-  },
-  {
-    "id": 11165445518,
-    "title": "Adidas Samba OG Kids - maat 33",
-    "price": 25,
+    "id": 11170805486,
+    "title": "Nike LeBron James XXII",
+    "price": 45,
     "currency": "EUR",
-    "buyerProtectionFee": 1.95,
-    "totalPrice": 26.95,
-    "brand": "adidas",
-    "brandId": "14",
-    "size": "33",
+    "buyerProtectionFee": 2.95,
+    "totalPrice": 47.95,
+    "brand": "Nike",
+    "brandId": "53",
+    "size": "44",
     "condition": "Very good",
     "favourites": 0,
-    "photo": "https://images1.vinted.net/t/05_0143b_ShfkGbB5XB8EkdKCmJv2B968/f800/0419ccab.webp?s=4f0fde617f05e255655191f69b9ef48a3a7ed41e",
+    "photo": "https://images1.vinted.net/t/05_00318_jXgvTK3imMSNUsffTj6agZkv/f800/9b5bb9c5.webp?s=c1ca8e558e4c7af600f21f785e04de666fd92aff",
     "photos": [
-      "https://images1.vinted.net/t/05_0143b_ShfkGbB5XB8EkdKCmJv2B968/f800/0419ccab.webp?s=4f0fde617f05e255655191f69b9ef48a3a7ed41e"
+      "https://images1.vinted.net/t/05_00318_jXgvTK3imMSNUsffTj6agZkv/f800/9b5bb9c5.webp?s=c1ca8e558e4c7af600f21f785e04de666fd92aff"
     ],
-    "sellerId": 3216814652,
+    "sellerId": 73146376,
     "sellerIsBusiness": false,
     "sellerProfileUrl": "<hidden in this sample>",
     "isPromoted": false,
     "isSold": false,
-    "url": "https://www.vinted.fr/items/11165445518-adidas-samba-og-kids-maat-33",
+    "url": "https://www.vinted.fr/items/11170805486-nike-lebron-james-xxii",
     "country": "fr",
     "site": "www.vinted.fr",
-    "search": "adidas samba | fr",
-    "scrapedAt": "2026-12-10T17:39:57Z"
+    "search": "nike | fr",
+    "scrapedAt": "2026-12-11T05:42:31Z"
+  },
+  {
+    "id": 11170804926,
+    "title": "Nike Schuhe",
+    "price": 25,
+    "currency": "EUR",
+    "buyerProtectionFee": 1.95,
+    "totalPrice": 26.95,
+    "brand": "Nike",
+    "brandId": "53",
+    "size": "38",
+    "condition": "Good",
+    "favourites": 0,
+    "photo": "https://images1.vinted.net/t/01_008b0_zUB61Q9hiLZhJxEopyXCoUe8/f800/451dce29.webp?s=f2842797b4dab7757bca9b3158571b76b9e02854",
+    "photos": [
+      "https://images1.vinted.net/t/01_008b0_zUB61Q9hiLZhJxEopyXCoUe8/f800/451dce29.webp?s=f2842797b4dab7757bca9b3158571b76b9e02854"
+    ],
+    "sellerId": 213467008,
+    "sellerIsBusiness": false,
+    "sellerProfileUrl": "<hidden in this sample>",
+    "isPromoted": false,
+    "isSold": false,
+    "url": "https://www.vinted.fr/items/11170804926-nike-schuhe",
+    "country": "fr",
+    "site": "www.vinted.fr",
+    "search": "nike | fr",
+    "scrapedAt": "2026-12-11T05:42:31Z"
   }
 ]

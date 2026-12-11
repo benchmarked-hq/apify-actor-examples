@@ -106,7 +106,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "danljjhmjagcpepjgboijniakfmkmbjp"
   ],
   "source": "search: pdf editor",
-  "scrapedAt": "2026-12-10T16:57:12Z"
+  "scrapedAt": "2026-12-11T05:40:45Z"
 }
 ```
 

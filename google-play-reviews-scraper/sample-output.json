@@ -1,66 +1,75 @@
 [
   {
-    "type": "review",
-    "appId": "org.telegram.messenger",
-    "reviewId": "f789f4f4-d8d1-4af2-8a40-8e0fb886b334",
-    "userName": "<hidden in this sample>",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjVFX7m4MbIoTnSdp7HsuwNEyHS55SYXlnmCrNrI_lY3KN2dGHo",
-    "stars": 5,
-    "text": "very very nice 👍 I love very much ❤️",
-    "date": "2026-12-09T15:52:11Z",
-    "thumbsUp": 0,
-    "appVersion": null,
-    "replyText": null,
-    "replyDate": null,
-    "criterias": [
-      {
-        "criteria": "vaf_app_quality_ads_frequency",
-        "rating": 2
-      },
-      {
-        "criteria": "vaf_app_quality_stability",
-        "rating": 2
-      },
-      {
-        "criteria": "vaf_phase1_gif_support",
-        "rating": 1
-      }
+    "type": "app",
+    "appId": "com.whatsapp",
+    "title": "WhatsApp",
+    "developer": "WhatsApp LLC",
+    "developerId": "WhatsApp LLC",
+    "developerEmail": "<hidden in this sample>",
+    "developerWebsite": "http://www.whatsapp.com/",
+    "developerLegalName": "Meta Platforms, Inc.",
+    "developerAddress": "1 Meta Way\nMenlo Park, CA 94025-1444\nUnited States",
+    "developerPhone": "<hidden in this sample>",
+    "privacyPolicy": "https://www.whatsapp.com/legal/privacy-policy",
+    "installs": "10,000,000,000+",
+    "minInstalls": 10000000000,
+    "realInstalls": 12597295553,
+    "rating": 4.6362247,
+    "ratingsCount": 249508615,
+    "reviewsCount": 1930158,
+    "histogram": {
+      "1": 10044133,
+      "2": 3380772,
+      "3": 9022979,
+      "4": 22400072,
+      "5": 204660552
+    },
+    "price": 0,
+    "currency": "USD",
+    "free": true,
+    "genre": "Communication",
+    "genreId": "COMMUNICATION",
+    "contentRating": "Everyone",
+    "contentRatingDescription": null,
+    "containsAds": false,
+    "offersIAP": true,
+    "inAppProductPrice": "$0.40 - $199.99 per item",
+    "released": "Oct 18, 2010",
+    "updated": "2026-12-09T22:15:09Z",
+    "version": null,
+    "androidVersion": null,
+    "recentChanges": "• You can now choose to share recent group history with new members when you add them to a group\n• Group calls now include the ability to transfer calls between mobile and desktop, add a waiting room for call links, and pin a participant to…",
+    "icon": "https://play-lh.googleusercontent.com/Gqxk4T0uZsDwFp07DE-508hkyvcNmgFuRwPiwTEfF7D7OzGv1FdHDzEyMxNsSBZLOJlGpe3ULvVM2RgrRAlBqA",
+    "headerImage": "https://play-lh.googleusercontent.com/eLX_xvno2Kq_zvpkkP8yPBRfo2TEQSrv7m7WrQ6xloPsDRJ85XQ28kGYuoR-_EBWh2Uoq2GMlDvlBEIxHRyhuSg",
+    "screenshots": [
+      "https://play-lh.googleusercontent.com/GQF4h3VL-kklOrVS_f1QRAJJZa2zQyVNcFbKdOIkvI_Pcu1op0Sy3uiryiTxpdcCDs7vEDA9eq0eWbxo0fx_wc8",
+      "https://play-lh.googleusercontent.com/Q042rTbs53V_jW_c5fMqnNLCf-FBKiO2KiFKJJACa65oMCkaxqDSFKPQ7TH8nYetS-js-fMV7ptXSsF-aCkvcw",
+      "https://play-lh.googleusercontent.com/EefxorXU8H0etXPHJsq4Nao8Npj7FqVT_h5rumnUS9KvIN7i-3WRotwduyEGi1Zg33BFHcuYRjQ0i01I3zJS"
     ],
+    "video": null,
+    "summary": "Simple. Reliable. Private.",
+    "description": "WhatsApp from Meta is a FREE messaging and video calling app. It’s used by over 2B people in more than 180 countries. It’s simple, reliable, and private, so you can easily keep in touch with your friends and family. WhatsApp works across mo…",
+    "url": "https://play.google.com/store/apps/details?id=com.whatsapp&hl=en&gl=us",
     "language": "en",
-    "country": "us",
-    "reviewUrl": "https://play.google.com/store/apps/details?id=org.telegram.messenger&reviewId=f789f4f4-d8d1-4af2-8a40-8e0fb886b334",
-    "appTitle": null
+    "country": "us"
   },
   {
     "type": "review",
-    "appId": "org.telegram.messenger",
-    "reviewId": "e17da5ff-f332-4ea8-8cf8-58873a423c62",
+    "appId": "com.whatsapp",
+    "reviewId": "3835d584-cd87-49c1-891e-55f76bf99bb3",
     "userName": "<hidden in this sample>",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjWiw-yPSSq0HuZcaCJ_CjTfxfZgSO59LESkjbE9IwnrxGNlgc0",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocLq6cB7UqHbn56OD0CJKygxtD6fxSyJMPrkyZTHj68jI8JbGA=mo",
     "stars": 5,
-    "text": "best ever",
-    "date": "2026-12-09T15:47:21Z",
-    "thumbsUp": 0,
-    "appVersion": null,
+    "text": "nicee",
+    "date": "2026-12-10T05:33:34Z",
+    "thumbsUp": 1,
+    "appVersion": "2.26.48.74",
     "replyText": null,
     "replyDate": null,
-    "criterias": [
-      {
-        "criteria": "vaf_phase1_voice_messaging",
-        "rating": 1
-      },
-      {
-        "criteria": "vaf_app_quality_ads_frequency",
-        "rating": 1
-      },
-      {
-        "criteria": "vaf_phase1_gif_support",
-        "rating": 1
-      }
-    ],
+    "criterias": null,
     "language": "en",
     "country": "us",
-    "reviewUrl": "https://play.google.com/store/apps/details?id=org.telegram.messenger&reviewId=e17da5ff-f332-4ea8-8cf8-58873a423c62",
-    "appTitle": null
+    "reviewUrl": "https://play.google.com/store/apps/details?id=com.whatsapp&reviewId=3835d584-cd87-49c1-891e-55f76bf99bb3",
+    "appTitle": "WhatsApp"
   }
 ]

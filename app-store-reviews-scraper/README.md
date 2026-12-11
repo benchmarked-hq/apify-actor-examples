@@ -40,26 +40,73 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "type": "review",
+  "type": "app",
+  "input": "https://apps.apple.com/us/app/facebook/id284882215",
   "country": "us",
-  "appId": 363590051,
-  "appName": "Netflix",
-  "reviewId": "14890236587",
-  "rating": 2,
-  "title": "Too many ads, too many questions, less value",
-  "text": "Netflix was simple and enjoyable. Now you have to fill out personalized questionnaires to watch a movie?!\n\n4 ads to watch anything? For a paid subscription! There are better premium alternative combo deals (HBO+, Disney+, Hulu premium).\n\nBo…",
-  "userName": "<hidden in this sample>",
-  "date": "2026-12-09T07:16:14Z",
-  "isEdited": false,
-  "appVersion": "26.9.0",
-  "voteSum": 0,
-  "voteCount": 0,
-  "developerResponse": null,
-  "developerResponseDate": null,
-  "sort": "mostRecent",
-  "input": "363590051",
-  "userUrl": "https://itunes.apple.com/us/reviews/id1355326993",
-  "reviewUrl": "https://apps.apple.com/us/app/id363590051?see-all=reviews"
+  "appId": 284882215,
+  "appName": "Facebook",
+  "bundleId": "com.facebook.Facebook",
+  "seller": "Meta Platforms, Inc.",
+  "developer": "Meta Platforms, Inc.",
+  "developerId": 284882218,
+  "rating": 4.53,
+  "ratingsCount": 29648993,
+  "ratingCurrentVersion": 4.53,
+  "ratingsCountCurrentVersion": 29648993,
+  "price": 0,
+  "currency": "USD",
+  "formattedPrice": "Free",
+  "genre": "Social Networking",
+  "genres": [
+    "Social Networking"
+  ],
+  "version": "590.0.0",
+  "currentVersionReleaseDate": "2026-12-08T10:58:08Z",
+  "releaseNotes": "Our teams have solved many crashes, fixed issues you’ve reported and made the app faster.",
+  "releaseDate": "2019-02-05T08:00:00Z",
+  "sizeBytes": 578618368,
+  "sizeMb": 551.8,
+  "minimumOsVersion": "15.1",
+  "contentRating": "12+",
+  "languages": [
+    "AR",
+    "HR",
+    "CS"
+  ],
+  "sellerUrl": "http://www.facebook.com/mobile",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/92/43/0792432c-3d10-31d5-74cb-ca08d49b001f/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+  "url": "https://apps.apple.com/us/app/facebook/id284882215",
+  "description": "Where real people propel your curiosity. Whether you’re thrifting gear, showing reels to that group who gets it, or sharing laughs over fun images reimagined by AI, Facebook helps you make things happen like no other social network.\n\nExplor…",
+  "developerUrl": "https://apps.apple.com/us/developer/meta-platforms-inc/id284882218",
+  "contentAdvisories": [
+    "Infrequent/Mild Mature/Suggestive Themes",
+    "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
+    "Infrequent/Mild Profanity or Crude Humor"
+  ],
+  "screenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ec/d3/9c/ecd39c66-4b07-f453-c811-6513d6e05e8d/1-iOS-Marketplace.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2c/7f/2e/2c7f2e51-ddac-7171-3a48-7c5f13ecdf1c/2-iOS-Groups.png/320x480bb.jpg",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/42/e6/c4/42e6c43e-3dc2-f660-74d0-b165daba3c78/3-iOS-Events.png/320x480bb.jpg"
+  ],
+  "ipadScreenshots": [
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c5/65/da/c565da12-1bbe-8139-9f75-80701690d21d/iPad2-Marketplace.png/576x768bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/07/19/75/071975e8-2526-6aa8-522d-8aa2f4129ddf/iPad2-Feed.png/576x768bb.png",
+    "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/61/66/08/616608af-bed2-e5d5-23ce-e74d6f26a48f/iPad2-Reels.png/576x768bb.png"
+  ],
+  "supportedDevicesCount": 132,
+  "ratingHistogram": {
+    "1": 2019730,
+    "2": 449624,
+    "3": 1063539,
+    "4": 2424079,
+    "5": 23710870
+  },
+  "hasInAppPurchases": true,
+  "subtitle": "Connection starts here",
+  "copyright": "© 2023 Meta",
+  "chartPosition": 4,
+  "chartName": "top-free",
+  "chartGenre": "Social Networking"
 }
 ```
 

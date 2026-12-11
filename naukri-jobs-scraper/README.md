@@ -40,23 +40,21 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "jobId": "300826005147",
-  "title": "Java Developer",
-  "companyName": "Infosys",
-  "companyId": "410527",
-  "companyRating": 3.5,
-  "companyReviewsCount": 55986,
-  "companyReviewsUrl": "https://www.ambitionbox.com/reviews/infosys-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri",
-  "companyLogo": "https://img.naukimg.com/logo_images/groups/v1/13832.gif",
+  "jobId": "091226500874",
+  "title": "Python Developer",
+  "companyName": "Knowledgesprint Technologies",
+  "companyId": "4677414",
+  "companyRating": 4.7,
+  "companyReviewsCount": 20,
+  "companyReviewsUrl": "https://www.ambitionbox.com/reviews/knowledge-sprint-technologies-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri",
+  "companyLogo": "https://img.naukimg.com/logo_images/groups/v1/9065363.gif",
   "locations": [
-    "Hyderabad",
-    "Bengaluru",
-    "Delhi / NCR"
+    "Hyderabad"
   ],
   "workMode": null,
-  "experienceText": "8-13 Yrs",
-  "experienceMin": 8,
-  "experienceMax": 13,
+  "experienceText": "0-3 Yrs",
+  "experienceMin": 0,
+  "experienceMax": 3,
   "salaryText": "Not disclosed",
   "salaryMin": null,
   "salaryMax": null,
@@ -64,33 +62,31 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "salaryDisclosed": false,
   "salaryVariablePct": null,
   "skills": [
-    "Java",
-    "Spring Boot",
-    "Microservices"
+    "Full Stack",
+    "Javascript",
+    "Architecture"
   ],
-  "descriptionSnippet": ". We are seeking a motivated Java Developer with 5-11 years of experience in designing,developing,and maintaining Java-based applications\nThe candidate should have strong knowledge of Core Java,object-oriented programming concepts,and web a…",
-  "postedAt": "2026-12-10T08:01:33.719Z",
-  "postedTimestamp": 1796889693719,
-  "postedLabel": "Today",
-  "jobUrl": "https://www.naukri.com/job-listings-java-developer-infosys-hyderabad-bengaluru-delhi-ncr-8-to-13-years-300826005147",
-  "applyType": "naukri",
-  "applyUrl": null,
+  "descriptionSnippet": "Python Developer with React.js - Strong proficiency in Python programming with hands-on experience in developing web applications\nExperience with Django and Flask frameworks for backend development\nHands-on experience with React.js and Next…",
+  "postedAt": "2026-12-09T10:52:33.000Z",
+  "postedTimestamp": 1796813553000,
+  "postedLabel": "1 Day Ago",
+  "jobUrl": "https://www.naukri.com/job-listings-python-developer-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-091226500874",
+  "applyType": "company_site",
+  "applyUrl": "https://knowledgesprint.com/careers",
   "walkIn": false,
   "walkInDetails": null,
-  "openings": 30,
+  "openings": null,
   "roleCategoryId": "1028",
   "roleCategory": "Software Development",
-  "companyGroupId": "13832",
-  "companyPageUrl": "https://www.naukri.com/infosys-jobs-careers-11244",
+  "companyGroupId": "9065363",
+  "companyPageUrl": "https://www.naukri.com/knowledgesprint-technologies-jobs-careers-4677414",
   "consultantJob": false,
   "hiringFor": null,
-  "tags": [
-    "women"
-  ],
-  "source": "jp",
-  "searchKeyword": "java developer",
+  "tags": [],
+  "source": "crawled",
+  "searchKeyword": "python developer",
   "searchLocation": null,
-  "scrapedAt": "2026-12-10T17:18:22.366Z"
+  "scrapedAt": "2026-12-11T05:34:21.673Z"
 }
 ```
 

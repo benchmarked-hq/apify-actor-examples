@@ -40,89 +40,103 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "name": "787 Coffee Co.",
-  "category": "Coffee Shop",
+  "name": "Joe's Pizza",
+  "category": "Pizza Restaurant",
   "categories": [
     "Dining",
-    "Coffee Shop",
-    "Cafe"
+    "Pizza Restaurant",
+    "Restaurant"
   ],
-  "address": "251 W 30th St, New York, NY 10001",
-  "street": "251 W 30th St",
+  "address": "124 Fulton St, New York, NY 10038",
+  "street": "124 Fulton St",
   "city": "New York",
   "district": "Manhattan",
   "state": "New York",
   "stateCode": "NY",
-  "postalCode": "10001",
+  "postalCode": "10038",
   "country": "United States",
   "countryCode": "US",
-  "latitude": 40.7493561,
-  "longitude": -73.9942573,
+  "latitude": 40.7100401,
+  "longitude": -74.0076908,
   "phone": "<hidden in this sample>",
   "phoneFormatted": "<hidden in this sample>",
-  "altPhones": [],
-  "website": "https://www.787coffee.com",
+  "altPhones": [
+    "<hidden in this sample>"
+  ],
+  "website": "https://www.joespizzanyc.com",
   "rating": null,
   "ratingCount": null,
   "ratingSource": null,
   "ratingSourceUrl": null,
-  "appleRatingPercent": 83,
-  "appleRatingCount": 63,
+  "appleRatingPercent": 87,
+  "appleRatingCount": 418,
   "priceLevel": null,
   "openingHours": {
-    "Sunday": "08:00-19:00",
-    "Monday": "07:00-19:00",
-    "Tuesday": "07:00-19:00",
-    "Wednesday": "07:00-19:00",
-    "Thursday": "07:00-19:00",
-    "Friday": "07:00-19:00",
-    "Saturday": "07:00-19:00"
+    "Sunday": "10:00-03:00",
+    "Monday": "10:00-03:00",
+    "Tuesday": "10:00-03:00",
+    "Wednesday": "10:00-03:00",
+    "Thursday": "10:00-04:00",
+    "Friday": "10:00-05:00",
+    "Saturday": "10:00-05:00"
   },
   "openNow": true,
-  "photosCount": 23,
-  "photoUrl": "https://is1-ssl.mzstatic.com/image/thumb/dZdOV0HZLD_NOZ6kZJSrdw/750x1000bb.jpg",
+  "photosCount": 38,
+  "photoUrl": "https://ir.4sqi.net/img/general/450x600/56045987_0cQOhMPyJUs7W242bGgF1mcmZkOUxlhyVmd7Osragh0.jpg",
   "photoUrls": [
-    "https://is1-ssl.mzstatic.com/image/thumb/mFybkQAFVJoeLBmv-aJJkg/2064x1080bb.jpg",
-    "https://is1-ssl.mzstatic.com/image/thumb/FEnjZu1w7zF4MkIbbM6tVQ/1136x2080bb.jpg",
-    "https://is1-ssl.mzstatic.com/image/thumb/AMO1Zr0Z48LHOQFrsa7MMg/2007x2675bb.jpg"
+    "https://ir.4sqi.net/img/general/450x600/56045987_0cQOhMPyJUs7W242bGgF1mcmZkOUxlhyVmd7Osragh0.jpg",
+    "https://ir.4sqi.net/img/general/600x450/3877069_yxXsv8rPYMNU7YAFlkSrZHMClGc5i5jIxBVx9bkicvU.jpg",
+    "https://ir.4sqi.net/img/general/450x600/14284262_U-EZGf1Ura1Ku7LIkc1WSxlQWPxDcQc-j6UEAVeRopA.jpg"
   ],
   "amenities": [
     "accepts apple pay",
-    "allows pets"
+    "accepts credit cards",
+    "wheelchair accessible"
   ],
   "goodToKnow": [
     "Accepts Apple Pay",
     "Accepts Contactless Payments",
-    "Parking Validated"
+    "Takeout"
   ],
   "description": null,
-  "editorialSummary": null,
-  "editorialSource": null,
+  "editorialSummary": "Joe’s is going to be the best slice shop wherever it’s located, and their location in FiDi is no exception. This outpost a block from the Fulton Street subway stop serves the same great New York-style pizza as the original, and it’s a good…",
+  "editorialSource": "The Infatuation",
   "reviews": [],
-  "menuUrl": "https://www.yelp.com/biz/787-coffee-new-york-19?utm_campaign=action_link_view_menu_photos&utm_medium=feed_v2&utm_source=apple#menu_photos",
-  "orderUrl": null,
+  "menuUrl": "https://www.yelp.com/menu/joes-pizza-new-york-152?utm_campaign=action_link_view_menu&utm_medium=feed_v2&utm_source=apple",
+  "orderUrl": "https://doordash.com/store/1558256?src=ac",
   "reservationUrl": null,
   "actionLinks": {
+    "order_food": [
+      "https://doordash.com/store/1558256?src=ac",
+      "https://appclip.delivery.com/0e13c74281",
+      "https://www.ubereats.com/wrapper/apple-maps/joes-pizza-fulton-street-fidi/wFKzyP4ZRvqFbxQ9S7n23g"
+    ],
     "view_menu": [
-      "https://www.yelp.com/biz/787-coffee-new-york-19?utm_campaign=action_link_view_menu_photos&utm_medium=feed_v2&utm_source=apple#menu_photos"
+      "https://www.yelp.com/menu/joes-pizza-new-york-152?utm_campaign=action_link_view_menu&utm_medium=feed_v2&utm_source=apple"
+    ],
+    "pickup": [
+      "https://direct.chownow.com/order/11015/locations/19487?cn_channel=cn_apple&utm_source=cn_apple"
+    ],
+    "order_delivery": [
+      "https://direct.chownow.com/order/11015/locations/19487?cn_channel=cn_apple&utm_source=cn_apple&deliversToMe=1"
     ]
   },
-  "brandId": "17879942671501505186",
+  "brandId": null,
   "categoryIds": [
     "dining",
-    "coffee_shop",
-    "cafe"
+    "pizza_restaurant",
+    "restaurant"
   ],
-  "fullAddress": "251 W 30th St, New York, NY 10001, United States",
-  "claimable": null,
+  "fullAddress": "124 Fulton St, New York, NY 10038, United States",
+  "claimable": true,
   "timezone": "America/New_York",
-  "placeId": "I7F0377BAAC46AE58",
-  "muid": "9152290511384915544",
-  "appleMapsUrl": "https://maps.apple.com/place?auid=9152290511384915544&q=787%20Coffee%20Co.&ll=40.7493561,-73.9942573",
-  "distanceFromCenterKm": 4.19,
+  "placeId": "ICB3E183B1325B5D",
+  "muid": "915323105016175453",
+  "appleMapsUrl": "https://maps.apple.com/place?auid=915323105016175453&q=Joe%27s%20Pizza&ll=40.7100401,-74.0076908",
+  "distanceFromCenterKm": 0.33,
   "outsideAskedArea": false,
-  "matchedCategory": "Coffee Shop",
-  "search": "coffee shop @ New York, NY"
+  "matchedCategory": "Pizza Restaurant",
+  "search": "pizza @ New York, NY"
 }
 ```
 

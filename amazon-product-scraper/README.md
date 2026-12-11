@@ -40,9 +40,9 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "input": "coffee maker",
-  "asin": "B00EI7DPPI",
-  "url": "https://www.amazon.com/dp/B00EI7DPPI",
+  "input": "wireless earbuds",
+  "asin": "B0BQPNMXQV",
+  "url": "https://www.amazon.com/dp/B0BQPNMXQV",
   "error": "Not a product page (removed or redirected)"
 }
 ```

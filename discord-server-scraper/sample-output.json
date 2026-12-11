@@ -8,8 +8,8 @@
     "description": "The official Minecraft Discord!",
     "inviteUrl": "https://discord.gg/minecraft",
     "vanityCode": "minecraft",
-    "memberCount": 4390159,
-    "onlineCount": 520563,
+    "memberCount": 4392542,
+    "onlineCount": 385729,
     "tags": [
       "minecraft",
       "mc",
@@ -23,7 +23,7 @@
     "createdAt": "2017-04-13T14:56:54Z",
     "verified": true,
     "partnered": false,
-    "boosts": 555,
+    "boosts": 557,
     "bumpedAt": null,
     "rating": null,
     "reviews": null,
@@ -46,7 +46,7 @@
       "description",
       "tags"
     ],
-    "scrapedAt": "2026-12-10T17:07:09Z"
+    "scrapedAt": "2026-12-11T05:48:16Z"
   },
   {
     "source": "discord",
@@ -57,8 +57,8 @@
     "description": "One of the biggest and most active Minecraft Discord Communities.FInd Players, Server, Events, Tournaments and more.",
     "inviteUrl": "https://discord.gg/minecraft-783016638877663324",
     "vanityCode": "minecraft-783016638877663324",
-    "memberCount": 6639,
-    "onlineCount": 340,
+    "memberCount": 6645,
+    "onlineCount": 565,
     "tags": [
       "minecraft",
       "official",
@@ -97,6 +97,6 @@
       "description",
       "tags"
     ],
-    "scrapedAt": "2026-12-10T17:07:10Z"
+    "scrapedAt": "2026-12-11T05:48:17Z"
   }
 ]

@@ -41,67 +41,89 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 ```json
 {
   "type": "track",
-  "source": "search: Bohemian Rhapsody Queen",
+  "source": "https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M",
   "position": 1,
-  "trackName": "Bohemian Rhapsody",
-  "artists": "Queen",
-  "albumName": "A Night At The Opera",
-  "releaseDate": "1975-11-21",
-  "duration": "5:54",
-  "durationMs": 354321,
-  "playcount": 3358971134,
-  "popularity": 89,
-  "isrc": "GBUM71029604",
-  "explicit": false,
-  "addedAt": null,
+  "trackName": "VOGUE (feat. Tame Impala & FKA Twigs)",
+  "artists": "Don Toliver, Tame Impala, FKA twigs",
+  "albumName": "NITROUS",
+  "releaseDate": "2026-12-04",
+  "duration": "3:08",
+  "durationMs": 187906,
+  "playcount": 18732324,
+  "popularity": 86,
+  "isrc": "USAT22608971",
+  "explicit": true,
+  "addedAt": "2026-12-04T05:01:26.637Z",
   "addedBy": null,
-  "trackNumber": 11,
-  "bpm": null,
-  "musicalKey": null,
-  "camelotKey": null,
+  "trackNumber": 2,
+  "discNumber": 1,
+  "bpm": 129,
+  "musicalKey": "G# minor",
+  "camelotKey": "1A",
   "playable": true,
-  "trackId": "2JiDi0qAXsPwhPqA2qaKGt",
-  "trackUrl": "https://open.spotify.com/track/2JiDi0qAXsPwhPqA2qaKGt",
+  "trackId": "0KZi2EIPlUGzm75Mcp9MGo",
+  "trackUrl": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo",
   "artistIds": [
-    "1dfeR4HaWDbWqFHLkxsg1d"
+    "4Gso3d4CscCijv0lmajZWs",
+    "5INjqkS1o8h1imAzPqGZBb",
+    "6nB0iY1cjSY1KyhYyuIIKH"
   ],
-  "albumId": "1TkbyIkf6GSrO5e7gWS4AM",
-  "albumUrl": "https://open.spotify.com/album/1TkbyIkf6GSrO5e7gWS4AM",
-  "coverUrl": "https://i.scdn.co/image/ab67616d0000b273fdab4a163ab9f6db72c952ee",
-  "trackUri": "spotify:track:2JiDi0qAXsPwhPqA2qaKGt",
-  "shareUrl": "https://open.spotify.com/track/2JiDi0qAXsPwhPqA2qaKGt?si=dBVXCdxYTPe8XDbPB7SPqA",
+  "albumId": "7x7rZk8fM299wJZSD7yy3n",
+  "albumUrl": "https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n",
+  "coverUrl": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
+  "trackUri": "spotify:track:0KZi2EIPlUGzm75Mcp9MGo",
+  "shareUrl": null,
   "artistList": [
     {
-      "name": "Queen",
-      "id": "1dfeR4HaWDbWqFHLkxsg1d",
-      "url": "https://open.spotify.com/artist/1dfeR4HaWDbWqFHLkxsg1d"
+      "name": "Don Toliver",
+      "id": "4Gso3d4CscCijv0lmajZWs",
+      "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
+    },
+    {
+      "name": "Tame Impala",
+      "id": "5INjqkS1o8h1imAzPqGZBb",
+      "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
+    },
+    {
+      "name": "FKA twigs",
+      "id": "6nB0iY1cjSY1KyhYyuIIKH",
+      "url": "https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH"
     }
   ],
   "albumType": "ALBUM",
-  "albumLabel": "Columbia",
-  "albumCopyright": "(P) 1975 Queen Productions Ltd. (ROW)/Hollywood Records, Inc. (USA & Can)",
+  "albumLabel": "CactusJack/Donnway/ATL",
+  "albumCopyright": null,
   "releaseDatePrecision": "DAY",
-  "albumTotalTracks": 12,
+  "albumTotalTracks": null,
   "languages": [
     "en"
   ],
   "coverImages": [
     {
-      "url": "https://i.scdn.co/image/ab67616d0000b273fdab4a163ab9f6db72c952ee",
+      "url": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
       "width": 640,
       "height": 640
     },
     {
-      "url": "https://i.scdn.co/image/ab67616d00001e02fdab4a163ab9f6db72c952ee",
+      "url": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
       "width": 300,
       "height": 300
     },
     {
-      "url": "https://i.scdn.co/image/ab67616d00004851fdab4a163ab9f6db72c952ee",
+      "url": "https://i.scdn.co/image/ab67616d000048517daa0908e25a26eb577f6f26",
       "width": 64,
       "height": 64
     }
-  ]
+  ],
+  "playlistName": "Today’s Top Hits",
+  "playlistId": "37i9dQZF1DXcBWIGoYBM5M",
+  "playlistOwner": "Spotify",
+  "playlistFollowers": 33439905,
+  "playlistTracks": 50,
+  "playlistOwnerId": "spotify",
+  "playlistDescription": "The hottest 50. Cover: Don Toliver",
+  "playlistUrl": "https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M",
+  "playlistImageUrl": "https://i.scdn.co/image/ab67706f0000000221a4937872f1dc81e2f37cd1"
 }
 ```
 

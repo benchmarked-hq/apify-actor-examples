@@ -41,28 +41,28 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 ```json
 {
   "rank": 1,
-  "asin": "B0GX4T18J1",
-  "title": "FAOGO 990,000 RPM Cordless Leaf Blower with 2 Batteries & Charger - Electric Handheld Blower, Lightweight, Double Run Time for Lawn, Yard, Patio, Garden Cleaning Green 1",
-  "price": 75.99,
-  "priceText": "$75.99",
+  "asin": "B08JHCVHTY",
+  "title": "blink plus plan with monthly auto-renewal",
+  "price": 11.99,
+  "priceText": "$11.99",
   "currency": "USD",
   "offersCount": null,
-  "rating": 4.7,
-  "ratingsCount": 1065,
-  "image": "https://images-na.ssl-images-amazon.com/images/I/71ced3J5uHL.jpg",
-  "url": "https://www.amazon.com/dp/B0GX4T18J1",
-  "listType": "new-releases",
-  "listTypeName": "New Releases",
-  "categoryName": "Home & Kitchen",
-  "categoryPath": "Home & Kitchen",
+  "rating": 4.4,
+  "ratingsCount": 282580,
+  "image": "https://images-na.ssl-images-amazon.com/images/I/31YHGbJsldL.png",
+  "url": "https://www.amazon.com/dp/B08JHCVHTY",
+  "listType": "bestsellers",
+  "listTypeName": "Best Sellers",
+  "categoryName": "Electronics",
+  "categoryPath": "Electronics",
   "categoryBreadcrumbs": [
-    "Home & Kitchen"
+    "Electronics"
   ],
-  "categoryId": "home-garden",
-  "categoryUrl": "https://www.amazon.com/gp/new-releases/home-garden",
+  "categoryId": "electronics",
+  "categoryUrl": "https://www.amazon.com/gp/bestsellers/electronics",
   "marketplace": "amazon.com",
-  "input": "https://www.amazon.com/gp/new-releases/home-garden",
-  "scrapedAt": "2026-12-10T16:43:18+00:00"
+  "input": "Electronics",
+  "scrapedAt": "2026-12-11T05:39:48+00:00"
 }
 ```
 

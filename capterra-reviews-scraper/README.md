@@ -40,38 +40,27 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "type": "review",
+  "productId": "135003",
+  "type": "product",
   "site": "capterra",
-  "reviewId": "7236713",
-  "productId": "186596",
-  "product": "Notion",
-  "rating": 4,
-  "title": "Notion can be brilliant, just don't fight it",
-  "text": "- Notion is great if you like organizing things and don’t mind putting in some time upfront. Once it’s set up the way you want, it’s hard to go back to scattered notes and spreadsheets - If you just want something simple to write grocery li…",
-  "pros": "- You can build pretty much anything. Pages, tables, boards and calendars all live in the same place, and you can link them together - Databases are the real selling point. The first time you set up a table and flip it into a Kanban board w…",
-  "cons": "- The learning curve is rather steep, as you need to discover a lot by yourself - It can get slow. Big pages with lots of databases take a second to load, and the mobile app sometimes lags behind the desktop version - Too much freedom can b…",
-  "date": "2026-11-03",
-  "reviewerName": "<hidden in this sample>",
-  "reviewerRole": "<hidden in this sample>",
-  "industry": "Information Services",
-  "companySize": "11–50",
-  "timeUsed": "1+ year",
-  "verifiedLinkedIn": false,
-  "incentivized": true,
-  "source": "This reviewer was invited by us to submit an honest review and offered a nominal incentive as a thank you.",
-  "easeOfUse": 5,
-  "customerService": null,
-  "features": 5,
-  "valueForMoney": 3,
-  "likelihoodToRecommend": 7,
-  "url": "https://www.capterra.co.uk/software/186596/notion?review=Capterra___7236713#highlighted-review",
-  "reviewerJobTitle": "<hidden in this sample>",
-  "reviewerCountry": "<hidden in this sample>",
-  "reviewSource": "capterra_invited",
-  "alternativesConsidered": [],
-  "switchedFrom": [],
-  "reasonsForChoosing": null,
-  "reasonsForSwitching": null
+  "name": "Slack",
+  "rating": 4.7,
+  "reviewCount": 24242,
+  "category": "Knowledge Management Software",
+  "vendor": "Salesforce",
+  "startingPrice": 8.75,
+  "priceCurrency": "USD",
+  "ratingBreakdown": {
+    "1": 48,
+    "2": 128,
+    "3": 913,
+    "4": 5757,
+    "5": 17396
+  },
+  "url": "https://www.capterra.co.uk/software/135003/slack",
+  "searchTerm": null,
+  "matchedProductName": null,
+  "matchConfidence": null
 }
 ```
 

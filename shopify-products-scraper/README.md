@@ -41,84 +41,142 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 ```json
 {
   "type": "product",
-  "storeDomain": "athleticbrewing.com",
-  "storeName": "Athletic Brewing Company",
-  "productId": 16514866741329,
-  "title": "Athletic Club 60-Day Free Trial",
-  "handle": "athletic-club-60-day-free-trial",
-  "url": "https://athleticbrewing.com/products/athletic-club-60-day-free-trial",
-  "vendor": "Athletic Brewing Company",
-  "productType": "Membership",
+  "storeDomain": "www.allbirds.com",
+  "storeName": "Allbirds",
+  "productId": 7215641886800,
+  "title": "Women's Wool Cruiser Slip On - Shadow Blue (Natural White Sole)",
+  "handle": "womens-wool-cruiser-slip-on-shadow-blue-natural-white-sole",
+  "url": "https://www.allbirds.com/products/womens-wool-cruiser-slip-on-shadow-blue-natural-white-sole",
+  "vendor": "Allbirds",
+  "productType": "",
   "tags": [
-    "club-trial",
-    "DISCOUNTEXCLUDE",
-    "exclude-from-merchant-feed"
+    "11/3/26 DROP",
+    "allbirds::cfId => color-dd0e00d14c17942113a253481d6733fb",
+    "allbirds::hue => blue"
   ],
-  "price": 29,
-  "priceMin": 29,
-  "priceMax": 29,
+  "price": 110,
+  "priceMin": 110,
+  "priceMax": 110,
   "compareAtPrice": null,
   "onSale": false,
   "discountPercent": null,
   "currency": "USD",
   "storeCurrency": "USD",
-  "available": true,
-  "variantsCount": 1,
-  "variantsAvailable": 1,
+  "available": false,
+  "variantsCount": 13,
+  "variantsAvailable": 0,
   "inventoryTotal": null,
   "options": [
     {
-      "name": "Title",
+      "name": "Size",
       "values": [
-        "Default Title"
+        "5",
+        "5.5",
+        "6"
       ]
     }
   ],
   "variants": [
     {
-      "variantId": 63768234983505,
-      "title": "Default Title",
-      "sku": "AB-US-AC-MEM-TRIAL60",
+      "variantId": 41315647750224,
+      "title": "5",
+      "sku": "A12912W050",
       "barcode": null,
-      "price": 29,
+      "price": 110,
       "compareAtPrice": null,
-      "available": true,
+      "available": false,
       "inventoryQuantity": null,
-      "option1": "Default Title",
+      "option1": "5",
       "option2": null,
       "option3": null,
-      "grams": 0,
-      "requiresShipping": false,
-      "taxable": false,
+      "grams": 1000,
+      "requiresShipping": true,
+      "taxable": true,
       "position": 1,
       "imageUrl": null,
-      "variantUrl": "https://athleticbrewing.com/products/athletic-club-60-day-free-trial?variant=63768234983505",
-      "updatedAt": "2026-12-10T14:03:40-05:00"
+      "variantUrl": "https://www.allbirds.com/products/womens-wool-cruiser-slip-on-shadow-blue-natural-white-sole?variant=41315647750224",
+      "updatedAt": "2026-12-10T21:36:36-08:00"
+    },
+    {
+      "variantId": 41315647782992,
+      "title": "5.5",
+      "sku": "A12912W055",
+      "barcode": null,
+      "price": 110,
+      "compareAtPrice": null,
+      "available": false,
+      "inventoryQuantity": null,
+      "option1": "5.5",
+      "option2": null,
+      "option3": null,
+      "grams": 1000,
+      "requiresShipping": true,
+      "taxable": true,
+      "position": 2,
+      "imageUrl": null,
+      "variantUrl": "https://www.allbirds.com/products/womens-wool-cruiser-slip-on-shadow-blue-natural-white-sole?variant=41315647782992",
+      "updatedAt": "2026-12-10T21:36:36-08:00"
+    },
+    {
+      "variantId": 41315647815760,
+      "title": "6",
+      "sku": "A12912W060",
+      "barcode": null,
+      "price": 110,
+      "compareAtPrice": null,
+      "available": false,
+      "inventoryQuantity": null,
+      "option1": "6",
+      "option2": null,
+      "option3": null,
+      "grams": 1000,
+      "requiresShipping": true,
+      "taxable": true,
+      "position": 3,
+      "imageUrl": null,
+      "variantUrl": "https://www.allbirds.com/products/womens-wool-cruiser-slip-on-shadow-blue-natural-white-sole?variant=41315647815760",
+      "updatedAt": "2026-12-10T21:36:36-08:00"
     }
   ],
-  "imageUrl": "https://cdn.shopify.com/s/files/1/0079/3175/6625/files/club-badge_fc953762-363c-4ad8-bbdd-97e90c081904.png?v=1762440109",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12912W-SHADOWBLUE_SIDE_TRANSPARENT.png?v=1793752289",
   "images": [
-    "https://cdn.shopify.com/s/files/1/0079/3175/6625/files/club-badge_fc953762-363c-4ad8-bbdd-97e90c081904.png?v=1762440109"
+    "https://cdn.shopify.com/s/files/1/1104/4168/files/A12912W-SHADOWBLUE_SIDE_TRANSPARENT.png?v=1793752289",
+    "https://cdn.shopify.com/s/files/1/1104/4168/files/A12912W-SHADOWBLUE_HEEL_TRANSPARENT.png?v=1793752289",
+    "https://cdn.shopify.com/s/files/1/1104/4168/files/A12912W-SHADOWBLUE_TOP_TRANSPARENT.png?v=1793752290"
   ],
-  "imagesCount": 1,
+  "imagesCount": 4,
   "imagesDetailed": [
     {
-      "src": "https://cdn.shopify.com/s/files/1/0079/3175/6625/files/club-badge_fc953762-363c-4ad8-bbdd-97e90c081904.png?v=1762440109",
-      "width": 978,
-      "height": 1000,
+      "src": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12912W-SHADOWBLUE_SIDE_TRANSPARENT.png?v=1793752289",
+      "width": 2000,
+      "height": 2000,
       "position": 1,
+      "variantIds": []
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12912W-SHADOWBLUE_HEEL_TRANSPARENT.png?v=1793752289",
+      "width": 2000,
+      "height": 2000,
+      "position": 2,
+      "variantIds": []
+    },
+    {
+      "src": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12912W-SHADOWBLUE_TOP_TRANSPARENT.png?v=1793752290",
+      "width": 2000,
+      "height": 2000,
+      "position": 3,
       "variantIds": []
     }
   ],
-  "description": "Free 60-day Athletic Club membership with a qualifying order of 4 or more 6-packs or 4-packs. After 60 days, the membership renews at $29/year unless cancelled. Cancel anytime from your account.",
-  "createdAt": "2026-11-28T13:00:04-05:00",
-  "publishedAt": "2026-12-09T11:03:23-05:00",
-  "updatedAt": "2026-12-10T14:03:40-05:00",
+  "description": "Inspired by our Wool Lounger, but reimagined through the lens of the Cruiser, this modern update to the classic slip on features an ultra comfy Merino wool and recycled nylon blend upper. Its easy style and all-day wearability make  this a…",
+  "createdAt": "2025-08-29T13:25:37-07:00",
+  "publishedAt": "2026-12-09T09:07:32-08:00",
+  "updatedAt": "2026-12-10T21:36:36-08:00",
   "collection": null,
-  "storeUrl": "https://athleticbrewing.com",
+  "storeUrl": "https://www.allbirds.com",
   "source": "products.json",
-  "inputUrl": "https://athleticbrewing.com",
-  "scrapedAt": "2026-12-10T19:03:42.599Z"
+  "inputUrl": "https://www.allbirds.com",
+  "scrapedAt": "2026-12-11T05:36:36.388Z"
 }
 ```
 

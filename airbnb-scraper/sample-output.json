@@ -1,98 +1,98 @@
 [
   {
-    "id": "1715771757335222794",
-    "name": "Villa Dorothea",
-    "title": "Villa Dorothea",
-    "roomType": null,
-    "area": null,
-    "rating": 4.98,
-    "reviewsCount": 43,
-    "isNew": false,
-    "priceShown": "$545",
-    "priceQualifier": "for 2 nights",
-    "pricePerNight": 272.5,
-    "totalPrice": 545,
-    "nightlyRate": 272.27,
-    "originalPrice": null,
-    "discount": null,
-    "discountPct": null,
-    "priceBreakdown": [
-      {
-        "label": "2 nights x $272.27",
-        "amount": 544.54
-      }
-    ],
-    "priceNote": null,
-    "currency": "USD",
-    "checkIn": "2026-12-31",
-    "checkOut": "2027-01-02",
-    "nights": 2,
-    "adults": 2,
-    "bedrooms": null,
-    "beds": null,
-    "bathrooms": null,
-    "roomsText": null,
-    "latitude": 38.7093,
-    "longitude": -9.1577,
-    "isSuperhost": false,
-    "isGuestFavorite": false,
-    "freeCancellation": true,
-    "payNothingUpfront": true,
-    "badges": [
-      "Featured hotel"
-    ],
-    "badgeTypes": [
-      "FEATURED_HOTEL"
-    ],
-    "nameLanguage": "en",
-    "thumbnail": "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1706549732212193201/original/985f680a-9c12-4ef8-af6e-fe1874647b9b.jpeg",
-    "photos": [
-      "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1706549732212193201/original/985f680a-9c12-4ef8-af6e-fe1874647b9b.jpeg",
-      "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1706549732212193201/original/69ea1183-6789-4612-bba3-f923fc08fbb4.png",
-      "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1706549732212193201/original/f454541b-9cf9-487e-bff0-1f92f06ff262.png"
-    ],
-    "url": "https://www.airbnb.com/rooms/1715771757335222794?check_in=2026-12-31&check_out=2027-01-02&adults=2",
-    "searchQuery": "Lisbon",
-    "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2026-12-31&checkout=2027-01-02&adults=2&currency=USD&locale=en&query=Lisbon",
-    "matchedLocation": "Lisbon, Portugal",
-    "position": 1,
-    "scrapedAt": "2026-12-10T16:46:47+00:00"
-  },
-  {
-    "id": "16951897",
-    "name": "Alfama Photography House 3",
-    "title": "Apartment in Lisbon",
+    "id": "29928338",
+    "name": "Tram 28 - Amazing Balcony & Tagus River Views 3B",
+    "title": "Apartment in Graça",
     "roomType": "Apartment",
-    "area": "Lisbon",
-    "rating": 4.95,
-    "reviewsCount": 382,
+    "area": "Graça",
+    "rating": 4.93,
+    "reviewsCount": 723,
     "isNew": false,
-    "priceShown": "$326",
+    "priceShown": "$214",
     "priceQualifier": "for 2 nights",
-    "pricePerNight": 163,
-    "totalPrice": 326,
-    "nightlyRate": 162.87,
-    "originalPrice": 404,
-    "discount": 78,
-    "discountPct": 19.3,
+    "pricePerNight": 107,
+    "totalPrice": 214,
+    "nightlyRate": 106.54,
+    "originalPrice": 410,
+    "discount": 196,
+    "discountPct": 47.8,
     "priceBreakdown": [
       {
-        "label": "2 nights x $162.87",
-        "amount": 325.74
+        "label": "2 nights x $106.54",
+        "amount": 213.08
       }
     ],
-    "priceNote": "Maria João & Filipe recently lowered the price for these dates (from the average rate for the past 60 nights).",
+    "priceNote": "Ernest recently lowered the price for these dates (from the average rate for the past 60 nights).",
     "currency": "USD",
-    "checkIn": "2026-12-31",
-    "checkOut": "2027-01-02",
+    "checkIn": "2027-01-01",
+    "checkOut": "2027-01-03",
     "nights": 2,
     "adults": 2,
     "bedrooms": 1,
+    "beds": 2,
+    "bathrooms": null,
+    "roomsText": "1 bedroom · 2 beds",
+    "latitude": 38.71613,
+    "longitude": -9.13022,
+    "isSuperhost": false,
+    "isGuestFavorite": true,
+    "freeCancellation": true,
+    "payNothingUpfront": true,
+    "badges": [
+      "Guest favorite"
+    ],
+    "badgeTypes": [
+      "GUEST_FAVORITE"
+    ],
+    "nameLanguage": "en",
+    "thumbnail": "https://a0.muscache.com/im/pictures/2dc4bc27-9d56-498e-82ee-3295cdae3efd.jpg",
+    "photos": [
+      "https://a0.muscache.com/im/pictures/2dc4bc27-9d56-498e-82ee-3295cdae3efd.jpg",
+      "https://a0.muscache.com/im/pictures/c7997236-c8cb-4308-b85d-3353257552de.jpg",
+      "https://a0.muscache.com/im/pictures/af8aed37-de8f-435b-b0e0-2c92fd71e9be.jpg"
+    ],
+    "url": "https://www.airbnb.com/rooms/29928338?check_in=2027-01-01&check_out=2027-01-03&adults=2",
+    "searchQuery": "Lisbon",
+    "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2027-01-01&checkout=2027-01-03&adults=2&currency=USD&locale=en&query=Lisbon",
+    "matchedLocation": "Lisbon, Portugal",
+    "position": 1,
+    "scrapedAt": "2026-12-11T05:39:13+00:00"
+  },
+  {
+    "id": "9666069",
+    "name": "Chiado Loft 9 Brand New Last Floor",
+    "title": "Apartment in São Paulo",
+    "roomType": "Apartment",
+    "area": "São Paulo",
+    "rating": 4.96,
+    "reviewsCount": 659,
+    "isNew": false,
+    "priceShown": "$249",
+    "priceQualifier": "for 2 nights",
+    "pricePerNight": 124.5,
+    "totalPrice": 249,
+    "nightlyRate": 124.29,
+    "originalPrice": 416,
+    "discount": 167,
+    "discountPct": 40.1,
+    "priceBreakdown": [
+      {
+        "label": "2 nights x $124.29",
+        "amount": 248.57
+      }
+    ],
+    "priceNote": "Pedro recently lowered the price for these dates (from the average rate for the past 60 nights).",
+    "currency": "USD",
+    "checkIn": "2027-01-01",
+    "checkOut": "2027-01-03",
+    "nights": 2,
+    "adults": 2,
+    "bedrooms": null,
     "beds": 1,
-    "bathrooms": 1,
-    "roomsText": "1 bedroom · 1 double bed · 1 bath",
-    "latitude": 38.71178,
-    "longitude": -9.12838,
+    "bathrooms": null,
+    "roomsText": "1 queen bed",
+    "latitude": 38.71175,
+    "longitude": -9.14682,
     "isSuperhost": false,
     "isGuestFavorite": true,
     "freeCancellation": false,
@@ -104,17 +104,17 @@
       "TOP_X_GUEST_FAVORITE"
     ],
     "nameLanguage": "en",
-    "thumbnail": "https://a0.muscache.com/im/pictures/miso/Hosting-16951897/original/4804c04c-2438-4a37-93f2-67d5a55f19b5.jpeg",
+    "thumbnail": "https://a0.muscache.com/im/pictures/56454788-8adb-415e-bb84-c59305ccf9a3.jpg",
     "photos": [
-      "https://a0.muscache.com/im/pictures/miso/Hosting-16951897/original/4804c04c-2438-4a37-93f2-67d5a55f19b5.jpeg",
-      "https://a0.muscache.com/im/pictures/miso/Hosting-16951897/original/bb26e781-b15a-4161-bf57-83c91c47310c.jpeg",
-      "https://a0.muscache.com/im/pictures/miso/Hosting-16951897/original/5ce0df13-5081-4895-9fab-064fbc2c1f1e.jpeg"
+      "https://a0.muscache.com/im/pictures/56454788-8adb-415e-bb84-c59305ccf9a3.jpg",
+      "https://a0.muscache.com/im/pictures/6c5b006c-61d9-4496-a28d-62446af5f394.jpg",
+      "https://a0.muscache.com/im/pictures/bfad4d6b-73cc-42d1-a47b-6a84bb7006b7.jpg"
     ],
-    "url": "https://www.airbnb.com/rooms/16951897?check_in=2026-12-31&check_out=2027-01-02&adults=2",
+    "url": "https://www.airbnb.com/rooms/9666069?check_in=2027-01-01&check_out=2027-01-03&adults=2",
     "searchQuery": "Lisbon",
-    "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2026-12-31&checkout=2027-01-02&adults=2&currency=USD&locale=en&query=Lisbon",
+    "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2027-01-01&checkout=2027-01-03&adults=2&currency=USD&locale=en&query=Lisbon",
     "matchedLocation": "Lisbon, Portugal",
     "position": 2,
-    "scrapedAt": "2026-12-10T16:46:47+00:00"
+    "scrapedAt": "2026-12-11T05:39:13+00:00"
   }
 ]

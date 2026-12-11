@@ -40,55 +40,54 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "jobId": "14786190",
-  "jobGlobalId": "d4e196f8-8a67-4e59-b63d-63d456b4f7ac",
-  "title": "Python & AI Software Developer (m/w/d)",
-  "companyName": "Bank11 für Privatkunden und Handel GmbH",
-  "companyId": "76561",
-  "companyUrl": "https://www.stepstone.de/cmp/de/bank11-für-privatkunden-und-handel-gmbh-76561/jobs",
-  "companyLogo": "https://www.stepstone.de/upload_DE/logo/B/logoBank11-fur-Privatkunden-und-Handel-GmbH-76561DE-2202010919.gif",
-  "location": "Neuss",
+  "jobId": "14764498",
+  "jobGlobalId": "89d5e9b4-abc5-43b8-a991-043c26aee62d",
+  "title": "Backend-Softwareentwickler Python (m/w/d)",
+  "companyName": "lekker Energie GmbH",
+  "companyId": "19266",
+  "companyUrl": "https://www.stepstone.de/cmp/de/lekker-energie-gmbh-19266/jobs",
+  "companyLogo": "https://www.stepstone.de/upload_DE/logo/L/logolekker-Energie-GmbH-Berlin-19266DE.gif",
+  "location": "Berlin",
   "locations": [
-    "Neuss"
+    "Berlin"
   ],
   "postalCode": null,
-  "postedAt": "2026-12-08T10:03:06.52Z",
-  "postedAgo": "2 days ago",
-  "validUntil": "2026-12-23T09:49:41.873Z",
+  "postedAt": "2026-12-03T10:03:10.497Z",
+  "postedAgo": "7 days ago",
+  "validUntil": "2026-12-18T09:22:55.953Z",
   "salaryText": null,
   "salaryMin": null,
   "salaryMax": null,
   "salaryCurrency": null,
   "salaryPeriod": null,
-  "workFromHome": "Partial home office",
-  "homeOffice": true,
+  "workFromHome": null,
+  "homeOffice": null,
   "employmentType": null,
   "labels": [
-    "Anschreiben nicht erforderlich"
+    "Schnelle Bewerbung"
   ],
   "labelTypes": [
-    "NO_COVER_LETTER"
+    "QUICK_APPLY"
   ],
-  "quickApply": false,
-  "applyType": null,
+  "quickApply": true,
+  "applyType": "stepstone",
   "matchType": "main",
-  "snippet": "Bank11 für Privatkunden und Handel ist ein Finanzdienstleister, der Bankprozesse durch KI-Lösungen automatisiert. Gesucht wird ein Python & AI Software Developer (m/w/d) zur Entwicklung von Microservices, APIs und KI-Services sowie zum Debu…",
-  "benefits": "- Leistungsgerechte Vergütung\n - Gleitzeitregelung und über 30 Urlaubstage\n - Angebot der betrieblichen Altersvorsorge & VL\n - Kinderbetreuungszuschuss für Eltern\n - Regelmäßige Zusammenarbeit im Büro und Möglichkeit zum mobilen Arbeiten (1…",
+  "snippet": "lekker Energie ist ein Energieversorger mit etwa 230 Mitarbeitenden und rund 400.000 Kund*innen. Gesucht wird ein Backend-Softwareentwickler Python (m/w/d) zur Weiterentwicklung der zentralen API-Plattform mit Python und FastAPI. Fundierte…",
+  "benefits": "Arbeite bei einer Top Company\nZum fünften Mal in Folge sind wir Top Company bei kununu – weil wir das leben, was wir versprechen: Zusammenhalt, Vertrauen und Energie, die verbindet. Überzeuge dich selbst vom lekker Spirit.\n Erwarte eine fai…",
   "benefitsList": [
-    "Leistungsgerechte Vergütung",
-    "Gleitzeitregelung und über 30 Urlaubstage",
-    "Angebot der betrieblichen Altersvorsorge & VL"
+    "Arbeite bei einer Top Company",
+    "Genieße ein Team, das Persönlichkeit lebt"
   ],
   "isSponsored": false,
   "isTopJob": false,
   "isAnonymous": false,
   "searchRank": 1,
-  "jobUrl": "https://www.stepstone.de/stellenangebote--Python-AI-Software-Developer-m-w-d-Neuss-Bank11-fuer-Privatkunden-und-Handel-GmbH--14786190-inline.html",
+  "jobUrl": "https://www.stepstone.de/stellenangebote--Backend-Softwareentwickler-Python-m-w-d-Berlin-lekker-Energie-GmbH--14764498-inline.html",
   "country": "de",
-  "searchKeyword": "Python",
-  "searchLocation": null,
-  "searchUrl": "https://www.stepstone.de/jobs/python",
-  "scrapedAt": "2026-12-10T17:44:19.168Z"
+  "searchKeyword": "python",
+  "searchLocation": "Berlin",
+  "searchUrl": "https://www.stepstone.de/jobs/python/in-berlin?radius=30",
+  "scrapedAt": "2026-12-11T05:37:07.719Z"
 }
 ```
 

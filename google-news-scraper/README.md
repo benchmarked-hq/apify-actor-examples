@@ -40,24 +40,24 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "input": "artificial",
+  "input": "artificial intelligence",
   "inputType": "query",
   "position": 1,
-  "title": "Rules for Artificial Intelligence-Assisted Police Reports Go Before Oversight Commission Thursday \n\nPasadena police officers who use artificial intelligence to help write reports would have to label each such report as AI-assisted and sign…",
-  "publisher": "Facebook",
-  "publisherUrl": "https://www.facebook.com",
-  "publishedAt": "2026-12-10T15:45:16Z",
-  "url": "https://www.facebook.com/pasadena.now/photos/rules-for-artificial-intelligence-assisted-police-reports-go-before-oversight-co/1824905422338214/",
+  "title": "Haverhill School Survey Finds Students Not Fans of Artificial Intelligence",
+  "publisher": "WHAV",
+  "publisherUrl": "https://whav.net",
+  "publishedAt": "2026-12-11T04:30:58Z",
+  "url": "https://whav.net/2026/12/10/haverhill-school-survey-finds-students-not-fans-of-artificial-intelligence/",
   "urlResolved": true,
-  "googleNewsUrl": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNY1BlMExJMHdGMFpqckZ1enNxcW5ERS1GUEd2WTJpMEhpTm9uZ2RwWEIteW4yWFVmUG85dUo2LUliWndZdXZMRjZBRVhpYmtGdzBBRmVEVS00czZKYzg2aFRNQ2tZdUs1dTN3enNlZkdoQ0hKUERLQnhYZ1ZBdDNST3NjdWdHeC1oTFpYcXpjUkNPY3J…",
+  "googleNewsUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUzBkRUM3R29iemR0SVljbFNtLWxiUjEzTWhtNDVFdnFiU291VGdPRGlZX05ocldhU3MzbWpkbk9pTmFGVEZSSGs1ZUxLMVRRX1VTVHk4TUhDdHc1OC0yVng1bmpDcG45TmFqdDVvU09STUxxSVhHLVg4dElpLU9zb09sUW04cnRGZUQwSDg1VDVva0N…",
   "relatedArticles": [],
-  "articleId": "CBMi2wFBVV95cUxNY1BlMExJMHdGMFpqckZ1enNxcW5ERS1GUEd2WTJpMEhpTm9uZ2RwWEIteW4yWFVmUG85dUo2LUliWndZdXZMRjZBRVhpYmtGdzBBRmVEVS00czZKYzg2aFRNQ2tZdUs1dTN3enNlZkdoQ0hKUERLQnhYZ1ZBdDNST3NjdWdHeC1oTFpYcXpjUkNPY3JFc05ZWmZXRC1QOGJmY29KeWlMTGpTak42RHJy…",
+  "articleId": "CBMipgFBVV95cUxNUzBkRUM3R29iemR0SVljbFNtLWxiUjEzTWhtNDVFdnFiU291VGdPRGlZX05ocldhU3MzbWpkbk9pTmFGVEZSSGs1ZUxLMVRRX1VTVHk4TUhDdHc1OC0yVng1bmpDcG45TmFqdDVvU09STUxxSVhHLVg4dElpLU9zb09sUW04cnRGZUQwSDg1VDVva0NZb05RTFd1ZXpJTFZ4MkpLYXN3",
   "language": "en-US",
   "country": "US",
-  "scrapedAt": "2026-12-10T17:13:22Z",
-  "publisherDomain": "facebook.com",
-  "ageHours": 1.5,
-  "query": "artificial when:7d"
+  "scrapedAt": "2026-12-11T05:35:30Z",
+  "publisherDomain": "whav.net",
+  "ageHours": 1.1,
+  "query": "artificial intelligence when:7d"
 }
 ```
 
