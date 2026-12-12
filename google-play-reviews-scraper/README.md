@@ -4,7 +4,7 @@
 
 Google Play reviews for any app (stars, text, date, thumbs up, app version, developer reply) plus an optional app details row with developer contact, for app teams, product managers and lead builders: $0.09 per 1,000 reviews, against $0.10 for the most used alternative, with no start fee.
 
-[![Google Play Reviews Scraper & New Review Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-google-play.png?signature=iGJ8DgajHiibTpyBylmL&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![Google Play Reviews Scraper & New Review Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-google-play.png?signature=iGJ8DgajHiibTpyBylmL&v=3)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/google-play-reviews-scraper](https://apify.com/benchmarked/google-play-reviews-scraper)**
 
@@ -53,16 +53,16 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "privacyPolicy": "https://www.whatsapp.com/legal/privacy-policy",
   "installs": "10,000,000,000+",
   "minInstalls": 10000000000,
-  "realInstalls": 12597295553,
-  "rating": 4.6362247,
-  "ratingsCount": 249508615,
-  "reviewsCount": 1930158,
+  "realInstalls": 12602820511,
+  "rating": 4.6363516,
+  "ratingsCount": 249563919,
+  "reviewsCount": 1929645,
   "histogram": {
-    "1": 10044133,
-    "2": 3380772,
-    "3": 9022979,
-    "4": 22400072,
-    "5": 204660552
+    "1": 10045406,
+    "2": 3370511,
+    "3": 9034947,
+    "4": 22390371,
+    "5": 204722631
   },
   "price": 0,
   "currency": "USD",

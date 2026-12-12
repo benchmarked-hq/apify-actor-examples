@@ -43,7 +43,7 @@
     "incentivized": false,
     "source": "This review was submitted organically.",
     "easeOfUse": 5,
-    "customerService": 5,
+    "customerService": null,
     "features": 5,
     "valueForMoney": 3,
     "likelihoodToRecommend": 8,

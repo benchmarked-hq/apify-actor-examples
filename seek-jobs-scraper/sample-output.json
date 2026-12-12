@@ -32,8 +32,8 @@
     "salaryPeriod": "hour",
     "salaryCurrency": "AUD",
     "listingDate": "2026-12-10T22:10:48Z",
-    "listingDateDisplay": "7h ago",
-    "listedAtRelative": "7h ago",
+    "listingDateDisplay": "1d ago",
+    "listedAtRelative": "1d ago",
     "teaser": "Work from home anywhere in Australia! Join a national telehealth team providing clinical assessments, telephone triage and expert healthcare advice.",
     "bulletPoints": [
       "100% Work From Home, Australia-Wide",
@@ -49,7 +49,7 @@
     "applyUrl": "https://www.seek.com.au/job/96413051/apply",
     "searchKeyword": "nurse",
     "searchLocation": "All Australia",
-    "scrapedAt": "2026-12-11T05:36:21.709Z"
+    "scrapedAt": "2026-12-12T05:36:16.900Z"
   },
   {
     "jobId": "96346772",
@@ -84,8 +84,8 @@
     "salaryPeriod": "hour",
     "salaryCurrency": "AUD",
     "listingDate": "2026-12-08T01:07:50Z",
-    "listingDateDisplay": "3d ago",
-    "listedAtRelative": "3d ago",
+    "listingDateDisplay": "4d ago",
+    "listedAtRelative": "4d ago",
     "teaser": "Use your clinical judgement from home. Triage callers by phone on Amplar Health's virtual service, on a 3-month contract",
     "bulletPoints": [
       "Work from home",
@@ -101,6 +101,6 @@
     "applyUrl": "https://www.seek.com.au/job/96346772/apply",
     "searchKeyword": "nurse",
     "searchLocation": "All Australia",
-    "scrapedAt": "2026-12-11T05:36:21.710Z"
+    "scrapedAt": "2026-12-12T05:36:16.904Z"
   }
 ]

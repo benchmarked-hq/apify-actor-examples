@@ -66,7 +66,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "duplicateOfQuery": null,
   "page": 1,
   "searchUrl": "https://www.google.com/search?q=red+fox&tbm=isch&hl=en&gl=us",
-  "scrapedAt": "2026-12-11T05:39:33Z"
+  "scrapedAt": "2026-12-12T05:39:14Z"
 }
 ```
 

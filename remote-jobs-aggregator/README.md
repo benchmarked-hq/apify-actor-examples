@@ -38,13 +38,13 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "title": "Senior Security AI Solutions Engineer",
-  "company": "The Nielsen Company",
+  "title": "Account Executive, Gig Economy",
+  "company": "SentiLink",
   "source": "Remote OK",
   "sourceId": "remoteok",
-  "jobKey": "thenielsencompany|seniorsecurityaisolutionsengineer",
-  "url": "https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844",
-  "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-security-ai-solutions-engineer-the-nielsen-company-1138844",
+  "jobKey": "sentilink|accountexecutivegigeconomy",
+  "url": "https://remoteOK.com/remote-jobs/remote-account-executive-gig-economy-sentilink-1138867",
+  "applyUrl": "https://remoteOK.com/remote-jobs/remote-account-executive-gig-economy-sentilink-1138867",
   "location": "US Only",
   "locationRestrictions": [],
   "timezoneRestrictions": [],
@@ -52,25 +52,25 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "jobType": null,
   "employmentType": null,
   "seniority": null,
-  "experienceLevel": "senior",
+  "experienceLevel": null,
   "category": null,
-  "categoryNormalized": "data",
+  "categoryNormalized": "sales",
   "tags": [
-    "devops"
+    "sales"
   ],
-  "salaryMin": 95150,
-  "salaryMax": 158510,
-  "salaryCurrency": "USD",
-  "salaryPeriod": "yearly",
-  "postedAt": "2026-12-10T05:00:17.000Z",
+  "salaryMin": null,
+  "salaryMax": null,
+  "salaryCurrency": null,
+  "salaryPeriod": null,
+  "postedAt": "2026-12-11T03:20:19.000Z",
   "expiresAt": null,
   "companyLogo": null,
   "companyWebsite": null,
   "companyProfileUrl": null,
   "contactEmail": null,
   "excerpt": null,
-  "description": "Company Description\nAt Nielsen, we are passionate about our work to power a better media future for all people by providing powerful insights that drive client decisions and deliver extraordinary results. Our talented, global workforce is d…",
-  "descriptionHtml": "<h3>Company Description</h3><p>At Nielsen, we are passionate about our work to power a better media future for all people by providing powerful insights that drive client decisions and deliver extraordinary results. Our talented, global wor…",
+  "description": "SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are ch…",
+  "descriptionHtml": "<p><a href=\"https://www.sentilink.com/\"><u>SentiLink</u></a> helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud atte…",
   "matchedKeywords": [],
   "searchQuery": null,
   "searchSources": [
@@ -78,8 +78,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   ],
   "alsoOn": [],
   "attribution": "Job from Remote OK (https://remoteok.com). Link back to the job URL when you show it.",
-  "sourceJobId": "1138844",
-  "scrapedAt": "2026-12-11T05:34:52.737Z"
+  "sourceJobId": "1138867",
+  "scrapedAt": "2026-12-12T05:34:45.089Z"
 }
 ```
 
@@ -87,7 +87,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 | Actor | Price per 1,000 (Free plan) | Start fee | Runs succeeded (30 days) |
 |---|---|---|---|
-| This actor | $0.50 | none | new (test: 100%) |
+| This actor | $0.50 | none | new (tests: 2 of 2 graded runs) |
 | Most used alternative | $1.99 | none | 97.8% |
 | 2nd most used alternative | $5.00 | $0.001 | 99.9% |
 | 3rd most used alternative | $4.50 | $0.00005 | 99.1% |

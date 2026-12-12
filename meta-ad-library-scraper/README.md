@@ -4,7 +4,7 @@
 
 Facebook and Instagram ads of any advertiser or keyword from the public Meta Ad Library, with ad text, link, button, images, videos, dates and, on request, EU / UK reach by country, age and gender, for marketers and agencies watching competitors: $0.50 per 1,000 ads, against $5.80 for the most used alternative, with no start fee.
 
-[![Meta Ad Library Scraper (Facebook & Instagram Ads) + EU Reach: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-meta-ad-library.png?signature=UDObb1nepMnZXQ7tw8PO&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![Meta Ad Library Scraper (Facebook & Instagram Ads) + EU Reach: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-meta-ad-library.png?signature=UDObb1nepMnZXQ7tw8PO&v=3)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/meta-ad-library-scraper](https://apify.com/benchmarked/meta-ad-library-scraper)**
 
@@ -40,63 +40,63 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "adArchiveId": "4544698312525432",
-  "adLibraryUrl": "https://www.facebook.com/ads/library/?id=4544698312525432",
-  "pageId": "9465008123",
-  "pageName": "Amazon.com",
+  "adArchiveId": "2650708338728013",
+  "adLibraryUrl": "https://www.facebook.com/ads/library/?id=2650708338728013",
+  "pageId": "101886952638461",
+  "pageName": "Temu",
   "pageProfileUrl": "<hidden in this sample>",
   "pageProfilePictureUrl": "<hidden in this sample>",
-  "pageLikeCount": 29667343,
+  "pageLikeCount": 12894393,
   "pageCategories": [
-    "Retail company"
+    "Shopping"
   ],
   "isActive": true,
-  "startDate": "2026-12-05",
-  "endDate": "2026-12-10",
-  "daysRunning": 6,
+  "startDate": "2026-12-03",
+  "endDate": "2026-12-11",
+  "daysRunning": 9,
   "publisherPlatforms": [
     "facebook",
     "instagram",
     "threads"
   ],
   "displayFormat": "DPA",
-  "body": "Shop women's shoes for everyday wear.",
-  "title": "Brooks Women's Glycerin Running Shoe",
-  "linkDescription": null,
-  "caption": "amazon.com",
-  "linkUrl": "https://www.amazon.com/?tag=igcmaplco-us-20&ascsubtag=pig-CMAPCONS-1-9-rzzb3gm4ntdadlpo&mcid=28db69b41e453c7dada173aef6d2eea4&cobena=true",
+  "body": "🎉 Temu welcomes your return! Click now and join the event on the Temu app！Enjoy Unbelievable DISCOUNTS! 💕",
+  "title": "Women's Non-slip Glossy Platform Loafers With Metal Horsebit Accent - Slip-on Round Toe Casual Shoes Suitable For & Semi-formal Wear, - (shiny Loafers), Women Shoes",
+  "linkDescription": "🚚 Local warehouse",
+  "caption": "temu.com",
+  "linkUrl": "https://www.temu.com/moon_subject/un3.html?subj=dpa-un&_bg_fs=1&_p_jump_id=558&_x_vst_scene=adg&goods_id=605555305368219&sku_id=100719399038780&adg_ctx=a-6d90f4b0&_p_rfs=1&_x_ads_channel=facebook&_x_ads_creative_id={{ad.id}}&_x_ads_id={{ads…",
   "ctaText": "Shop now",
   "ctaType": "SHOP_NOW",
   "imageUrls": [
-    "https://scontent-ssn1-1.xx.fbcdn.net/v/t39.35426-6/927398449_1129636733214614_6208313555487828912_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=_y0vWxPos1gQ7kNvwFPIcR-&_nc_oc=AdqKBs8U5sx1Ozq4SYusz-lIlPmRwppBzV64…",
-    "https://scontent-ssn1-1.xx.fbcdn.net/v/t39.35426-6/925407197_1504717771592216_7726073871320206613_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=DZKdP_xWQswQ7kNvwGDtuyw&_nc_oc=AdokOzwCKsY_uJAadI_LdvkkWPsvqLST7DY4…",
-    "https://scontent-ssn1-1.xx.fbcdn.net/v/t39.35426-6/925453719_2122583781795061_2704182621572883964_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=YJHGuJ5uXvkQ7kNvwEJTJ9E&_nc_oc=AdoFyvbtF3bc_aLogR59pggIj-nLTSY5d3om…"
+    "https://scontent.ffcm1-1.fna.fbcdn.net/v/t39.35426-6/669022029_1474983030735666_7549251849655903685_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=8iUjICfa1PIQ7kNvwFU_IKq&_nc_oc=AdqDeGNymiDXBWwmvakkaDDlCGSpeWZgDv…",
+    "https://scontent.ffcm1-1.fna.fbcdn.net/v/t39.35426-6/670629732_1958791811402627_4014217229662750777_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=wjHMcIbE4IwQ7kNvwGoM7bc&_nc_oc=AdocSyWJY23ukrLyc7s-FCGHqgw7JRUxx7…",
+    "https://scontent.ffcm1-1.fna.fbcdn.net/v/t39.35426-6/669534883_1478057263848515_7046615028420626039_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=m-4CvwXZFuIQ7kNvwH4wmDz&_nc_oc=Adp0T5WwgPE1viVjLLG6qUk1jotjjGKyIj…"
   ],
   "videoUrls": [],
   "videoPreviewImageUrls": [],
   "cards": [
     {
-      "title": "Brooks Women's Glycerin Running Shoe",
-      "body": "Shop women's shoes for everyday wear.",
-      "linkUrl": "https://www.amazon.com/dp/B0F5NBD6JB?smal=en_US&ref_=pfb_spv01_30458241419f5bf06f84f3691a2f200c",
+      "title": "Women's Non-slip Glossy Platform Loafers With Metal Horsebit Accent - Slip-on Round Toe Casual Shoes Suitable For & Semi-formal Wear, - (shiny Loafers), Women Shoes",
+      "body": "🎉 Temu welcomes your return! Click now and join the event on the Temu app！Enjoy Unbelievable DISCOUNTS! 💕",
+      "linkUrl": "https://www.temu.com/moon_subject/un3.html?subj=dpa-un&_bg_fs=1&_p_jump_id=558&_x_vst_scene=adg&goods_id=605555305368219&sku_id=100719399038780&adg_ctx=a-6d90f4b0&_p_rfs=1&_x_ads_channel=facebook&_x_ads_creative_id={{ad.id}}&_x_ads_id={{ads…",
       "ctaText": "Shop Now",
-      "imageUrl": "https://scontent-ssn1-1.xx.fbcdn.net/v/t39.35426-6/927398449_1129636733214614_6208313555487828912_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=_y0vWxPos1gQ7kNvwFPIcR-&_nc_oc=AdqKBs8U5sx1Ozq4SYusz-lIlPmRwppBzV64…",
+      "imageUrl": "https://scontent.ffcm1-1.fna.fbcdn.net/v/t39.35426-6/669022029_1474983030735666_7549251849655903685_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=8iUjICfa1PIQ7kNvwFU_IKq&_nc_oc=AdqDeGNymiDXBWwmvakkaDDlCGSpeWZgDv…",
       "videoUrl": null
     },
     {
-      "title": "VEPOSE Leather Ankle Booties",
-      "body": "Shop women's shoes for everyday wear.",
-      "linkUrl": "https://www.amazon.com/dp/B09KPCHM7R?smal=en_US&ref_=pfb_spv01_2a4ce77bb4ebc71675340d0c4f92ae5d",
+      "title": "Men's Golf Shirt, Golf Jersey, Golf, Men's Golf Long Sleeved Shirt, Suitable For Golf Sports, Golf Themed , Or Daily Casual Wear For Golf Enthusiasts, With Functionality And Theme Recognition.",
+      "body": "🎉 Temu welcomes your return! Click now and join the event on the Temu app！Enjoy Unbelievable DISCOUNTS! 💕",
+      "linkUrl": "https://www.temu.com/moon_subject/un3.html?subj=dpa-un&_bg_fs=1&_p_jump_id=558&_x_vst_scene=adg&goods_id=601105513713226&sku_id=100641284353621&adg_ctx=a-3a0a863a&_p_rfs=1&_x_ads_channel=facebook&_x_ads_creative_id={{ad.id}}&_x_ads_id={{ads…",
       "ctaText": "Shop Now",
-      "imageUrl": "https://scontent-ssn1-1.xx.fbcdn.net/v/t39.35426-6/925407197_1504717771592216_7726073871320206613_n.jpg?_nc_cat=101&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=DZKdP_xWQswQ7kNvwGDtuyw&_nc_oc=AdokOzwCKsY_uJAadI_LdvkkWPsvqLST7DY4…",
+      "imageUrl": "https://scontent.ffcm1-1.fna.fbcdn.net/v/t39.35426-6/670629732_1958791811402627_4014217229662750777_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=wjHMcIbE4IwQ7kNvwGoM7bc&_nc_oc=AdocSyWJY23ukrLyc7s-FCGHqgw7JRUxx7…",
       "videoUrl": null
     },
     {
-      "title": "Haifago Womens Platform Sandals",
-      "body": "Shop women's shoes for everyday wear.",
-      "linkUrl": "https://www.amazon.com/dp/B0D3GY1KW3?smal=en_US&ref_=pfb_spv01_41f5abfa86d785977c8a03a23d30b8a0&cobsel=true&psc=1",
+      "title": "Women's Gradient Blue-purple Peony Print Maxi Dress - Short Sleeve Crew Neck -line Dress With Full, Fitted Bodice & Hem, Machine Washable Suitable For Daily , Dates, Spring/summer Outfits",
+      "body": "🎉 Temu welcomes your return! Click now and join the event on the Temu app！Enjoy Unbelievable DISCOUNTS! 💕",
+      "linkUrl": "https://www.temu.com/moon_subject/un3.html?subj=dpa-un&_bg_fs=1&_p_jump_id=558&_x_vst_scene=adg&goods_id=605538997870032&sku_id=100129243692801&adg_ctx=a-7789f652&_p_rfs=1&_x_ads_channel=facebook&_x_ads_creative_id={{ad.id}}&_x_ads_id={{ads…",
       "ctaText": "Shop Now",
-      "imageUrl": "https://scontent-ssn1-1.xx.fbcdn.net/v/t39.35426-6/925453719_2122583781795061_2704182621572883964_n.jpg?_nc_cat=105&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=YJHGuJ5uXvkQ7kNvwEJTJ9E&_nc_oc=AdoFyvbtF3bc_aLogR59pggIj-nLTSY5d3om…",
+      "imageUrl": "https://scontent.ffcm1-1.fna.fbcdn.net/v/t39.35426-6/669534883_1478057263848515_7046615028420626039_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=m-4CvwXZFuIQ7kNvwH4wmDz&_nc_oc=Adp0T5WwgPE1viVjLLG6qUk1jotjjGKyIj…",
       "videoUrl": null
     }
   ],
@@ -112,7 +112,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "query": "running shoes",
   "queryType": "keyword",
   "country": "US",
-  "scrapedAt": "2026-12-11T05:49:26+00:00"
+  "scrapedAt": "2026-12-12T05:49:57+00:00"
 }
 ```
 
@@ -144,7 +144,7 @@ At your max charge the run stops exactly there: the EU / UK reach fee is only ch
 
 - **Spend and impressions of normal ads.** Meta publishes them only for political and social-issue ads.
 - **EU reach outside the EU and UK.** Ads shown only in other countries have no reach data (not charged).
-- **Exact page names every time.** A name or page URL is matched to the page whose ads appear under that name in the library; a brand with several country pages may match one of them. Use the page ID or an Ad Library URL to be exact.
+- **Exact page names every time.** A name or page URL is matched through the Ad Library's own page search to the verified page that carries the name; a brand with several country pages may match one of them, and a brand whose page is called something else (WW is "WeightWatchers" on Facebook) is not found by the old name. Use the page ID or an Ad Library URL to be exact.
 - **Newest first across everything.** Newest first sorts the ads collected for each search. When an advertiser has more ads than your max, the library decides which ones come first; raise the max to cover them all.
 - **Very large runs from one IP.** In our test Meta started answering every search with 0 ads after about 1,400 quick requests from one IP, for at least 35 minutes. The actor stops with a clear error when that happens (never a silent 0); a proxy lets it switch IP.
 - **Format changes.** Meta can rename its internal queries; searches would then fail with an error until we update.

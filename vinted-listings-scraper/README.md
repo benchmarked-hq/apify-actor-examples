@@ -4,7 +4,7 @@
 
 Vinted listings from 23 country sites with price, total with buyer protection, brand, size, condition, photo and favourites, for resellers, price trackers and market researchers: $0.80 per 1,000 listings, against $1.50 plus a start fee for the most used alternative, with no start fee.
 
-[![Vinted Scraper: New Listings & Price Drops (23 Countries): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-vinted.png?signature=2BarWbN3ENcv2t9Fj2ca&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![Vinted Scraper: New Listings & Price Drops (23 Countries): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-vinted.png?signature=2BarWbN3ENcv2t9Fj2ca&v=3)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/vinted-listings-scraper](https://apify.com/benchmarked/vinted-listings-scraper)**
 

@@ -4,7 +4,7 @@
 
 Apple App Store reviews for any app and country, with stars, date, app version, helpful votes and the developer's reply, for app teams, researchers and agencies: $0.08 per 1,000 reviews, against $0.10 for the most used alternative, with no start fee. It reads the same review list as the App Store website, so it is not stuck at the 500 reviews of Apple's RSS feed.
 
-[![App Store Reviews Scraper & New Review Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-app-store.png?signature=1er42Rq6PyeplKtNEhlrz&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![App Store Reviews Scraper & New Review Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-app-store.png?signature=1er42Rq6PyeplKtNEhlrz&v=3)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/app-store-reviews-scraper](https://apify.com/benchmarked/app-store-reviews-scraper)**
 
@@ -50,9 +50,9 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "developer": "Meta Platforms, Inc.",
   "developerId": 284882218,
   "rating": 4.53,
-  "ratingsCount": 29648993,
+  "ratingsCount": 29693315,
   "ratingCurrentVersion": 4.53,
-  "ratingsCountCurrentVersion": 29648993,
+  "ratingsCountCurrentVersion": 29693315,
   "price": 0,
   "currency": "USD",
   "formattedPrice": "Free",
@@ -60,11 +60,11 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "genres": [
     "Social Networking"
   ],
-  "version": "590.0.0",
-  "currentVersionReleaseDate": "2026-12-08T10:58:08Z",
+  "version": "590.1.0",
+  "currentVersionReleaseDate": "2026-12-10T21:26:11Z",
   "releaseNotes": "Our teams have solved many crashes, fixed issues you’ve reported and made the app faster.",
   "releaseDate": "2019-02-05T08:00:00Z",
-  "sizeBytes": 578618368,
+  "sizeBytes": 578651136,
   "sizeMb": 551.8,
   "minimumOsVersion": "15.1",
   "contentRating": "12+",
@@ -74,7 +74,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "CS"
   ],
   "sellerUrl": "http://www.facebook.com/mobile",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/07/92/43/0792432c-3d10-31d5-74cb-ca08d49b001f/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/d8/26/83d8260a-7349-bcca-6980-52a13154f51d/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
   "url": "https://apps.apple.com/us/app/facebook/id284882215",
   "description": "Where real people propel your curiosity. Whether you’re thrifting gear, showing reels to that group who gets it, or sharing laughs over fun images reimagined by AI, Facebook helps you make things happen like no other social network.\n\nExplor…",
   "developerUrl": "https://apps.apple.com/us/developer/meta-platforms-inc/id284882218",
@@ -95,11 +95,11 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   ],
   "supportedDevicesCount": 132,
   "ratingHistogram": {
-    "1": 2019730,
-    "2": 449624,
-    "3": 1063539,
-    "4": 2424079,
-    "5": 23710870
+    "1": 2020954,
+    "2": 449908,
+    "3": 1064284,
+    "4": 2426184,
+    "5": 23731985
   },
   "hasInAppPurchases": true,
   "subtitle": "Connection starts here",

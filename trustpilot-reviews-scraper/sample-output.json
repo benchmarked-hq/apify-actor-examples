@@ -8,15 +8,15 @@
     "websiteUrl": "https://apify.com",
     "trustScore": 4.8,
     "stars": 5,
-    "totalReviews": 910,
-    "reviewsLast12Months": 580,
+    "totalReviews": 912,
+    "reviewsLast12Months": 582,
     "ratingDistribution": {
-      "total": 910,
+      "total": 912,
       "one": 18,
       "two": 4,
       "three": 4,
-      "four": 73,
-      "five": 811
+      "four": 74,
+      "five": 812
     },
     "categories": [
       "Software Company",
@@ -31,7 +31,7 @@
     "negativeReviewsWithReplyCount": 0,
     "reviewLanguages": {
       "de": 4,
-      "en": 841,
+      "en": 843,
       "es": 13,
       "fr": 18,
       "id": 2,
@@ -63,20 +63,20 @@
     "zipCode": "110 00",
     "country": "CZ",
     "profileImageUrl": "<hidden in this sample>",
-    "scrapedAt": "2026-12-11T05:33:14.624Z"
+    "scrapedAt": "2026-12-12T05:33:23.357Z"
   },
   {
     "type": "review",
     "companyDomain": "apify.com",
     "companyName": "Apify",
-    "reviewId": "6b1ae7c0a77c1d2a71ea1ff2",
-    "reviewUrl": "https://www.trustpilot.com/reviews/6b1ae7c0a77c1d2a71ea1ff2",
+    "reviewId": "6b1c1bb22df0b3005af3c312",
+    "reviewUrl": "https://www.trustpilot.com/reviews/6b1c1bb22df0b3005af3c312",
     "rating": 5,
-    "title": "Works like a charm",
-    "text": "Works like a charm, get's shit done. I don't know what else to say, I don't need anything more from the service than what it provides.",
+    "title": "Reliable platform for web scraping and automation",
+    "text": "Apify has been very reliable for automating web scraping and data extraction workflows. The ready-made Actors in the store save a lot of setup time, and the documentation and API integrations make it straightforward to export clean datasets…",
     "language": "en",
-    "publishedDate": "2026-12-10T19:56:16.000Z",
-    "experiencedDate": "2026-12-10T00:00:00.000Z",
+    "publishedDate": "2026-12-11T17:50:10.000Z",
+    "experiencedDate": "2026-12-11T00:00:00.000Z",
     "updatedDate": null,
     "isVerified": false,
     "verificationLevel": "invited",
@@ -93,6 +93,6 @@
     "authorImageUrl": "<hidden in this sample>",
     "companyReply": null,
     "companyReplyDate": null,
-    "scrapedAt": "2026-12-11T05:33:14.739Z"
+    "scrapedAt": "2026-12-12T05:33:23.488Z"
   }
 ]

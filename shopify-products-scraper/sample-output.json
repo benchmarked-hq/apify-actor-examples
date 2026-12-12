@@ -3,20 +3,20 @@
     "type": "product",
     "storeDomain": "www.allbirds.com",
     "storeName": "Allbirds",
-    "productId": 7215641886800,
-    "title": "Women's Wool Cruiser Slip On - Shadow Blue (Natural White Sole)",
-    "handle": "womens-wool-cruiser-slip-on-shadow-blue-natural-white-sole",
-    "url": "https://www.allbirds.com/products/womens-wool-cruiser-slip-on-shadow-blue-natural-white-sole",
+    "productId": 7248903897168,
+    "title": "Men's Varsity Jersey - Light Grey/Verdant Green (Blizzard Sole)",
+    "handle": "mens-varsity-jersey-light-grey-verdant-green",
+    "url": "https://www.allbirds.com/products/mens-varsity-jersey-light-grey-verdant-green",
     "vendor": "Allbirds",
-    "productType": "",
+    "productType": "Shoes",
     "tags": [
-      "11/3/26 DROP",
-      "allbirds::cfId => color-dd0e00d14c17942113a253481d6733fb",
-      "allbirds::hue => blue"
+      "01/27 RESTOCK",
+      "allbirds::carbon-score => undefined",
+      "allbirds::cfId => color-dba47f8b3dbc98c888083144f16d0d47"
     ],
-    "price": 110,
-    "priceMin": 110,
-    "priceMax": 110,
+    "price": 130,
+    "priceMin": 130,
+    "priceMax": 130,
     "compareAtPrice": null,
     "onSale": false,
     "discountPercent": null,
@@ -30,113 +30,113 @@
       {
         "name": "Size",
         "values": [
-          "5",
-          "5.5",
-          "6"
+          "8",
+          "8.5",
+          "9"
         ]
       }
     ],
     "variants": [
       {
-        "variantId": 41315647750224,
-        "title": "5",
-        "sku": "A12912W050",
+        "variantId": 41428720353360,
+        "title": "8",
+        "sku": "A12551M080",
         "barcode": null,
-        "price": 110,
+        "price": 130,
         "compareAtPrice": null,
         "available": false,
         "inventoryQuantity": null,
-        "option1": "5",
+        "option1": "8",
         "option2": null,
         "option3": null,
-        "grams": 1000,
+        "grams": 978,
         "requiresShipping": true,
         "taxable": true,
         "position": 1,
         "imageUrl": null,
-        "variantUrl": "https://www.allbirds.com/products/womens-wool-cruiser-slip-on-shadow-blue-natural-white-sole?variant=41315647750224",
-        "updatedAt": "2026-12-10T21:36:36-08:00"
+        "variantUrl": "https://www.allbirds.com/products/mens-varsity-jersey-light-grey-verdant-green?variant=41428720353360",
+        "updatedAt": "2026-12-11T21:36:31-08:00"
       },
       {
-        "variantId": 41315647782992,
-        "title": "5.5",
-        "sku": "A12912W055",
+        "variantId": 41428720386128,
+        "title": "8.5",
+        "sku": "A12551M085",
         "barcode": null,
-        "price": 110,
+        "price": 130,
         "compareAtPrice": null,
         "available": false,
         "inventoryQuantity": null,
-        "option1": "5.5",
+        "option1": "8.5",
         "option2": null,
         "option3": null,
-        "grams": 1000,
+        "grams": 992,
         "requiresShipping": true,
         "taxable": true,
         "position": 2,
         "imageUrl": null,
-        "variantUrl": "https://www.allbirds.com/products/womens-wool-cruiser-slip-on-shadow-blue-natural-white-sole?variant=41315647782992",
-        "updatedAt": "2026-12-10T21:36:36-08:00"
+        "variantUrl": "https://www.allbirds.com/products/mens-varsity-jersey-light-grey-verdant-green?variant=41428720386128",
+        "updatedAt": "2026-12-11T21:36:31-08:00"
       },
       {
-        "variantId": 41315647815760,
-        "title": "6",
-        "sku": "A12912W060",
+        "variantId": 41428720418896,
+        "title": "9",
+        "sku": "A12551M090",
         "barcode": null,
-        "price": 110,
+        "price": 130,
         "compareAtPrice": null,
         "available": false,
         "inventoryQuantity": null,
-        "option1": "6",
+        "option1": "9",
         "option2": null,
         "option3": null,
-        "grams": 1000,
+        "grams": 1004,
         "requiresShipping": true,
         "taxable": true,
         "position": 3,
         "imageUrl": null,
-        "variantUrl": "https://www.allbirds.com/products/womens-wool-cruiser-slip-on-shadow-blue-natural-white-sole?variant=41315647815760",
-        "updatedAt": "2026-12-10T21:36:36-08:00"
+        "variantUrl": "https://www.allbirds.com/products/mens-varsity-jersey-light-grey-verdant-green?variant=41428720418896",
+        "updatedAt": "2026-12-11T21:36:31-08:00"
       }
     ],
-    "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12912W-SHADOWBLUE_SIDE_TRANSPARENT.png?v=1793752289",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12551_26Q1_Mens-Varsity-Jersey-Light-Grey-Verdant-Green-Blizzard-Sole_PDP_LEFT.png?v=1774545287",
     "images": [
-      "https://cdn.shopify.com/s/files/1/1104/4168/files/A12912W-SHADOWBLUE_SIDE_TRANSPARENT.png?v=1793752289",
-      "https://cdn.shopify.com/s/files/1/1104/4168/files/A12912W-SHADOWBLUE_HEEL_TRANSPARENT.png?v=1793752289",
-      "https://cdn.shopify.com/s/files/1/1104/4168/files/A12912W-SHADOWBLUE_TOP_TRANSPARENT.png?v=1793752290"
+      "https://cdn.shopify.com/s/files/1/1104/4168/files/A12551_26Q1_Mens-Varsity-Jersey-Light-Grey-Verdant-Green-Blizzard-Sole_PDP_LEFT.png?v=1774545287",
+      "https://cdn.shopify.com/s/files/1/1104/4168/files/A12551_26Q1_Mens-Varsity-Jersey-Light-Grey-Verdant-Green-Blizzard-Sole_PDP_BACK.png?v=1774545286",
+      "https://cdn.shopify.com/s/files/1/1104/4168/files/A12551_26Q1_Mens-Varsity-Jersey-Light-Grey-Verdant-Green-Blizzard-Sole_PDP_TD.png?v=1774545287"
     ],
-    "imagesCount": 4,
+    "imagesCount": 5,
     "imagesDetailed": [
       {
-        "src": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12912W-SHADOWBLUE_SIDE_TRANSPARENT.png?v=1793752289",
-        "width": 2000,
-        "height": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12551_26Q1_Mens-Varsity-Jersey-Light-Grey-Verdant-Green-Blizzard-Sole_PDP_LEFT.png?v=1774545287",
+        "width": 4000,
+        "height": 4000,
         "position": 1,
         "variantIds": []
       },
       {
-        "src": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12912W-SHADOWBLUE_HEEL_TRANSPARENT.png?v=1793752289",
-        "width": 2000,
-        "height": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12551_26Q1_Mens-Varsity-Jersey-Light-Grey-Verdant-Green-Blizzard-Sole_PDP_BACK.png?v=1774545286",
+        "width": 4000,
+        "height": 4000,
         "position": 2,
         "variantIds": []
       },
       {
-        "src": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12912W-SHADOWBLUE_TOP_TRANSPARENT.png?v=1793752290",
-        "width": 2000,
-        "height": 2000,
+        "src": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12551_26Q1_Mens-Varsity-Jersey-Light-Grey-Verdant-Green-Blizzard-Sole_PDP_TD.png?v=1774545287",
+        "width": 4000,
+        "height": 4000,
         "position": 3,
         "variantIds": []
       }
     ],
-    "description": "Inspired by our Wool Lounger, but reimagined through the lens of the Cruiser, this modern update to the classic slip on features an ultra comfy Merino wool and recycled nylon blend upper. Its easy style and all-day wearability make  this a…",
-    "createdAt": "2025-08-29T13:25:37-07:00",
-    "publishedAt": "2026-12-09T09:07:32-08:00",
-    "updatedAt": "2026-12-10T21:36:36-08:00",
+    "description": "",
+    "createdAt": "2025-11-20T19:47:42-08:00",
+    "publishedAt": "2026-12-04T10:30:26-08:00",
+    "updatedAt": "2026-12-11T21:36:31-08:00",
     "collection": null,
     "storeUrl": "https://www.allbirds.com",
     "source": "products.json",
     "inputUrl": "https://www.allbirds.com",
-    "scrapedAt": "2026-12-11T05:36:36.388Z"
+    "scrapedAt": "2026-12-12T05:36:31.633Z"
   },
   {
     "type": "store",
@@ -150,8 +150,8 @@
     "province": "California",
     "city": "Beverly Hills",
     "description": "The world’s most comfortable shoes, made with natural materials like merino wool, eucalyptus tree fiber, and sugar cane, Allbirds has created the comfiest shoes on the planet.",
-    "productsPublished": 313,
-    "collectionsPublished": 1354,
+    "productsPublished": 309,
+    "collectionsPublished": 1356,
     "shipsToCountries": [
       "AT",
       "AU",
@@ -159,6 +159,6 @@
     ],
     "productsSaved": 5,
     "inputUrl": "https://www.allbirds.com",
-    "scrapedAt": "2026-12-11T05:36:36.526Z"
+    "scrapedAt": "2026-12-12T05:36:31.727Z"
   }
 ]

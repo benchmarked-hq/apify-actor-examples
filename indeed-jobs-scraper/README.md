@@ -4,7 +4,7 @@
 
 Indeed jobs from 58 country sites with salary min/max, company rating, job type, remote flag and full description, for recruiters, job boards and salary analysts: $0.08 per 1,000 jobs ($0.05 on Gold), against $0.10 plus a start fee for the most used alternative, with no start fee.
 
-[![Indeed Jobs Scraper: New Jobs Only + Salary Stats: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-indeed.png?signature=m4txxkVzzSIE85Sorpf5&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![Indeed Jobs Scraper: New Jobs Only + Salary Stats: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-indeed.png?signature=m4txxkVzzSIE85Sorpf5&v=3)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/indeed-jobs-scraper](https://apify.com/benchmarked/indeed-jobs-scraper)**
 
@@ -40,72 +40,70 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "jobKey": "79368088ee22d65d",
-  "title": "Software Engineer",
-  "company": "AK Tech Pvt Ltd",
-  "companyRating": 1,
-  "companyReviewCount": 1,
-  "companyUrl": "https://www.indeed.com/cmp/Ak-Tech-Pvt-Ltd",
+  "jobKey": "cf146a5da3b4ea1f",
+  "title": "Software Engineer 1",
+  "company": "Intuit",
+  "companyRating": 4.1,
+  "companyReviewCount": 2513,
+  "companyUrl": "https://www.indeed.com/cmp/Intuit",
   "companyIndustry": null,
-  "companySize": null,
-  "companyRevenue": null,
-  "companyWebsite": null,
-  "companyLogo": null,
-  "location": "New York County, NY",
-  "city": null,
+  "companySize": "10,000+",
+  "companyRevenue": "more than $10B (USD)",
+  "companyWebsite": "http://www.intuit.com/careers/glassdoor",
+  "companyLogo": "https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/5388bed6b12abd3ccb0f931de42cb205",
+  "location": "New York, NY 10003",
+  "city": "New York",
   "region": "NY",
-  "postalCode": null,
+  "postalCode": "10003",
   "countryCode": "US",
-  "latitude": 40.78343,
-  "longitude": -73.96625,
-  "salaryText": "USD 160,000 - 230,000 per year",
-  "salaryMin": 160000,
-  "salaryMax": 230000,
+  "latitude": 40.729885,
+  "longitude": -73.99023,
+  "salaryText": "USD 55.50 - 78 per hour",
+  "salaryMin": 55.5,
+  "salaryMax": 78,
   "salaryCurrency": "USD",
-  "salaryPeriod": "year",
+  "salaryPeriod": "hour",
   "salaryIsEstimate": false,
-  "salaryYearlyMin": 160000,
-  "jobTypes": [
-    "Full-time"
-  ],
+  "salaryYearlyMin": 115440,
+  "jobTypes": [],
   "remote": false,
-  "postedAt": "2026-12-10T19:15:00Z",
-  "firstPublishedAt": "2026-12-10T19:15:00Z",
-  "snippet": "*Software Engineer* *Confidential Hiring Opportunity | Full-Time | On-Site* *Position Overview* We are seeking a talented and motivated *Software Engineer* to join an innovative technology team. The ideal candidate will have strong programm…",
+  "postedAt": "2026-10-16T19:13:13Z",
+  "firstPublishedAt": "2026-10-16T05:00:00Z",
+  "snippet": "Overview This role is for engineers at the start of their careers who are eager to learn, grow, and make an immediate impact. It’s a general posting, so we’ll get to know your skills, interests, and career goals and align you with a team wh…",
   "attributes": [
-    "Performance tuning",
-    "Software engineering",
-    "Teamwork"
+    "Agile product development",
+    "Responsive design",
+    "Software engineering"
   ],
   "occupations": [
     "Software Development Occupations",
     "Technology Occupations",
     "Software Development & Architecture Occupations"
   ],
-  "url": "https://www.indeed.com/viewjob?jk=79368088ee22d65d",
-  "applyUrl": "http://www.indeed.com/job/software-engineer-79368088ee22d65d",
+  "url": "https://www.indeed.com/viewjob?jk=cf146a5da3b4ea1f",
+  "applyUrl": "https://dsp.prng.co/toDa_Db",
   "searchKeywords": "software engineer",
   "searchLocation": "New York, NY",
   "searchCountry": "us",
-  "workSetting": "on-site",
+  "workSetting": null,
   "hybrid": false,
   "experienceLevel": "Mid-level",
   "benefits": [],
-  "easyApply": true,
+  "easyApply": false,
   "urgentlyHiring": false,
   "highVolumeHiring": false,
   "expired": false,
   "expiresAt": null,
-  "postedAtTimestamp": 1796930100213,
+  "postedAtTimestamp": 1792177993322,
   "normalizedTitle": "software engineer",
   "language": "en",
-  "jobSource": "Indeed",
+  "jobSource": "Intuit",
   "countryName": "United States",
-  "streetAddress": null,
-  "companyId": "9de67fb636f01d6c",
-  "companyDescription": null,
-  "companyCeo": null,
-  "companyHeadquarters": null
+  "streetAddress": "51 Astor Pl FL 3",
+  "companyId": "dd1f4f40a8b6c439",
+  "companyDescription": "Intuit is the global financial technology platform that powers prosperity for the people and communities we serve with TurboTax, Credit Karma, QuickBooks, and Mailchimp.",
+  "companyCeo": "Sasan Goodarzi",
+  "companyHeadquarters": "Mountain View, CA"
 }
 ```
 

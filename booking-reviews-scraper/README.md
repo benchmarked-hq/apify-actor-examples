@@ -4,7 +4,7 @@
 
 Booking.com hotel reviews with score, liked and disliked text, guest country, traveler type, room, stay dates and the hotel's reply, for hotel managers, revenue teams and researchers: $1.00 per 1,000 reviews, against $2.00 for the most used alternative, with no start fee.
 
-[![Booking.com Reviews Scraper & New Review Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-booking-reviews.png?signature=z9kCIRbSLiqTG7Vt4DlN&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![Booking.com Reviews Scraper & New Review Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-booking-reviews.png?signature=z9kCIRbSLiqTG7Vt4DlN&v=3)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/booking-reviews-scraper](https://apify.com/benchmarked/booking-reviews-scraper)**
 
@@ -67,7 +67,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "stayStatus": "stayed",
   "photoCount": 0,
   "hotelScore": 9.39,
-  "hotelReviewCount": 1379,
+  "hotelReviewCount": 1377,
   "hotelScoreStaff": 9.67,
   "hotelScoreFacilities": 9.55,
   "hotelScoreCleanliness": 9.74,

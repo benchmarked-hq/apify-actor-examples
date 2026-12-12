@@ -4,7 +4,7 @@
 
 Chrome Web Store extensions by keyword, category or URL, with full details on every row: users, rating, version, last update, developer email, permissions and optional latest reviews, for developers, product teams and market researchers: $0.80 per 1,000 extensions, against $1.20 for the most used alternative, with no start fee.
 
-[![Chrome Web Store Scraper: Extensions, Reviews, Changes: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-chrome-web-store.png?signature=sQsx8XSk2xP5xPnmKRhl&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![Chrome Web Store Scraper: Extensions, Reviews, Changes: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-chrome-web-store.png?signature=sQsx8XSk2xP5xPnmKRhl&v=3)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/chrome-web-store-scraper](https://apify.com/benchmarked/chrome-web-store-scraper)**
 
@@ -45,7 +45,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "url": "https://chromewebstore.google.com/detail/pdf-editor-for-chrome-edit-fill-sign-pri/gphandlahdpffmccakmbngmbjnjiiahp",
   "users": 200000,
   "rating": 1.46,
-  "ratingCount": 802,
+  "ratingCount": 804,
   "shortDescription": "Edit, e-sign, print or fax PDFs directly from search engine results and webpages with the pdfFiller extension.",
   "website": "http://pdffiller.com/",
   "establishedPublisher": true,
@@ -106,7 +106,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "danljjhmjagcpepjgboijniakfmkmbjp"
   ],
   "source": "search: pdf editor",
-  "scrapedAt": "2026-12-11T05:40:45Z"
+  "scrapedAt": "2026-12-12T05:40:43Z"
 }
 ```
 

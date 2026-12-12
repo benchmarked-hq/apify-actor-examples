@@ -13,7 +13,7 @@
     ],
     "postalCode": null,
     "postedAt": "2026-12-03T10:03:10.497Z",
-    "postedAgo": "7 days ago",
+    "postedAgo": "8 days ago",
     "validUntil": "2026-12-18T09:22:55.953Z",
     "salaryText": null,
     "salaryMin": null,
@@ -47,7 +47,7 @@
     "searchKeyword": "python",
     "searchLocation": "Berlin",
     "searchUrl": "https://www.stepstone.de/jobs/python/in-berlin?radius=30",
-    "scrapedAt": "2026-12-11T05:37:07.719Z"
+    "scrapedAt": "2026-12-12T05:37:01.654Z"
   },
   {
     "jobId": "14858333",
@@ -65,7 +65,7 @@
     ],
     "postalCode": null,
     "postedAt": "2026-12-09T11:36:40.6Z",
-    "postedAgo": "1 day ago",
+    "postedAgo": "2 days ago",
     "validUntil": "2027-01-08T11:36:40.6Z",
     "salaryText": null,
     "salaryMin": null,
@@ -99,6 +99,6 @@
     "searchKeyword": "python",
     "searchLocation": "Berlin",
     "searchUrl": "https://www.stepstone.de/jobs/python/in-berlin?radius=30",
-    "scrapedAt": "2026-12-11T05:37:07.720Z"
+    "scrapedAt": "2026-12-12T05:37:01.654Z"
   }
 ]

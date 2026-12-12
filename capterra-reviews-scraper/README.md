@@ -4,7 +4,7 @@
 
 Capterra software reviews with rating, sub-ratings, pros, cons, full text, date, reviewer job title, country, industry, company size, review source and "switched from", for product marketers, SaaS founders and sales teams: $0.70 per 1,000 reviews, against $1.99 for the most used alternative, with no start fee.
 
-[![Capterra Reviews Scraper & New Review Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-g2-capterra.png?signature=1aDi14pjVFUH3LFpcin4c&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![Capterra Reviews Scraper & New Review Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-g2-capterra.png?signature=1aDi14pjVFUH3LFpcin4c&v=3)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/capterra-reviews-scraper](https://apify.com/benchmarked/capterra-reviews-scraper)**
 
@@ -92,7 +92,7 @@ Worked example: 1,000 reviews from 10 products on the Free plan cost $0.70 + $0.
 - **No G2.** g2.com blocked every route (3 Dec; again 4 Dec: 0 of 32 review page tries). G2 URLs come back as free error rows.
 - Name search: "Zoom" gives a small product named "ZooM", because Capterra's search does not list Zoom Workplace. Check `matchedProductName`; use the URL when it matters.
 - No vendor replies or helpful-vote counts: the Capterra pages we can reach do not show them.
-- Capterra blocks some requests. Each page is retried up to 20 times on new IPs and other Capterra country sites, and a blocked product once more at the end of the run.
+- Capterra shows a security check to a few requests (8 of 608 in the 12 Dec test). Each page is retried up to 8 times on a new IP and another Capterra country site, and a blocked product once more at the end of the run.
 - Capterra's "newest" order follows publishing; the written date can be up to 22 days off. We sort each product's rows by written date.
 - Each extra star value, company size or country is one more pass over the pages. Country comes from the reviewer's role; 8% state none.
 

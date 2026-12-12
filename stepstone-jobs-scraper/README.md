@@ -4,7 +4,7 @@
 
 Job listings from StepStone Germany, Austria, Belgium and the Netherlands (title, company, location, dates, home office, labels and, on request, the full description with contacts and coordinates), for recruiters, sales teams and labour-market analysts: $0.30 per 1,000 jobs, against $0.40 plus a $0.001 start fee for the most used alternative, with no start fee.
 
-[![StepStone Jobs Scraper & New Jobs Monitor (DE, AT, BE, NL): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-stepstone.png?signature=yEBYoL0TYqG4GJRqjaJ5&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![StepStone Jobs Scraper & New Jobs Monitor (DE, AT, BE, NL): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-stepstone.png?signature=yEBYoL0TYqG4GJRqjaJ5&v=4)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/stepstone-jobs-scraper](https://apify.com/benchmarked/stepstone-jobs-scraper)**
 
@@ -53,7 +53,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   ],
   "postalCode": null,
   "postedAt": "2026-12-03T10:03:10.497Z",
-  "postedAgo": "7 days ago",
+  "postedAgo": "8 days ago",
   "validUntil": "2026-12-18T09:22:55.953Z",
   "salaryText": null,
   "salaryMin": null,
@@ -87,7 +87,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "searchKeyword": "python",
   "searchLocation": "Berlin",
   "searchUrl": "https://www.stepstone.de/jobs/python/in-berlin?radius=30",
-  "scrapedAt": "2026-12-11T05:37:07.719Z"
+  "scrapedAt": "2026-12-12T05:37:01.654Z"
 }
 ```
 

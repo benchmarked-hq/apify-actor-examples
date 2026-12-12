@@ -4,7 +4,7 @@
 
 Paste a list of websites and get one row per site with its emails, phones, social profiles, contact page and address, for sales teams, agencies and researchers: $1.50 per 1,000 sites where contacts are found, against $2.00 per 1,000 pages for the most used alternative, which charges per page. Failed sites and sites with nothing found are free, with no start fee.
 
-[![Website Contact Details Scraper: Emails, Phones, Socials: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-contact-details.png?signature=1jRZ49sO69DC5QZBTmu7c&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![Website Contact Details Scraper: Emails, Phones, Socials: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-contact-details.png?signature=1jRZ49sO69DC5QZBTmu7c&v=3)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/website-contact-details-scraper](https://apify.com/benchmarked/website-contact-details-scraper)**
 
@@ -96,7 +96,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "privacy@37signals.com": "https://37signals.com/policies/privacy"
   },
   "pagesCrawled": 6,
-  "crawlSeconds": 0.7,
+  "crawlSeconds": 1,
   "error": null
 }
 ```

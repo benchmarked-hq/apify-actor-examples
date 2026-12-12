@@ -47,15 +47,15 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "cabinClass": "economy",
   "rank": 1,
   "bestFlight": true,
-  "price": 310,
+  "price": 315,
   "airlines": [
     "Virgin Atlantic"
   ],
   "flightNumbers": [
     "VS26"
   ],
-  "departure": "2027-01-10T08:00",
-  "arrival": "2027-01-10T20:10",
+  "departure": "2027-01-11T08:00",
+  "arrival": "2027-01-11T20:10",
   "from": "JFK",
   "to": "LHR",
   "arrivalDayOffset": 0,
@@ -72,8 +72,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "fromName": "John F. Kennedy International Airport",
       "to": "LHR",
       "toName": "Heathrow Airport",
-      "departure": "2027-01-10T08:00",
-      "arrival": "2027-01-10T20:10",
+      "departure": "2027-01-11T08:00",
+      "arrival": "2027-01-11T20:10",
       "durationMinutes": 430,
       "airlineCode": "VS",
       "flightNumber": "VS26",
@@ -100,8 +100,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "fromName": "John F. Kennedy International Airport",
       "to": "LHR",
       "toName": "Heathrow Airport",
-      "departure": "2027-01-10T08:00",
-      "arrival": "2027-01-10T20:10",
+      "departure": "2027-01-11T08:00",
+      "arrival": "2027-01-11T20:10",
       "durationMinutes": 430,
       "airlineCode": "VS",
       "flightNumber": "VS26",
@@ -120,14 +120,14 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "priceLevel": "typical",
   "typicalPriceLow": 205,
   "typicalPriceHigh": 315,
-  "bookingUrl": "https://www.google.com/travel/flights/booking?tfs=CBwQAho-EgoyMDI3LTAxLTEwIh4KA0pGSxIKMjAyNy0wMS0xMBoDTEhSKgJWUzICMjZqBwgBEgNKRktyBwgBEgNMSFJAAUgBcAGCAQsI____________AZgBAg&hl=en&curr=USD",
-  "googleFlightsUrl": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTEwagcIARIDSkZLcgcIARIDTEhSQAFIAXABmAEC&hl=en&gl=US&curr=USD",
-  "departureDate": "2027-01-10",
+  "bookingUrl": "https://www.google.com/travel/flights/booking?tfs=CBwQAho-EgoyMDI3LTAxLTExIh4KA0pGSxIKMjAyNy0wMS0xMRoDTEhSKgJWUzICMjZqBwgBEgNKRktyBwgBEgNMSFJAAUgBcAGCAQsI____________AZgBAg&hl=en&curr=USD",
+  "googleFlightsUrl": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDSkZLcgcIARIDTEhSQAFIAXABmAEC&hl=en&gl=US&curr=USD",
+  "departureDate": "2027-01-11",
   "returnDate": null,
   "search": {
     "origin": "JFK",
     "destination": "LHR",
-    "departureDate": "2027-01-10",
+    "departureDate": "2027-01-11",
     "returnDate": null,
     "tripType": "one_way",
     "cabinClass": "economy",
@@ -138,7 +138,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "stopsFilter": "any"
   },
   "searchIndex": 0,
-  "scrapedAt": "2026-12-11T05:38:15.678200Z"
+  "scrapedAt": "2026-12-12T05:38:08.085201Z"
 }
 ```
 

@@ -4,7 +4,7 @@
 
 Amazon Best Sellers and New Releases top-100 lists, with every subcategory if you want them (rank, ASIN, title, price, rating, ratings count, image, category path) and an optional rank tracker, for product researchers and sellers: $0.80 per 1,000 products, against $5.90 for the most used alternative, with no start fee.
 
-[![Amazon Best Sellers Scraper & Rank Tracker: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-amazon-bestsellers.png?signature=1tWDRIFYC7u6e8YnL27nz&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![Amazon Best Sellers Scraper & Rank Tracker: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-amazon-bestsellers.png?signature=1tWDRIFYC7u6e8YnL27nz&v=4)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/amazon-bestsellers-scraper](https://apify.com/benchmarked/amazon-bestsellers-scraper)**
 
@@ -48,7 +48,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "currency": "USD",
   "offersCount": null,
   "rating": 4.4,
-  "ratingsCount": 282580,
+  "ratingsCount": 282602,
   "image": "https://images-na.ssl-images-amazon.com/images/I/31YHGbJsldL.png",
   "url": "https://www.amazon.com/dp/B08JHCVHTY",
   "listType": "bestsellers",
@@ -62,7 +62,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "categoryUrl": "https://www.amazon.com/gp/bestsellers/electronics",
   "marketplace": "amazon.com",
   "input": "Electronics",
-  "scrapedAt": "2026-12-11T05:39:48+00:00"
+  "scrapedAt": "2026-12-12T05:39:29+00:00"
 }
 ```
 

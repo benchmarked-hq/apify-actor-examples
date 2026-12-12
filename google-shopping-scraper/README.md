@@ -4,7 +4,7 @@
 
 Google Shopping products for any search and country, with price, old price, seller, rating, reviews, delivery, brand and image, for repricing teams, shops and market researchers: $1.50 per 1,000 products plus $0.006 per results page (about $1.62 per 1,000 at 100 products per query), against $3.50 for the most used alternative, with no start fee.
 
-[![Google Shopping Scraper & Price Tracker: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-google-shopping.png?signature=vnHGKbcdLQqDPAqzkb8h&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![Google Shopping Scraper & Price Tracker: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-google-shopping.png?signature=vnHGKbcdLQqDPAqzkb8h&v=3)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/google-shopping-scraper](https://apify.com/benchmarked/google-shopping-scraper)**
 
@@ -52,10 +52,10 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "moreSellers": true,
   "rating": 4.2,
   "reviews": 78,
-  "delivery": "Free delivery by Sun",
+  "delivery": "Free delivery by Mon",
   "freeDelivery": true,
   "freeDeliveryMinimum": null,
-  "returns": null,
+  "returns": "Returns until 01/15",
   "badges": [
     "12% OFF"
   ],
@@ -70,7 +70,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "productUrl": "https://www.google.com/search?ibp=oshop&q=Beats+Solo+Buds+True+Wireless+Earbuds&prds=catalogid:13779134234928508851,gpcid:549048356659243400,headlineOfferDocid:10917583021213266035,productDocid:15343015041157131791,pvt:hg,pvo:3,rds:PC_46507…",
   "country": "us",
   "language": "en",
-  "scrapedAt": "2026-12-11T05:40:27Z"
+  "scrapedAt": "2026-12-12T05:40:09Z"
 }
 ```
 

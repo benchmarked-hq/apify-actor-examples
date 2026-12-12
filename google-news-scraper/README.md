@@ -4,7 +4,7 @@
 
 Google News articles by keyword, topic or publisher, in any language and country, each with the publisher's real article URL, for PR teams, analysts and news monitors: $1.50 per 1,000 articles, against $4.00 for the most used alternative, with no start fee.
 
-[![Google News Scraper & News Monitor (Real Article URLs): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-google-news.png?signature=1kdZE9THZXv5PUDJUvKZT&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![Google News Scraper & News Monitor (Real Article URLs): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-google-news.png?signature=1kdZE9THZXv5PUDJUvKZT&v=3)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/google-news-scraper](https://apify.com/benchmarked/google-news-scraper)**
 
@@ -43,20 +43,20 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "input": "artificial intelligence",
   "inputType": "query",
   "position": 1,
-  "title": "Haverhill School Survey Finds Students Not Fans of Artificial Intelligence",
-  "publisher": "WHAV",
-  "publisherUrl": "https://whav.net",
-  "publishedAt": "2026-12-11T04:30:58Z",
-  "url": "https://whav.net/2026/12/10/haverhill-school-survey-finds-students-not-fans-of-artificial-intelligence/",
+  "title": "C3.ai vs. UiPath: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
+  "publisher": "Nasdaq",
+  "publisherUrl": "https://www.nasdaq.com",
+  "publishedAt": "2026-12-12T00:29:00Z",
+  "url": "https://www.nasdaq.com/articles/c3ai-vs-uipath-which-artificial-intelligence-stock-better-buy-2027",
   "urlResolved": true,
-  "googleNewsUrl": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNUzBkRUM3R29iemR0SVljbFNtLWxiUjEzTWhtNDVFdnFiU291VGdPRGlZX05ocldhU3MzbWpkbk9pTmFGVEZSSGs1ZUxLMVRRX1VTVHk4TUhDdHc1OC0yVng1bmpDcG45TmFqdDVvU09STUxxSVhHLVg4dElpLU9zb09sUW04cnRGZUQwSDg1VDVva0N…",
+  "googleNewsUrl": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb2RtTW9xMHdXU3phZTNMbHE1QXQ5TDZLZ2tCTzJGM1JSOW9zVjU3MFpvam1zU1Z5ZlhyLUVvMGdPN0o1VFhDQklUdUZ0ZTM2R3k2M0ZraDA5RnBDOHAxakRxVzBXNFBjOFpIQWIzUDY0UWNBWTBuSHZUY3JMZGt4bUhRelpJX2FULWVpejA4Z1VZRWN…",
   "relatedArticles": [],
-  "articleId": "CBMipgFBVV95cUxNUzBkRUM3R29iemR0SVljbFNtLWxiUjEzTWhtNDVFdnFiU291VGdPRGlZX05ocldhU3MzbWpkbk9pTmFGVEZSSGs1ZUxLMVRRX1VTVHk4TUhDdHc1OC0yVng1bmpDcG45TmFqdDVvU09STUxxSVhHLVg4dElpLU9zb09sUW04cnRGZUQwSDg1VDVva0NZb05RTFd1ZXpJTFZ4MkpLYXN3",
+  "articleId": "CBMinwFBVV95cUxPb2RtTW9xMHdXU3phZTNMbHE1QXQ5TDZLZ2tCTzJGM1JSOW9zVjU3MFpvam1zU1Z5ZlhyLUVvMGdPN0o1VFhDQklUdUZ0ZTM2R3k2M0ZraDA5RnBDOHAxakRxVzBXNFBjOFpIQWIzUDY0UWNBWTBuSHZUY3JMZGt4bUhRelpJX2FULWVpejA4Z1VZRWNvb3A2RElVY2U3Zk0",
   "language": "en-US",
   "country": "US",
-  "scrapedAt": "2026-12-11T05:35:30Z",
-  "publisherDomain": "whav.net",
-  "ageHours": 1.1,
+  "scrapedAt": "2026-12-12T05:35:28Z",
+  "publisherDomain": "nasdaq.com",
+  "ageHours": 5.1,
   "query": "artificial intelligence when:7d"
 }
 ```

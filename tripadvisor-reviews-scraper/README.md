@@ -4,7 +4,7 @@
 
 Tripadvisor reviews for hotels, restaurants and attractions, by place URL or by name + city, for owners, agencies and analysts: $0.49 per 1,000 reviews, against $5.00 for the most used alternative, with no start fee, 44 fields per review, an optional 39-field place row and an only-new mode.
 
-[![Tripadvisor Reviews Scraper & New Review Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-tripadvisor.png?signature=MKZfa4WP0tiAUSPqkBPr&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![Tripadvisor Reviews Scraper & New Review Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-tripadvisor.png?signature=MKZfa4WP0tiAUSPqkBPr&v=3)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/tripadvisor-reviews-scraper](https://apify.com/benchmarked/tripadvisor-reviews-scraper)**
 
@@ -48,9 +48,9 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "rating": 3.5,
   "reviewCount": 15096,
   "reviewsInLanguage": 12857,
-  "ranking": "#419 of 530 hotels in New York City",
-  "rankingPosition": 419,
-  "rankingTotal": 530,
+  "ranking": "#418 of 529 hotels in New York City",
+  "rankingPosition": 418,
+  "rankingTotal": 529,
   "address": "109 East 42nd Street Grand Central Terminal, New York City, NY 10017-8500",
   "city": "New York City",
   "country": "US",
@@ -94,7 +94,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   ],
   "hotelClass": 3,
   "priceMin": 223,
-  "priceMax": 779,
+  "priceMax": 772,
   "priceCurrency": "$",
   "neighborhoods": [
     "Manhattan",

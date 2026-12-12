@@ -4,7 +4,7 @@
 
 SEEK Australia and New Zealand job listings with advertiser, location, classification, work type, salary (text and numbers) and optional full description, for recruiters, job boards and salary researchers: $0.40 per 1,000 jobs, against $2.00 plus a $0.01 start fee for the most used alternative, with no start fee.
 
-[![SEEK Jobs Scraper (AU & NZ): New Jobs + Salary Stats: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-seek.png?signature=18Bq55S5rv116aVGXCryO&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![SEEK Jobs Scraper (AU & NZ): New Jobs + Salary Stats: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-seek.png?signature=18Bq55S5rv116aVGXCryO&v=3)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/seek-jobs-scraper](https://apify.com/benchmarked/seek-jobs-scraper)**
 
@@ -72,8 +72,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "salaryPeriod": "hour",
   "salaryCurrency": "AUD",
   "listingDate": "2026-12-10T22:10:48Z",
-  "listingDateDisplay": "7h ago",
-  "listedAtRelative": "7h ago",
+  "listingDateDisplay": "1d ago",
+  "listedAtRelative": "1d ago",
   "teaser": "Work from home anywhere in Australia! Join a national telehealth team providing clinical assessments, telephone triage and expert healthcare advice.",
   "bulletPoints": [
     "100% Work From Home, Australia-Wide",
@@ -89,7 +89,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "applyUrl": "https://www.seek.com.au/job/96413051/apply",
   "searchKeyword": "nurse",
   "searchLocation": "All Australia",
-  "scrapedAt": "2026-12-11T05:36:21.709Z"
+  "scrapedAt": "2026-12-12T05:36:16.900Z"
 }
 ```
 
