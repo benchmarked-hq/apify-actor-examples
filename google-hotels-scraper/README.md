@@ -40,145 +40,145 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "name": "Nouvel Hotel Eiffel - Paris",
-  "entityId": "ChcIoNnl5o3I--xnGgsvZy8xdGN4ajIzcBAB",
-  "googleHotelId": "9777707536576292766",
-  "featureId": "0x47e6703bb5abfe17:0x67d9ee40dcd96ca0",
-  "latitude": 48.8433655,
-  "longitude": 2.3067457,
+  "name": "Hôtel Notre-Dame Saint Michel",
+  "entityId": "ChcIpprF9JrS0KEnGgsvZy8xdGZ6d3RjNRAB",
+  "googleHotelId": "5652264230842450838",
+  "featureId": "0x47e671e0fb56eb23:0x27434291ae914d26",
+  "latitude": 48.8530575,
+  "longitude": 2.3465363,
   "hotelClass": 3,
   "hotelClassText": "3-star tourist hotel",
-  "rating": 4.1,
-  "reviewsCount": 756,
+  "rating": 4.2,
+  "reviewsCount": 1422,
   "ratingDistribution": {
-    "1": 60,
-    "2": 29,
-    "3": 68,
-    "4": 198,
-    "5": 401
+    "1": 71,
+    "2": 56,
+    "3": 158,
+    "4": 358,
+    "5": 779
   },
-  "checkInTime": "2:30 PM",
-  "checkOutTime": "11:00 AM",
-  "description": "Straightforward hotel offering unassuming rooms with free Wi-Fi, plus a guest lounge.",
-  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLcEGES9sOAcf1EbUeuHWLi_8oVNV_v_Vyf2YdmBxI-fkfrHBC3cLxHZh4eCH2nT8vms0c2Sjr3W2ag-915prg1CAooTyhUy4Kh5-0Nre4TBGwmLK5DDX0-eYn23ygUQLx-SEBuXtLg7pUFT=s150-w92-h150-n-k-no",
+  "checkInTime": "2:00 PM",
+  "checkOutTime": "12:00 PM",
+  "description": "Dramatic rooms with murals in an ornate boutique hotel offering river views & complimentary Wi-Fi.",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeIxl_p0T8nO4uXts266FN2RJznD8QQvvQ_wuVS2DAELH0XYPpGx_0WHhx91z7og1TYS5gAXgXU6IaDsDGztdsLk0byiAsXlwEUH-yr24TsCJ5TGGEAZTeZAp6X4jumN-Ez0ryWig=s150-w92-h150-n-k-no",
   "countryCode": "FR",
-  "address": "5 Rue des Volontaires, 75015 Paris, France",
+  "address": "1 Quai Saint-Michel, 75005 Paris, France",
   "phone": "<hidden in this sample>",
-  "website": "https://www.nouvelhoteleiffelparis.com/",
+  "website": "http://www.hotelnotredameparis.com/",
   "isVacationRental": false,
   "images": [
-    "https://lh3.googleusercontent.com/grass-cs/AABkmLcEGES9sOAcf1EbUeuHWLi_8oVNV_v_Vyf2YdmBxI-fkfrHBC3cLxHZh4eCH2nT8vms0c2Sjr3W2ag-915prg1CAooTyhUy4Kh5-0Nre4TBGwmLK5DDX0-eYn23ygUQLx-SEBuXtLg7pUFT=s287-w287-h192-n-k-no-v1",
-    "https://lh3.googleusercontent.com/grass-cs/AABkmLep67rpNiWCpELBeIVUp85t_WrXDUwvn-WAQnQzDpzzvAFi-JJnm6XjVRrM-yKiEsXBp0bMLMstXDfOA98Ppxif9JohMqe1W69ZOcW5qJaBZagZIJ-YcSEvijO6x2-ldbu5DR_Y1QjrbFBh=s287-w287-h192-n-k-no-v1",
-    "https://lh3.googleusercontent.com/grass-cs/AABkmLchY5YnNRtLwTO76wcTIzdgu6MXXE53XbHdeSUMFE2fp8qonYSNPFlU96UScJkxCFg3azhHgt7ZiX3ZklxdiF1zGDUWU-pS6RTQDY97mT6S6FXhWSSqVENiPU3VtlbWaXjMmpz4Wgy2pxLG=s287-w287-h192-n-k-no-v1"
+    "https://lh3.googleusercontent.com/grass-cs/AABkmLeIxl_p0T8nO4uXts266FN2RJznD8QQvvQ_wuVS2DAELH0XYPpGx_0WHhx91z7og1TYS5gAXgXU6IaDsDGztdsLk0byiAsXlwEUH-yr24TsCJ5TGGEAZTeZAp6X4jumN-Ez0ryWig=s287-w287-h192-n-k-no-v1",
+    "https://lh3.googleusercontent.com/grass-cs/AABkmLfnkRvM0v72rOutKM2Kl6gcn42ljM-WH5hBrlqJyeKhR-rKGhQ7AP62-jARKfnt221oH2xuj9brMUpyuxx8x1ZKsKgB5PfU7om8nmY6IB8MRepFlr7qHYcM9UUCkX8k9iQUB3JHbxereruX=s287-w287-h192-n-k-no-v1",
+    "https://lh3.googleusercontent.com/grass-cs/AABkmLfh63opMYuOEEXCiBneXbveXImKuxByg62a13Gi9w3JU7z3GmW_OUZeVU7vP6xx956t6OmYhnUM0AbfG-YQ_BU5JHCST5Cn6dgJqrXlpL3rdlbHX7zQhLqm9_gBtG75YH5N4EbO=s287-w287-h192-n-k-no-v1"
   ],
-  "deal": "38% less than usual",
-  "dealPercentBelowUsual": 38,
-  "isGreatDeal": true,
-  "lowestPriceWithTaxesText": "$83",
-  "lowestTotalPriceWithTaxes": 166.8,
-  "taxesAndFees": 37.76,
+  "deal": null,
+  "dealPercentBelowUsual": null,
+  "isGreatDeal": null,
+  "lowestPriceWithTaxesText": "$165",
+  "lowestTotalPriceWithTaxes": 330.53,
+  "taxesAndFees": 50.64,
   "reviewAspects": [
     {
-      "aspect": "Property",
-      "mentions": 80,
-      "positive": 46,
-      "negative": 23
-    },
-    {
-      "aspect": "Service",
-      "mentions": 70,
-      "positive": 53,
+      "aspect": "Accessibility",
+      "mentions": 22,
+      "positive": 4,
       "negative": 15
     },
     {
-      "aspect": "Location",
-      "mentions": 58,
-      "positive": 46,
-      "negative": 6
+      "aspect": "Room amenities",
+      "mentions": 68,
+      "positive": 41,
+      "negative": 16
+    },
+    {
+      "aspect": "Nature and outdoor activities",
+      "mentions": 6,
+      "positive": 5,
+      "negative": 0
     }
   ],
   "nearbyPlaces": [
     {
-      "name": "Eiffel Tower",
+      "name": "Notre-Dame Cathedral of Paris",
+      "time": "4 min"
+    },
+    {
+      "name": "Louvre Museum",
       "time": "11 min"
     },
     {
       "name": "Musée d'Orsay",
-      "time": "14 min"
-    },
-    {
-      "name": "Louvre Museum",
-      "time": "16 min"
+      "time": "7 min"
     }
   ],
-  "lowestPricePerNight": 76.95,
-  "lowestPriceText": "$77",
+  "lowestPricePerNight": 139.95,
+  "lowestPriceText": "$140",
   "currency": "USD",
-  "placeId": "ChIJF_6rtTtw5kcRoGzZ3EDu2Wc",
+  "placeId": "ChIJI-tW--Bx5kcRJk2RrpFCQyc",
   "prices": [
     {
-      "provider": "Super.com",
-      "pricePerNight": 76.95,
-      "totalPrice": 153.9,
-      "pricePerNightText": "$77",
-      "totalPriceText": "$154",
-      "pricePerNightWithTaxes": 83.4,
-      "totalPriceWithTaxes": 166.8,
-      "isOfficialSite": false,
-      "url": "https://www.super.com/travel/transition/?data=price=119.65%26total_price=131.61%26retail_price=208.29%26retail_total_price=229.12%26surcharge=23.05%26request_id=9277451064515653632%26ps=2302092143%26pb=0-slAkZlDjP06IhVxwa_7JndjBX9y7i8s_j1q8…"
-    },
-    {
-      "provider": "Agoda",
-      "pricePerNight": 81.02,
-      "totalPrice": 162.04,
-      "pricePerNightText": "$81",
-      "totalPriceText": "$162",
-      "pricePerNightWithTaxes": 101.06,
-      "totalPriceWithTaxes": 202.12,
-      "isOfficialSite": false,
-      "url": "https://www.agoda.com/partners/partnersearch.aspx?site_id=1917614&CkInDay=02&CkInMonth=01&CkInYear=2027&CkOutDay=04&campaignid=&CkOutMonth=01&CkOutYear=2027&SearchDateType=default&NumberOfAdults=2&LT=21&NumberOfChildren=0&childages=&NumberO…"
-    },
-    {
       "provider": "Vio.com",
-      "pricePerNight": 84.58,
-      "totalPrice": 169.16,
-      "pricePerNightText": "$85",
-      "totalPriceText": "$169",
-      "pricePerNightWithTaxes": 104.43,
-      "totalPriceWithTaxes": 208.87,
+      "pricePerNight": 139.95,
+      "totalPrice": 279.89,
+      "pricePerNightText": "$140",
+      "totalPriceText": "$280",
+      "pricePerNightWithTaxes": 165.27,
+      "totalPriceWithTaxes": 330.53,
       "isOfficialSite": false,
-      "url": "https://deals.vio.com/?sig=73aca13c7f952d2641c156f3e69125e1eb497c325f122828ee5aa8797168b9a12d32303331333438363233&turl=https%3A%2F%2Fwww.vio.com%2FHotel%2FSearch%3FcheckIn%3D2027-01-02%26checkOut%3D2027-01-04%26currency%3DUSD%26forceCurrenc…"
+      "url": "https://deals.vio.com/?sig=73aca13c7f952d2641c156f3e69125e1eb497c325f122828ee5aa8797168b9a12d32303331333438363233&turl=https%3A%2F%2Fwww.vio.com%2FHotel%2FSearch%3FcheckIn%3D2027-01-03%26checkOut%3D2027-01-05%26currency%3DUSD%26forceCurrenc…"
+    },
+    {
+      "provider": "Etrip.net",
+      "pricePerNight": 139.95,
+      "totalPrice": 279.89,
+      "pricePerNightText": "$140",
+      "totalPriceText": "$280",
+      "pricePerNightWithTaxes": 165.27,
+      "totalPriceWithTaxes": 330.53,
+      "isOfficialSite": false,
+      "url": "https://deals.etrip.net/?sig=e9cc68956712e1e5d60f579a67e54afadd83f5d631dc9782cc50d47864de2f2c2d32303330363031313335&turl=https%3A%2F%2Fsearch.etrip.net%2FHotel%2FSearch%3FcheckIn%3D2027-01-03%26checkOut%3D2027-01-05%26currency%3DUSD%26force…"
+    },
+    {
+      "provider": "Super.com",
+      "pricePerNight": 148.18,
+      "totalPrice": 296.37,
+      "pricePerNightText": "$148",
+      "totalPriceText": "$296",
+      "pricePerNightWithTaxes": 161.8,
+      "totalPriceWithTaxes": 323.6,
+      "isOfficialSite": false,
+      "url": "https://www.super.com/travel/transition/?data=price=252.58%26total_price=277.83%26surcharge=22.21%26request_id=10563081600619974656%26ps=2302092143%26pb=0-slAkZlDjP06IhVxwa_7G6RaOpP2YYATAfo7Bga1swa5_8EvvL5nZo3sScHKkb1Y8IE7T8zQK1Eo-pYNcpxNnH…"
     }
   ],
-  "providersCount": 21,
-  "cheapestProvider": "Super.com",
-  "cheapestPrice": 76.95,
-  "cheapestTotalPrice": 153.9,
+  "providersCount": 16,
+  "cheapestProvider": "Vio.com",
+  "cheapestPrice": 139.95,
+  "cheapestTotalPrice": 279.89,
   "amenities": [
-    "Every morning, a buffet breakfast is served on site, and our multilingual team is there to help you plan your days."
+    "You can also enjoy breakfast in the privacy of your own room at no extra charge."
   ],
-  "about": "A 3-minute walk from Volontaires metro station, this casual hotel in the 15th arr. is 2 km from the museums and monuments at Hôtel des Invalides, and 2.3 km from the Jardin du Luxembourg. The straightforward rooms come with complimentary Wi…",
+  "about": "Set in a classic building across the street from the river Seine, this striking, art-filled boutique hotel in the 5th arr. is a 3-minute walk from Cathédrale Notre Dame de Paris, 2 minutes' walk from Saint-Michel–Notre-Dame train and metro…",
   "otherRatings": [
     {
       "source": "Tripadvisor",
-      "rating": 4.1,
+      "rating": 4.3,
       "maxRating": 5,
-      "reviewsCount": 286
+      "reviewsCount": 1271
     },
     {
       "source": "Trip.com",
-      "rating": 4.4,
+      "rating": 4.3,
       "maxRating": 5,
-      "reviewsCount": 129
+      "reviewsCount": 111
     }
   ],
-  "checkIn": "2027-01-02",
-  "checkOut": "2027-01-04",
+  "checkIn": "2027-01-03",
+  "checkOut": "2027-01-05",
   "nights": 2,
   "adults": 2,
   "searchLocation": "Paris",
-  "googleUrl": "https://www.google.com/travel/hotels/entity/ChcIoNnl5o3I--xnGgsvZy8xdGN4ajIzcBAB/prices?hl=en-US&gl=us&ts=CAESCgoCCAMKAggDEAAaIAoCGgASGhIUCgcI6w8QARgCEgcI6w8QARgEGAIyAhAAKgkKBToDVVNEGgA",
-  "scrapedAt": "2026-12-12T05:32:46Z"
+  "googleUrl": "https://www.google.com/travel/hotels/entity/ChcIpprF9JrS0KEnGgsvZy8xdGZ6d3RjNRAB/prices?hl=en-US&gl=us&ts=CAESCgoCCAMKAggDEAAaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgFGAIyAhAAKgkKBToDVVNEGgA",
+  "scrapedAt": "2026-12-13T16:02:32Z"
 }
 ```
 

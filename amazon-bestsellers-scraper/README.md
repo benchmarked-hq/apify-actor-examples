@@ -48,7 +48,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "currency": "USD",
   "offersCount": null,
   "rating": 4.4,
-  "ratingsCount": 282602,
+  "ratingsCount": 282677,
   "image": "https://images-na.ssl-images-amazon.com/images/I/31YHGbJsldL.png",
   "url": "https://www.amazon.com/dp/B08JHCVHTY",
   "listType": "bestsellers",
@@ -62,7 +62,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "categoryUrl": "https://www.amazon.com/gp/bestsellers/electronics",
   "marketplace": "amazon.com",
   "input": "Electronics",
-  "scrapedAt": "2026-12-12T05:39:29+00:00"
+  "scrapedAt": "2026-12-13T16:09:00+00:00"
 }
 ```
 

@@ -40,11 +40,11 @@
     "salaryYearlyEstimateMin": 40000,
     "salaryYearlyEstimateMax": 55000,
     "postedAtUtc": "2026-12-07T09:46:30Z",
-    "postedAgo": "4 days ago",
-    "updatedAt": "2026-12-07T09:46:30"
+    "postedAgo": "6 days ago",
+    "updatedAt": "2026-12-11T09:47:17"
   },
   {
-    "jobId": 57610052,
+    "jobId": 57627576,
     "title": "Software Developer Trainee",
     "company": "ITOL Recruit",
     "companyUrl": "https://www.reed.co.uk/jobs/itonlinelearning-0/p57826",
@@ -60,19 +60,19 @@
     "partTime": false,
     "workingOption": "remote",
     "remote": true,
-    "postedAt": "2026-11-25T07:57:35",
-    "createdAt": "2026-11-25T07:57:35",
-    "expiresAt": "2027-01-06T23:59:59",
+    "postedAt": "2026-12-01T07:04:21",
+    "createdAt": "2026-12-01T07:04:21",
+    "expiresAt": "2027-01-12T23:59:59",
     "category": "Developer",
     "occupation": "Apprentice Developer",
     "snippet": "Looking to start a career in Software Development? We are offering a structured pathway into Software Development, designed to help you enter the tech industry with no prior experience. This opportunity includes training, support, and acces…",
     "easyApply": false,
     "externalApply": false,
-    "applyUrl": "https://www.reed.co.uk/jobs/software-developer-trainee/57610052",
+    "applyUrl": "https://www.reed.co.uk/jobs/software-developer-trainee/57627576",
     "promoted": true,
     "trainingJob": true,
     "ukEligibilityRequired": true,
-    "url": "https://www.reed.co.uk/jobs/software-developer-trainee/57610052",
+    "url": "https://www.reed.co.uk/jobs/software-developer-trainee/57627576",
     "search": "software engineer | London",
     "employerId": 582327,
     "employerProfileId": 57826,
@@ -83,8 +83,8 @@
     "salaryHidden": null,
     "salaryYearlyEstimateMin": 28000,
     "salaryYearlyEstimateMax": 35000,
-    "postedAtUtc": "2026-11-25T07:57:35Z",
-    "postedAgo": "16 days ago",
-    "updatedAt": "2026-12-07T08:02:17"
+    "postedAtUtc": "2026-12-01T07:04:21Z",
+    "postedAgo": "12 days ago",
+    "updatedAt": "2026-12-13T07:17:17"
   }
 ]

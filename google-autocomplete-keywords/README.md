@@ -51,7 +51,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "wordCount": 4,
   "language": "en",
   "country": "us",
-  "scrapedAt": "2026-12-12T05:37:31+00:00",
+  "scrapedAt": "2026-12-13T16:07:08+00:00",
   "modifierType": "plain",
   "modifier": "",
   "parentKeyword": "coffee maker",

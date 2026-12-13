@@ -95,7 +95,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "position": 1,
       "imageUrl": null,
       "variantUrl": "https://www.allbirds.com/products/mens-varsity-jersey-light-grey-verdant-green?variant=41428720353360",
-      "updatedAt": "2026-12-11T21:36:31-08:00"
+      "updatedAt": "2026-12-13T08:06:09-08:00"
     },
     {
       "variantId": 41428720386128,
@@ -115,7 +115,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "position": 2,
       "imageUrl": null,
       "variantUrl": "https://www.allbirds.com/products/mens-varsity-jersey-light-grey-verdant-green?variant=41428720386128",
-      "updatedAt": "2026-12-11T21:36:31-08:00"
+      "updatedAt": "2026-12-13T08:06:09-08:00"
     },
     {
       "variantId": 41428720418896,
@@ -135,7 +135,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "position": 3,
       "imageUrl": null,
       "variantUrl": "https://www.allbirds.com/products/mens-varsity-jersey-light-grey-verdant-green?variant=41428720418896",
-      "updatedAt": "2026-12-11T21:36:31-08:00"
+      "updatedAt": "2026-12-13T08:06:09-08:00"
     }
   ],
   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12551_26Q1_Mens-Varsity-Jersey-Light-Grey-Verdant-Green-Blizzard-Sole_PDP_LEFT.png?v=1774545287",
@@ -171,12 +171,12 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "description": "",
   "createdAt": "2025-11-20T19:47:42-08:00",
   "publishedAt": "2026-12-04T10:30:26-08:00",
-  "updatedAt": "2026-12-11T21:36:31-08:00",
+  "updatedAt": "2026-12-13T08:06:09-08:00",
   "collection": null,
   "storeUrl": "https://www.allbirds.com",
   "source": "products.json",
   "inputUrl": "https://www.allbirds.com",
-  "scrapedAt": "2026-12-12T05:36:31.633Z"
+  "scrapedAt": "2026-12-13T16:06:09.437Z"
 }
 ```
 

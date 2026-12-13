@@ -40,54 +40,56 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "jobId": "14764498",
-  "jobGlobalId": "89d5e9b4-abc5-43b8-a991-043c26aee62d",
-  "title": "Backend-Softwareentwickler Python (m/w/d)",
-  "companyName": "lekker Energie GmbH",
-  "companyId": "19266",
-  "companyUrl": "https://www.stepstone.de/cmp/de/lekker-energie-gmbh-19266/jobs",
-  "companyLogo": "https://www.stepstone.de/upload_DE/logo/L/logolekker-Energie-GmbH-Berlin-19266DE.gif",
-  "location": "Berlin",
+  "jobId": "14858333",
+  "jobGlobalId": "808dfd5e-9307-4f18-afea-850e0aa0e6c8",
+  "title": "Senior Fullstack Developer (m/w/d) – Python & TypeScript",
+  "companyName": "HAPEKO Deutschland GmbH",
+  "companyId": "22545",
+  "companyUrl": "https://www.stepstone.de/cmp/de/hapeko-deutschland-gmbh-22545/jobs",
+  "companyLogo": "https://www.stepstone.de/upload_DE/logo/F/logoHAPEKO-Hanseatisches-Personalkontor-GmbH-22545DE-2207151306.gif",
+  "location": "Hamburg, Kiel, Bremen, Hannover, Berlin, Schwerin, Lübeck",
   "locations": [
-    "Berlin"
+    "Hamburg",
+    "Kiel",
+    "Bremen"
   ],
   "postalCode": null,
-  "postedAt": "2026-12-03T10:03:10.497Z",
-  "postedAgo": "8 days ago",
-  "validUntil": "2026-12-18T09:22:55.953Z",
+  "postedAt": "2026-12-09T06:39:46+01:00",
+  "postedAgo": "4 days ago",
+  "validUntil": null,
   "salaryText": null,
   "salaryMin": null,
   "salaryMax": null,
   "salaryCurrency": null,
   "salaryPeriod": null,
-  "workFromHome": null,
-  "homeOffice": null,
+  "workFromHome": "Partial home office",
+  "homeOffice": true,
   "employmentType": null,
   "labels": [
-    "Schnelle Bewerbung"
+    "Anschreiben nicht erforderlich"
   ],
   "labelTypes": [
-    "QUICK_APPLY"
+    "NO_COVER_LETTER"
   ],
-  "quickApply": true,
-  "applyType": "stepstone",
+  "quickApply": false,
+  "applyType": null,
   "matchType": "main",
-  "snippet": "lekker Energie ist ein Energieversorger mit etwa 230 Mitarbeitenden und rund 400.000 Kund*innen. Gesucht wird ein Backend-Softwareentwickler Python (m/w/d) zur Weiterentwicklung der zentralen API-Plattform mit Python und FastAPI. Fundierte…",
-  "benefits": "Arbeite bei einer Top Company\nZum fünften Mal in Folge sind wir Top Company bei kununu – weil wir das leben, was wir versprechen: Zusammenhalt, Vertrauen und Energie, die verbindet. Überzeuge dich selbst vom lekker Spirit.\n Erwarte eine fai…",
+  "snippet": "HAPEKO gehört zu den führenden Personalberatungen Deutschlands. Seit unserer Gründung 2003 haben wir uns zu einem der größten Anbieter für die Besetzung von Fach- und Führungspositionen im deutschen Mittelstand entwickelt. Heute arbeiten ru…",
+  "benefits": "- Sicherheit und Perspektive: Ein langfristig angelegter Arbeitsplatz in einem wirtschaftlich stabilen Unternehmen, das seit über 20 Jahren erfolgreich am Markt ist und kontinuierlich in seine technologische Zukunft investiert.\n- Flexibilit…",
   "benefitsList": [
-    "Arbeite bei einer Top Company",
-    "Genieße ein Team, das Persönlichkeit lebt"
+    "Flexibilität und Vertrauen: Bis zu 95 % Remote-Arbeit, wenn du möchtest, Vertrauensarbeitszeit und viel Eigenverantwortung bei der Gestaltung deines Arbeitsalltags.",
+    "Zeit für dich: 28 Urlaubstage plus zwei zusätzliche freie Tage für deine persönliche Erholung und eine gute Vereinbarkeit von Beruf und Privatleben."
   ],
   "isSponsored": false,
   "isTopJob": false,
   "isAnonymous": false,
   "searchRank": 1,
-  "jobUrl": "https://www.stepstone.de/stellenangebote--Backend-Softwareentwickler-Python-m-w-d-Berlin-lekker-Energie-GmbH--14764498-inline.html",
+  "jobUrl": "https://www.stepstone.de/stellenangebote--Senior-Fullstack-Developer-m-w-d-Python-TypeScript-Hamburg-Kiel-Bremen-Hannover-Berlin-Schwerin-Luebeck-HAPEKO-Deutschland-GmbH--14858333-inline.html",
   "country": "de",
   "searchKeyword": "python",
   "searchLocation": "Berlin",
   "searchUrl": "https://www.stepstone.de/jobs/python/in-berlin?radius=30",
-  "scrapedAt": "2026-12-12T05:37:01.654Z"
+  "scrapedAt": "2026-12-13T16:06:39.464Z"
 }
 ```
 

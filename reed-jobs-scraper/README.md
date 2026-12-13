@@ -80,8 +80,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "salaryYearlyEstimateMin": 40000,
   "salaryYearlyEstimateMax": 55000,
   "postedAtUtc": "2026-12-07T09:46:30Z",
-  "postedAgo": "4 days ago",
-  "updatedAt": "2026-12-07T09:46:30"
+  "postedAgo": "6 days ago",
+  "updatedAt": "2026-12-11T09:47:17"
 }
 ```
 

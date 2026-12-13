@@ -56,7 +56,7 @@
       "privacy@37signals.com": "https://37signals.com/policies/privacy"
     },
     "pagesCrawled": 6,
-    "crawlSeconds": 1,
+    "crawlSeconds": 0.8,
     "error": null
   },
   {

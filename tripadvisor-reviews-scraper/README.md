@@ -46,8 +46,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "name": "Hyatt Grand Central New York",
   "url": "https://www.tripadvisor.com/Hotel_Review-g60763-d93450-Reviews-Hyatt_Grand_Central_New_York-New_York_City_New_York.html",
   "rating": 3.5,
-  "reviewCount": 15096,
-  "reviewsInLanguage": 12857,
+  "reviewCount": 15101,
+  "reviewsInLanguage": 12861,
   "ranking": "#418 of 529 hotels in New York City",
   "rankingPosition": 418,
   "rankingTotal": 529,
@@ -64,11 +64,11 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "region": "New York",
   "email": null,
   "ratingHistogram": {
-    "1": 1684,
-    "2": 1717,
-    "3": 2962,
-    "4": 4340,
-    "5": 4393
+    "1": 1685,
+    "2": 1718,
+    "3": 2963,
+    "4": 4341,
+    "5": 4394
   },
   "subRatings": {
     "activities_and_gym": 3.4,
@@ -94,7 +94,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   ],
   "hotelClass": 3,
   "priceMin": 223,
-  "priceMax": 772,
+  "priceMax": 771,
   "priceCurrency": "$",
   "neighborhoods": [
     "Manhattan",

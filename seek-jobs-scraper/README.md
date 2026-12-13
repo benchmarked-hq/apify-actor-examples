@@ -40,12 +40,12 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "jobId": "96413051",
-  "title": "Registered Nurse- Telehealth Services (100% Work From Home)",
-  "advertiser": "Healthcare Australia - Nursing SA",
-  "advertiserId": "28241553",
-  "companyName": "Healthcare Australia",
-  "companyId": "436507",
+  "jobId": "96346772",
+  "title": "Registered Nurse, Virtual Triage (work from home)",
+  "advertiser": "uPaged Pty Ltd",
+  "advertiserId": "41305318",
+  "companyName": "Upaged Pty Ltd",
+  "companyId": "174539297535977",
   "companyProfileUrl": "<hidden in this sample>",
   "location": "Melbourne VIC",
   "suburb": null,
@@ -56,40 +56,40 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "countryCode": "AU",
   "classification": "Healthcare & Medical",
   "classificationId": "1211",
-  "subClassification": "Nursing - A&E, Critical Care & ICU",
-  "subClassificationId": "6338",
-  "roleId": "Telehealth-Nurse",
+  "subClassification": "Nursing - General Medical & Surgical",
+  "subClassificationId": "6342",
+  "roleId": "registered-nurse",
   "workTypes": [
     "Casual/Vacation"
   ],
-  "workArrangement": "On-site",
+  "workArrangement": "Remote",
   "workArrangements": [
-    "On-site"
+    "Remote"
   ],
-  "salary": "Competitive Rates- $47.00 - $99.00",
-  "salaryMin": 47,
-  "salaryMax": 99,
+  "salary": "$56 – $68 per hour base + loading + super",
+  "salaryMin": 56,
+  "salaryMax": 68,
   "salaryPeriod": "hour",
   "salaryCurrency": "AUD",
-  "listingDate": "2026-12-10T22:10:48Z",
-  "listingDateDisplay": "1d ago",
-  "listedAtRelative": "1d ago",
-  "teaser": "Work from home anywhere in Australia! Join a national telehealth team providing clinical assessments, telephone triage and expert healthcare advice.",
+  "listingDate": "2026-12-08T01:07:50Z",
+  "listingDateDisplay": "5d ago",
+  "listedAtRelative": "5d ago",
+  "teaser": "Use your clinical judgement from home. Triage callers by phone on Amplar Health's virtual service, on a 3-month contract",
   "bulletPoints": [
-    "100% Work From Home, Australia-Wide",
-    "3+ Years' Telehealth or Triage Experience",
-    "Flexible Rosters & Shift Penalties"
+    "Work from home",
+    "Full training and equipment provided",
+    "Permanent opportunity at the end of the contract"
   ],
   "isFeatured": false,
   "adType": "ORGANIC",
   "tags": [],
   "badges": [],
-  "logoUrl": "https://bx-branding-gateway.cloud.seek.com.au/331c600c-59d9-4b40-ab47-bcced0868366.1/jdpLogo",
-  "url": "https://www.seek.com.au/job/96413051",
-  "applyUrl": "https://www.seek.com.au/job/96413051/apply",
+  "logoUrl": "https://bx-branding-gateway.cloud.seek.com.au/4957f347-a288-f269-f47c-6cca02ef0d83.1/jdpLogo",
+  "url": "https://www.seek.com.au/job/96346772",
+  "applyUrl": "https://www.seek.com.au/job/96346772/apply",
   "searchKeyword": "nurse",
   "searchLocation": "All Australia",
-  "scrapedAt": "2026-12-12T05:36:16.900Z"
+  "scrapedAt": "2026-12-13T16:05:55.208Z"
 }
 ```
 

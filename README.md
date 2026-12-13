@@ -1,6 +1,6 @@
 # Apify actor examples by Benchmarked
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/examples-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/examples-light.png" alt="Apify actor examples: 38 actors in 7 categories, curl, Python and JavaScript" width="920"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/examples-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/examples-light.png" alt="Apify actor examples: 39 actors in 7 categories, curl, Python and JavaScript" width="920"></picture></p>
 
 Copy-paste examples for the [Benchmarked actors on the Apify Store](https://apify.com/benchmarked): a working input, a sample of the output and the call in curl, Python and JavaScript.
 
@@ -20,10 +20,10 @@ You pay per result, on your own Apify account; the price is in each folder and o
 
 ## Find an actor
 
-38 actors in 7 categories. Open a category, then the actor's folder: `input.json`, `sample-output.json`, `run.sh` / `run.py` / `run.mjs`, an `n8n-workflow.json` to import, and a README with the measured numbers, the price, the limits and the Make / Zapier steps.
+39 actors in 7 categories. Open a category, then the actor's folder: `input.json`, `sample-output.json`, `run.sh` / `run.py` / `run.mjs`, an `n8n-workflow.json` to import, and a README with the measured numbers, the price, the limits and the Make / Zapier steps.
 
 <details>
-<summary><b>Jobs</b> · 9 actors</summary>
+<summary><b>Jobs</b> · 10 actors</summary>
 
 | Actor | What you get | Price per 1,000 | vs most used alternative |
 |---|---|---|---|
@@ -31,6 +31,7 @@ You pay per result, on your own Apify account; the price is in each folder and o
 | [Arbeitsagentur Jobs Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/arbeitsagentur-jobs-scraper) | German jobs with salary, full description, employer, address + GPS, working time, contract. | $0.50 | −37% |
 | [Career Site Jobs Scraper (Greenhouse, Lever, Ashby, Workday)](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/career-site-jobs-scraper) | Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Workday in one schema, salary + description. | $0.50 | −96% |
 | [Indeed Jobs Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/indeed-jobs-scraper) | Title, company, rating, salary min/max, job type, remote, posted date, full description. 58 countries. | $0.08 | −20% |
+| [LinkedIn Jobs Scraper: Salary + Company Data, No Login](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/linkedin-jobs-scraper) | Full description, pay from the text, seniority, applicants, company data. No login. | $0.30 | −85% |
 | [Naukri Jobs Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/naukri-jobs-scraper) | Salary, experience, skills, company rating, work mode, apply link. | $0.30 | −25% |
 | [Reed Jobs Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/reed-jobs-scraper) | Title, company, salary min/max/period, location, contract type, remote, posted and expiry dates. UK. | $0.18 | −64% |
 | [Remote Jobs Aggregator](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/remote-jobs-aggregator) | Remote jobs from 5 boards (Himalayas, Jobicy, RemoteOK, We Work Remotely, Working Nomads), de-duplicated, salary as numbers, time zones. | $0.50 | −75% |
@@ -100,7 +101,7 @@ You pay per result, on your own Apify account; the price is in each folder and o
 | Actor | What you get | Price per 1,000 | vs most used alternative |
 |---|---|---|---|
 | [Capterra Reviews Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/capterra-reviews-scraper) | Rating, pros, cons, full text, date, reviewer role, industry, company size, incentivized flag, sub-ratings. | $0.70 | −65% |
-| [Website Contact Details Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/website-contact-details-scraper) | Emails, phones, social profiles and address from any list of websites. One row per site, contact pages first. | $1.50 | – |
+| [Website Contact Details Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/website-contact-details-scraper) | Emails, phones, social profiles and address from any list of websites. One row per site, contact pages first. | $0.70 | −30% |
 | [Yahoo Finance Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/yahoo-finance-scraper) | Stock, ETF, crypto, FX, index quotes, OHLC price history, profiles and key statistics. | $0.40 | −60% |
 
 </details>

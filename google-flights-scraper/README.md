@@ -4,7 +4,7 @@
 
 Every itinerary Google Flights shows for a route and date, with price, airlines, flight numbers, times, stops, layovers, aircraft, CO2 and a booking link, for travel agencies, deal sites and fare watchers: $0.50 per 1,000 flights, against $1.00 for the most used alternative, with no start fee. Flights without a price, failed pages and wrong inputs are free.
 
-[![Google Flights Scraper & Fare Tracker (Date Ranges): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-google-flights.png?signature=1gBqWkawjDNtowN6B5N6W&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![Google Flights Scraper & Fare Tracker (Date Ranges): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-google-flights.png?signature=1gBqWkawjDNtowN6B5N6W&v=3)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/google-flights-scraper](https://apify.com/benchmarked/google-flights-scraper)**
 
@@ -54,8 +54,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "flightNumbers": [
     "VS26"
   ],
-  "departure": "2027-01-11T08:00",
-  "arrival": "2027-01-11T20:10",
+  "departure": "2027-01-12T08:00",
+  "arrival": "2027-01-12T20:10",
   "from": "JFK",
   "to": "LHR",
   "arrivalDayOffset": 0,
@@ -72,8 +72,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "fromName": "John F. Kennedy International Airport",
       "to": "LHR",
       "toName": "Heathrow Airport",
-      "departure": "2027-01-11T08:00",
-      "arrival": "2027-01-11T20:10",
+      "departure": "2027-01-12T08:00",
+      "arrival": "2027-01-12T20:10",
       "durationMinutes": 430,
       "airlineCode": "VS",
       "flightNumber": "VS26",
@@ -100,8 +100,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "fromName": "John F. Kennedy International Airport",
       "to": "LHR",
       "toName": "Heathrow Airport",
-      "departure": "2027-01-11T08:00",
-      "arrival": "2027-01-11T20:10",
+      "departure": "2027-01-12T08:00",
+      "arrival": "2027-01-12T20:10",
       "durationMinutes": 430,
       "airlineCode": "VS",
       "flightNumber": "VS26",
@@ -120,14 +120,14 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "priceLevel": "typical",
   "typicalPriceLow": 205,
   "typicalPriceHigh": 315,
-  "bookingUrl": "https://www.google.com/travel/flights/booking?tfs=CBwQAho-EgoyMDI3LTAxLTExIh4KA0pGSxIKMjAyNy0wMS0xMRoDTEhSKgJWUzICMjZqBwgBEgNKRktyBwgBEgNMSFJAAUgBcAGCAQsI____________AZgBAg&hl=en&curr=USD",
-  "googleFlightsUrl": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTExagcIARIDSkZLcgcIARIDTEhSQAFIAXABmAEC&hl=en&gl=US&curr=USD",
-  "departureDate": "2027-01-11",
+  "bookingUrl": "https://www.google.com/travel/flights/booking?tfs=CBwQAho-EgoyMDI3LTAxLTEyIh4KA0pGSxIKMjAyNy0wMS0xMhoDTEhSKgJWUzICMjZqBwgBEgNKRktyBwgBEgNMSFJAAUgBcAGCAQsI____________AZgBAg&hl=en&curr=USD",
+  "googleFlightsUrl": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTEyagcIARIDSkZLcgcIARIDTEhSQAFIAXABmAEC&hl=en&gl=US&curr=USD",
+  "departureDate": "2027-01-12",
   "returnDate": null,
   "search": {
     "origin": "JFK",
     "destination": "LHR",
-    "departureDate": "2027-01-11",
+    "departureDate": "2027-01-12",
     "returnDate": null,
     "tripType": "one_way",
     "cabinClass": "economy",
@@ -138,7 +138,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "stopsFilter": "any"
   },
   "searchIndex": 0,
-  "scrapedAt": "2026-12-12T05:38:08.085201Z"
+  "scrapedAt": "2026-12-13T16:08:08.074272Z"
 }
 ```
 

@@ -40,63 +40,62 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "adArchiveId": "2650708338728013",
-  "adLibraryUrl": "https://www.facebook.com/ads/library/?id=2650708338728013",
-  "pageId": "101886952638461",
-  "pageName": "Temu",
+  "adArchiveId": "961697016789294",
+  "adLibraryUrl": "https://www.facebook.com/ads/library/?id=961697016789294",
+  "pageId": "15087023444",
+  "pageName": "Nike",
   "pageProfileUrl": "<hidden in this sample>",
   "pageProfilePictureUrl": "<hidden in this sample>",
-  "pageLikeCount": 12894393,
+  "pageLikeCount": 39487600,
   "pageCategories": [
-    "Shopping"
+    "Sportswear"
   ],
   "isActive": true,
-  "startDate": "2026-12-03",
-  "endDate": "2026-12-11",
-  "daysRunning": 9,
+  "startDate": "2026-11-18",
+  "endDate": "2026-12-13",
+  "daysRunning": 26,
   "publisherPlatforms": [
     "facebook",
-    "instagram",
-    "threads"
+    "instagram"
   ],
   "displayFormat": "DPA",
-  "body": "🎉 Temu welcomes your return! Click now and join the event on the Temu app！Enjoy Unbelievable DISCOUNTS! 💕",
-  "title": "Women's Non-slip Glossy Platform Loafers With Metal Horsebit Accent - Slip-on Round Toe Casual Shoes Suitable For & Semi-formal Wear, - (shiny Loafers), Women Shoes",
-  "linkDescription": "🚚 Local warehouse",
-  "caption": "temu.com",
-  "linkUrl": "https://www.temu.com/moon_subject/un3.html?subj=dpa-un&_bg_fs=1&_p_jump_id=558&_x_vst_scene=adg&goods_id=605555305368219&sku_id=100719399038780&adg_ctx=a-6d90f4b0&_p_rfs=1&_x_ads_channel=facebook&_x_ads_creative_id={{ad.id}}&_x_ads_id={{ads…",
+  "body": "Ball’s in your court. Get the gear that never misses.",
+  "title": "Nike Air Monarch IV",
+  "linkDescription": null,
+  "caption": "NIKE.COM",
+  "linkUrl": "https://www.nike.com/",
   "ctaText": "Shop now",
   "ctaType": "SHOP_NOW",
   "imageUrls": [
-    "https://scontent.ffcm1-1.fna.fbcdn.net/v/t39.35426-6/669022029_1474983030735666_7549251849655903685_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=8iUjICfa1PIQ7kNvwFU_IKq&_nc_oc=AdqDeGNymiDXBWwmvakkaDDlCGSpeWZgDv…",
-    "https://scontent.ffcm1-1.fna.fbcdn.net/v/t39.35426-6/670629732_1958791811402627_4014217229662750777_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=wjHMcIbE4IwQ7kNvwGoM7bc&_nc_oc=AdocSyWJY23ukrLyc7s-FCGHqgw7JRUxx7…",
-    "https://scontent.ffcm1-1.fna.fbcdn.net/v/t39.35426-6/669534883_1478057263848515_7046615028420626039_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=m-4CvwXZFuIQ7kNvwH4wmDz&_nc_oc=Adp0T5WwgPE1viVjLLG6qUk1jotjjGKyIj…"
+    "https://scontent.fntr10-1.fna.fbcdn.net/v/t39.35426-6/914558048_1569130598568838_1337012382391495723_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=InmCz9xA0XkQ7kNvwHftGOM&_nc_oc=AdoybbqzoVkSydaR-Om21uzZu9KhW_d_o…",
+    "https://scontent.fntr10-2.fna.fbcdn.net/v/t39.35426-6/911726912_1714034610281044_3481714651830247791_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=ryRiNorKczoQ7kNvwHpFc5y&_nc_oc=AdoBPrf0IkvytJyPEtW0UPPk4PdM01eoB…",
+    "https://scontent.fntr10-1.fna.fbcdn.net/v/t39.35426-6/913901974_28164775719865258_3984882952728791880_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Nnip1yo-JRUQ7kNvwHa26GN&_nc_oc=AdoSVPqtax4xsHFWHJRbnm7vRoyeMSgj…"
   ],
   "videoUrls": [],
   "videoPreviewImageUrls": [],
   "cards": [
     {
-      "title": "Women's Non-slip Glossy Platform Loafers With Metal Horsebit Accent - Slip-on Round Toe Casual Shoes Suitable For & Semi-formal Wear, - (shiny Loafers), Women Shoes",
-      "body": "🎉 Temu welcomes your return! Click now and join the event on the Temu app！Enjoy Unbelievable DISCOUNTS! 💕",
-      "linkUrl": "https://www.temu.com/moon_subject/un3.html?subj=dpa-un&_bg_fs=1&_p_jump_id=558&_x_vst_scene=adg&goods_id=605555305368219&sku_id=100719399038780&adg_ctx=a-6d90f4b0&_p_rfs=1&_x_ads_channel=facebook&_x_ads_creative_id={{ad.id}}&_x_ads_id={{ads…",
+      "title": "Nike Air Monarch IV",
+      "body": "Ball’s in your court. Get the gear that never misses.",
+      "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-001?dplnk=member",
       "ctaText": "Shop Now",
-      "imageUrl": "https://scontent.ffcm1-1.fna.fbcdn.net/v/t39.35426-6/669022029_1474983030735666_7549251849655903685_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=8iUjICfa1PIQ7kNvwFU_IKq&_nc_oc=AdqDeGNymiDXBWwmvakkaDDlCGSpeWZgDv…",
+      "imageUrl": "https://scontent.fntr10-1.fna.fbcdn.net/v/t39.35426-6/914558048_1569130598568838_1337012382391495723_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=InmCz9xA0XkQ7kNvwHftGOM&_nc_oc=AdoybbqzoVkSydaR-Om21uzZu9KhW_d_o…",
       "videoUrl": null
     },
     {
-      "title": "Men's Golf Shirt, Golf Jersey, Golf, Men's Golf Long Sleeved Shirt, Suitable For Golf Sports, Golf Themed , Or Daily Casual Wear For Golf Enthusiasts, With Functionality And Theme Recognition.",
-      "body": "🎉 Temu welcomes your return! Click now and join the event on the Temu app！Enjoy Unbelievable DISCOUNTS! 💕",
-      "linkUrl": "https://www.temu.com/moon_subject/un3.html?subj=dpa-un&_bg_fs=1&_p_jump_id=558&_x_vst_scene=adg&goods_id=601105513713226&sku_id=100641284353621&adg_ctx=a-3a0a863a&_p_rfs=1&_x_ads_channel=facebook&_x_ads_creative_id={{ad.id}}&_x_ads_id={{ads…",
+      "title": "Nike Air Monarch IV",
+      "body": "Ball’s in your court. Get the gear that never misses.",
+      "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-102?dplnk=member",
       "ctaText": "Shop Now",
-      "imageUrl": "https://scontent.ffcm1-1.fna.fbcdn.net/v/t39.35426-6/670629732_1958791811402627_4014217229662750777_n.jpg?_nc_cat=106&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=wjHMcIbE4IwQ7kNvwGoM7bc&_nc_oc=AdocSyWJY23ukrLyc7s-FCGHqgw7JRUxx7…",
+      "imageUrl": "https://scontent.fntr10-2.fna.fbcdn.net/v/t39.35426-6/911726912_1714034610281044_3481714651830247791_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=ryRiNorKczoQ7kNvwHpFc5y&_nc_oc=AdoBPrf0IkvytJyPEtW0UPPk4PdM01eoB…",
       "videoUrl": null
     },
     {
-      "title": "Women's Gradient Blue-purple Peony Print Maxi Dress - Short Sleeve Crew Neck -line Dress With Full, Fitted Bodice & Hem, Machine Washable Suitable For Daily , Dates, Spring/summer Outfits",
-      "body": "🎉 Temu welcomes your return! Click now and join the event on the Temu app！Enjoy Unbelievable DISCOUNTS! 💕",
-      "linkUrl": "https://www.temu.com/moon_subject/un3.html?subj=dpa-un&_bg_fs=1&_p_jump_id=558&_x_vst_scene=adg&goods_id=605538997870032&sku_id=100129243692801&adg_ctx=a-7789f652&_p_rfs=1&_x_ads_channel=facebook&_x_ads_creative_id={{ad.id}}&_x_ads_id={{ads…",
+      "title": "Nike Tempo Shorts",
+      "body": "Ball’s in your court. Get the gear that never misses.",
+      "linkUrl": "https://www.nike.com/t/tempo-shorts-toddler-shorts-Gx0CH3/267358-019?dplnk=member",
       "ctaText": "Shop Now",
-      "imageUrl": "https://scontent.ffcm1-1.fna.fbcdn.net/v/t39.35426-6/669534883_1478057263848515_7046615028420626039_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=m-4CvwXZFuIQ7kNvwH4wmDz&_nc_oc=Adp0T5WwgPE1viVjLLG6qUk1jotjjGKyIj…",
+      "imageUrl": "https://scontent.fntr10-1.fna.fbcdn.net/v/t39.35426-6/913901974_28164775719865258_3984882952728791880_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Nnip1yo-JRUQ7kNvwHa26GN&_nc_oc=AdoSVPqtax4xsHFWHJRbnm7vRoyeMSgj…",
       "videoUrl": null
     }
   ],
@@ -109,10 +108,10 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "impressionsText": null,
   "reachEstimate": null,
   "targetedOrReachedCountries": [],
-  "query": "running shoes",
-  "queryType": "keyword",
+  "query": "nike",
+  "queryType": "name",
   "country": "US",
-  "scrapedAt": "2026-12-12T05:49:57+00:00"
+  "scrapedAt": "2026-12-13T16:17:26+00:00"
 }
 ```
 

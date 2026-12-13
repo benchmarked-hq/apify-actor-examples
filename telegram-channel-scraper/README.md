@@ -4,7 +4,7 @@
 
 Posts from any public Telegram channel (text, date, views, reactions, media URLs, link previews, forwards, replies) plus the exact subscriber count, for analysts, media monitors and researchers: $0.50 per 1,000 posts, against $0.87 for the most used alternative, with no start fee, no login and no API keys.
 
-[![Telegram Channel Scraper & New Post Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-telegram.png?signature=1sJ66vNJtJYbsMKyUIs5M&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![Telegram Channel Scraper & New Post Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-telegram.png?signature=1sJ66vNJtJYbsMKyUIs5M&v=3)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/telegram-channel-scraper](https://apify.com/benchmarked/telegram-channel-scraper)**
 
@@ -45,20 +45,20 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "url": "https://t.me/telegram",
   "title": "Telegram News",
   "description": "The official Telegram on Telegram. Much recursion. Very Telegram. Wow.",
-  "subscribers": 8967222,
+  "subscribers": 8962076,
   "photos": 16,
   "videos": 228,
   "files": null,
   "links": 378,
   "verified": true,
-  "photo": "https://cdn1.telesco.pe/file/SH5Wgyg1rmN3Pf2-ZtDtyUwHkWeCx2ZcAKy5v_5PAyRS4g1tODp36OZIZB68xD1C3_GuH27m8VmOPKgKpXU1DKBaejezGbih1EjBmZhku_La5P6cJvtyw6Bcooy8FssPxFPBAK3RNvkrfDZ5Kzoz6CkJ9ciq_osxUABugrmNw4XU7JOBM4PZhlEZB2oo7GIKaW8I6e0iegmBMyMDuMT…",
+  "photo": "https://cdn1.telesco.pe/file/ryYdiat3pbcXvItq0muNv9tivlh9AyDMnG6iEI1hARcdPWjm3PNiU8AAdBe0g-pwVOQPJyWOWygukhr2HxPaYQtnhrZeK7dCB33RXshIN5eQfEDsK611CXHX7gXFt5gyJgEfXOjdaDnGTZoR2HNwh0dIFXVtQKUTntXY571l89ViO8f34M5oGjTBntw0P95AM885lhwXJ-6yYi7dfmw…",
   "avatarUrl": "<hidden in this sample>",
   "isScam": false,
   "isFake": false,
   "latestPostId": 460,
   "latestPostDate": "2026-08-26T19:12:34+00:00",
   "input": "telegram",
-  "scrapedAt": "2026-12-12T05:36:46+00:00"
+  "scrapedAt": "2026-12-13T16:06:24+00:00"
 }
 ```
 
@@ -92,7 +92,7 @@ Worked example: 1,000 posts from 10 channels = $0.50 + 10 channel rows ($0.005) 
 - No comments, no member lists, no search across all of Telegram.
 - Views and reaction counts above 1,000 come rounded ("11.6K"), as Telegram's web page shows them; no exact view count exists there.
 - The source of a forward is usually hidden by the web page: `forwardedFromName` was filled for 29 of 40 forwards, `forwardedFromUrl` for 19.
-- A few channels are hidden from the web in some countries; Telegram shows them as "not found". Some names open a different channel than you expect (6 of 100 in our grade test): check `channel` on the rows.
+- A few channels are hidden from the web in some countries; Telegram shows them as "not found". Some names are a second username of a channel (6 of 100 in our grade test): `channelUsername` on the rows shows the name Telegram links the posts under.
 - Some posts show "Please open Telegram to view this post" on the web; the row still has the date, views and any text.
 - Media URLs are temporary Telegram CDN links: download soon.
 - Pages of one channel are read in sequence (about 0.6 s per 20 posts). Rare keywords mean reading many pages: 4 keywords on 4 channels checked about 21,000 posts in 697 s to find 200 (skipped posts are free).

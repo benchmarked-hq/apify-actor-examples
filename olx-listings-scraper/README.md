@@ -4,7 +4,7 @@
 
 OLX listings from olx.pl, olx.ro, olx.pt, olx.bg, olx.ua, olx.kz and olx.uz with price, seller, photos, every param (brand, model, year, mileage, area, rooms…) and the full description, for resellers, property analysts and buyers watching a search: $0.50 per 1,000 listings, against $1.00 for the most used alternative covering the same sites, with no start fee.
 
-[![OLX Scraper & New Listings Monitor (7 Countries): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-olx.png?signature=jbrE5d8E9wHDfYTr8qdy&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![OLX Scraper & New Listings Monitor (7 Countries): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-olx.png?signature=jbrE5d8E9wHDfYTr8qdy&v=3)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/olx-listings-scraper](https://apify.com/benchmarked/olx-listings-scraper)**
 
@@ -40,40 +40,40 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "id": 1117092519,
-  "url": "https://www.olx.pl/d/oferta/iphone-16-pro-max-CID99-ID1dBcNh.html",
-  "title": "iphone 16 pro max",
-  "price": 3399,
+  "id": 1109915237,
+  "url": "https://www.olx.pl/d/oferta/iphone-12-128-gb-CID99-ID1d75EF.html",
+  "title": "IPHONE 12 128 GB",
+  "price": 550,
   "currency": "PLN",
   "negotiable": true,
   "priceType": "arranged",
   "previousPrice": null,
-  "priceLabel": "3 399 zł",
+  "priceLabel": "550 zł",
   "country": "pl",
   "categoryId": 2298,
   "category": "iPhone",
   "categoryPath": "elektronika/telefony/smartfony-telefony-komorkowe/iphone",
   "categoryType": "electronics",
-  "city": "Opole",
+  "city": "Pruszcz Gdański",
   "district": null,
-  "region": "Opolskie",
-  "latitude": 50.66987,
-  "longitude": 17.91934,
-  "createdAt": "2026-12-06T10:38:25+01:00",
-  "refreshedAt": "2026-12-10T10:39:20+01:00",
-  "validTo": "2027-01-05T10:38:25+01:00",
+  "region": "Pomorskie",
+  "latitude": 54.26023,
+  "longitude": 18.64818,
+  "createdAt": "2026-11-04T16:36:32+01:00",
+  "refreshedAt": "2026-12-12T11:15:09+01:00",
+  "validTo": "2027-01-11T11:15:09+01:00",
   "promoted": true,
   "topAd": true,
   "highlighted": true,
   "urgent": false,
   "status": "active",
   "condition": "Używane",
-  "sellerName": "Zuzanna",
+  "sellerName": "Krystian",
   "sellerType": "private",
   "sellerCompany": null,
-  "sellerId": 991383291,
-  "sellerMemberSince": "2021-09-04T11:04:13+02:00",
-  "sellerLastSeen": "2026-12-06T10:38:25+01:00",
+  "sellerId": 28072479,
+  "sellerMemberSince": "2015-01-07T20:34:40+01:00",
+  "sellerLastSeen": "2026-12-13T11:03:08+01:00",
   "sellerOnline": false,
   "sellerAbout": null,
   "sellerLogo": null,
@@ -81,9 +81,9 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "hasChat": true,
   "courierDelivery": false,
   "photos": [
-    "https://ireland.apollo.olxcdn.com:443/v1/files/jqm3ob32jsnc-PL/image;s=462x1000",
-    "https://ireland.apollo.olxcdn.com:443/v1/files/78vy1jf2crkg2-PL/image;s=462x1000",
-    "https://ireland.apollo.olxcdn.com:443/v1/files/1qnf5vhtrd173-PL/image;s=903x1000"
+    "https://ireland.apollo.olxcdn.com:443/v1/files/0fbz9soi2rbd-PL/image;s=1000x750",
+    "https://ireland.apollo.olxcdn.com:443/v1/files/i5sjnbygaz2x1-PL/image;s=1000x750",
+    "https://ireland.apollo.olxcdn.com:443/v1/files/ojts2jsui9re3-PL/image;s=750x1000"
   ],
   "params": [
     {
@@ -95,27 +95,27 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     {
       "key": "phonemodel",
       "name": "Model telefonu",
-      "value": "iPhone 16 Pro Max",
-      "valueKey": "iphone-16-pro-max"
+      "value": "iPhone 12",
+      "valueKey": "iphone-12"
     },
     {
       "key": "builtinmemory_phones",
       "name": "Wbudowana pamięć",
-      "value": "256GB",
-      "valueKey": "256gb"
+      "value": "128GB",
+      "valueKey": "128gb"
     }
   ],
-  "description": "Na sprzedaż iPhone 16 Pro Max 256 GB w kolorze czarnym (Black Titanium).\n\n Stan telefonu IDEALNY!\n\n*  Kondycja baterii: 90%\n*  Od nowości użytkowany w etui i ze szkłem ochronnym\n*  Nigdy nie był naprawiany\n*  W pełni sprawny, wszystko dział…",
+  "description": "Sprzedam iphona 12 \n\nTelefon w bardzo dobrym stanie, lekkie ryski widoczne na zdjęciu, ekran i tył bez zarysowań.\nKondycja baterii 76% oryginalna. \n\nODBIÓR OSOBISTY!!",
   "search": "iphone | pl",
   "attributes": {
     "state": "Używane",
     "phonemodel": "<hidden in this sample>",
     "builtinmemory_phones": "<hidden in this sample>",
     "coloriphone": "<hidden in this sample>",
-    "phones_features": "<hidden in this sample>"
+    "sim_options": "Single SIM"
   },
   "brand": null,
-  "model": "iPhone 16 Pro Max",
+  "model": "iPhone 12",
   "year": null,
   "mileageKm": null,
   "engineSizeCm3": null,
@@ -123,23 +123,23 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "transmission": null,
   "areaM2": null,
   "rooms": null,
-  "color": "Czarny",
-  "photoCount": 4,
+  "color": "Niebieski",
+  "photoCount": 7,
   "exchange": false,
   "free": false,
   "previousPriceLabel": null,
-  "pushedUpAt": "2026-12-10T10:39:20+01:00",
+  "pushedUpAt": null,
   "offerType": "offer",
-  "cityId": 12885,
+  "cityId": 35361,
   "districtId": null,
-  "regionId": 12,
+  "regionId": 5,
   "isBusiness": false,
-  "sellerUuid": "f9be313b-cff0-4eab-a381-e8f8d2553329",
+  "sellerUuid": "6969bea6-f3cc-4384-af06-4d7fff6c53fa",
   "sellerOtherAds": true,
-  "deliveryAvailable": true,
+  "deliveryAvailable": false,
   "externalUrl": null,
-  "descriptionHtml": "Na sprzedaż iPhone 16 Pro Max 256 GB w kolorze czarnym (Black Titanium).<br />\n<br />\n Stan telefonu IDEALNY!<br />\n<br />\n*  Kondycja baterii: 90%<br />\n*  Od nowości użytkowany w etui i ze szkłem ochronnym<br />\n*  Nigdy nie był naprawian…",
-  "scrapedAt": "2026-12-12T05:45:45+00:00"
+  "descriptionHtml": "Sprzedam iphona 12 <br />\n<br />\nTelefon w bardzo dobrym stanie, lekkie ryski widoczne na zdjęciu, ekran i tył bez zarysowań.<br />\nKondycja baterii 76% oryginalna. <br />\n<br />\nODBIÓR OSOBISTY!!",
+  "scrapedAt": "2026-12-13T16:15:36+00:00"
 }
 ```
 

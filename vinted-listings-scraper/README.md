@@ -40,31 +40,31 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "id": 11170805486,
-  "title": "Nike LeBron James XXII",
-  "price": 45,
+  "id": 11201691432,
+  "title": "Nike T-Shirt  grau",
+  "price": 4,
   "currency": "EUR",
-  "buyerProtectionFee": 2.95,
-  "totalPrice": 47.95,
+  "buyerProtectionFee": 0.9,
+  "totalPrice": 4.9,
   "brand": "Nike",
   "brandId": "53",
-  "size": "44",
+  "size": "L",
   "condition": "Very good",
   "favourites": 0,
-  "photo": "https://images1.vinted.net/t/05_00318_jXgvTK3imMSNUsffTj6agZkv/f800/9b5bb9c5.webp?s=c1ca8e558e4c7af600f21f785e04de666fd92aff",
+  "photo": "https://images1.vinted.net/t/06_0178d_RvpbCPqVFRPMf1qurt7yzazs/f800/705418ca.webp?s=cb409f98e3d68f484c28603b9d8a7cb485d2e93d",
   "photos": [
-    "https://images1.vinted.net/t/05_00318_jXgvTK3imMSNUsffTj6agZkv/f800/9b5bb9c5.webp?s=c1ca8e558e4c7af600f21f785e04de666fd92aff"
+    "https://images1.vinted.net/t/06_0178d_RvpbCPqVFRPMf1qurt7yzazs/f800/705418ca.webp?s=cb409f98e3d68f484c28603b9d8a7cb485d2e93d"
   ],
-  "sellerId": 73146376,
+  "sellerId": 274471611,
   "sellerIsBusiness": false,
   "sellerProfileUrl": "<hidden in this sample>",
   "isPromoted": false,
   "isSold": false,
-  "url": "https://www.vinted.fr/items/11170805486-nike-lebron-james-xxii",
+  "url": "https://www.vinted.fr/items/11201691432-nike-t-shirt-grau",
   "country": "fr",
   "site": "www.vinted.fr",
   "search": "nike | fr",
-  "scrapedAt": "2026-12-11T05:42:31Z"
+  "scrapedAt": "2026-12-13T16:12:27Z"
 }
 ```
 

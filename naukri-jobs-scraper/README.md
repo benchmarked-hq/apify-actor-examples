@@ -40,21 +40,21 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "jobId": "091226500874",
-  "title": "Python Developer",
-  "companyName": "Knowledgesprint Technologies",
-  "companyId": "4677414",
-  "companyRating": 4.7,
-  "companyReviewsCount": 20,
-  "companyReviewsUrl": "https://www.ambitionbox.com/reviews/knowledge-sprint-technologies-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri",
-  "companyLogo": "https://img.naukimg.com/logo_images/groups/v1/9065363.gif",
+  "jobId": "121226015559",
+  "title": "C# Python Developer",
+  "companyName": "Sutherland",
+  "companyId": "124899861",
+  "companyRating": 3.3,
+  "companyReviewsCount": 10976,
+  "companyReviewsUrl": "https://www.ambitionbox.com/reviews/sutherland-global-services-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri",
+  "companyLogo": "https://img.naukimg.com/logo_images/groups/v1/224300.gif",
   "locations": [
-    "Hyderabad"
+    "Bengaluru"
   ],
-  "workMode": null,
-  "experienceText": "0-3 Yrs",
-  "experienceMin": 0,
-  "experienceMax": 3,
+  "workMode": "hybrid",
+  "experienceText": "5-10 Yrs",
+  "experienceMin": 5,
+  "experienceMax": 10,
   "salaryText": "Not disclosed",
   "salaryMin": null,
   "salaryMax": null,
@@ -62,31 +62,31 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "salaryDisclosed": false,
   "salaryVariablePct": null,
   "skills": [
-    "Full Stack",
-    "Javascript",
-    "Architecture"
+    "Software testing",
+    "Core",
+    "Design patterns"
   ],
-  "descriptionSnippet": "Python Developer with React.js - Strong proficiency in Python programming with hands-on experience in developing web applications\nExperience with Django and Flask frameworks for backend development\nHands-on experience with React.js and Next…",
-  "postedAt": "2026-12-09T10:52:33.000Z",
-  "postedTimestamp": 1796813553000,
-  "postedLabel": "2 Days Ago",
-  "jobUrl": "https://www.naukri.com/job-listings-python-developer-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-091226500874",
-  "applyType": "company_site",
-  "applyUrl": "https://knowledgesprint.com/careers",
+  "descriptionSnippet": "Experience in System Design & Microservices \nThe ideal candidate should have strong programming experience in C#,.NET technologies,and Python,along with knowledge of databases,APIs,and software development best practices. . Key Responsibili…",
+  "postedAt": "2026-12-12T14:02:15.412Z",
+  "postedTimestamp": 1797084135412,
+  "postedLabel": "1 Day Ago",
+  "jobUrl": "https://www.naukri.com/job-listings-c-python-developer-sutherland-bengaluru-5-to-10-years-121226015559",
+  "applyType": "naukri",
+  "applyUrl": null,
   "walkIn": false,
   "walkInDetails": null,
-  "openings": null,
+  "openings": 4,
   "roleCategoryId": "1028",
   "roleCategory": "Software Development",
-  "companyGroupId": "9065363",
-  "companyPageUrl": "https://www.naukri.com/knowledgesprint-technologies-jobs-careers-4677414",
+  "companyGroupId": "224300",
+  "companyPageUrl": "https://www.naukri.com/sutherland-jobs-careers-1188",
   "consultantJob": false,
   "hiringFor": null,
   "tags": [],
-  "source": "crawled",
+  "source": "jp",
   "searchKeyword": "python developer",
   "searchLocation": null,
-  "scrapedAt": "2026-12-12T05:33:53.594Z"
+  "scrapedAt": "2026-12-13T16:03:38.698Z"
 }
 ```
 

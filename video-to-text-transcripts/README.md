@@ -49,7 +49,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
   "channelUrl": "https://www.youtube.com/channel/UCLA_DiR1FfKNvjuUpBHmylQ",
   "durationSeconds": 64,
-  "viewCount": 477055,
+  "viewCount": 477324,
   "publishDate": null,
   "description": "The universe is calling. Will you answer?\n\nFor the first time since 2024, applications are open to join NASA's astronaut corps, who will expand the frontiers of discovery as we build a permanent presence on the Moon and prepare for humanity…",
   "keywords": null,

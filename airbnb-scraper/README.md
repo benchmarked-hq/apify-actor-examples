@@ -40,40 +40,40 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "id": "789789",
-  "name": "Chiado Loft 3 Fantastic New Place",
+  "id": "10104462",
+  "name": "Chiado Loft 11 Brand New Loft",
   "title": "Apartment in São Paulo",
   "roomType": "Apartment",
   "area": "São Paulo",
-  "rating": 4.9,
-  "reviewsCount": 873,
+  "rating": 4.95,
+  "reviewsCount": 664,
   "isNew": false,
-  "priceShown": "$218",
+  "priceShown": "$240",
   "priceQualifier": "for 2 nights",
-  "pricePerNight": 109,
-  "totalPrice": 218,
-  "nightlyRate": 108.96,
-  "originalPrice": 378,
-  "discount": 160,
-  "discountPct": 42.3,
+  "pricePerNight": 120,
+  "totalPrice": 240,
+  "nightlyRate": 119.75,
+  "originalPrice": 394,
+  "discount": 154,
+  "discountPct": 39.1,
   "priceBreakdown": [
     {
-      "label": "2 nights x $108.96",
-      "amount": 217.92
+      "label": "2 nights x $119.75",
+      "amount": 239.5
     }
   ],
   "priceNote": "Pedro recently lowered the price for these dates (from the average rate for the past 60 nights).",
   "currency": "USD",
-  "checkIn": "2027-01-02",
-  "checkOut": "2027-01-04",
+  "checkIn": "2027-01-03",
+  "checkOut": "2027-01-05",
   "nights": 2,
   "adults": 2,
-  "bedrooms": null,
+  "bedrooms": 1,
   "beds": 1,
   "bathrooms": 1,
-  "roomsText": "1 bed · 1 bath",
-  "latitude": 38.71121,
-  "longitude": -9.14693,
+  "roomsText": "1 bedroom · 1 queen bed · 1 bath",
+  "latitude": 38.71247,
+  "longitude": -9.14548,
   "isSuperhost": false,
   "isGuestFavorite": true,
   "freeCancellation": false,
@@ -85,18 +85,18 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "TOP_X_GUEST_FAVORITE"
   ],
   "nameLanguage": "en",
-  "thumbnail": "https://a0.muscache.com/im/pictures/52747738/d71846e6_original.jpg",
+  "thumbnail": "https://a0.muscache.com/im/pictures/4dda16e5-0fb0-4e10-bbde-544d5024fdd1.jpg",
   "photos": [
-    "https://a0.muscache.com/im/pictures/52747738/d71846e6_original.jpg",
-    "https://a0.muscache.com/im/pictures/52747909/a834a3a4_original.jpg",
-    "https://a0.muscache.com/im/pictures/52747782/62f4facc_original.jpg"
+    "https://a0.muscache.com/im/pictures/4dda16e5-0fb0-4e10-bbde-544d5024fdd1.jpg",
+    "https://a0.muscache.com/im/pictures/1304e814-d873-4798-84bd-87db63f23774.jpg",
+    "https://a0.muscache.com/im/pictures/0691727b-da8d-443f-9525-99a2fb0cce62.jpg"
   ],
-  "url": "https://www.airbnb.com/rooms/789789?check_in=2027-01-02&check_out=2027-01-04&adults=2",
+  "url": "https://www.airbnb.com/rooms/10104462?check_in=2027-01-03&check_out=2027-01-05&adults=2",
   "searchQuery": "Lisbon",
-  "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2027-01-02&checkout=2027-01-04&adults=2&currency=USD&locale=en&query=Lisbon",
+  "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2027-01-03&checkout=2027-01-05&adults=2&currency=USD&locale=en&query=Lisbon",
   "matchedLocation": "Lisbon, Portugal",
   "position": 1,
-  "scrapedAt": "2026-12-12T05:38:55+00:00"
+  "scrapedAt": "2026-12-13T16:08:27+00:00"
 }
 ```
 

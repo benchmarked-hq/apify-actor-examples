@@ -4,7 +4,7 @@
 
 Trustpilot reviews and company profiles (TrustScore, rating distribution, contacts) by domain or URL, for brand teams, agencies and analysts: $0.40 per 1,000 reviews, against $0.575 for the most used alternative, with a $0.003 start fee instead of $0.005.
 
-[![Trustpilot Reviews Scraper & New Review Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-trustpilot.png?signature=1yZhGKu61ij5uBJ65m6zP&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![Trustpilot Reviews Scraper & New Review Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-trustpilot.png?signature=1yZhGKu61ij5uBJ65m6zP&v=3)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/trustpilot-reviews-scraper](https://apify.com/benchmarked/trustpilot-reviews-scraper)**
 
@@ -42,21 +42,22 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 {
   "type": "company",
   "companyDomain": "apify.com",
+  "trustpilotDomain": "apify.com",
   "companyName": "Apify",
   "trustpilotUrl": "https://www.trustpilot.com/review/apify.com",
   "businessUnitId": "62ac9c3177fbadc00785d7fe",
   "websiteUrl": "https://apify.com",
   "trustScore": 4.8,
   "stars": 5,
-  "totalReviews": 912,
-  "reviewsLast12Months": 582,
+  "totalReviews": 908,
+  "reviewsLast12Months": 578,
   "ratingDistribution": {
-    "total": 912,
+    "total": 908,
     "one": 18,
     "two": 4,
     "three": 4,
-    "four": 74,
-    "five": 812
+    "four": 73,
+    "five": 809
   },
   "categories": [
     "Software Company",
@@ -71,7 +72,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "negativeReviewsWithReplyCount": 0,
   "reviewLanguages": {
     "de": 4,
-    "en": 843,
+    "en": 840,
     "es": 13,
     "fr": 18,
     "id": 2,
@@ -103,7 +104,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "zipCode": "110 00",
   "country": "CZ",
   "profileImageUrl": "<hidden in this sample>",
-  "scrapedAt": "2026-12-12T05:33:23.357Z"
+  "scrapedAt": "2026-12-13T16:03:09.210Z"
 }
 ```
 

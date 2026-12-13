@@ -38,13 +38,13 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "title": "Account Executive, Gig Economy",
-  "company": "SentiLink",
+  "title": "Technical Account Manager - Trackman Range",
+  "company": "Trackman A/S",
   "source": "Remote OK",
   "sourceId": "remoteok",
-  "jobKey": "sentilink|accountexecutivegigeconomy",
-  "url": "https://remoteOK.com/remote-jobs/remote-account-executive-gig-economy-sentilink-1138867",
-  "applyUrl": "https://remoteOK.com/remote-jobs/remote-account-executive-gig-economy-sentilink-1138867",
+  "jobKey": "trackmanas|technicalaccountmanagertrackmanrange",
+  "url": "https://remoteOK.com/remote-jobs/remote-technical-account-manager-trackman-range-trackman-a-s-1138901",
+  "applyUrl": "https://remoteOK.com/remote-jobs/remote-technical-account-manager-trackman-range-trackman-a-s-1138901",
   "location": "US Only",
   "locationRestrictions": [],
   "timezoneRestrictions": [],
@@ -56,21 +56,21 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "category": null,
   "categoryNormalized": "sales",
   "tags": [
-    "sales"
+    "exec"
   ],
   "salaryMin": null,
   "salaryMax": null,
   "salaryCurrency": null,
   "salaryPeriod": null,
-  "postedAt": "2026-12-11T03:20:19.000Z",
+  "postedAt": "2026-12-12T13:00:09.000Z",
   "expiresAt": null,
   "companyLogo": null,
   "companyWebsite": null,
   "companyProfileUrl": null,
   "contactEmail": null,
   "excerpt": null,
-  "description": "SentiLink helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud attempts in the process. The problems we work on are ch…",
-  "descriptionHtml": "<p><a href=\"https://www.sentilink.com/\"><u>SentiLink</u></a> helps institutions and protects customers by accurately resolving identities and flagging fraud risk. Each day, we verify more than 3 million identities, flagging 150k+ fraud atte…",
+  "description": "Are you passionate about technology, problem-solving, and building strong customer relationships? Join Trackman and help deliver an exceptional experience to golf facilities across the US.\n\nWe are looking for a proactive and technically ski…",
+  "descriptionHtml": "<p>Are you passionate about technology, problem-solving, and building strong customer relationships? Join Trackman and help deliver an exceptional experience to golf facilities across the US.</p><p></p><p>We are looking for a proactive and…",
   "matchedKeywords": [],
   "searchQuery": null,
   "searchSources": [
@@ -78,8 +78,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   ],
   "alsoOn": [],
   "attribution": "Job from Remote OK (https://remoteok.com). Link back to the job URL when you show it.",
-  "sourceJobId": "1138867",
-  "scrapedAt": "2026-12-12T05:34:45.089Z"
+  "sourceJobId": "1138901",
+  "scrapedAt": "2026-12-13T16:04:34.127Z"
 }
 ```
 

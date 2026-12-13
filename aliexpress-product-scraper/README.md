@@ -40,10 +40,10 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "skuId": "12000061186471848",
-  "regularPrice": 19.15,
-  "sellerPrice": 38.3,
-  "soldExact": 1407,
+  "skuId": "12000059561835287",
+  "regularPrice": 18.41,
+  "sellerPrice": 36.82,
+  "soldExact": 49,
   "categoryId": "63705",
   "categoryIds": [
     "44",
@@ -56,43 +56,43 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "shippingFee": 0,
   "deliveryDaysMin": 4,
   "deliveryDaysMax": 11,
-  "deliveryDateMin": "2026-12-15",
-  "deliveryDateMax": "2026-12-22",
+  "deliveryDateMin": "2026-12-17",
+  "deliveryDateMax": "2026-12-24",
   "isNewShopperPrice": true,
   "taxRate": null,
   "badges": [
     "Local+",
     "Welcome deal"
   ],
-  "id": "1005013463155837",
-  "url": "https://www.aliexpress.com/item/1005013463155837.html",
-  "title": "INSONIXN Ultra Thin Wireless Bluetooth Earbuds, Invisible Sleep Earphones, No Latency Gaming, Intelligent Noise Reduction Bass Ear Buds, Ultra Long Battery Life, Comfortable To Wear, Suitable For Work, Driving, Running, And Exercise",
-  "price": 7.4,
+  "id": "1005012865893399",
+  "url": "https://www.aliexpress.com/item/1005012865893399.html",
+  "title": "INSONIXN SK55 Mini Invisible Wireless Bluetooth Earbuds For Small Ears Sleep Music School Supply",
+  "price": 7.05,
   "originalPrice": null,
   "discountPercent": 80,
   "currency": "USD",
-  "priceText": "US $7.40",
+  "priceText": "US $7.05",
   "rating": 4.9,
   "reviewsCount": null,
-  "sold": 1000,
-  "soldText": "1K+ sold",
+  "sold": 49,
+  "soldText": "49 sold",
   "storeName": null,
   "storeId": null,
   "storeRating": null,
-  "image": "https://ae-pic-a1.aliexpress-media.com/kf/S7889d97926db4e15bdda5d7bc5e3200aI.jpg",
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/S193bc4910b4c41d2b81f7ea9f2cae922T.jpg",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/S7889d97926db4e15bdda5d7bc5e3200aI.jpg",
-    "https://ae-pic-a1.aliexpress-media.com/kf/S181876810b914eb5bfd0c92147e84314J.jpg",
-    "https://ae-pic-a1.aliexpress-media.com/kf/S3da409c7fbc847f59b0a0220299e3b1dH.jpg"
+    "https://ae-pic-a1.aliexpress-media.com/kf/S193bc4910b4c41d2b81f7ea9f2cae922T.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S79fe7ffd975c46a0802fd5b867c4126bW.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S86cf240d8b6f460da039e6cdd780a944y.jpg"
   ],
   "isAd": false,
   "shipFrom": "US",
-  "listedAt": "2026-10-22",
+  "listedAt": "2026-08-05",
   "position": 1,
   "shipTo": "US",
   "source": "wireless earbuds",
   "detailsIncluded": false,
-  "scrapedAt": "2026-12-12T05:48:38+00:00",
+  "scrapedAt": "2026-12-13T16:16:52+00:00",
   "isFreeGift": false
 }
 ```
