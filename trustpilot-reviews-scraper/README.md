@@ -72,7 +72,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "negativeReviewsWithReplyCount": 0,
   "reviewLanguages": {
     "de": 4,
-    "en": 840,
+    "en": 839,
     "es": 13,
     "fr": 18,
     "id": 2,
@@ -104,7 +104,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "zipCode": "110 00",
   "country": "CZ",
   "profileImageUrl": "<hidden in this sample>",
-  "scrapedAt": "2026-12-13T16:03:09.210Z"
+  "scrapedAt": "2026-12-14T16:02:55.939Z"
 }
 ```
 
@@ -133,10 +133,10 @@ Worked example: 1,000 reviews of one company = $0.003 + $0.40 + $0.002 = $0.405 
 
 ## What it can't do
 
-- **Full history of very large companies.** Trustpilot shows 200 reviews per filter; we split by language x star rating, so the ceiling is 200 per language and star (1,000 per language). Measured: apify.com 357 of 891 (mostly 5-star English). booking.com: language counts put it near 13,100 of 126,712 (about 10%); tested to 600 of 600.
-- **Always pass the bot check.** Failed in 2 of 19 runs before the 4 Dec fix, 0 of 9 after. Datacenter proxy never passed; residential is not tested. A blocked run ends with a free error row and the status "bot check did not pass, please run again"; you pay only the start.
+- **Full history of very large companies.** Trustpilot shows 200 reviews per filter; so the ceiling is 1,000 per language. Measured: apify.com 357 of 891 (mostly 5-star English). booking.com: language counts put it near 13,100 of 126,712 (about 10%); tested to 600 of 600.
+- **Always pass the bot check.** Failed in 2 of 19 runs before the 4 Dec fix, 0 of 9 after. A blocked run ends with a free error row and the status "bot check did not pass, please run again"; you pay only the start.
 - **A list of languages** (one code or all), **keyword search** inside reviews.
-- **Stable field names forever.** If Trustpilot changes its page data, some fields can be empty until we update.
+- **Stable field names forever.** If Trustpilot changes its site, some fields can be empty until we update.
 
 Author names are personal data: you are responsible for how you use them.
 

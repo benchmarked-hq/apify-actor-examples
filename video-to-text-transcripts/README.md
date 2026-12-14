@@ -49,7 +49,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
   "channelUrl": "https://www.youtube.com/channel/UCLA_DiR1FfKNvjuUpBHmylQ",
   "durationSeconds": 64,
-  "viewCount": 477324,
+  "viewCount": 477554,
   "publishDate": null,
   "description": "The universe is calling. Will you answer?\n\nFor the first time since 2024, applications are open to join NASA's astronaut corps, who will expand the frontiers of discovery as we build a permanent presence on the Moon and prepare for humanity…",
   "keywords": null,
@@ -118,10 +118,10 @@ Free: failed, deleted, private, age-restricted or caption-less videos, videos ov
 
 - **Private, deleted or login-only posts** return `UNAVAILABLE` or `LOGIN_REQUIRED`, free (2 of 15 Instagram links on 4 Dec).
 - **Music-only clips return no text** (`noSpeech: true`, $1 per 1,000). Lyrics are sometimes caught and flagged `musicOrUnclearAudio`.
-- **YouTube videos without captions are not transcribed:** YouTube blocks audio downloads from cloud servers, so they return `NO_CAPTIONS`, free (5 of 40 on 4 Dec, 4 of them music or silent).
+- **YouTube videos without captions are not transcribed:** they return `NO_CAPTIONS`, free (5 of 40 on 4 Dec, 4 of them music or silent).
 - **Age-restricted and members-only YouTube videos** need a signed-in account; they return `AGE_RESTRICTED` / `MEMBERS_ONLY`, free.
 - **YouTube publish date** comes only for videos found through a channel or playlist link (15 of 15 there); single video links do not carry it.
-- **Speed:** AI transcription runs on CPU: about 20 s per TikTok/Reel, so 100 take 16-33 minutes. YouTube captions: about 1.5 minutes per 100.
+- **Speed:** AI transcription takes about 20 s per TikTok/Reel, so 100 take 16-33 minutes. YouTube captions: about 1.5 minutes per 100.
 - **Accuracy:** Whisper `base` is good for clear speech in major languages; loud music or mixed languages lower quality. Set `language` to force one.
 - **Length:** the AI path skips videos longer than `maxAudioMinutes` (default 20, max 180).
 - YouTube channels and playlists are expanded; TikTok and Instagram profiles, hashtags and search pages are not.

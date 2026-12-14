@@ -40,48 +40,48 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "jobId": 57655960,
-  "title": "Software Engineer",
-  "company": "Wissen Technology",
-  "companyUrl": "https://www.reed.co.uk/jobs/wissen-technology-114134/p114134",
-  "location": "London",
+  "jobId": 57622804,
+  "title": "Software Developer Trainee",
+  "company": "ITOL Recruit",
+  "companyUrl": "https://www.reed.co.uk/jobs/itonlinelearning-0/p57826",
+  "location": "North London",
   "county": "London",
-  "salaryMin": 40000,
-  "salaryMax": 55000,
+  "salaryMin": 28000,
+  "salaryMax": 35000,
   "salaryPeriod": "year",
   "salaryCurrency": "GBP",
-  "salaryText": "£40,000 - £55,000 per year",
+  "salaryText": "£28,000 - £35,000 per year",
   "contractType": "Permanent",
   "fullTime": true,
   "partTime": false,
-  "workingOption": "on-site",
-  "remote": false,
-  "postedAt": "2026-12-07T09:46:30",
-  "createdAt": "2026-12-07T09:46:30",
-  "expiresAt": "2027-01-18T23:55:00",
-  "category": "Engineer",
-  "occupation": "Software Engineer",
-  "snippet": "The Wissen team continues to expand its footprint in the USA, Canada, UK, Australia, and India. More openings to come as we continue to grow the team Please read below for a brilliant career opportunity. Seeking a Java Developer with 3-7 ye…",
+  "workingOption": "remote",
+  "remote": true,
+  "postedAt": "2026-11-30T06:19:59",
+  "createdAt": "2026-11-30T06:19:59",
+  "expiresAt": "2027-01-11T23:59:59",
+  "category": "Developer",
+  "occupation": "Apprentice Developer",
+  "snippet": "Looking to start a career in Software Development? We are offering a structured pathway into Software Development, designed to help you enter the tech industry with no prior experience. This opportunity includes training, support, and acces…",
   "easyApply": false,
   "externalApply": false,
-  "applyUrl": "https://www.reed.co.uk/jobs/software-engineer/57655960",
+  "applyUrl": "https://www.reed.co.uk/jobs/software-developer-trainee/57622804",
   "promoted": true,
-  "trainingJob": false,
+  "trainingJob": true,
   "ukEligibilityRequired": true,
-  "url": "https://www.reed.co.uk/jobs/software-engineer/57655960",
+  "url": "https://www.reed.co.uk/jobs/software-developer-trainee/57622804",
   "search": "software engineer | London",
-  "employerId": 702673,
-  "employerProfileId": 114134,
-  "companyLogo": null,
+  "employerId": 582327,
+  "employerProfileId": 57826,
+  "companyLogo": "https://resources.reed.co.uk/profileimages/logos/thumbs/Logo_57826.png",
   "recruiterType": "<hidden in this sample>",
   "featured": true,
   "hybrid": false,
   "salaryHidden": null,
-  "salaryYearlyEstimateMin": 40000,
-  "salaryYearlyEstimateMax": 55000,
-  "postedAtUtc": "2026-12-07T09:46:30Z",
-  "postedAgo": "6 days ago",
-  "updatedAt": "2026-12-11T09:47:17"
+  "salaryYearlyEstimateMin": 28000,
+  "salaryYearlyEstimateMax": 35000,
+  "postedAtUtc": "2026-11-30T06:19:59Z",
+  "postedAgo": "14 days ago",
+  "updatedAt": "2026-12-12T06:32:16"
 }
 ```
 
@@ -114,7 +114,7 @@ Example: 1,000 jobs = $0.18; with the full description $0.24.
 - Distance is Reed's: Manchester within 5 miles gave 86 of 100 jobs in Manchester, Salford, Sale or "Greater Manchester", 9 in towns 6–10 miles out (7 promoted ads; `skipPromoted` drops those). Reed's pages have no coordinates, so we cannot cut by distance.
 - Visa sponsorship has no field on Reed's pages: Reed's filter is passed on, not checked.
 - No applicant counts, recruiter e-mails or phones (0 of 90 job pages had one).
-- On 3 Dec Reed stopped a search at page 75; on 4 Dec page 400 loaded. If Reed stops early, the actor splits the search (contract type, posted by, date, salary band) on its own; at most 5,000 per search.
+- On 3 Dec Reed stopped a search at page 75; on 4 Dec page 400 loaded. If Reed stops early, the actor works around it on its own; at most 5,000 per search.
 - An unknown town is replaced by Reed with a near match ("Atlantis" became "Atlantis Close, IG11"); the status message says so.
 
 ---

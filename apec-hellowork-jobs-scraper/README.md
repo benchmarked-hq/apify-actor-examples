@@ -40,9 +40,76 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "site": "apec",
+  "id": "82986866",
+  "site": "hellowork",
+  "title": "Data Analyst H/F",
+  "company": "GRADIANT",
+  "salaryText": null,
+  "salaryMin": null,
+  "salaryMax": null,
+  "salaryPeriod": null,
+  "salaryCurrency": null,
+  "salaryYearlyMin": null,
+  "salaryYearlyMax": null,
+  "salaryIsEstimate": false,
+  "location": "Île-de-France",
+  "city": null,
+  "postalCode": null,
+  "department": null,
+  "region": "Île-de-France",
+  "latitude": null,
+  "longitude": null,
+  "contract": "CDI",
+  "contractLabel": "CDI",
+  "contractDurationMonths": null,
+  "remote": null,
+  "experience": "Exp. 5 ans min.",
+  "education": "Bac +5",
+  "industry": [
+    "Services aux Entreprises"
+  ],
+  "category": "Data et IA",
+  "skills": [
+    "Excel",
+    "Business Intelligence",
+    "Anglais"
+  ],
+  "postedAt": "2026-12-04T23:06:40Z",
+  "validThrough": "2027-01-03T23:06:40Z",
+  "description": "Les missions du poste\n\nPassionné par la Data et ses enjeux, vous savez faire parler les données et souhaitez intégrer un cabinet d'expert sur toute la chaine de création de valeur de la Data, et vous impliquer dans des projets innovants ! L…",
+  "profile": null,
+  "companyDescription": null,
+  "companyLogo": "https://f.hellowork.com/img/entreprises/160_160/206669.png",
+  "url": "https://www.hellowork.com/fr-fr/emplois/82986866.html",
   "search": "data analyst | Paris",
-  "error": "APEC did not answer page 1 (HTTP 403)"
+  "scrapedAt": "2026-12-14T16:12:35Z",
+  "reference": "6edf7dc598fbcae1903b50fddf763228",
+  "companyId": "158110",
+  "companyLegalName": null,
+  "companyUrl": "https://www.hellowork.com/fr-fr/entreprises/gradiant-158110.html",
+  "companyAddress": null,
+  "employerType": "direct",
+  "employerTypeLabel": "entreprises",
+  "sectorDetail": null,
+  "workingTime": "full_time",
+  "experienceYears": 5,
+  "jobFunction": "Informatique",
+  "occupation": "Data analyst",
+  "executiveStatus": null,
+  "isExecutive": null,
+  "startDate": null,
+  "firstPublishedAt": null,
+  "updatedAt": null,
+  "positions": null,
+  "languages": null,
+  "travel": null,
+  "externalApply": true,
+  "applyType": "external",
+  "descriptionHtml": "<h2>Les missions du poste</h2><p><br />Passionné par la Data et ses enjeux, vous savez faire parler les données et souhaitez intégrer un cabinet d'expert sur toute la chaine de création de valeur de la Data, et vous impliquer dans des proje…",
+  "duplicateOf": null,
+  "detailError": null,
+  "keywords": "data analyst",
+  "searchLocation": "Paris"
 }
 ```
 
@@ -64,14 +131,13 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 | Job returned, Free plan | $0.60 per 1,000 ($0.0006 each) |
 | Job returned, Bronze / Silver / Gold | $0.55 / $0.50 / $0.45 per 1,000 |
 
-Not charged: searches with no jobs, error rows, jobs your filters skip, jobs found twice, jobs whose page failed (`detailError`), jobs already seen in only-new mode. Filters, description and APEC's residential proxy are included.
+Not charged: searches with no jobs, error rows, jobs your filters skip, jobs found twice, jobs whose page failed (`detailError`), jobs already seen in only-new mode. Filters, description and proxies are included.
 
 Example: 1,000 jobs = $0.60.
 
 ## What it can't do
 
-- APEC blocks datacenter IPs, so APEC searches go through a French residential proxy (included in the price).
-- APEC sometimes blocks its job detail pages (in our latest runs all of them). Those rows still come with the list fields and a free `detailError`, and the run goes on.
+- APEC job detail pages sometimes fail (in our latest runs all of them). Those rows still come with the list fields and a free `detailError`, and the run goes on.
 - Only APEC offers and HelloWork offers. No applying, no company reviews, no Indeed or France Travail.
 - Labels (experience, education, industry, contract label) stay in French as the boards write them.
 - Salary is often missing: APEC shows "A négocier" on many offers, and HelloWork sometimes shows only its own estimate (marked `salaryIsEstimate: true`).

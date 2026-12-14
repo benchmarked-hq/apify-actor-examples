@@ -40,145 +40,151 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "name": "Hôtel Notre-Dame Saint Michel",
-  "entityId": "ChcIpprF9JrS0KEnGgsvZy8xdGZ6d3RjNRAB",
-  "googleHotelId": "5652264230842450838",
-  "featureId": "0x47e671e0fb56eb23:0x27434291ae914d26",
-  "latitude": 48.8530575,
-  "longitude": 2.3465363,
-  "hotelClass": 3,
-  "hotelClassText": "3-star tourist hotel",
-  "rating": 4.2,
-  "reviewsCount": 1422,
+  "name": "Dandy Hotel",
+  "entityId": "ChoIxc3y6rGihNW1ARoNL2cvMTFxODkyNm1fNhAB",
+  "googleHotelId": "14067807598588621237",
+  "featureId": "0x47e66ff0a256395f:0xb5aa11131d5ca6c5",
+  "latitude": 48.86232580000001,
+  "longitude": 2.3495973,
+  "hotelClass": 4,
+  "hotelClassText": "4-star tourist hotel",
+  "rating": 4.5,
+  "reviewsCount": 471,
   "ratingDistribution": {
-    "1": 71,
-    "2": 56,
-    "3": 158,
-    "4": 358,
-    "5": 779
+    "1": 21,
+    "2": 13,
+    "3": 20,
+    "4": 81,
+    "5": 336
   },
-  "checkInTime": "2:00 PM",
+  "checkInTime": "3:00 PM",
   "checkOutTime": "12:00 PM",
-  "description": "Dramatic rooms with murals in an ornate boutique hotel offering river views & complimentary Wi-Fi.",
-  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLeIxl_p0T8nO4uXts266FN2RJznD8QQvvQ_wuVS2DAELH0XYPpGx_0WHhx91z7og1TYS5gAXgXU6IaDsDGztdsLk0byiAsXlwEUH-yr24TsCJ5TGGEAZTeZAp6X4jumN-Ez0ryWig=s150-w92-h150-n-k-no",
+  "description": null,
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfG-cnMW4yjSTGxjL0wsp4X8Scx5n3EThXFroI5HqsZ7yZUgykFM84fxB9Z9Xu-017hz3gcSWEQVHL0tOGIfyOcw2mZSSxT7DtvEqcs0YWOEaytcP1ZuG8q1vmGc6zyjX9hJYUK0nGYhcpB=s150-w92-h150-n-k-no",
   "countryCode": "FR",
-  "address": "1 Quai Saint-Michel, 75005 Paris, France",
+  "address": "86 Rue St Denis, 75001 Paris, France",
   "phone": "<hidden in this sample>",
-  "website": "http://www.hotelnotredameparis.com/",
+  "website": "https://www.dandyhotelparis.com/?utm_source=GMB&utm_medium=GMB&utm_content=GMB&utm_campaign=HotelDirectories",
   "isVacationRental": false,
   "images": [
-    "https://lh3.googleusercontent.com/grass-cs/AABkmLeIxl_p0T8nO4uXts266FN2RJznD8QQvvQ_wuVS2DAELH0XYPpGx_0WHhx91z7og1TYS5gAXgXU6IaDsDGztdsLk0byiAsXlwEUH-yr24TsCJ5TGGEAZTeZAp6X4jumN-Ez0ryWig=s287-w287-h192-n-k-no-v1",
-    "https://lh3.googleusercontent.com/grass-cs/AABkmLfnkRvM0v72rOutKM2Kl6gcn42ljM-WH5hBrlqJyeKhR-rKGhQ7AP62-jARKfnt221oH2xuj9brMUpyuxx8x1ZKsKgB5PfU7om8nmY6IB8MRepFlr7qHYcM9UUCkX8k9iQUB3JHbxereruX=s287-w287-h192-n-k-no-v1",
-    "https://lh3.googleusercontent.com/grass-cs/AABkmLfh63opMYuOEEXCiBneXbveXImKuxByg62a13Gi9w3JU7z3GmW_OUZeVU7vP6xx956t6OmYhnUM0AbfG-YQ_BU5JHCST5Cn6dgJqrXlpL3rdlbHX7zQhLqm9_gBtG75YH5N4EbO=s287-w287-h192-n-k-no-v1"
+    "https://lh3.googleusercontent.com/grass-cs/AABkmLfG-cnMW4yjSTGxjL0wsp4X8Scx5n3EThXFroI5HqsZ7yZUgykFM84fxB9Z9Xu-017hz3gcSWEQVHL0tOGIfyOcw2mZSSxT7DtvEqcs0YWOEaytcP1ZuG8q1vmGc6zyjX9hJYUK0nGYhcpB=s287-w287-h192-n-k-no-v1",
+    "https://lh3.googleusercontent.com/grass-cs/AABkmLcEEJlBjf0jID5ekbFOr6zSb3GKw1GqD0fItWvq7n946dVqPyNrFpbaZSv9zCLQrJTTjU6iE9d09ejY9ffS9hKluM6dWEdZeMlEOeXpYcUjRjGO2GIQ6JbxX1YVIjyCHDFpQIU=s287-w287-h192-n-k-no-v1",
+    "https://lh3.googleusercontent.com/grass-cs/AABkmLdoHKE0czxiJyL0rQAANx_WWs0yW_3cVDss73H6SX7ZeDYttMpe05TKcpaeyMASiScwLY_WgmdSrqe-0keozSupt3MO9IS4OHW2GFYeApMLEe5p2sqb-BWyGnyRes0TV8AOfg7p=s287-w287-h192-n-k-no-v1"
   ],
   "deal": null,
   "dealPercentBelowUsual": null,
   "isGreatDeal": null,
-  "lowestPriceWithTaxesText": "$165",
-  "lowestTotalPriceWithTaxes": 330.53,
-  "taxesAndFees": 50.64,
+  "lowestPriceWithTaxesText": "$192",
+  "lowestTotalPriceWithTaxes": 383.25,
+  "taxesAndFees": 70.02,
   "reviewAspects": [
     {
-      "aspect": "Accessibility",
-      "mentions": 22,
-      "positive": 4,
-      "negative": 15
-    },
-    {
-      "aspect": "Room amenities",
-      "mentions": 68,
-      "positive": 41,
-      "negative": 16
-    },
-    {
-      "aspect": "Nature and outdoor activities",
-      "mentions": 6,
+      "aspect": "Wellness",
+      "mentions": 7,
       "positive": 5,
-      "negative": 0
+      "negative": 1
+    },
+    {
+      "aspect": "Spa",
+      "mentions": 6,
+      "positive": 4,
+      "negative": 1
+    },
+    {
+      "aspect": "Location",
+      "mentions": 78,
+      "positive": 74,
+      "negative": 2
     }
   ],
   "nearbyPlaces": [
     {
-      "name": "Notre-Dame Cathedral of Paris",
-      "time": "4 min"
-    },
-    {
       "name": "Louvre Museum",
-      "time": "11 min"
+      "time": "12 min"
     },
     {
-      "name": "Musée d'Orsay",
-      "time": "7 min"
+      "name": "Notre-Dame Cathedral of Paris",
+      "time": "9 min"
+    },
+    {
+      "name": "The Centre Pompidou",
+      "time": "5 min"
     }
   ],
-  "lowestPricePerNight": 139.95,
-  "lowestPriceText": "$140",
+  "lowestPricePerNight": 158.19,
+  "lowestPriceText": "$158",
   "currency": "USD",
-  "placeId": "ChIJI-tW--Bx5kcRJk2RrpFCQyc",
+  "placeId": "ChIJXzlWovBv5kcRxaZcHRMRqrU",
   "prices": [
     {
       "provider": "Vio.com",
-      "pricePerNight": 139.95,
-      "totalPrice": 279.89,
-      "pricePerNightText": "$140",
-      "totalPriceText": "$280",
-      "pricePerNightWithTaxes": 165.27,
-      "totalPriceWithTaxes": 330.53,
+      "pricePerNight": 158.19,
+      "totalPrice": 316.38,
+      "pricePerNightText": "$158",
+      "totalPriceText": "$316",
+      "pricePerNightWithTaxes": 191.62,
+      "totalPriceWithTaxes": 383.25,
       "isOfficialSite": false,
-      "url": "https://deals.vio.com/?sig=73aca13c7f952d2641c156f3e69125e1eb497c325f122828ee5aa8797168b9a12d32303331333438363233&turl=https%3A%2F%2Fwww.vio.com%2FHotel%2FSearch%3FcheckIn%3D2027-01-03%26checkOut%3D2027-01-05%26currency%3DUSD%26forceCurrenc…"
+      "url": "https://deals.vio.com/?sig=73aca13c7f952d2641c156f3e69125e1eb497c325f122828ee5aa8797168b9a12d32303331333438363233&turl=https%3A%2F%2Fwww.vio.com%2FHotel%2FSearch%3FcheckIn%3D2027-01-04%26checkOut%3D2027-01-06%26currency%3DUSD%26forceCurrenc…"
+    },
+    {
+      "provider": "goseek.com",
+      "pricePerNight": 158.19,
+      "totalPrice": 316.38,
+      "pricePerNightText": "$158",
+      "totalPriceText": "$316",
+      "pricePerNightWithTaxes": 191.62,
+      "totalPriceWithTaxes": 383.25,
+      "isOfficialSite": false,
+      "url": "https://deals.goseek.com/?sig=34c47a49c3e8320dca5a5dda0da2a460c1bc23afde972e2894a4ff0b6052fb53383131303836353931&turl=https%3A%2F%2Fwww.goseek.com%2FHotel%2FSearch%3FcheckIn%3D2027-01-04%26checkOut%3D2027-01-06%26currency%3DUSD%26forceCurre…"
     },
     {
       "provider": "Etrip.net",
-      "pricePerNight": 139.95,
-      "totalPrice": 279.89,
-      "pricePerNightText": "$140",
-      "totalPriceText": "$280",
-      "pricePerNightWithTaxes": 165.27,
-      "totalPriceWithTaxes": 330.53,
+      "pricePerNight": 158.19,
+      "totalPrice": 316.38,
+      "pricePerNightText": "$158",
+      "totalPriceText": "$316",
+      "pricePerNightWithTaxes": 191.62,
+      "totalPriceWithTaxes": 383.25,
       "isOfficialSite": false,
-      "url": "https://deals.etrip.net/?sig=e9cc68956712e1e5d60f579a67e54afadd83f5d631dc9782cc50d47864de2f2c2d32303330363031313335&turl=https%3A%2F%2Fsearch.etrip.net%2FHotel%2FSearch%3FcheckIn%3D2027-01-03%26checkOut%3D2027-01-05%26currency%3DUSD%26force…"
-    },
-    {
-      "provider": "Super.com",
-      "pricePerNight": 148.18,
-      "totalPrice": 296.37,
-      "pricePerNightText": "$148",
-      "totalPriceText": "$296",
-      "pricePerNightWithTaxes": 161.8,
-      "totalPriceWithTaxes": 323.6,
-      "isOfficialSite": false,
-      "url": "https://www.super.com/travel/transition/?data=price=252.58%26total_price=277.83%26surcharge=22.21%26request_id=10563081600619974656%26ps=2302092143%26pb=0-slAkZlDjP06IhVxwa_7G6RaOpP2YYATAfo7Bga1swa5_8EvvL5nZo3sScHKkb1Y8IE7T8zQK1Eo-pYNcpxNnH…"
+      "url": "https://deals.etrip.net/?sig=e9cc68956712e1e5d60f579a67e54afadd83f5d631dc9782cc50d47864de2f2c2d32303330363031313335&turl=https%3A%2F%2Fsearch.etrip.net%2FHotel%2FSearch%3FcheckIn%3D2027-01-04%26checkOut%3D2027-01-06%26currency%3DUSD%26force…"
     }
   ],
-  "providersCount": 16,
+  "providersCount": 19,
   "cheapestProvider": "Vio.com",
-  "cheapestPrice": 139.95,
-  "cheapestTotalPrice": 279.89,
+  "cheapestPrice": 158.19,
+  "cheapestTotalPrice": 316.38,
   "amenities": [
-    "You can also enjoy breakfast in the privacy of your own room at no extra charge."
+    "Complimentary breakfast for one person"
   ],
-  "about": "Set in a classic building across the street from the river Seine, this striking, art-filled boutique hotel in the 5th arr. is a 3-minute walk from Cathédrale Notre Dame de Paris, 2 minutes' walk from Saint-Michel–Notre-Dame train and metro…",
+  "about": null,
   "otherRatings": [
     {
+      "source": "Priceline",
+      "rating": 9.55,
+      "maxRating": 10,
+      "reviewsCount": 11
+    },
+    {
       "source": "Tripadvisor",
-      "rating": 4.3,
+      "rating": 4.2,
       "maxRating": 5,
-      "reviewsCount": 1271
+      "reviewsCount": 60
     },
     {
       "source": "Trip.com",
-      "rating": 4.3,
+      "rating": 4.4,
       "maxRating": 5,
-      "reviewsCount": 111
+      "reviewsCount": 108
     }
   ],
-  "checkIn": "2027-01-03",
-  "checkOut": "2027-01-05",
+  "checkIn": "2027-01-04",
+  "checkOut": "2027-01-06",
   "nights": 2,
   "adults": 2,
   "searchLocation": "Paris",
-  "googleUrl": "https://www.google.com/travel/hotels/entity/ChcIpprF9JrS0KEnGgsvZy8xdGZ6d3RjNRAB/prices?hl=en-US&gl=us&ts=CAESCgoCCAMKAggDEAAaIAoCGgASGhIUCgcI6w8QARgDEgcI6w8QARgFGAIyAhAAKgkKBToDVVNEGgA",
-  "scrapedAt": "2026-12-13T16:02:32Z"
+  "googleUrl": "https://www.google.com/travel/hotels/entity/ChoIxc3y6rGihNW1ARoNL2cvMTFxODkyNm1fNhAB/prices?hl=en-US&gl=us&ts=CAESCgoCCAMKAggDEAAaIAoCGgASGhIUCgcI6w8QARgEEgcI6w8QARgGGAIyAhAAKgkKBToDVVNEGgA",
+  "scrapedAt": "2026-12-14T16:02:35Z"
 }
 ```
 
@@ -205,7 +211,7 @@ Worked example: 100 hotels in Paris = $0.25 on the Free plan.
 
 ## What it can't do
 
-- Google shows about 20 hotels per search and its "next page" cannot be replayed without a browser. The scraper combines related searches, then "hotels near <place>" for sights and stations around the hotels found. Measured: Lisbon 861 different hotels in 748 s with booking-site prices off (still finding new ones when we stopped the test), Paris 500 of 500 in 54 searches.
+- Google shows about 20 hotels per search; the scraper combines several related searches to reach more. Measured: Lisbon 861 different hotels in 748 s with booking-site prices off (still finding new ones when we stopped the test), Paris 500 of 500 in 54 searches.
 - Small places return fewer hotels than `maxHotels`; the status message says how many and why.
 - Speed: about 45–50 s per 100 hotels with all prices (1,000 hotels in about 8 minutes), measured on Apify on 10 Dec 2026 at 256 MB. Set a run timeout of 10 minutes or more for 1,000 hotels.
 - No child guests, per-room rates, price calendar or review texts. `amenities` is filled for 35% of hotels. No neighbourhood field: Google gives only the city.

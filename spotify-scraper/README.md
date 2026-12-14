@@ -49,8 +49,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "releaseDate": "2026-12-04",
   "duration": "3:08",
   "durationMs": 187906,
-  "playcount": 24964872,
-  "popularity": 87,
+  "playcount": 27589306,
+  "popularity": 88,
   "isrc": "USAT22608971",
   "explicit": true,
   "addedAt": "2026-12-04T05:01:26.637Z",
@@ -118,7 +118,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "playlistName": "Today’s Top Hits",
   "playlistId": "37i9dQZF1DXcBWIGoYBM5M",
   "playlistOwner": "Spotify",
-  "playlistFollowers": 33430677,
+  "playlistFollowers": 33425716,
   "playlistTracks": 50,
   "playlistOwnerId": "spotify",
   "playlistDescription": "The hottest 50. Cover: Don Toliver",
@@ -159,7 +159,7 @@ Example: a 50-track playlist plus one artist = 50 x $0.0008 + $0.0015 = $0.0415.
 - **Private playlists, your library and "Made for you" mixes** need a login: not supported.
 - **No audio or video downloads, no lyrics.** This is a data scraper: podcast episodes come as metadata rows (name, publisher, description, duration, date) plus the public 30-second preview link when Spotify has one. Full episodes are not downloaded.
 - `albumCopyright` is filled for album, track-URL and search rows, not for playlist tracks (the playlist response does not carry it).
-- A bigger change of Spotify's web player needs a fix by hand (rotated query codes are read by itself).
+- A bigger change on Spotify's side may need a fix by hand.
 
 ---
 Full documentation, all input options and the changelog: [https://apify.com/benchmarked/spotify-scraper](https://apify.com/benchmarked/spotify-scraper) · How we measure: [github.com/benchmarked-hq](https://github.com/benchmarked-hq)

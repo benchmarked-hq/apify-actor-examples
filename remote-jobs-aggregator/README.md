@@ -38,13 +38,13 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "title": "Technical Account Manager - Trackman Range",
-  "company": "Trackman A/S",
+  "title": "Staff Backend Engineer, Unified Search and Query API",
+  "company": "GitLab",
   "source": "Remote OK",
   "sourceId": "remoteok",
-  "jobKey": "trackmanas|technicalaccountmanagertrackmanrange",
-  "url": "https://remoteOK.com/remote-jobs/remote-technical-account-manager-trackman-range-trackman-a-s-1138901",
-  "applyUrl": "https://remoteOK.com/remote-jobs/remote-technical-account-manager-trackman-range-trackman-a-s-1138901",
+  "jobKey": "gitlab|staffbackendengineerunifiedsearchandqueryapi",
+  "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-unified-search-and-query-api-gitlab-1138907",
+  "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-unified-search-and-query-api-gitlab-1138907",
   "location": "US Only",
   "locationRestrictions": [],
   "timezoneRestrictions": [],
@@ -52,25 +52,25 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "jobType": null,
   "employmentType": null,
   "seniority": null,
-  "experienceLevel": null,
+  "experienceLevel": "lead",
   "category": null,
-  "categoryNormalized": "sales",
+  "categoryNormalized": "software-development",
   "tags": [
-    "exec"
+    "programming"
   ],
   "salaryMin": null,
   "salaryMax": null,
   "salaryCurrency": null,
   "salaryPeriod": null,
-  "postedAt": "2026-12-12T13:00:09.000Z",
+  "postedAt": "2026-12-13T01:40:16.000Z",
   "expiresAt": null,
   "companyLogo": null,
   "companyWebsite": null,
   "companyProfileUrl": null,
   "contactEmail": null,
   "excerpt": null,
-  "description": "Are you passionate about technology, problem-solving, and building strong customer relationships? Join Trackman and help deliver an exceptional experience to golf facilities across the US.\n\nWe are looking for a proactive and technically ski…",
-  "descriptionHtml": "<p>Are you passionate about technology, problem-solving, and building strong customer relationships? Join Trackman and help deliver an exceptional experience to golf facilities across the US.</p><p></p><p>We are looking for a proactive and…",
+  "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. Mor…",
+  "descriptionHtml": "<div><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformat…",
   "matchedKeywords": [],
   "searchQuery": null,
   "searchSources": [
@@ -78,8 +78,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   ],
   "alsoOn": [],
   "attribution": "Job from Remote OK (https://remoteok.com). Link back to the job URL when you show it.",
-  "sourceJobId": "1138901",
-  "scrapedAt": "2026-12-13T16:04:34.127Z"
+  "sourceJobId": "1138907",
+  "scrapedAt": "2026-12-14T16:04:23.265Z"
 }
 ```
 

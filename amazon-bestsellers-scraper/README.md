@@ -48,7 +48,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "currency": "USD",
   "offersCount": null,
   "rating": 4.4,
-  "ratingsCount": 282677,
+  "ratingsCount": 282698,
   "image": "https://images-na.ssl-images-amazon.com/images/I/31YHGbJsldL.png",
   "url": "https://www.amazon.com/dp/B08JHCVHTY",
   "listType": "bestsellers",
@@ -62,7 +62,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "categoryUrl": "https://www.amazon.com/gp/bestsellers/electronics",
   "marketplace": "amazon.com",
   "input": "Electronics",
-  "scrapedAt": "2026-12-13T16:09:00+00:00"
+  "scrapedAt": "2026-12-14T16:08:21+00:00"
 }
 ```
 
@@ -93,7 +93,7 @@ Worked example: one full top-100 list = 100 products = $0.08 on the Free plan, $
 
 - Movers & Shakers, Most Wished For and Gift Ideas: on 3-4 Dec 2026 Amazon showed these lists empty to logged-out visitors (.com, .ca, .in, .com.au). You get a free row saying so.
 - Amazon shows at most 100 products per list. For more, use subcategories (depth).
-- Other marketplaces: Amazon blocks some datacenter requests. Lists returned, 3 per site, before → after the 4 Dec fix (site cookies, new IP and browser fingerprint per retry): .co.uk 2/2 → 3/3, .de 2/3 → 3/3, .fr 2/3 → 3/3, .ca 3/3 → 3/3, .in 3/3 → 3/3; blocked requests 17 of 30 → 3 of 18. A list blocked on every retry is a free error row.
+- Other marketplaces: Lists returned, 3 per site, before → after the 4 Dec fix: .co.uk 2/2 → 3/3, .de 2/3 → 3/3, .fr 2/3 → 3/3, .ca 3/3 → 3/3, .in 3/3 → 3/3; blocked requests 17 of 30 → 3 of 18. A list that could not be fetched is a free error row.
 - The "Any Department" page has no single top-100 list. Use a department, or depth 1 from "all".
 
 ---

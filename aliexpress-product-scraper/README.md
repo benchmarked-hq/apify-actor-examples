@@ -40,59 +40,59 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "skuId": "12000059561835287",
-  "regularPrice": 18.41,
-  "sellerPrice": 36.82,
-  "soldExact": 49,
+  "skuId": "12000060246045966",
+  "regularPrice": null,
+  "sellerPrice": 14.61,
+  "soldExact": 2105,
   "categoryId": "63705",
   "categoryIds": [
     "44",
     "100000306",
     "63705"
   ],
-  "isChoice": false,
+  "isChoice": true,
   "isTopSelling": false,
-  "freeShipping": true,
-  "shippingFee": 0,
-  "deliveryDaysMin": 4,
-  "deliveryDaysMax": 11,
-  "deliveryDateMin": "2026-12-17",
-  "deliveryDateMax": "2026-12-24",
+  "freeShipping": null,
+  "shippingFee": null,
+  "deliveryDaysMin": 7,
+  "deliveryDaysMax": 14,
+  "deliveryDateMin": "2026-12-21",
+  "deliveryDateMax": "2026-12-28",
   "isNewShopperPrice": true,
   "taxRate": null,
   "badges": [
-    "Local+",
+    "Choice",
     "Welcome deal"
   ],
-  "id": "1005012865893399",
-  "url": "https://www.aliexpress.com/item/1005012865893399.html",
-  "title": "INSONIXN SK55 Mini Invisible Wireless Bluetooth Earbuds For Small Ears Sleep Music School Supply",
-  "price": 7.05,
+  "id": "1005013111014319",
+  "url": "https://www.aliexpress.com/item/1005013111014319.html",
+  "title": "TWS True Wireless Stereo Headset Touch Contro With Charging Case Wireless Earphones  In-ear Smart Earbuds  With Microphone",
+  "price": 1.09,
   "originalPrice": null,
-  "discountPercent": 80,
+  "discountPercent": 92,
   "currency": "USD",
-  "priceText": "US $7.05",
+  "priceText": "US $1.09",
   "rating": 4.9,
   "reviewsCount": null,
-  "sold": 49,
-  "soldText": "49 sold",
+  "sold": 2000,
+  "soldText": "2K+ sold",
   "storeName": null,
   "storeId": null,
   "storeRating": null,
-  "image": "https://ae-pic-a1.aliexpress-media.com/kf/S193bc4910b4c41d2b81f7ea9f2cae922T.jpg",
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb52dc1abf75e4777a2df3294034572d2X.jpg",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/S193bc4910b4c41d2b81f7ea9f2cae922T.jpg",
-    "https://ae-pic-a1.aliexpress-media.com/kf/S79fe7ffd975c46a0802fd5b867c4126bW.jpg",
-    "https://ae-pic-a1.aliexpress-media.com/kf/S86cf240d8b6f460da039e6cdd780a944y.jpg"
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sb52dc1abf75e4777a2df3294034572d2X.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S0b7c165485dd4040adeaca7341f04c67E.png",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S1e378d79c4104f148f8bc53e68fa26dbn.jpg"
   ],
   "isAd": false,
-  "shipFrom": "US",
-  "listedAt": "2026-08-05",
+  "shipFrom": "CN",
+  "listedAt": "2026-09-03",
   "position": 1,
   "shipTo": "US",
   "source": "wireless earbuds",
   "detailsIncluded": false,
-  "scrapedAt": "2026-12-13T16:16:52+00:00",
+  "scrapedAt": "2026-12-14T16:16:33+00:00",
   "isFreeGift": false
 }
 ```
@@ -124,10 +124,10 @@ Price tracking adds no events; unchanged products are hidden and free unless you
 ## What it can't do
 
 - AliExpress shows at most 60 pages of 60 products per search; split big searches by keyword or category.
-- Store pages (`/store/...`) are not supported: their product list answers with a captcha, also on residential IPs (3 of 3). You get a free error row.
+- Store pages (`/store/...`) are not supported. You get a free error row.
 - Some search cards lack rating (79% filled) or original price (17%); store name, review count and shipping cost come only with details.
 - Store rating on 7 of 50 detailed products; no rating histogram (not in the product data).
-- Details are slower (about 5 s per product, residential IPs). A product whose details stay blocked keeps its search fields, gets `detailsError` and is charged as a product only.
+- Details are slower (about 5 s per product). A product whose details stay blocked keeps its search fields, gets `detailsError` and is charged as a product only.
 - `price` is what a new visitor pays (often a welcome price, `isNewShopperPrice`).
 - In tracking on a search, `new` also means "entered the results" (6 of 60 in our run 2).
 - No review texts, logged-in prices or coupons.

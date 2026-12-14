@@ -1,6 +1,6 @@
 # Apify actor examples by Benchmarked
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/examples-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/examples-light.png" alt="Apify actor examples: 39 actors in 7 categories, curl, Python and JavaScript" width="920"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/examples-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/examples-light.png" alt="Apify actor examples: 40 actors in 7 categories, curl, Python and JavaScript" width="920"></picture></p>
 
 Copy-paste examples for the [Benchmarked actors on the Apify Store](https://apify.com/benchmarked): a working input, a sample of the output and the call in curl, Python and JavaScript.
 
@@ -20,16 +20,17 @@ You pay per result, on your own Apify account; the price is in each folder and o
 
 ## Find an actor
 
-39 actors in 7 categories. Open a category, then the actor's folder: `input.json`, `sample-output.json`, `run.sh` / `run.py` / `run.mjs`, an `n8n-workflow.json` to import, and a README with the measured numbers, the price, the limits and the Make / Zapier steps.
+40 actors in 7 categories. Open a category, then the actor's folder: `input.json`, `sample-output.json`, `run.sh` / `run.py` / `run.mjs`, an `n8n-workflow.json` to import, and a README with the measured numbers, the price, the limits and the Make / Zapier steps.
 
 <details>
-<summary><b>Jobs</b> · 10 actors</summary>
+<summary><b>Jobs</b> · 11 actors</summary>
 
 | Actor | What you get | Price per 1,000 | vs most used alternative |
 |---|---|---|---|
 | [APEC & HelloWork Jobs Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/apec-hellowork-jobs-scraper) | Title, company, salary min/max, contract (CDI/CDD), remote, posted date, full description. | $0.60 | −25% |
 | [Arbeitsagentur Jobs Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/arbeitsagentur-jobs-scraper) | German jobs with salary, full description, employer, address + GPS, working time, contract. | $0.50 | −37% |
 | [Career Site Jobs Scraper (Greenhouse, Lever, Ashby, Workday)](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/career-site-jobs-scraper) | Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Workday in one schema, salary + description. | $0.50 | −96% |
+| [Google Jobs Scraper: Direct Apply Links, Salary, Monitor](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/google-jobs-scraper) | Many keywords and cities per run, full description, pay, direct apply links, only-new monitor. | $0.49 | – |
 | [Indeed Jobs Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/indeed-jobs-scraper) | Title, company, rating, salary min/max, job type, remote, posted date, full description. 58 countries. | $0.08 | −20% |
 | [LinkedIn Jobs Scraper: Salary + Company Data, No Login](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/linkedin-jobs-scraper) | Full description, pay from the text, seniority, applicants, company data. No login. | $0.30 | −85% |
 | [Naukri Jobs Scraper](https://github.com/benchmarked-hq/apify-actor-examples/tree/main/naukri-jobs-scraper) | Salary, experience, skills, company rating, work mode, apply link. | $0.30 | −25% |

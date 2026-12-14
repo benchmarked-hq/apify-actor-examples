@@ -40,21 +40,21 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "jobId": "121226015559",
-  "title": "C# Python Developer",
-  "companyName": "Sutherland",
-  "companyId": "124899861",
-  "companyRating": 3.3,
-  "companyReviewsCount": 10976,
-  "companyReviewsUrl": "https://www.ambitionbox.com/reviews/sutherland-global-services-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri",
-  "companyLogo": "https://img.naukimg.com/logo_images/groups/v1/224300.gif",
+  "jobId": "141226504584",
+  "title": "Python Developer",
+  "companyName": "Knowledgesprint Technologies",
+  "companyId": "4677414",
+  "companyRating": 4.7,
+  "companyReviewsCount": 20,
+  "companyReviewsUrl": "https://www.ambitionbox.com/reviews/knowledge-sprint-technologies-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri",
+  "companyLogo": "https://img.naukimg.com/logo_images/groups/v1/9065363.gif",
   "locations": [
-    "Bengaluru"
+    "Hyderabad"
   ],
-  "workMode": "hybrid",
-  "experienceText": "5-10 Yrs",
-  "experienceMin": 5,
-  "experienceMax": 10,
+  "workMode": null,
+  "experienceText": "0-3 Yrs",
+  "experienceMin": 0,
+  "experienceMax": 3,
   "salaryText": "Not disclosed",
   "salaryMin": null,
   "salaryMax": null,
@@ -62,31 +62,31 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "salaryDisclosed": false,
   "salaryVariablePct": null,
   "skills": [
-    "Software testing",
-    "Core",
-    "Design patterns"
+    "API",
+    "Management",
+    "Backend Development"
   ],
-  "descriptionSnippet": "Experience in System Design & Microservices \nThe ideal candidate should have strong programming experience in C#,.NET technologies,and Python,along with knowledge of databases,APIs,and software development best practices. . Key Responsibili…",
-  "postedAt": "2026-12-12T14:02:15.412Z",
-  "postedTimestamp": 1797084135412,
-  "postedLabel": "1 Day Ago",
-  "jobUrl": "https://www.naukri.com/job-listings-c-python-developer-sutherland-bengaluru-5-to-10-years-121226015559",
-  "applyType": "naukri",
-  "applyUrl": null,
+  "descriptionSnippet": "Qualification: Bachelors degree in Computer Science,Engineering,or a related field. . Key Skills \nExperience with logging and monitoring tools\n Python. OOP. Flask. Django. REST API Development. Backend Development. TDD. CI / CD. Unit Testin…",
+  "postedAt": "2026-12-14T13:56:10.000Z",
+  "postedTimestamp": 1797256570000,
+  "postedLabel": "Just Now",
+  "jobUrl": "https://www.naukri.com/job-listings-python-developer-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-141226504584",
+  "applyType": "company_site",
+  "applyUrl": "https://knowledgesprint.com/careers",
   "walkIn": false,
   "walkInDetails": null,
-  "openings": 4,
+  "openings": null,
   "roleCategoryId": "1028",
   "roleCategory": "Software Development",
-  "companyGroupId": "224300",
-  "companyPageUrl": "https://www.naukri.com/sutherland-jobs-careers-1188",
+  "companyGroupId": "9065363",
+  "companyPageUrl": "https://www.naukri.com/knowledgesprint-technologies-jobs-careers-4677414",
   "consultantJob": false,
   "hiringFor": null,
   "tags": [],
-  "source": "jp",
+  "source": "crawled",
   "searchKeyword": "python developer",
   "searchLocation": null,
-  "scrapedAt": "2026-12-13T16:03:38.698Z"
+  "scrapedAt": "2026-12-14T16:03:26.665Z"
 }
 ```
 
@@ -117,7 +117,6 @@ Bronze, Silver and Gold pay less: on Gold, $0.22 per 1,000 jobs and $0.35 per 1,
 
 - **Many jobs hide the salary:** 259 of 700 showed one on 4 Dec (18% of Java developer, 84% of sales executive jobs).
 - **Pasted URLs follow Naukri's date rule** ("Last 3 days" = up to 3 days 23 hours). The **Posted within** field is strict (N × 24 hours), so it can return fewer jobs than Naukri counts.
-- **Naukri's firewall sometimes blocks one Apify IP** (1 of 14 test runs). The scraper then retries through Apify's datacenter proxy (100 of 100 jobs through it in our test).
 - **A few thousand jobs per search at most** (tested to 3,000). For more, split by city, experience or salary.
 - **Access key.** Naukri wants a signed key per search. A swapped key is read from the site by itself (tested 4 Dec: fixed in 9 s); a new way of building it stops runs until we fix it by hand.
 - Rare or misspelled keywords still return Naukri's closest matches, like the website.

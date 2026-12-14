@@ -90,7 +90,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "search": "was=Pflegefachkraft | wo=Berlin | umkreis=25",
   "searchKeywords": "Pflegefachkraft",
   "searchLocation": "Berlin",
-  "scrapedAt": "2026-12-13T16:14:37Z",
+  "scrapedAt": "2026-12-14T16:12:57Z",
   "detailsMissing": false,
   "emails": [],
   "phones": [],
@@ -132,7 +132,7 @@ Worked example: 1,000 jobs with descriptions = $0.50 on the Free plan.
 - No contact person, open positions, industry or qualifications fields: the current API does not give them. Emails, phones, languages and driving licence come from the ad text, so they are only as complete as the ad.
 - Salary only when the employer states it, in the salary field or the text (49% of 95 Tischler jobs, 83% of 500 Lagerhelfer jobs).
 - The Jobbörse's "published within" filter lets older ads through: we drop those rows (free), so a 3-day search returns fewer jobs than its Jobbörse total.
-- Depends on the public jobsuche API and its client key. If the Bundesagentur changes it, runs fail until we update; failed rows are free.
+- Depends on the Bundesagentur's public job service. If it changes, runs fail until we update; failed rows are free.
 
 ---
 Full documentation, all input options and the changelog: [https://apify.com/benchmarked/arbeitsagentur-jobs-scraper](https://apify.com/benchmarked/arbeitsagentur-jobs-scraper) · How we measure: [github.com/benchmarked-hq](https://github.com/benchmarked-hq)

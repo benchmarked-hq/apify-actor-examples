@@ -32,7 +32,7 @@
     "negativeReviewsWithReplyCount": 0,
     "reviewLanguages": {
       "de": 4,
-      "en": 840,
+      "en": 839,
       "es": 13,
       "fr": 18,
       "id": 2,
@@ -64,7 +64,7 @@
     "zipCode": "110 00",
     "country": "CZ",
     "profileImageUrl": "<hidden in this sample>",
-    "scrapedAt": "2026-12-13T16:03:09.210Z"
+    "scrapedAt": "2026-12-14T16:02:55.939Z"
   },
   {
     "type": "review",
@@ -95,6 +95,6 @@
     "authorImageUrl": null,
     "companyReply": null,
     "companyReplyDate": null,
-    "scrapedAt": "2026-12-13T16:03:09.335Z"
+    "scrapedAt": "2026-12-14T16:02:56.081Z"
   }
 ]

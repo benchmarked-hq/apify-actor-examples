@@ -14,8 +14,8 @@
     "flightNumbers": [
       "VS26"
     ],
-    "departure": "2027-01-12T08:00",
-    "arrival": "2027-01-12T20:10",
+    "departure": "2027-01-13T08:00",
+    "arrival": "2027-01-13T20:10",
     "from": "JFK",
     "to": "LHR",
     "arrivalDayOffset": 0,
@@ -32,8 +32,8 @@
         "fromName": "John F. Kennedy International Airport",
         "to": "LHR",
         "toName": "Heathrow Airport",
-        "departure": "2027-01-12T08:00",
-        "arrival": "2027-01-12T20:10",
+        "departure": "2027-01-13T08:00",
+        "arrival": "2027-01-13T20:10",
         "durationMinutes": 430,
         "airlineCode": "VS",
         "flightNumber": "VS26",
@@ -60,8 +60,8 @@
         "fromName": "John F. Kennedy International Airport",
         "to": "LHR",
         "toName": "Heathrow Airport",
-        "departure": "2027-01-12T08:00",
-        "arrival": "2027-01-12T20:10",
+        "departure": "2027-01-13T08:00",
+        "arrival": "2027-01-13T20:10",
         "durationMinutes": 430,
         "airlineCode": "VS",
         "flightNumber": "VS26",
@@ -80,14 +80,14 @@
     "priceLevel": "typical",
     "typicalPriceLow": 205,
     "typicalPriceHigh": 315,
-    "bookingUrl": "https://www.google.com/travel/flights/booking?tfs=CBwQAho-EgoyMDI3LTAxLTEyIh4KA0pGSxIKMjAyNy0wMS0xMhoDTEhSKgJWUzICMjZqBwgBEgNKRktyBwgBEgNMSFJAAUgBcAGCAQsI____________AZgBAg&hl=en&curr=USD",
-    "googleFlightsUrl": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTEyagcIARIDSkZLcgcIARIDTEhSQAFIAXABmAEC&hl=en&gl=US&curr=USD",
-    "departureDate": "2027-01-12",
+    "bookingUrl": "https://www.google.com/travel/flights/booking?tfs=CBwQAho-EgoyMDI3LTAxLTEzIh4KA0pGSxIKMjAyNy0wMS0xMxoDTEhSKgJWUzICMjZqBwgBEgNKRktyBwgBEgNMSFJAAUgBcAGCAQsI____________AZgBAg&hl=en&curr=USD",
+    "googleFlightsUrl": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTEzagcIARIDSkZLcgcIARIDTEhSQAFIAXABmAEC&hl=en&gl=US&curr=USD",
+    "departureDate": "2027-01-13",
     "returnDate": null,
     "search": {
       "origin": "JFK",
       "destination": "LHR",
-      "departureDate": "2027-01-12",
+      "departureDate": "2027-01-13",
       "returnDate": null,
       "tripType": "one_way",
       "cabinClass": "economy",
@@ -98,7 +98,7 @@
       "stopsFilter": "any"
     },
     "searchIndex": 0,
-    "scrapedAt": "2026-12-13T16:08:08.074272Z"
+    "scrapedAt": "2026-12-14T16:07:30.331483Z"
   },
   {
     "type": "flight",
@@ -110,22 +110,22 @@
     "bestFlight": true,
     "price": 315,
     "airlines": [
-      "American"
+      "British Airways"
     ],
     "flightNumbers": [
-      "AA142"
+      "BA178"
     ],
-    "departure": "2027-01-12T10:10",
-    "arrival": "2027-01-12T22:10",
+    "departure": "2027-01-13T08:05",
+    "arrival": "2027-01-13T20:00",
     "from": "JFK",
     "to": "LHR",
     "arrivalDayOffset": 0,
-    "durationMinutes": 420,
+    "durationMinutes": 415,
     "stops": 0,
     "layovers": [],
-    "co2Grams": 476000,
+    "co2Grams": 496000,
     "co2TypicalGrams": 475000,
-    "co2DiffPercent": 0,
+    "co2DiffPercent": 4,
     "selfTransfer": null,
     "legs": [
       {
@@ -133,24 +133,24 @@
         "fromName": "John F. Kennedy International Airport",
         "to": "LHR",
         "toName": "Heathrow Airport",
-        "departure": "2027-01-12T10:10",
-        "arrival": "2027-01-12T22:10",
-        "durationMinutes": 420,
-        "airlineCode": "AA",
-        "flightNumber": "AA142",
-        "airline": "American",
+        "departure": "2027-01-13T08:05",
+        "arrival": "2027-01-13T20:00",
+        "durationMinutes": 415,
+        "airlineCode": "BA",
+        "flightNumber": "BA178",
+        "airline": "British Airways",
         "operatedBy": null,
         "aircraft": "Boeing 777",
         "legroom": "31 in"
       }
     ],
-    "firstAirline": "American",
-    "lastAirline": "American",
+    "firstAirline": "British Airways",
+    "lastAirline": "British Airways",
     "stopAirports": "",
     "layoverMinutesTotal": 0,
     "overnightLayover": false,
     "airportChange": false,
-    "co2Kg": 476,
+    "co2Kg": 496,
     "co2TypicalKg": 475,
     "carryOnIncluded": true,
     "priceCurrency": "USD",
@@ -161,19 +161,19 @@
         "fromName": "John F. Kennedy International Airport",
         "to": "LHR",
         "toName": "Heathrow Airport",
-        "departure": "2027-01-12T10:10",
-        "arrival": "2027-01-12T22:10",
-        "durationMinutes": 420,
-        "airlineCode": "AA",
-        "flightNumber": "AA142",
-        "airline": "American",
+        "departure": "2027-01-13T08:05",
+        "arrival": "2027-01-13T20:00",
+        "durationMinutes": 415,
+        "airlineCode": "BA",
+        "flightNumber": "BA178",
+        "airline": "British Airways",
         "operatedBy": null,
         "aircraft": "Boeing 777",
         "legroom": "31 in",
         "legroomInches": 31,
         "wifi": "paid",
-        "power": "plug_and_usb",
-        "co2Grams": 476003
+        "power": "usb",
+        "co2Grams": 496429
       }
     ],
     "priceType": "one_way",
@@ -181,14 +181,14 @@
     "priceLevel": "typical",
     "typicalPriceLow": 205,
     "typicalPriceHigh": 315,
-    "bookingUrl": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTEyIh8KA0pGSxIKMjAyNy0wMS0xMhoDTEhSKgJBQTIDMTQyagcIARIDSkZLcgcIARIDTEhSQAFIAXABggELCP___________wGYAQI&hl=en&curr=USD",
-    "googleFlightsUrl": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTEyagcIARIDSkZLcgcIARIDTEhSQAFIAXABmAEC&hl=en&gl=US&curr=USD",
-    "departureDate": "2027-01-12",
+    "bookingUrl": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTEzIh8KA0pGSxIKMjAyNy0wMS0xMxoDTEhSKgJCQTIDMTc4agcIARIDSkZLcgcIARIDTEhSQAFIAXABggELCP___________wGYAQI&hl=en&curr=USD",
+    "googleFlightsUrl": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTEzagcIARIDSkZLcgcIARIDTEhSQAFIAXABmAEC&hl=en&gl=US&curr=USD",
+    "departureDate": "2027-01-13",
     "returnDate": null,
     "search": {
       "origin": "JFK",
       "destination": "LHR",
-      "departureDate": "2027-01-12",
+      "departureDate": "2027-01-13",
       "returnDate": null,
       "tripType": "one_way",
       "cabinClass": "economy",
@@ -199,6 +199,6 @@
       "stopsFilter": "any"
     },
     "searchIndex": 0,
-    "scrapedAt": "2026-12-13T16:08:08.524160Z"
+    "scrapedAt": "2026-12-14T16:07:30.469482Z"
   }
 ]

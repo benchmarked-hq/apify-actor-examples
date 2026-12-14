@@ -94,7 +94,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   ],
   "hotelClass": 3,
   "priceMin": 223,
-  "priceMax": 771,
+  "priceMax": 770,
   "priceCurrency": "$",
   "neighborhoods": [
     "Manhattan",
@@ -109,7 +109,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 | Actor | Price per 1,000 (Free plan) | Start fee | Runs succeeded (30 days) |
 |---|---|---|---|
-| This actor | $0.49 | none | new (tests: 52 of 60 runs; 7 failed loudly while Tripadvisor blocked our IPs, 1 ran out of memory, fixed) |
+| This actor | $0.49 | none | new (tests: 52 of 60 runs; 7 failed loudly, 1 ran out of memory, fixed) |
 | Most used alternative | $5.00 | $0.00005 | 99.9% |
 | 2nd most used alternative | $5.00 | $0.00005 | 99.7% |
 | 3rd most used alternative | $0.50 | none | 99.8% |
@@ -131,7 +131,7 @@ Worked example: 1,000 reviews of 10 hotels with place rows = $0.50 on the Free p
 
 - **10 languages** (en, fr, de, it, es, pt, nl, ja, sv, da). Country sites mix in machine translations: 80% of the German and 60% of the French rows of a New York hotel were translated from English. `onlyOriginalLanguage` drops them (test: 30 / 30 written in German).
 - **Name search is best-effort.** 38 / 40 test searches picked the intended place (was 29 / 40). Tripadvisor's search box did not list Katz's Delicatessen at all; "Bellagio Las Vegas" gave the Fountains of Bellagio. Check `matchedPlaceName`, or paste the URL.
-- **Tripadvisor can block for a while.** After ~900 page loads in 5 minutes the datacenter IPs were blocked for 15+ minutes; the actor then uses a direct connection. If both are blocked, the run fails with a clear message, nothing charged.
+- **Tripadvisor can block runs for a while.** Then the run fails with a clear message, nothing charged.
 - Newest first only. Reviewer home town is empty on 44% of reviews (25% in the grade test). No Q&A.
 
 ---

@@ -40,40 +40,41 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "store": "coles",
-  "productId": "8150288",
-  "name": "Full Cream Milk",
-  "brand": "Coles",
-  "size": "3L",
-  "price": 4.95,
+  "store": "aldi",
+  "productId": "000000000538441002",
+  "name": "Milk Mouse - Milk Chocolate 168g",
+  "brand": "CHOCEUR",
+  "size": "168 g",
+  "price": 3.49,
   "wasPrice": null,
   "onSpecial": false,
   "savings": null,
-  "specialType": "Everyday low price",
-  "unitPrice": "$1.65/ 1L",
-  "unitPriceValue": 1.65,
-  "unitPriceUnit": "1L",
-  "inStock": true,
+  "specialType": null,
+  "unitPrice": "$2.08 per 100 g",
+  "unitPriceValue": 2.08,
+  "unitPriceUnit": "100 g",
+  "inStock": null,
   "barcode": null,
-  "category": "DY MILK > WHOLE WHITE",
-  "imageUrl": "https://productimages.coles.com.au/productimages/8/8150288.jpg",
-  "url": "https://www.coles.com.au/product/coles-full-cream-milk-3l-8150288",
+  "category": "Pantry > Confectionery",
+  "imageUrl": "https://dm.apac.cms.aldi.cx/is/image/aldiprodapac/product/jpg/scaleWidth/600/d0097d9d-25d6-4cd1-b1dd-1ea5f7a154ba/choceur-milk-mouse-milk-chocolate-168g",
+  "url": "https://www.aldi.com.au/product/choceur-milk-mouse-milk-chocolate-168g-000000000538441002",
   "promotionText": null,
-  "promotionType": "low-price",
-  "isLowPrice": true,
+  "promotionType": null,
+  "isLowPrice": null,
   "multiBuyQuantity": null,
   "multiBuyPrice": null,
-  "department": "Dairy, Eggs & Fridge",
-  "aisle": "Full Cream Milk",
+  "department": "Pantry",
+  "aisle": "Confectionery",
   "categoryPath": [
-    "Dairy, Eggs & Fridge",
-    "Milk",
-    "Full Cream Milk"
+    "Pantry",
+    "Confectionery"
   ],
-  "maxQuantity": 20,
-  "availableQuantity": 4241,
+  "maxQuantity": null,
+  "availableQuantity": null,
   "imageUrls": [
-    "https://productimages.coles.com.au/productimages/8/8150288.jpg"
+    "https://dm.apac.cms.aldi.cx/is/image/aldiprodapac/product/jpg/scaleWidth/600/d0097d9d-25d6-4cd1-b1dd-1ea5f7a154ba/choceur-milk-mouse-milk-chocolate-168g",
+    "https://dm.apac.cms.aldi.cx/is/image/aldiprodapac/product/jpg/scaleWidth/600/c63ec914-a16e-452b-9058-3dbbc51be707/choceur-milk-mouse-milk-chocolate-168g",
+    "https://dm.apac.cms.aldi.cx/is/image/aldiprodapac/product/jpg/scaleWidth/600/5331a237-663d-4f78-b427-367f698ae301/choceur-milk-mouse-milk-chocolate-168g"
   ],
   "description": null,
   "ingredients": null,
@@ -82,18 +83,18 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "dietaryTags": null,
   "healthStarRating": null,
   "nutrition": null,
-  "isSponsored": false,
+  "isSponsored": null,
   "specialStartDate": null,
-  "sizeValue": 3,
-  "sizeUnit": "L",
+  "sizeValue": 168,
+  "sizeUnit": "g",
   "savingsPercent": null,
-  "standardUnitPrice": 1.65,
-  "standardUnit": "L",
-  "sameProductKey": "cream-full-milk|3000ml",
+  "standardUnitPrice": 20.8,
+  "standardUnit": "kg",
+  "sameProductKey": "chocolate-milk-mouse|168g",
   "position": 1,
   "search": "milk",
   "currency": "AUD",
-  "scrapedAt": "2026-12-13T16:10:55Z"
+  "scrapedAt": "2026-12-14T16:10:50Z"
 }
 ```
 
@@ -115,16 +116,16 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 | Product returned, free Apify plan | 0.50 $ per 1,000 (0.0005 $ each) |
 | Product returned, Bronze / Silver / Gold | 0.45 $ / 0.40 $ / 0.35 $ per 1,000 |
 
-Free: inputs with no products, error rows (wrong URL, store did not answer), products your filters skip, products found twice across your searches, unchanged products in price tracking, and the residential IPs used for Coles. No start fee. Example: 1,000 products from all three stores = 0.50 $.
+Free: inputs with no products, error rows (wrong URL, store did not answer), products your filters skip, products found twice across your searches, unchanged products in price tracking, and the proxy traffic. No start fee. Example: 1,000 products from all three stores = 0.50 $.
 
 ## What it can't do
 
 - **ALDI has no online shop in Australia**: `inStock` is empty for ALDI, and ALDI shows no was-prices (0 of 758), so ALDI rows never show `onSpecial: true`.
-- Prices are each store's online prices for its default location. No postcode or store choice: each store ties location to a session or store lookup we have not built.
+- Prices are each store's online prices for its default location. No postcode or store choice.
 - Barcode, ingredients, allergens and nutrition only from Woolworths; Coles and ALDI result lists do not carry them. No ratings or reviews from any store.
 - Coles multi-buy offers ("Pick any 2 for $14") count as specials but have no was-price: with "Only specials", 30 of 30 Coles rows were on special, 19 with a was-price and 11 multi-buy.
 - `sameProductKey` is a name match, not a barcode: in a 150-product "milk" run, 9 keys were shared by 2 stores or more, 2 by all three, mostly house brands.
-- Coles depends on residential IPs; if Coles tightens its bot wall, Coles rows can fail (free) while Woolworths and ALDI keep working.
+- If Coles tightens its bot protection, Coles rows can fail (free) while Woolworths and ALDI keep working.
 
 ---
 Full documentation, all input options and the changelog: [https://apify.com/benchmarked/coles-woolworths-aldi-scraper](https://apify.com/benchmarked/coles-woolworths-aldi-scraper) · How we measure: [github.com/benchmarked-hq](https://github.com/benchmarked-hq)

@@ -40,138 +40,138 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "id": "c236a025-bf6a-432c-bea9-542db62c1018",
-  "url": "https://www.autoscout24.de/angebote/aston-martin-dbx-707-onyx-black-onyx-black-benzin-schwarz-cat_ma8gr200108-c236a025-bf6a-432c-bea9-542db62c1018",
-  "title": "Aston Martin DBX 707 Onyx Black / Onyx Black",
-  "make": "Aston Martin",
-  "model": "DBX",
-  "modelGroup": "DBX",
-  "version": "707 Onyx Black / Onyx Black",
-  "variant": null,
-  "motorType": null,
-  "price": 154900,
+  "id": "d9f1f5a7-7cd8-4322-95cc-a148b101a135",
+  "url": "https://www.autoscout24.de/angebote/opel-corsa-f-edition-1-hand-benzin-grau-cat_ma54gr1918ge266va3184mt625tr2757-d9f1f5a7-7cd8-4322-95cc-a148b101a135",
+  "title": "Opel Corsa F Edition*1.Hand**",
+  "make": "Opel",
+  "model": "Corsa",
+  "modelGroup": "Corsa",
+  "version": "F Edition*1.Hand**",
+  "variant": "Corsa",
+  "motorType": "1.2",
+  "price": 5900,
   "currency": "EUR",
-  "priceFormatted": "€ 154.900",
-  "priceLabel": "unknown",
+  "priceFormatted": "€ 5.900",
+  "priceLabel": "toolow-price ",
   "priceBeforeReduction": null,
-  "mileageKm": 32465,
-  "firstRegistration": "2024-08",
-  "firstRegistrationYear": 2024,
+  "mileageKm": 70000,
+  "firstRegistration": "2020-08",
+  "firstRegistrationYear": 2020,
   "firstRegistrationMonth": 8,
   "fuel": "Benzin",
-  "gearbox": "Automatik",
-  "powerKw": 520,
-  "powerHp": 707,
-  "engineCcm": 3982,
-  "consumptionL100km": 14.2,
-  "co2GPerKm": 323,
+  "gearbox": "Schaltgetriebe",
+  "powerKw": 55,
+  "powerHp": 75,
+  "engineCcm": 1199,
+  "consumptionL100km": 4.1,
+  "co2GPerKm": 93,
   "offerType": "used",
   "sellerType": "dealer",
-  "sellerName": "Royal Motors Kempen GmbH",
-  "sellerId": "23431",
-  "sellerContactName": "Carsten Kempen",
-  "sellerUrl": "https://www.autoscout24.de/haendler/royal-motors-kempen-gmbh?atype=C",
+  "sellerName": "MK Automobile",
+  "sellerId": "51118166",
+  "sellerContactName": "Mert Kaya",
+  "sellerUrl": "https://www.autoscout24.de/haendler/mk-automobile-hilden?atype=C",
   "sellerPhones": [
     "<hidden in this sample>",
     "<hidden in this sample>"
   ],
   "sellerRating": 4.5,
-  "sellerReviewCount": 57,
-  "street": "Raderthalgürtel 2",
-  "city": "Köln",
-  "zip": "50968",
+  "sellerReviewCount": 3,
+  "street": "Düsseldorfer Straße 40",
+  "city": "Hilden",
+  "zip": "40721",
   "countryCode": "DE",
-  "highlights": null,
+  "highlights": "E10-geeignet, Pannenkit, Spurhalteassistent, Verkehrszeichenerkennung, Kurvenlicht, Lordosenstütze, Scheckheftgepflegt, Regensensor",
   "sponsored": false,
   "onlinePurchase": false,
   "photos": [
-    "https://prod.pictures.autoscout24.net/listing-images/c236a025-bf6a-432c-bea9-542db62c1018_24f7d887-177e-4318-8bdd-6c01246b713f.jpg/1280x960.webp",
-    "https://prod.pictures.autoscout24.net/listing-images/c236a025-bf6a-432c-bea9-542db62c1018_2269cbdd-662b-4092-982e-5aac1ace5d35.jpg/1280x960.webp",
-    "https://prod.pictures.autoscout24.net/listing-images/c236a025-bf6a-432c-bea9-542db62c1018_1a28283f-ed0a-43b3-aada-0b8aa4d9aeea.jpg/1280x960.webp"
+    "https://prod.pictures.autoscout24.net/listing-images/d9f1f5a7-7cd8-4322-95cc-a148b101a135_15158922-f2d8-490b-a28c-ae00bdf3f8cf.jpg/1280x960.webp",
+    "https://prod.pictures.autoscout24.net/listing-images/d9f1f5a7-7cd8-4322-95cc-a148b101a135_7d084116-954c-488b-9edc-2b30de585db3.jpg/1280x960.webp",
+    "https://prod.pictures.autoscout24.net/listing-images/d9f1f5a7-7cd8-4322-95cc-a148b101a135_81197eed-4b25-4ac3-a5ea-a5ef368d24c0.jpg/1280x960.webp"
   ],
-  "photoCount": 37,
+  "photoCount": 27,
   "search": "https://www.autoscout24.de/lst?atype=C&damaged_listing=exclude&sort=standard&desc=0",
-  "scrapedAt": "2026-12-13T16:11:40+00:00",
-  "bodyType": "SUV/Geländewagen/Pickup",
-  "bodyTypeCode": "Offroad",
-  "colour": "Schwarz",
-  "colourOriginal": "Onyx black",
-  "colourCode": "Black",
+  "scrapedAt": "2026-12-14T16:11:26+00:00",
+  "bodyType": "Limousine",
+  "bodyTypeCode": "Sedan",
+  "colour": "Grau",
+  "colourOriginal": "Mondstein Grau/E:Vulkan Grau",
+  "colourCode": "Grey",
   "paintType": "Metallisch",
-  "upholstery": "Vollleder",
+  "upholstery": "Stoff",
   "upholsteryColour": "Schwarz",
-  "generation": null,
-  "hsnTsn": null,
+  "generation": "F",
+  "hsnTsn": "1889/ABT",
   "originalMarket": "Deutsche Ausführung",
-  "doors": 5,
+  "doors": 4,
   "seats": 5,
   "previousOwners": 1,
   "hadAccident": false,
   "accidentFree": true,
   "fullServiceHistory": true,
   "nonSmoking": true,
-  "nextInspection": null,
-  "newInspection": true,
+  "nextInspection": "2027-10",
+  "newInspection": false,
   "warranty": null,
   "hasWarranty": false,
-  "gears": 9,
-  "cylinders": 8,
-  "driveTrain": "4x4",
-  "weightKg": null,
-  "primaryFuel": "Super 95",
-  "emissionClass": null,
+  "gears": null,
+  "cylinders": 3,
+  "driveTrain": "Frontantrieb",
+  "weightKg": 1055,
+  "primaryFuel": "Normal/Benzin E10 91",
+  "emissionClass": "Euro 6",
   "emissionSticker": "4 (Grün)",
   "particleFilter": false,
   "electricRangeKm": null,
   "electricRangeCityKm": null,
   "batteryOwnership": null,
-  "vatDeductible": true,
-  "marketMedianPrice": null,
+  "vatDeductible": false,
+  "marketMedianPrice": 8600,
   "netPrice": null,
   "vatRate": null,
   "priceNegotiable": false,
   "priceRatingCategory": 0,
   "equipment": [
-    "360° Kamera",
-    "Abstandstempomat",
-    "Abstandswarner"
+    "Allwetterreifen",
+    "Antiblockiersystem",
+    "Beheizbare Frontscheibe"
   ],
   "equipmentByGroup": {
     "Komfort": [
-      "360° Kamera",
-      "Armlehne",
-      "Beheizbares Lenkrad"
+      "Beheizbare Frontscheibe",
+      "Berganfahrassistent",
+      "Einparkhilfe"
     ],
     "Unterhaltung/Media": [
-      "Apple CarPlay",
       "Bluetooth",
-      "Bordcomputer"
+      "Bordcomputer",
+      "DAB-Radio"
     ],
     "Extras": [
-      "Alufelgen",
-      "Innenspiegel automatisch abblendend",
-      "Katalysator"
+      "Allwetterreifen",
+      "E10-geeignet",
+      "Gepäckraumabtrennung"
     ],
     "Sicherheit": [
-      "Abstandstempomat",
-      "Abstandswarner",
-      "Airbag hinten"
+      "Antiblockiersystem",
+      "Beifahrerairbag",
+      "ESP"
     ]
   },
-  "description": "Der Aston Martin DBX707 in Onyx Black überzeugt mit einer kraftvollen und zeitlos eleganten Erscheinung\nDie tiefschwarze Lackierung verleiht dem Fahrzeug eine besonders markante Präsenz und unterstreicht seinen sportlichen Charakter\nDer Inn…",
-  "latitude": 50.90413,
-  "longitude": 6.95468,
-  "postedAt": "2026-12-12T14:00:05.009Z",
+  "description": "Dieser Opel Corsa aus dem Jahr 2020 überzeugt mit einem gepflegten Zustand, einer vorhandenen Servicehistorie und nur einem Vorbesitzer. Der 1,2-Liter-Dreizylinder-Benziner mit 75 PS und manuellem Getriebe ist E10-kompatibel und erfüllt die…",
+  "latitude": 51.16569,
+  "longitude": 6.92021,
+  "postedAt": "2026-12-14T01:30:39.896Z",
   "status": "Active",
-  "dealerStockNumber": "V09201",
+  "dealerStockNumber": null,
   "views": 0,
   "favorites": 0,
   "has360": false,
-  "sellerWebsite": "http://www.royal-motors.com",
-  "sellerCustomerSince": 2019,
-  "sellerRatingAverage": 4.1,
-  "sellerRecommendPercent": 82,
-  "sellerWhatsapp": "+49 (0)1520 - 2188666",
+  "sellerWebsite": null,
+  "sellerCustomerSince": 2025,
+  "sellerRatingAverage": 4.2,
+  "sellerRecommendPercent": 66,
+  "sellerWhatsapp": null,
   "detailsError": null
 }
 ```
@@ -193,14 +193,14 @@ Source: Apify Store public data, read 3 Dec 2026. Prices on the Free plan; paid 
 |---|---|---|
 | Car | $0.00039 ($0.39 per 1,000) | One car returned, car-page details included |
 
-Bronze, Silver and Gold plans pay less: $0.27 per 1,000 on Gold. Free: error rows, searches with no cars, wrong or dead URLs, cars found twice (two pages, two price bands or two searches), repeated promoted cars, all filters, and the details. A car whose page fails to open is still returned with its search-card fields and `detailsError` set; it is one Car event like any other. In "Only new" mode a price change is one Car event; unchanged cars are free. No start fee.
+Bronze, Silver and Gold plans pay less: $0.27 per 1,000 on Gold. Free: error rows, searches with no cars, wrong or dead URLs, cars found twice (two pages or two searches), repeated promoted cars, all filters, and the details. A car whose page fails to open is still returned with its search-card fields and `detailsError` set; it is one Car event like any other. In "Only new" mode a price change is one Car event; unchanged cars are free. No start fee.
 
 Worked example: 1,000 cars with full details = $0.39.
 
 ## What it can't do
 
-- mobile.de is not included: it refused every plain request in our test (403 "Access denied", from home and from Apify datacenter IPs).
-- AutoScout24 shows at most 4,000 cars per search. Above 3,000 asked, the actor splits the search into price bands: cars without a price are then left out, and the order is band by band (cheapest first), not the sort you chose.
+- mobile.de is not included.
+- AutoScout24 shows at most 4,000 cars per search. Above 3,000 asked, cars without a price are left out and the order is not the sort you chose.
 - Fuel, gearbox, body and colour names come in the language of the site (.de German, .it Italian...); `.com` gives English. `bodyTypeCode` and `colourCode` are English everywhere.
 - Model names must be the site's own address words ("3er" on .de); when unsure paste the search URL.
 - Not in AutoScout24's page data: battery capacity, last-updated date, full price history (only the old price of a reduced car), videos (0 of 220 cars).

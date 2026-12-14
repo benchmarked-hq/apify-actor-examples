@@ -6,14 +6,14 @@
     "pageName": "Nike",
     "pageProfileUrl": "<hidden in this sample>",
     "pageProfilePictureUrl": "<hidden in this sample>",
-    "pageLikeCount": 39487600,
+    "pageLikeCount": 39485829,
     "pageCategories": [
       "Sportswear"
     ],
     "isActive": true,
     "startDate": "2026-11-18",
-    "endDate": "2026-12-13",
-    "daysRunning": 26,
+    "endDate": "2026-12-14",
+    "daysRunning": 27,
     "publisherPlatforms": [
       "facebook",
       "instagram"
@@ -27,9 +27,9 @@
     "ctaText": "Shop now",
     "ctaType": "SHOP_NOW",
     "imageUrls": [
-      "https://scontent.fntr10-1.fna.fbcdn.net/v/t39.35426-6/914558048_1569130598568838_1337012382391495723_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=InmCz9xA0XkQ7kNvwHftGOM&_nc_oc=AdoybbqzoVkSydaR-Om21uzZu9KhW_d_o…",
-      "https://scontent.fntr10-2.fna.fbcdn.net/v/t39.35426-6/911726912_1714034610281044_3481714651830247791_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=ryRiNorKczoQ7kNvwHpFc5y&_nc_oc=AdoBPrf0IkvytJyPEtW0UPPk4PdM01eoB…",
-      "https://scontent.fntr10-1.fna.fbcdn.net/v/t39.35426-6/913901974_28164775719865258_3984882952728791880_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Nnip1yo-JRUQ7kNvwHa26GN&_nc_oc=AdoSVPqtax4xsHFWHJRbnm7vRoyeMSgj…"
+      "https://scontent.famm2-3.fna.fbcdn.net/v/t39.35426-6/914558048_1569130598568838_1337012382391495723_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FWS_2bgQyssQ7kNvwEcvz1P&_nc_oc=AdoF_O7iXnPfxJG25snkpZCaFcHDN3Jyyh…",
+      "https://scontent.fadj1-1.fna.fbcdn.net/v/t39.35426-6/911398178_1679322707146705_1917290115815937462_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=1-89c9_kAa8Q7kNvwGy6AiL&_nc_oc=Adrd69gWEVP5vkDyhNa8QTjOdwTDfiKZKo…",
+      "https://scontent.famm9-1.fna.fbcdn.net/v/t39.35426-6/911726912_1714034610281044_3481714651830247791_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dmIP1lcgg6UQ7kNvwHUHAb2&_nc_oc=AdrOfsE59JVw6WuDZWiU3ZBj1kbpZjmGSC…"
     ],
     "videoUrls": [],
     "videoPreviewImageUrls": [],
@@ -39,7 +39,15 @@
         "body": "Ball’s in your court. Get the gear that never misses.",
         "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-001?dplnk=member",
         "ctaText": "Shop Now",
-        "imageUrl": "https://scontent.fntr10-1.fna.fbcdn.net/v/t39.35426-6/914558048_1569130598568838_1337012382391495723_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=InmCz9xA0XkQ7kNvwHftGOM&_nc_oc=AdoybbqzoVkSydaR-Om21uzZu9KhW_d_o…",
+        "imageUrl": "https://scontent.famm2-3.fna.fbcdn.net/v/t39.35426-6/914558048_1569130598568838_1337012382391495723_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FWS_2bgQyssQ7kNvwEcvz1P&_nc_oc=AdoF_O7iXnPfxJG25snkpZCaFcHDN3Jyyh…",
+        "videoUrl": null
+      },
+      {
+        "title": "Nike Air Monarch IV",
+        "body": "Ball’s in your court. Get the gear that never misses.",
+        "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-101?dplnk=member",
+        "ctaText": "Shop Now",
+        "imageUrl": "https://scontent.fadj1-1.fna.fbcdn.net/v/t39.35426-6/911398178_1679322707146705_1917290115815937462_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=1-89c9_kAa8Q7kNvwGy6AiL&_nc_oc=Adrd69gWEVP5vkDyhNa8QTjOdwTDfiKZKo…",
         "videoUrl": null
       },
       {
@@ -47,15 +55,7 @@
         "body": "Ball’s in your court. Get the gear that never misses.",
         "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-102?dplnk=member",
         "ctaText": "Shop Now",
-        "imageUrl": "https://scontent.fntr10-2.fna.fbcdn.net/v/t39.35426-6/911726912_1714034610281044_3481714651830247791_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=ryRiNorKczoQ7kNvwHpFc5y&_nc_oc=AdoBPrf0IkvytJyPEtW0UPPk4PdM01eoB…",
-        "videoUrl": null
-      },
-      {
-        "title": "Nike Tempo Shorts",
-        "body": "Ball’s in your court. Get the gear that never misses.",
-        "linkUrl": "https://www.nike.com/t/tempo-shorts-toddler-shorts-Gx0CH3/267358-019?dplnk=member",
-        "ctaText": "Shop Now",
-        "imageUrl": "https://scontent.fntr10-1.fna.fbcdn.net/v/t39.35426-6/913901974_28164775719865258_3984882952728791880_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Nnip1yo-JRUQ7kNvwHa26GN&_nc_oc=AdoSVPqtax4xsHFWHJRbnm7vRoyeMSgj…",
+        "imageUrl": "https://scontent.famm9-1.fna.fbcdn.net/v/t39.35426-6/911726912_1714034610281044_3481714651830247791_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dmIP1lcgg6UQ7kNvwHUHAb2&_nc_oc=AdrOfsE59JVw6WuDZWiU3ZBj1kbpZjmGSC…",
         "videoUrl": null
       }
     ],
@@ -71,7 +71,7 @@
     "query": "nike",
     "queryType": "name",
     "country": "US",
-    "scrapedAt": "2026-12-13T16:17:26+00:00"
+    "scrapedAt": "2026-12-14T16:17:11+00:00"
   },
   {
     "adArchiveId": "40110553955225884",
@@ -80,40 +80,40 @@
     "pageName": "Nike",
     "pageProfileUrl": "<hidden in this sample>",
     "pageProfilePictureUrl": "<hidden in this sample>",
-    "pageLikeCount": 39487600,
+    "pageLikeCount": 39485829,
     "pageCategories": [
       "Sportswear"
     ],
     "isActive": true,
     "startDate": "2026-11-18",
-    "endDate": "2026-12-13",
-    "daysRunning": 26,
+    "endDate": "2026-12-14",
+    "daysRunning": 27,
     "publisherPlatforms": [
       "facebook",
       "instagram"
     ],
     "displayFormat": "DPA",
     "body": "Ball’s in your court. Get the gear that never misses.",
-    "title": "Nike Tempo Shorts",
+    "title": "Nike Air Monarch IV",
     "linkDescription": null,
     "caption": "NIKE.COM",
     "linkUrl": "https://www.nike.com/",
     "ctaText": "Shop now",
     "ctaType": "SHOP_NOW",
     "imageUrls": [
-      "https://scontent.fntr10-2.fna.fbcdn.net/v/t39.35426-6/915101856_1135778969047577_663997649213100969_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=F3o9k0mFZykQ7kNvwHFxpVC&_nc_oc=Adq6QcS116yidIuKvimaBP4eno0n9IyWRo…",
-      "https://scontent.fntr10-2.fna.fbcdn.net/v/t39.35426-6/912763795_1663132778817034_8571480626230335671_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=YdmM9IgT28QQ7kNvwHMvAlk&_nc_oc=Adr276mP81IE07RbGQMWSzWdrktJ4SEKc…",
-      "https://scontent.fntr10-2.fna.fbcdn.net/v/t39.35426-6/913555862_2097289514320686_5017242038913225882_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=yG7pDaublg4Q7kNvwHFTZQP&_nc_oc=AdretFbGXOj1980sAKbCzrsVAubv6bEXg…"
+      "https://scontent.famm12-1.fna.fbcdn.net/v/t39.35426-6/913555862_2097289514320686_5017242038913225882_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=yG7pDaublg4Q7kNvwHl5Ln9&_nc_oc=Ado2-xbdyn8wJ1K46GNO7-esb1Gu1Q-U_…",
+      "https://scontent.fadj1-1.fna.fbcdn.net/v/t39.35426-6/912763795_1663132778817034_8571480626230335671_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=ipfJW_7J2UUQ7kNvwHZxf4Q&_nc_oc=AdqRCcZrHApBsSpqGdPoCnHMZMnL_EAp74…",
+      "https://scontent.famm9-1.fna.fbcdn.net/v/t39.35426-6/914356763_1805305754053779_2779433726047238920_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=ELeL4xq5cb8Q7kNvwG993r-&_nc_oc=AdrNzmIUZxM1LG4UuZsO97tzjl0K3q-v9f…"
     ],
     "videoUrls": [],
     "videoPreviewImageUrls": [],
     "cards": [
       {
-        "title": "Nike Tempo Shorts",
+        "title": "Nike Air Monarch IV",
         "body": "Ball’s in your court. Get the gear that never misses.",
-        "linkUrl": "https://www.nike.com/t/tempo-shorts-toddler-shorts-Gx0CH3/267358-019?dplnk=member",
+        "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-001?dplnk=member",
         "ctaText": "Shop Now",
-        "imageUrl": "https://scontent.fntr10-2.fna.fbcdn.net/v/t39.35426-6/915101856_1135778969047577_663997649213100969_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=F3o9k0mFZykQ7kNvwHFxpVC&_nc_oc=Adq6QcS116yidIuKvimaBP4eno0n9IyWRo…",
+        "imageUrl": "https://scontent.famm12-1.fna.fbcdn.net/v/t39.35426-6/913555862_2097289514320686_5017242038913225882_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=yG7pDaublg4Q7kNvwHl5Ln9&_nc_oc=Ado2-xbdyn8wJ1K46GNO7-esb1Gu1Q-U_…",
         "videoUrl": null
       },
       {
@@ -121,15 +121,15 @@
         "body": "Ball’s in your court. Get the gear that never misses.",
         "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-101?dplnk=member",
         "ctaText": "Shop Now",
-        "imageUrl": "https://scontent.fntr10-2.fna.fbcdn.net/v/t39.35426-6/912763795_1663132778817034_8571480626230335671_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=YdmM9IgT28QQ7kNvwHMvAlk&_nc_oc=Adr276mP81IE07RbGQMWSzWdrktJ4SEKc…",
+        "imageUrl": "https://scontent.fadj1-1.fna.fbcdn.net/v/t39.35426-6/912763795_1663132778817034_8571480626230335671_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=ipfJW_7J2UUQ7kNvwHZxf4Q&_nc_oc=AdqRCcZrHApBsSpqGdPoCnHMZMnL_EAp74…",
         "videoUrl": null
       },
       {
         "title": "Nike Air Monarch IV",
         "body": "Ball’s in your court. Get the gear that never misses.",
-        "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-001?dplnk=member",
+        "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-102?dplnk=member",
         "ctaText": "Shop Now",
-        "imageUrl": "https://scontent.fntr10-2.fna.fbcdn.net/v/t39.35426-6/913555862_2097289514320686_5017242038913225882_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=yG7pDaublg4Q7kNvwHFTZQP&_nc_oc=AdretFbGXOj1980sAKbCzrsVAubv6bEXg…",
+        "imageUrl": "https://scontent.famm9-1.fna.fbcdn.net/v/t39.35426-6/914356763_1805305754053779_2779433726047238920_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=ELeL4xq5cb8Q7kNvwG993r-&_nc_oc=AdrNzmIUZxM1LG4UuZsO97tzjl0K3q-v9f…",
         "videoUrl": null
       }
     ],
@@ -145,6 +145,6 @@
     "query": "nike",
     "queryType": "name",
     "country": "US",
-    "scrapedAt": "2026-12-13T16:17:26+00:00"
+    "scrapedAt": "2026-12-14T16:17:11+00:00"
   }
 ]

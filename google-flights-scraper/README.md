@@ -54,8 +54,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "flightNumbers": [
     "VS26"
   ],
-  "departure": "2027-01-12T08:00",
-  "arrival": "2027-01-12T20:10",
+  "departure": "2027-01-13T08:00",
+  "arrival": "2027-01-13T20:10",
   "from": "JFK",
   "to": "LHR",
   "arrivalDayOffset": 0,
@@ -72,8 +72,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "fromName": "John F. Kennedy International Airport",
       "to": "LHR",
       "toName": "Heathrow Airport",
-      "departure": "2027-01-12T08:00",
-      "arrival": "2027-01-12T20:10",
+      "departure": "2027-01-13T08:00",
+      "arrival": "2027-01-13T20:10",
       "durationMinutes": 430,
       "airlineCode": "VS",
       "flightNumber": "VS26",
@@ -100,8 +100,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "fromName": "John F. Kennedy International Airport",
       "to": "LHR",
       "toName": "Heathrow Airport",
-      "departure": "2027-01-12T08:00",
-      "arrival": "2027-01-12T20:10",
+      "departure": "2027-01-13T08:00",
+      "arrival": "2027-01-13T20:10",
       "durationMinutes": 430,
       "airlineCode": "VS",
       "flightNumber": "VS26",
@@ -120,14 +120,14 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "priceLevel": "typical",
   "typicalPriceLow": 205,
   "typicalPriceHigh": 315,
-  "bookingUrl": "https://www.google.com/travel/flights/booking?tfs=CBwQAho-EgoyMDI3LTAxLTEyIh4KA0pGSxIKMjAyNy0wMS0xMhoDTEhSKgJWUzICMjZqBwgBEgNKRktyBwgBEgNMSFJAAUgBcAGCAQsI____________AZgBAg&hl=en&curr=USD",
-  "googleFlightsUrl": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTEyagcIARIDSkZLcgcIARIDTEhSQAFIAXABmAEC&hl=en&gl=US&curr=USD",
-  "departureDate": "2027-01-12",
+  "bookingUrl": "https://www.google.com/travel/flights/booking?tfs=CBwQAho-EgoyMDI3LTAxLTEzIh4KA0pGSxIKMjAyNy0wMS0xMxoDTEhSKgJWUzICMjZqBwgBEgNKRktyBwgBEgNMSFJAAUgBcAGCAQsI____________AZgBAg&hl=en&curr=USD",
+  "googleFlightsUrl": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTEzagcIARIDSkZLcgcIARIDTEhSQAFIAXABmAEC&hl=en&gl=US&curr=USD",
+  "departureDate": "2027-01-13",
   "returnDate": null,
   "search": {
     "origin": "JFK",
     "destination": "LHR",
-    "departureDate": "2027-01-12",
+    "departureDate": "2027-01-13",
     "returnDate": null,
     "tripType": "one_way",
     "cabinClass": "economy",
@@ -138,7 +138,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "stopsFilter": "any"
   },
   "searchIndex": 0,
-  "scrapedAt": "2026-12-13T16:08:08.074272Z"
+  "scrapedAt": "2026-12-14T16:07:30.331483Z"
 }
 ```
 
@@ -170,8 +170,7 @@ Example: 1,000 flights = $0.50.
 
 ## What it can't do
 
-- About 8 to 30 itineraries per search (median 13; some routes 70): what Google's results page holds. The "View more flights" list is a request Google signs in the browser. Extra pages with stricter stop limits gave 0 new itineraries on 5 routes, so we did not add them.
-- Round trips: each row is an outbound flight with Google's round-trip total. Return flights are not listed one by one.
+- About 8 to 30 itineraries per search (median 13; some routes 70): what Google's results page holds.- Round trips: each row is an outbound flight with Google's round-trip total. Return flights are not listed one by one.
 - No multi-city trips.
 - Parties with children or infants get fewer priced flights from Google. Premium economy on short routes often has flights with no price (free).
 - Checked bags: Google's results list says nothing reliable about them, so there is no field. Carry-on is there.

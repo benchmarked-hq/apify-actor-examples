@@ -56,8 +56,9 @@
       "privacy@37signals.com": "https://37signals.com/policies/privacy"
     },
     "pagesCrawled": 6,
-    "crawlSeconds": 0.8,
-    "error": null
+    "crawlSeconds": 0.9,
+    "error": null,
+    "fetchedVia": "direct"
   },
   {
     "input": "bellroy.com",
@@ -152,6 +153,7 @@
     },
     "pagesCrawled": 6,
     "crawlSeconds": 1.4,
-    "error": null
+    "error": null,
+    "fetchedVia": "direct"
   }
 ]

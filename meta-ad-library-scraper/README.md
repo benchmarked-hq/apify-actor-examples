@@ -46,14 +46,14 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "pageName": "Nike",
   "pageProfileUrl": "<hidden in this sample>",
   "pageProfilePictureUrl": "<hidden in this sample>",
-  "pageLikeCount": 39487600,
+  "pageLikeCount": 39485829,
   "pageCategories": [
     "Sportswear"
   ],
   "isActive": true,
   "startDate": "2026-11-18",
-  "endDate": "2026-12-13",
-  "daysRunning": 26,
+  "endDate": "2026-12-14",
+  "daysRunning": 27,
   "publisherPlatforms": [
     "facebook",
     "instagram"
@@ -67,9 +67,9 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "ctaText": "Shop now",
   "ctaType": "SHOP_NOW",
   "imageUrls": [
-    "https://scontent.fntr10-1.fna.fbcdn.net/v/t39.35426-6/914558048_1569130598568838_1337012382391495723_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=InmCz9xA0XkQ7kNvwHftGOM&_nc_oc=AdoybbqzoVkSydaR-Om21uzZu9KhW_d_o…",
-    "https://scontent.fntr10-2.fna.fbcdn.net/v/t39.35426-6/911726912_1714034610281044_3481714651830247791_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=ryRiNorKczoQ7kNvwHpFc5y&_nc_oc=AdoBPrf0IkvytJyPEtW0UPPk4PdM01eoB…",
-    "https://scontent.fntr10-1.fna.fbcdn.net/v/t39.35426-6/913901974_28164775719865258_3984882952728791880_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Nnip1yo-JRUQ7kNvwHa26GN&_nc_oc=AdoSVPqtax4xsHFWHJRbnm7vRoyeMSgj…"
+    "https://scontent.famm2-3.fna.fbcdn.net/v/t39.35426-6/914558048_1569130598568838_1337012382391495723_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FWS_2bgQyssQ7kNvwEcvz1P&_nc_oc=AdoF_O7iXnPfxJG25snkpZCaFcHDN3Jyyh…",
+    "https://scontent.fadj1-1.fna.fbcdn.net/v/t39.35426-6/911398178_1679322707146705_1917290115815937462_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=1-89c9_kAa8Q7kNvwGy6AiL&_nc_oc=Adrd69gWEVP5vkDyhNa8QTjOdwTDfiKZKo…",
+    "https://scontent.famm9-1.fna.fbcdn.net/v/t39.35426-6/911726912_1714034610281044_3481714651830247791_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dmIP1lcgg6UQ7kNvwHUHAb2&_nc_oc=AdrOfsE59JVw6WuDZWiU3ZBj1kbpZjmGSC…"
   ],
   "videoUrls": [],
   "videoPreviewImageUrls": [],
@@ -79,7 +79,15 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "body": "Ball’s in your court. Get the gear that never misses.",
       "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-001?dplnk=member",
       "ctaText": "Shop Now",
-      "imageUrl": "https://scontent.fntr10-1.fna.fbcdn.net/v/t39.35426-6/914558048_1569130598568838_1337012382391495723_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=InmCz9xA0XkQ7kNvwHftGOM&_nc_oc=AdoybbqzoVkSydaR-Om21uzZu9KhW_d_o…",
+      "imageUrl": "https://scontent.famm2-3.fna.fbcdn.net/v/t39.35426-6/914558048_1569130598568838_1337012382391495723_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FWS_2bgQyssQ7kNvwEcvz1P&_nc_oc=AdoF_O7iXnPfxJG25snkpZCaFcHDN3Jyyh…",
+      "videoUrl": null
+    },
+    {
+      "title": "Nike Air Monarch IV",
+      "body": "Ball’s in your court. Get the gear that never misses.",
+      "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-101?dplnk=member",
+      "ctaText": "Shop Now",
+      "imageUrl": "https://scontent.fadj1-1.fna.fbcdn.net/v/t39.35426-6/911398178_1679322707146705_1917290115815937462_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=1-89c9_kAa8Q7kNvwGy6AiL&_nc_oc=Adrd69gWEVP5vkDyhNa8QTjOdwTDfiKZKo…",
       "videoUrl": null
     },
     {
@@ -87,15 +95,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "body": "Ball’s in your court. Get the gear that never misses.",
       "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-102?dplnk=member",
       "ctaText": "Shop Now",
-      "imageUrl": "https://scontent.fntr10-2.fna.fbcdn.net/v/t39.35426-6/911726912_1714034610281044_3481714651830247791_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=ryRiNorKczoQ7kNvwHpFc5y&_nc_oc=AdoBPrf0IkvytJyPEtW0UPPk4PdM01eoB…",
-      "videoUrl": null
-    },
-    {
-      "title": "Nike Tempo Shorts",
-      "body": "Ball’s in your court. Get the gear that never misses.",
-      "linkUrl": "https://www.nike.com/t/tempo-shorts-toddler-shorts-Gx0CH3/267358-019?dplnk=member",
-      "ctaText": "Shop Now",
-      "imageUrl": "https://scontent.fntr10-1.fna.fbcdn.net/v/t39.35426-6/913901974_28164775719865258_3984882952728791880_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=Nnip1yo-JRUQ7kNvwHa26GN&_nc_oc=AdoSVPqtax4xsHFWHJRbnm7vRoyeMSgj…",
+      "imageUrl": "https://scontent.famm9-1.fna.fbcdn.net/v/t39.35426-6/911726912_1714034610281044_3481714651830247791_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dmIP1lcgg6UQ7kNvwHUHAb2&_nc_oc=AdrOfsE59JVw6WuDZWiU3ZBj1kbpZjmGSC…",
       "videoUrl": null
     }
   ],
@@ -111,7 +111,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "query": "nike",
   "queryType": "name",
   "country": "US",
-  "scrapedAt": "2026-12-13T16:17:26+00:00"
+  "scrapedAt": "2026-12-14T16:17:11+00:00"
 }
 ```
 
@@ -145,8 +145,8 @@ At your max charge the run stops exactly there: the EU / UK reach fee is only ch
 - **EU reach outside the EU and UK.** Ads shown only in other countries have no reach data (not charged).
 - **Exact page names every time.** A name or page URL is matched through the Ad Library's own page search to the verified page that carries the name; a brand with several country pages may match one of them, and a brand whose page is called something else (WW is "WeightWatchers" on Facebook) is not found by the old name. Use the page ID or an Ad Library URL to be exact.
 - **Newest first across everything.** Newest first sorts the ads collected for each search. When an advertiser has more ads than your max, the library decides which ones come first; raise the max to cover them all.
-- **Very large runs from one IP.** In our test Meta started answering every search with 0 ads after about 1,400 quick requests from one IP, for at least 35 minutes. The actor stops with a clear error when that happens (never a silent 0); a proxy lets it switch IP.
-- **Format changes.** Meta can rename its internal queries; searches would then fail with an error until we update.
+- **Very large runs.** In our test Meta started answering searches with 0 ads after a very large number of quick requests. The actor stops with a clear error when that happens (never a silent 0).
+- **Format changes.** Meta can change its Ad Library; searches would then fail with an error until we update.
 
 ---
 Full documentation, all input options and the changelog: [https://apify.com/benchmarked/meta-ad-library-scraper](https://apify.com/benchmarked/meta-ad-library-scraper) · How we measure: [github.com/benchmarked-hq](https://github.com/benchmarked-hq)

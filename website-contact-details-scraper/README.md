@@ -96,8 +96,9 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "privacy@37signals.com": "https://37signals.com/policies/privacy"
   },
   "pagesCrawled": 6,
-  "crawlSeconds": 0.8,
-  "error": null
+  "crawlSeconds": 0.9,
+  "error": null,
+  "fetchedVia": "direct"
 }
 ```
 
@@ -126,9 +127,9 @@ Worked example: 1,000 sites submitted with 82% having contacts = 820 charged = a
 
 ## What it can't do
 
-- About 10% of sites in our tests (mostly big online shops behind Cloudflare, Akamai or Shopify's bot wall) block Apify servers with HTTP 403 or 429, and which ones changes from run to run. Apify datacenter proxy fixed 2 of 3 sites with 429 and none with 403.
+- About 10% of sites in our tests (mostly big online shops) block Apify servers with HTTP 403 or 429, and which ones changes from run to run.
 - Many businesses publish only a contact form, no email. Of 99 test sites, 9 that opened fine still had no email anywhere we could read (2 of them were bot-check or JavaScript-only pages): `contactFormFound` tells you a form exists.
-- Pages built only with JavaScript give few or no contacts: there is no browser.
+- Pages built only with JavaScript give few or no contacts.
 - Phone numbers in national format without a "Phone" or "Tel" label are hidden by default to avoid junk (`includeUncertainPhones` turns them on).
 - It respects robots.txt by default, so some contact pages may be skipped.
 - It does not verify or guess emails, or search outside the website you give.

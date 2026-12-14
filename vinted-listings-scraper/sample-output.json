@@ -1,56 +1,56 @@
 [
   {
-    "id": 11201691432,
-    "title": "Nike T-Shirt  grau",
-    "price": 4,
+    "id": 11214755278,
+    "title": "Nike Huarache",
+    "price": 7,
     "currency": "EUR",
-    "buyerProtectionFee": 0.9,
-    "totalPrice": 4.9,
+    "buyerProtectionFee": 1.05,
+    "totalPrice": 8.05,
     "brand": "Nike",
     "brandId": "53",
-    "size": "L",
-    "condition": "Very good",
+    "size": "31",
+    "condition": "Good",
     "favourites": 0,
-    "photo": "https://images1.vinted.net/t/06_0178d_RvpbCPqVFRPMf1qurt7yzazs/f800/705418ca.webp?s=cb409f98e3d68f484c28603b9d8a7cb485d2e93d",
+    "photo": "https://images1.vinted.net/t/04_011a2_NX8c787VESRkoghuyhDPC3r5/f800/1a6605a0.webp?s=1cc342f3f52f826e804323cec2875e0304445696",
     "photos": [
-      "https://images1.vinted.net/t/06_0178d_RvpbCPqVFRPMf1qurt7yzazs/f800/705418ca.webp?s=cb409f98e3d68f484c28603b9d8a7cb485d2e93d"
+      "https://images1.vinted.net/t/04_011a2_NX8c787VESRkoghuyhDPC3r5/f800/1a6605a0.webp?s=1cc342f3f52f826e804323cec2875e0304445696"
     ],
-    "sellerId": 274471611,
+    "sellerId": 294335560,
     "sellerIsBusiness": false,
     "sellerProfileUrl": "<hidden in this sample>",
     "isPromoted": false,
     "isSold": false,
-    "url": "https://www.vinted.fr/items/11201691432-nike-t-shirt-grau",
+    "url": "https://www.vinted.fr/items/11214755278-nike-huarache",
     "country": "fr",
     "site": "www.vinted.fr",
     "search": "nike | fr",
-    "scrapedAt": "2026-12-13T16:12:27Z"
+    "scrapedAt": "2026-12-14T16:12:10Z"
   },
   {
-    "id": 11201689866,
-    "title": "Nike therma fit adv turquoise",
-    "price": 105,
+    "id": 11214755953,
+    "title": "Nike Kapuzenpullover Hoodie schwarz Kylian MBappe Größe 137-147",
+    "price": 15,
     "currency": "EUR",
-    "buyerProtectionFee": 5.95,
-    "totalPrice": 110.95,
+    "buyerProtectionFee": 1.45,
+    "totalPrice": 16.45,
     "brand": "Nike",
     "brandId": "53",
-    "size": "L",
-    "condition": "New without tags",
+    "size": "9 years / 134 cm",
+    "condition": "Very good",
     "favourites": 0,
-    "photo": "https://images1.vinted.net/t/03_00094_wku4fA8H4xqqkjNvqrnA96kV/f800/28a0e9df.webp?s=4b306eec48c80114444ad68e7dbf67ee3b11d2b1",
+    "photo": "https://images1.vinted.net/t/05_020b0_DgKp152P2FFFBsF8VDnVQYQ5/f800/5b705aa6.webp?s=a13b2ec29c7277c29334fea139ee2069af687305",
     "photos": [
-      "https://images1.vinted.net/t/03_00094_wku4fA8H4xqqkjNvqrnA96kV/f800/28a0e9df.webp?s=4b306eec48c80114444ad68e7dbf67ee3b11d2b1"
+      "https://images1.vinted.net/t/05_020b0_DgKp152P2FFFBsF8VDnVQYQ5/f800/5b705aa6.webp?s=a13b2ec29c7277c29334fea139ee2069af687305"
     ],
-    "sellerId": 3221876764,
+    "sellerId": 45456360,
     "sellerIsBusiness": false,
     "sellerProfileUrl": "<hidden in this sample>",
     "isPromoted": false,
     "isSold": false,
-    "url": "https://www.vinted.fr/items/11201689866-nike-therma-fit-adv-turquoise",
+    "url": "https://www.vinted.fr/items/11214755953-nike-kapuzenpullover-hoodie-schwarz-kylian-mbappe-grosse-137-147",
     "country": "fr",
     "site": "www.vinted.fr",
     "search": "nike | fr",
-    "scrapedAt": "2026-12-13T16:12:27Z"
+    "scrapedAt": "2026-12-14T16:12:10Z"
   }
 ]

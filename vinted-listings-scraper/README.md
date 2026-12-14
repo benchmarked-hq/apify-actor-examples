@@ -40,31 +40,31 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "id": 11201691432,
-  "title": "Nike T-Shirt  grau",
-  "price": 4,
+  "id": 11214755278,
+  "title": "Nike Huarache",
+  "price": 7,
   "currency": "EUR",
-  "buyerProtectionFee": 0.9,
-  "totalPrice": 4.9,
+  "buyerProtectionFee": 1.05,
+  "totalPrice": 8.05,
   "brand": "Nike",
   "brandId": "53",
-  "size": "L",
-  "condition": "Very good",
+  "size": "31",
+  "condition": "Good",
   "favourites": 0,
-  "photo": "https://images1.vinted.net/t/06_0178d_RvpbCPqVFRPMf1qurt7yzazs/f800/705418ca.webp?s=cb409f98e3d68f484c28603b9d8a7cb485d2e93d",
+  "photo": "https://images1.vinted.net/t/04_011a2_NX8c787VESRkoghuyhDPC3r5/f800/1a6605a0.webp?s=1cc342f3f52f826e804323cec2875e0304445696",
   "photos": [
-    "https://images1.vinted.net/t/06_0178d_RvpbCPqVFRPMf1qurt7yzazs/f800/705418ca.webp?s=cb409f98e3d68f484c28603b9d8a7cb485d2e93d"
+    "https://images1.vinted.net/t/04_011a2_NX8c787VESRkoghuyhDPC3r5/f800/1a6605a0.webp?s=1cc342f3f52f826e804323cec2875e0304445696"
   ],
-  "sellerId": 274471611,
+  "sellerId": 294335560,
   "sellerIsBusiness": false,
   "sellerProfileUrl": "<hidden in this sample>",
   "isPromoted": false,
   "isSold": false,
-  "url": "https://www.vinted.fr/items/11201691432-nike-t-shirt-grau",
+  "url": "https://www.vinted.fr/items/11214755278-nike-huarache",
   "country": "fr",
   "site": "www.vinted.fr",
   "search": "nike | fr",
-  "scrapedAt": "2026-12-13T16:12:27Z"
+  "scrapedAt": "2026-12-14T16:12:10Z"
 }
 ```
 
@@ -92,7 +92,7 @@ Worked example: 1,000 listings = $0.80 on the Free plan; 1,000 listings with det
 
 ## What it can't do
 
-- Above 960 per search the listings come band by band (by price), not in one global order. A single price and condition with more than 960 listings (e.g. 1 € Nike items) still stops at 960.
+- Above 960 per search the listings are not in one global order. A very large group of identical listings (e.g. 1 € Nike items) can still stop at 960.
 - Posting time is approximate ("3 hours ago" turned into a time) and only with item details. Vinted's public pages show no view count, shipping price, discount or seller city.
 - Seller login, rating and reviews need the item details add-on (one page per listing). `brandId` on a plain search is filled for about 96% of listings; the rest (rare brands) need details.
 - Sizes take Vinted size IDs or a pasted URL; sizes by name are not supported (the same "M" has different IDs per category).

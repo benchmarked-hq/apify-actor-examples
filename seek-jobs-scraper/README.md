@@ -40,12 +40,12 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "jobId": "96346772",
-  "title": "Registered Nurse, Virtual Triage (work from home)",
-  "advertiser": "uPaged Pty Ltd",
-  "advertiserId": "41305318",
-  "companyName": "Upaged Pty Ltd",
-  "companyId": "174539297535977",
+  "jobId": "96413051",
+  "title": "Registered Nurse- Telehealth Services (100% Work From Home)",
+  "advertiser": "Healthcare Australia - Nursing SA",
+  "advertiserId": "28241553",
+  "companyName": "Healthcare Australia",
+  "companyId": "436507",
   "companyProfileUrl": "<hidden in this sample>",
   "location": "Melbourne VIC",
   "suburb": null,
@@ -56,40 +56,40 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "countryCode": "AU",
   "classification": "Healthcare & Medical",
   "classificationId": "1211",
-  "subClassification": "Nursing - General Medical & Surgical",
-  "subClassificationId": "6342",
-  "roleId": "registered-nurse",
+  "subClassification": "Nursing - A&E, Critical Care & ICU",
+  "subClassificationId": "6338",
+  "roleId": "Telehealth-Nurse",
   "workTypes": [
     "Casual/Vacation"
   ],
-  "workArrangement": "Remote",
+  "workArrangement": "On-site",
   "workArrangements": [
-    "Remote"
+    "On-site"
   ],
-  "salary": "$56 – $68 per hour base + loading + super",
-  "salaryMin": 56,
-  "salaryMax": 68,
+  "salary": "Competitive Rates- $47.00 - $99.00",
+  "salaryMin": 47,
+  "salaryMax": 99,
   "salaryPeriod": "hour",
   "salaryCurrency": "AUD",
-  "listingDate": "2026-12-08T01:07:50Z",
-  "listingDateDisplay": "5d ago",
-  "listedAtRelative": "5d ago",
-  "teaser": "Use your clinical judgement from home. Triage callers by phone on Amplar Health's virtual service, on a 3-month contract",
+  "listingDate": "2026-12-10T22:10:48Z",
+  "listingDateDisplay": "3d ago",
+  "listedAtRelative": "3d ago",
+  "teaser": "Work from home anywhere in Australia! Join a national telehealth team providing clinical assessments, telephone triage and expert healthcare advice.",
   "bulletPoints": [
-    "Work from home",
-    "Full training and equipment provided",
-    "Permanent opportunity at the end of the contract"
+    "100% Work From Home, Australia-Wide",
+    "3+ Years' Telehealth or Triage Experience",
+    "Flexible Rosters & Shift Penalties"
   ],
   "isFeatured": false,
   "adType": "ORGANIC",
   "tags": [],
   "badges": [],
-  "logoUrl": "https://bx-branding-gateway.cloud.seek.com.au/4957f347-a288-f269-f47c-6cca02ef0d83.1/jdpLogo",
-  "url": "https://www.seek.com.au/job/96346772",
-  "applyUrl": "https://www.seek.com.au/job/96346772/apply",
+  "logoUrl": "https://bx-branding-gateway.cloud.seek.com.au/331c600c-59d9-4b40-ab47-bcced0868366.1/jdpLogo",
+  "url": "https://www.seek.com.au/job/96413051",
+  "applyUrl": "https://www.seek.com.au/job/96413051/apply",
   "searchKeyword": "nurse",
   "searchLocation": "All Australia",
-  "scrapedAt": "2026-12-13T16:05:55.208Z"
+  "scrapedAt": "2026-12-14T16:05:41.327Z"
 }
 ```
 
@@ -118,12 +118,12 @@ Example: 1,000 jobs on the Free plan cost $0.40; with full details for all of th
 ## What it can't do
 
 - Only SEEK Australia and New Zealand. Not JobStreet or JobsDB.
-- SEEK shows at most 500 jobs per search. Past that the search is cut by classification, then work type; those extra jobs follow classification order, not relevance. A part still over 500 after both cuts stops at 500, so a very broad search can end before Max jobs.
+- SEEK shows at most 500 jobs per search. Past that the search goes on automatically; those extra jobs are not in relevance order. A very broad search can still end before Max jobs.
 - About 47% of ads hide the salary or give no amount ("Competitive rates"): `salaryMin` / `salaryMax` stay `null`. Pay stays in its own unit (`salaryPeriod`: hour, day, week, fortnight, month, year).
 - SEEK's salary filter also uses pay the advertiser hid, so jobs with no shown salary still appear (235 of 300 at minimum 100,000).
 - `phoneNumber` was filled on 0 of 50 test ads; `contactEmails` / `contactPhones` come only from the ad text.
 - Company rating, size and website: only employers with a SEEK profile (about 30%). No applicant counts.
-- Keep the proxy off: Apify datacenter proxy is blocked on SEEK's job details (Dec 2026).
+- Leave the proxy setting off.
 
 ---
 Full documentation, all input options and the changelog: [https://apify.com/benchmarked/seek-jobs-scraper](https://apify.com/benchmarked/seek-jobs-scraper) · How we measure: [github.com/benchmarked-hq](https://github.com/benchmarked-hq)

@@ -42,21 +42,21 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 {
   "input": "artificial intelligence",
   "inputType": "query",
-  "position": 3,
-  "title": "How Artificial Intelligence Is Transforming Digital Creativity and Business Productivity",
-  "publisher": "The Hype Magazine",
-  "publisherUrl": "https://www.thehypemagazine.com",
-  "publishedAt": "2026-12-13T03:53:36Z",
-  "url": "https://www.thehypemagazine.com/2026/12/12/how-artificial-intelligence-is-transforming-digital-creativity-and-business-productivity/",
+  "position": 1,
+  "title": "Microsoft president calls for regulation regarding artificial intelligence",
+  "publisher": "The National News Desk",
+  "publisherUrl": "https://thenationaldesk.com",
+  "publishedAt": "2026-12-14T15:54:30Z",
+  "url": "https://thenationaldesk.com/news/americas-news-now/microsoft-president-calls-for-regulation-regarding-artificial-intelligence-wal-mart-brad-smith-congress-donald-trump-china-rrrt",
   "urlResolved": true,
-  "googleNewsUrl": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeEdsTlZuNXE4OG42b2V6WjlZOTJnaThSbVpfVVBURFZIenpFREJ0d0FBLUpjVzFvNzdMbW45QXFBYTdPbjdBRDM2ZllWbm5QalA3enVETFhWcWJkTEJ3a2p3clNHaVhrUEVtOUZIaUduWnNFX0NzMXd2Qi1xT3o1dk9LNnVPWXRsalBjQm1yc2pyWHh…",
+  "googleNewsUrl": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQRmZhWFRyZF9aSWNxVDUyenU0MzZ2M2ZPeW9ITXFBcFYtNzZFNWpWZFJLSkI4dmZsUmlKZTl1SlZ3ZWtfM1REMGFZQmlYZVZJMnFrTE03eXJ6bkczUFZEa1U2OUNQYU80ZTVWeU9TaUJNYzdyY2dxQ01EdGNPUWRZc0VBaXpRY3RaM1dhN2FLcGpUV1U…",
   "relatedArticles": [],
-  "articleId": "CBMizAFBVV95cUxPeEdsTlZuNXE4OG42b2V6WjlZOTJnaThSbVpfVVBURFZIenpFREJ0d0FBLUpjVzFvNzdMbW45QXFBYTdPbjdBRDM2ZllWbm5QalA3enVETFhWcWJkTEJ3a2p3clNHaVhrUEVtOUZIaUduWnNFX0NzMXd2Qi1xT3o1dk9LNnVPWXRsalBjQm1yc2pyWHhkcmZDVFdJUUlqeGhSNURwUVM4UEU5OTV2bXlX…",
+  "articleId": "CBMiigJBVV95cUxQRmZhWFRyZF9aSWNxVDUyenU0MzZ2M2ZPeW9ITXFBcFYtNzZFNWpWZFJLSkI4dmZsUmlKZTl1SlZ3ZWtfM1REMGFZQmlYZVZJMnFrTE03eXJ6bkczUFZEa1U2OUNQYU80ZTVWeU9TaUJNYzdyY2dxQ01EdGNPUWRZc0VBaXpRY3RaM1dhN2FLcGpUV1U5azhDa1plZ0V3VU1SSmgwb2VwSmpnSk94ZURy…",
   "language": "en-US",
   "country": "US",
-  "scrapedAt": "2026-12-13T16:05:07Z",
-  "publisherDomain": "thehypemagazine.com",
-  "ageHours": 12.2,
+  "scrapedAt": "2026-12-14T16:04:55Z",
+  "publisherDomain": "thenationaldesk.com",
+  "ageHours": 0.2,
   "query": "artificial intelligence when:7d"
 }
 ```
@@ -87,7 +87,7 @@ Example: 1,000 articles = $1.50. 1,000 articles with details found on all = $2.5
 
 ## What it can't do
 
-- One Google News feed holds at most 100 articles. Above that the search is split day by day; a single day still caps at about 100 (we measured 84 to 100 per day for "bitcoin"), so the ceiling is about 100 × the number of days per query. Use several narrower queries for more.
+- One Google News search holds at most about 100 articles per day of the time range (we measured 84 to 100 per day for "bitcoin"), so the ceiling is about 100 × the number of days per query. Use several narrower queries for more.
 - Topic feeds hold about 30 to 70 current headlines and have no history.
 - No image, snippet or text without the add-on: Google's feeds do not carry them.
 - The add-on reads the publisher's page. Sites with bot checks, paywalls or consent walls give no details or only the free part: 15 of 50 English articles (30%: forbes.com, reuters.com, bloomberg.com, wsj.com, marketwatch.com) and 17 of 60 German ones (28%: zeit.de, finanzen.net, sueddeutsche.de). Those are not charged for details.

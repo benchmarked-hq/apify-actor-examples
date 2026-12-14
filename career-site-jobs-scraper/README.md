@@ -73,7 +73,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "jobUrl": "https://jobs.lever.co/palantir/6ed76ce8-4156-4b60-b120-403538bd66cd",
   "applyUrl": "https://jobs.lever.co/palantir/6ed76ce8-4156-4b60-b120-403538bd66cd/apply",
   "sourceUrl": "https://jobs.lever.co/palantir",
-  "scrapedAt": "2026-12-13T16:05:24.232Z"
+  "scrapedAt": "2026-12-14T16:05:10.567Z"
 }
 ```
 
@@ -101,11 +101,11 @@ Example: 1,000 jobs on the Free plan cost $0.50.
 ## What it can't do
 
 - Careers pages that load their job list with JavaScript and show no ATS link (cloudflare.com in our test). You get a free error row that says which kind of URL to paste instead.
-- Other ATSs (iCIMS, Taleo, SuccessFactors, BambooHR, viGlobal, CVMail and other niche legal ATSs) are not supported: they need a browser or a key, or we could not find public boards to test.
+- Other ATSs (iCIMS, Taleo, SuccessFactors, BambooHR, viGlobal, CVMail and other niche legal ATSs) are not supported.
 - `experienceLevel` is empty on 56% of jobs (most ATSs do not publish it). No "0 years of experience" filter; use keywords such as `intern`, `junior`, `graduate`.
 - Keywords match the job title only, not the description.
-- Location, remote and date filters on Workday and SmartRecruiters read the whole board first: a 2,000-job Workday board takes about 1.5 minutes.
-- Workday sits behind Cloudflare. It worked without a proxy on 3 Dec 2026; if that changes, Workday inputs give free error rows.
+- Location, remote and date filters on Workday and SmartRecruiters are slower on big boards: a 2,000-job Workday board takes about 1.5 minutes.
+- If Workday changes its bot protection, Workday inputs give free error rows.
 
 ---
 Full documentation, all input options and the changelog: [https://apify.com/benchmarked/career-site-jobs-scraper](https://apify.com/benchmarked/career-site-jobs-scraper) · How we measure: [github.com/benchmarked-hq](https://github.com/benchmarked-hq)

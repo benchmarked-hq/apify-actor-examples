@@ -42,35 +42,35 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 {
   "query": "wireless earbuds",
   "position": 1,
-  "title": "Bose Sport Open Earbuds - Ice Blue",
-  "price": 159,
+  "title": "Beats Solo Buds True Wireless Earbuds",
+  "price": 69.99,
   "currency": "USD",
-  "priceText": "$159.00",
-  "oldPrice": 199,
-  "discountPercent": 20,
-  "merchant": "Bose",
+  "priceText": "$69.99",
+  "oldPrice": 80,
+  "discountPercent": 12,
+  "merchant": "Best Buy",
   "moreSellers": true,
-  "rating": 4.5,
-  "reviews": 267,
-  "delivery": "Free delivery",
+  "rating": 3.8,
+  "reviews": 7000,
+  "delivery": "Free delivery by Wed",
   "freeDelivery": true,
   "freeDeliveryMinimum": null,
-  "returns": "30-day returns",
+  "returns": "Returns until 01/15",
   "badges": [
-    "20% OFF"
+    "12% OFF"
   ],
   "condition": null,
-  "brand": "Bose",
-  "thumbnail": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTG0r7rXfHUR1OmvTwn6_LwoyYtvD4tUdLYkWjs4MCEQpoJt648I7Xej1rJ3SjTIyrY289yuLm3Q4BLAeEMwrdm3_PtvlIGz9FuVSzGIzxNE4AE8FxehidqEQ",
-  "productId": "5345302349824782364",
-  "catalogId": "1688839028792230468",
-  "offerId": "496322304599700751",
-  "groupId": "336264941607107407",
+  "brand": "Beats",
+  "thumbnail": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRycmMitcV-4mopPhzkah2IwpXp912zsj60rX63Avka0EwIZ6kvioe-W33zewnPrCYn9tuIynzyVdGuFZW3Ru_xJbiQHr_0",
+  "productId": "11463433593472797769",
+  "catalogId": "16406220612788342393",
+  "offerId": "7455642875194727278",
+  "groupId": "549048356659243400",
   "googlePosition": 1,
-  "productUrl": "https://www.google.com/search?ibp=oshop&q=Bose+Sport+Open+Earbuds+-+Ice+Blue&prds=catalogid:1688839028792230468,gpcid:336264941607107407,headlineOfferDocid:496322304599700751,productDocid:5345302349824782364,pvt:hg,pvo:3,rds:PC_336264941607…",
+  "productUrl": "https://www.google.com/search?ibp=oshop&q=Beats+Solo+Buds+True+Wireless+Earbuds&prds=catalogid:16406220612788342393,gpcid:549048356659243400,headlineOfferDocid:7455642875194727278,productDocid:11463433593472797769,pvt:hg,pvo:3,rds:PC_549048…",
   "country": "us",
   "language": "en",
-  "scrapedAt": "2026-12-13T16:09:44Z"
+  "scrapedAt": "2026-12-14T16:10:01Z"
 }
 ```
 
@@ -108,7 +108,6 @@ A run of 60 products from one query charges 60 `product` + 2 `search-page` event
 - All sellers: about 3-5 sellers per product; the "More stores" list is not loaded. In Germany only 2 of 5 products had sellers matched (Google often opens a similar product there, which we drop rather than return wrong sellers); outside the US expect fewer. Unmatched products are not charged for the add-on.
 - Price tracking follows a search, and Google reshuffles it between runs, so some rows are `new` every run (see Use cases).
 - Reviews are Google's rounded numbers (11K = 11000).
-- It depends on Apify's Google SERP proxy rendering the page.
 
 ---
 Full documentation, all input options and the changelog: [https://apify.com/benchmarked/google-shopping-scraper](https://apify.com/benchmarked/google-shopping-scraper) · How we measure: [github.com/benchmarked-hq](https://github.com/benchmarked-hq)

@@ -95,7 +95,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "position": 1,
       "imageUrl": null,
       "variantUrl": "https://www.allbirds.com/products/mens-varsity-jersey-light-grey-verdant-green?variant=41428720353360",
-      "updatedAt": "2026-12-13T08:06:09-08:00"
+      "updatedAt": "2026-12-14T08:05:56-08:00"
     },
     {
       "variantId": 41428720386128,
@@ -115,7 +115,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "position": 2,
       "imageUrl": null,
       "variantUrl": "https://www.allbirds.com/products/mens-varsity-jersey-light-grey-verdant-green?variant=41428720386128",
-      "updatedAt": "2026-12-13T08:06:09-08:00"
+      "updatedAt": "2026-12-14T08:05:56-08:00"
     },
     {
       "variantId": 41428720418896,
@@ -135,7 +135,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "position": 3,
       "imageUrl": null,
       "variantUrl": "https://www.allbirds.com/products/mens-varsity-jersey-light-grey-verdant-green?variant=41428720418896",
-      "updatedAt": "2026-12-13T08:06:09-08:00"
+      "updatedAt": "2026-12-14T08:05:56-08:00"
     }
   ],
   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12551_26Q1_Mens-Varsity-Jersey-Light-Grey-Verdant-Green-Blizzard-Sole_PDP_LEFT.png?v=1774545287",
@@ -171,12 +171,12 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "description": "",
   "createdAt": "2025-11-20T19:47:42-08:00",
   "publishedAt": "2026-12-04T10:30:26-08:00",
-  "updatedAt": "2026-12-13T08:06:09-08:00",
+  "updatedAt": "2026-12-14T08:05:56-08:00",
   "collection": null,
   "storeUrl": "https://www.allbirds.com",
   "source": "products.json",
   "inputUrl": "https://www.allbirds.com",
-  "scrapedAt": "2026-12-13T16:06:09.437Z"
+  "scrapedAt": "2026-12-14T16:05:56.392Z"
 }
 ```
 
@@ -206,7 +206,7 @@ Price tracking adds no events: you pay only for products returned. Unchanged pro
 
 ## What it can't do
 
-- **Stores that closed the public feed.** About a third of the big-brand stores we tried (Gymshark, Patagonia, Yeti, Mejuri and others) run a custom front end or turn the feed off. We then try `/collections/all` and the product sitemap; on 4 Dec this opened 0 of 12 such stores (their product pages are not served by Shopify). You get a free error row that says what each step answered.
+- **Stores that closed the public feed.** About a third of the big-brand stores we tried (Gymshark, Patagonia, Yeti, Mejuri and others) run a custom front end or turn the feed off. On 4 Dec we could not open any of 12 such stores (their product pages are not served by Shopify). You get a free error row that says what each step answered.
 - **Shopify's bot check.** 3 of 49 open stores answered with a bot check on the test day; those inputs are free error rows.
 - **Inventory quantities** are exposed by only some stores; where hidden, `inventoryQuantity` stays `null` and you are not charged. At your maximum cost per run, quantities are charged only for products that were really saved.
 - **Changed since** uses Shopify's update time, which moves on any edit, not only price changes.

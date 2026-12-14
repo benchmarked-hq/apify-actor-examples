@@ -40,41 +40,67 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "reviewId": "cf1dc659cff70e60",
+  "reviewId": "762e89614d6cabd4",
   "hotelId": 280149,
   "hotelName": "The Savoy",
   "hotelUrl": "https://www.booking.com/hotel/gb/the-savoy.html",
-  "score": 10,
-  "title": null,
-  "positiveText": null,
-  "negativeText": null,
-  "language": "nl",
+  "score": 9,
+  "title": "Lovely stay",
+  "positiveText": "Beautiful interior, lovely staff too",
+  "negativeText": "The location is in a busy place",
+  "language": "en",
   "reviewerName": "<hidden in this sample>",
   "reviewerCountry": "<hidden in this sample>",
   "reviewerCountryCode": "<hidden in this sample>",
-  "travelerType": "Group",
-  "roomType": "Luxury King Room",
+  "travelerType": "Couple",
+  "roomType": "Superior Queen Room",
   "nights": 2,
-  "checkinDate": "2026-12-10",
-  "checkoutDate": "2026-12-12",
-  "reviewDate": "2026-12-13T06:26:41Z",
+  "checkinDate": "2026-12-12",
+  "checkoutDate": "2026-12-14",
+  "reviewDate": "2026-12-14T13:43:34Z",
   "hotelResponse": null,
-  "helpfulVotes": null,
+  "helpfulVotes": 0,
   "photoUrls": [],
   "resolvedFrom": null,
-  "travelerTypeCode": "GROUP_OF_FRIENDS",
+  "travelerTypeCode": "COUPLES",
   "stayMonth": "2026-12",
   "stayStatus": "stayed",
   "photoCount": 0,
   "hotelScore": 9.39,
-  "hotelReviewCount": 1375,
-  "hotelScoreStaff": 9.67,
+  "hotelReviewCount": 1378,
+  "hotelScoreStaff": 9.68,
   "hotelScoreFacilities": 9.55,
   "hotelScoreCleanliness": 9.74,
   "hotelScoreComfort": 9.79,
-  "hotelScoreValue": 8.49,
-  "hotelScoreLocation": 9.74,
-  "hotelScoreWifi": 9.08
+  "hotelScoreValue": 8.48,
+  "hotelScoreLocation": 9.72,
+  "hotelScoreWifi": 9.08,
+  "ai": {
+    "sentiment": "positive",
+    "topics": [
+      {
+        "topic": "room",
+        "polarity": "positive"
+      },
+      {
+        "topic": "staff",
+        "polarity": "positive"
+      },
+      {
+        "topic": "location",
+        "polarity": "negative"
+      }
+    ],
+    "complaintsEn": [
+      "Location is in a busy place"
+    ],
+    "praiseEn": [
+      "Beautiful interior",
+      "Lovely staff"
+    ],
+    "summaryEn": "The guest enjoyed the beautiful interior and lovely staff, but found the location busy.",
+    "languageDetected": "en"
+  }
 }
 ```
 
@@ -94,6 +120,7 @@ Source: Apify Store public data, read 3 Dec 2026. Prices on the Free plan; paid 
 | Event | Price (Free plan) | When |
 |---|---|---|
 | Review | $0.001 ($1.00 per 1,000) | one review returned with data |
+| AI enrichment (optional) | $0.0005 ($0.50 per 1,000) | one review that got a valid AI result |
 
 Bronze $0.90 per 1,000, Silver $0.75, Gold $0.60. Free: invalid URLs, hotels not found, hotels with no reviews matching your filters, failed pages, reviews skipped as already seen in only-new mode. All filters are included. The run stops at your "max charge" limit.
 
@@ -106,7 +133,7 @@ Worked example: 1,000 reviews = $1.00 on the Free plan, $0.60 on Gold.
 - Review language codes are Booking's own; a few are odd (`xu`).
 - No hotel address or room prices. No link to a single review: Booking gives each review only a key (`reviewId`).
 - About half of Booking reviews are a score without text; they come back with empty text fields unless "With text only" is on.
-- Without a proxy Booking shows Apify servers a bot check; keep the default datacenter proxy on.
+- Keep the default proxy setting on; it is included in every plan.
 
 ---
 Full documentation, all input options and the changelog: [https://apify.com/benchmarked/booking-reviews-scraper](https://apify.com/benchmarked/booking-reviews-scraper) · How we measure: [github.com/benchmarked-hq](https://github.com/benchmarked-hq)
