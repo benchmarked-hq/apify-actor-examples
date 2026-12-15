@@ -2,7 +2,7 @@
 
 <p><a href="https://apify.com/benchmarked/google-flights-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-google-flights-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-google-flights-scraper-light.png" alt="Google Flights Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Every itinerary Google Flights shows for a route and date, with price, airlines, flight numbers, times, stops, layovers, aircraft, CO2 and a booking link, for travel agencies, deal sites and fare watchers: $0.50 per 1,000 flights, against $1.00 for the most used alternative, with no start fee. Flights without a price, failed pages and wrong inputs are free.
+Every itinerary Google Flights shows for a route and date, with price, airlines, flight numbers, times, stops, layovers, aircraft, CO2 and a booking link, for travel agencies, deal sites and fare watchers: $0.50 per 1,000 flights, against $1.00 for the most used alternative, with no start fee. Flights without a price and error rows are free when the run also returns data; a run that finds nothing at all because of the input returns one summary row charged as one flight.
 
 [![Google Flights Scraper & Fare Tracker (Date Ranges): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-google-flights.png?signature=1gBqWkawjDNtowN6B5N6W&v=3)](https://github.com/benchmarked-hq/scrapeoff)
 
@@ -138,7 +138,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "stopsFilter": "any"
   },
   "searchIndex": 0,
-  "scrapedAt": "2026-12-15T10:19:10.585790Z"
+  "scrapedAt": "2026-12-15T19:16:05.371833Z"
 }
 ```
 
@@ -162,7 +162,7 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 
 Bronze, Silver and Gold plans pay less: on Gold both events are $0.35 per 1,000.
 
-Free: flights Google lists without a price, flights your filters remove, searches with no flights, pages that failed to load, wrong inputs. Filters (cabin, stops, passengers, currency, airlines, price, duration, hours) do not change the price.
+Free: flights Google lists without a price, flights your filters remove, and error rows for searches with no flights, pages that failed to load and wrong inputs when the run also returns data. A run that finds nothing at all because of the input returns one summary row with the reason, charged as one flight ($0.0005). A run blocked on our side (pages that do not load) costs $0. Filters (cabin, stops, passengers, currency, airlines, price, duration, hours) do not change the price.
 
 Price tracking adds no events and no extra cost: every flight checked is charged as a normal flight, returned or hidden as unchanged.
 

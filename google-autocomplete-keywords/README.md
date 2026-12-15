@@ -51,7 +51,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "wordCount": 4,
   "language": "en",
   "country": "us",
-  "scrapedAt": "2026-12-15T10:18:34+00:00",
+  "scrapedAt": "2026-12-15T19:15:31+00:00",
   "modifierType": "plain",
   "modifier": "",
   "parentKeyword": "coffee maker",
@@ -77,7 +77,7 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 |---|---|---|
 | Keyword idea | $0.10 per 1,000 ($0.0001 each) | One unique keyword returned for one source |
 
-Bronze, Silver and Gold plans pay less: Gold is $0.07 per 1,000. Free: the run start, duplicates, rows removed by the filters (`mustContainSeed`, `excludeWords`) and error rows for seeds with no suggestions. All sources and expansions cost the same per keyword.
+Bronze, Silver and Gold plans pay less: Gold is $0.07 per 1,000. Free: duplicates, rows removed by the filters (`mustContainSeed`, `excludeWords`) and error rows for seeds with no suggestions when the run also returns data. A run that finds nothing at all because of the input returns one summary row with the reason, charged as one keyword ($0.0001). A run blocked on our side costs $0. There is no start fee. All sources and expansions cost the same per keyword.
 
 Example: 1,000 keywords = $0.10 on the Free plan, $0.07 on Gold. A full expansion of one seed gives roughly 300-650 unique keywords per source, so about $0.03-0.065 per seed per source.
 

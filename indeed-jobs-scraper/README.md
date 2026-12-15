@@ -40,74 +40,76 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "jobKey": "36f0d917201e89a9",
-  "title": "Software Engineer II, Backend",
-  "company": "Robinhood",
-  "companyRating": 3.4,
-  "companyReviewCount": 73,
-  "companyUrl": "https://www.indeed.com/cmp/Robinhood",
+  "jobKey": "345a0273d8ac11b4",
+  "title": "Full Stack Engineer",
+  "company": "Perzsi LLC",
+  "companyRating": null,
+  "companyReviewCount": null,
+  "companyUrl": "https://www.indeed.com/cmp/Perzsi-LLC",
   "companyIndustry": null,
-  "companySize": "1,001 to 5,000",
-  "companyRevenue": "Decline to state",
-  "companyWebsite": "http://www.robinhood.com",
-  "companyLogo": "https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/3fcc6ea68293ecd7524e61e9725b0bb2",
-  "location": "New York, NY 10036",
+  "companySize": null,
+  "companyRevenue": null,
+  "companyWebsite": null,
+  "companyLogo": null,
+  "location": "New York, NY 10040",
   "city": "New York",
   "region": "NY",
-  "postalCode": "10036",
+  "postalCode": "10040",
   "countryCode": "US",
-  "latitude": 40.756554,
-  "longitude": -73.982635,
-  "salaryText": "USD 166,000 - 195,000 per year",
-  "salaryMin": 166000,
-  "salaryMax": 195000,
+  "latitude": 40.85837,
+  "longitude": -73.927475,
+  "salaryText": "USD 120,000 - 160,000 per year",
+  "salaryMin": 120000,
+  "salaryMax": 160000,
   "salaryCurrency": "USD",
   "salaryPeriod": "year",
   "salaryIsEstimate": false,
-  "salaryYearlyMin": 166000,
-  "jobTypes": [],
+  "salaryYearlyMin": 120000,
+  "jobTypes": [
+    "Full-time"
+  ],
   "remote": false,
-  "postedAt": "2026-12-15T04:26:59Z",
-  "firstPublishedAt": "2026-12-15T06:00:00Z",
-  "snippet": "Join us in building the future of finance. Our mission is to democratize finance for all. An estimated $124 trillion of assets will be inherited by younger generations in the next two decades. The largest transfer of wealth in human history…",
+  "postedAt": "2026-12-10T09:34:31Z",
+  "firstPublishedAt": "2026-12-10T09:34:31Z",
+  "snippet": "*Full-Stack EngineerLocation New YorkCompensation* $130,000 – $200,000 + Equity + Bonus *Primary Responsibilities* * Develop and enhance a modern web platform for uploading, analyzing, and managing experimental and research data. * Work acr…",
   "attributes": [
     "Performance tuning",
-    "Software engineering",
-    "Go"
+    "Computer science",
+    "Software engineering"
   ],
   "occupations": [
     "Software Development Occupations",
-    "Back End Developers",
-    "Technology Occupations"
+    "Technology Occupations",
+    "Software Development & Architecture Occupations"
   ],
-  "url": "https://www.indeed.com/viewjob?jk=36f0d917201e89a9",
-  "applyUrl": "https://grnh.se/voe4jv211us",
+  "url": "https://www.indeed.com/viewjob?jk=345a0273d8ac11b4",
+  "applyUrl": "http://www.indeed.com/job/full-stack-engineer-345a0273d8ac11b4",
   "searchKeywords": "software engineer",
   "searchLocation": "New York, NY",
   "searchCountry": "us",
-  "workSetting": null,
+  "workSetting": "on-site",
   "hybrid": false,
   "experienceLevel": "Mid-level",
   "benefits": [
-    "Disability insurance",
+    "Performance bonus",
     "Health insurance",
-    "Paid time off"
+    "Dental insurance"
   ],
   "easyApply": true,
   "urgentlyHiring": false,
   "highVolumeHiring": false,
   "expired": false,
   "expiresAt": null,
-  "postedAtTimestamp": 1797308819853,
-  "normalizedTitle": "senior software engineer",
+  "postedAtTimestamp": 1796895271065,
+  "normalizedTitle": "full stack developer",
   "language": "en",
-  "jobSource": "Robinhood",
+  "jobSource": "Indeed",
   "countryName": "United States",
   "streetAddress": null,
-  "companyId": "32631b8d13b5a492",
-  "companyDescription": "Robinhood is on a mission to democratize finance for all. ",
-  "companyCeo": "Vlad Tenev",
-  "companyHeadquarters": "Menlo Park, CA"
+  "companyId": "a687caea435b35fe",
+  "companyDescription": null,
+  "companyCeo": null,
+  "companyHeadquarters": null
 }
 ```
 
@@ -129,7 +131,7 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 | Job returned, Free plan | $0.08 per 1,000 ($0.00008 each) |
 | Job returned, Bronze / Silver / Gold | $0.07 / $0.06 / $0.05 per 1,000 |
 
-Not charged: empty searches, error rows, filtered jobs, jobs found twice. Filters and the description are included. Example: 1,000 jobs on the Free plan cost $0.08.
+Not charged: error rows when the run also returns data, runs blocked on our side, filtered jobs, jobs found twice. A run that finds nothing at all because of the input (empty searches, wrong URLs, nothing new in only-new mode) returns one `type: "empty"` summary row, charged as one job ($0.00008). Filters and the description are included. Example: 1,000 jobs on the Free plan cost $0.08.
 
 ## What it can't do
 

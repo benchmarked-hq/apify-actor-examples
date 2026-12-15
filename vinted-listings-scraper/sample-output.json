@@ -1,56 +1,56 @@
 [
   {
-    "id": 11222951440,
-    "title": "Nike schuhe",
-    "price": 9,
-    "currency": "EUR",
-    "buyerProtectionFee": 1.15,
-    "totalPrice": 10.15,
-    "brand": "Nike",
-    "brandId": "53",
-    "size": "36.5",
-    "condition": "Very good",
-    "favourites": 0,
-    "photo": "https://images1.vinted.net/t/03_0067e_kEEGxS2Vq77esQNsbr6yM7eC/f800/a848f564.webp?s=1041945aa7d41f9103c527aa1daa083898b2d53e",
-    "photos": [
-      "https://images1.vinted.net/t/03_0067e_kEEGxS2Vq77esQNsbr6yM7eC/f800/a848f564.webp?s=1041945aa7d41f9103c527aa1daa083898b2d53e"
-    ],
-    "sellerId": 3202043518,
-    "sellerIsBusiness": false,
-    "sellerProfileUrl": "<hidden in this sample>",
-    "isPromoted": false,
-    "isSold": false,
-    "url": "https://www.vinted.fr/items/11222951440-nike-schuhe",
-    "country": "fr",
-    "site": "www.vinted.fr",
-    "search": "nike | fr",
-    "scrapedAt": "2026-12-15T10:23:02Z"
-  },
-  {
-    "id": 11222952356,
-    "title": "Nike T-Shirt",
+    "id": 11228813104,
+    "title": "Nike Trainingsshirt - L",
     "price": 4,
     "currency": "EUR",
     "buyerProtectionFee": 0.9,
     "totalPrice": 4.9,
     "brand": "Nike",
     "brandId": "53",
-    "size": "M",
-    "condition": "Very good",
+    "size": "L",
+    "condition": "Good",
     "favourites": 0,
-    "photo": "https://images1.vinted.net/t/05_00b53_18b6itjqZzTF3LXGoDhifspb/f800/fb89f405.webp?s=e41422d99a02844891c659b4ffcf0b493d4bdcb9",
+    "photo": "https://images1.vinted.net/t/01_01f92_57MN7i5DsXKyLS8pyGpTEdzz/f800/15866fb2.webp?s=297664d19f31b7a4b39f71a8b6c54951025a7a4a",
     "photos": [
-      "https://images1.vinted.net/t/05_00b53_18b6itjqZzTF3LXGoDhifspb/f800/fb89f405.webp?s=e41422d99a02844891c659b4ffcf0b493d4bdcb9"
+      "https://images1.vinted.net/t/01_01f92_57MN7i5DsXKyLS8pyGpTEdzz/f800/15866fb2.webp?s=297664d19f31b7a4b39f71a8b6c54951025a7a4a"
     ],
-    "sellerId": 3208279602,
+    "sellerId": 3217551317,
     "sellerIsBusiness": false,
     "sellerProfileUrl": "<hidden in this sample>",
     "isPromoted": false,
     "isSold": false,
-    "url": "https://www.vinted.fr/items/11222952356-nike-t-shirt",
+    "url": "https://www.vinted.fr/items/11228813104-nike-trainingsshirt-l",
     "country": "fr",
     "site": "www.vinted.fr",
     "search": "nike | fr",
-    "scrapedAt": "2026-12-15T10:23:02Z"
+    "scrapedAt": "2026-12-15T19:20:22Z"
+  },
+  {
+    "id": 11228815264,
+    "title": "Nike Pullover",
+    "price": 12,
+    "currency": "EUR",
+    "buyerProtectionFee": 1.3,
+    "totalPrice": 13.3,
+    "brand": "Nike",
+    "brandId": "53",
+    "size": "L",
+    "condition": "Very good",
+    "favourites": 0,
+    "photo": "https://images1.vinted.net/t/02_0106d_oKiAXfBrjR9gAa8j9gjqt96E/f800/c15e076c.webp?s=e331f24e3dbed445959799cbb7c2e96d81a41228",
+    "photos": [
+      "https://images1.vinted.net/t/02_0106d_oKiAXfBrjR9gAa8j9gjqt96E/f800/c15e076c.webp?s=e331f24e3dbed445959799cbb7c2e96d81a41228"
+    ],
+    "sellerId": 47049672,
+    "sellerIsBusiness": false,
+    "sellerProfileUrl": "<hidden in this sample>",
+    "isPromoted": false,
+    "isSold": false,
+    "url": "https://www.vinted.fr/items/11228815264-nike-pullover",
+    "country": "fr",
+    "site": "www.vinted.fr",
+    "search": "nike | fr",
+    "scrapedAt": "2026-12-15T19:20:22Z"
   }
 ]

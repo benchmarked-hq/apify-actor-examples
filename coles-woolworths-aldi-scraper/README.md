@@ -94,7 +94,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "position": 1,
   "search": "milk",
   "currency": "AUD",
-  "scrapedAt": "2026-12-15T10:21:35Z"
+  "scrapedAt": "2026-12-15T19:18:59Z"
 }
 ```
 
@@ -116,7 +116,7 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 | Product returned, free Apify plan | 0.50 $ per 1,000 (0.0005 $ each) |
 | Product returned, Bronze / Silver / Gold | 0.45 $ / 0.40 $ / 0.35 $ per 1,000 |
 
-Free: inputs with no products, error rows (wrong URL, store did not answer), products your filters skip, products found twice across your searches, unchanged products in price tracking, and the proxy traffic. No start fee. Example: 1,000 products from all three stores = 0.50 $.
+Free: error rows (wrong URL, store did not answer) when the run also returns data, products your filters skip, products found twice across your searches, unchanged products in price tracking, and the proxy traffic. A run that finds nothing at all because of the input returns one summary row with the reason, charged as one product ($0.0005). A run blocked on our side costs $0. No start fee. Example: 1,000 products from all three stores = 0.50 $.
 
 ## What it can't do
 

@@ -103,7 +103,7 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 | Job returned | $0.18 per 1,000 ($0.00018 each) | $0.16 / $0.14 / $0.12 per 1,000 |
 | Job page details (add-on, only when turned on) | $0.06 per 1,000 | $0.055 / $0.05 / $0.045 per 1,000 |
 
-Not charged: searches with no jobs, error rows, wrong URLs, jobs found twice, rows dropped by your filters, known jobs in only new mode, job pages that failed to load. All filters are included.
+A run that finds nothing at all because of the input is charged as one job ($0.00018) for its summary row. Not charged: error rows when the run also returns data, jobs found twice, any run blocked on our side, rows dropped by your filters, known jobs in only new mode, job pages that failed to load. All filters are included.
 
 Example: 1,000 jobs = $0.18; with the full description $0.24.
 

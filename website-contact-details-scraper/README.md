@@ -2,7 +2,7 @@
 
 <p><a href="https://apify.com/benchmarked/website-contact-details-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-website-contact-details-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-website-contact-details-scraper-light.png" alt="Website Contact Details Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Paste a list of websites and get one row per site with its emails, phones, social profiles, contact page and address, for sales teams, agencies and researchers: $0.70 per 1,000 sites where contacts are found, against $1.00 for the most used alternative that also charges per site (the most used one overall charges per page: $2.00 per 1,000 pages). Failed sites and sites with nothing found are free, with no start fee.
+Paste a list of websites and get one row per site with its emails, phones, social profiles, contact page and address, for sales teams, agencies and researchers: $0.70 per 1,000 sites where contacts are found, against $1.00 for the most used alternative that also charges per site (the most used one overall charges per page: $2.00 per 1,000 pages). Failed sites are free when the run also returns data, and there is no start fee.
 
 [![Website Contact Details Scraper: Emails, Phones, Socials: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-contact-details.png?signature=1jRZ49sO69DC5QZBTmu7c&v=4)](https://github.com/benchmarked-hq/scrapeoff)
 
@@ -96,7 +96,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "privacy@37signals.com": "https://37signals.com/policies/privacy"
   },
   "pagesCrawled": 6,
-  "crawlSeconds": 0.9,
+  "crawlSeconds": 1,
   "error": null,
   "fetchedVia": "direct"
 }
@@ -121,7 +121,7 @@ Source: Apify Store public data, read 13 Dec 2026. Prices on the Free plan; paid
 
 Bronze, Silver and Gold plans pay less: on Gold it is $0.45 per 1,000 sites.
 
-Free: sites with nothing found, failed sites (403, timeout, dead domain), invalid input, duplicates. No charge per page and no start fee.
+Free when the run also returns data: sites with nothing found, failed sites (403, timeout, dead domain), invalid input, duplicates. A run that finds nothing at all because of the input returns one summary row charged as one site with contacts ($0.0007); a run with a failed site and no contacts anywhere costs $0. No charge per page and no start fee.
 
 Worked example: 1,000 sites submitted with 82% having contacts = 820 charged = about $0.57.
 

@@ -106,7 +106,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "danljjhmjagcpepjgboijniakfmkmbjp"
   ],
   "source": "search: pdf editor",
-  "scrapedAt": "2026-12-15T10:21:15Z"
+  "scrapedAt": "2026-12-15T19:18:37Z"
 }
 ```
 
@@ -128,7 +128,7 @@ Source: Apify Store public data, read 3 Dec 2026. Prices on the Free plan; paid 
 | Extension (full details) | $0.0008 | $0.80 |
 | Review (only with "Include latest reviews") | $0.00008 | $0.08 |
 
-Bronze, Silver and Gold plans pay less (Gold: $0.50 per 1,000 extensions, $0.05 per 1,000 reviews). Free: error rows (wrong URL, removed or unknown extension, the Store did not answer), searches or categories with no results, duplicates across your inputs, and there is no start fee.
+Bronze, Silver and Gold plans pay less (Gold: $0.50 per 1,000 extensions, $0.05 per 1,000 reviews). Error rows (wrong URL, removed or unknown extension, the Store did not answer), searches or categories with no results and duplicates across your inputs are free when the run also returns data. A run that finds nothing at all because of the input returns one summary row with the reason, charged as one extension ($0.0008). A run blocked on our side costs $0. There is no start fee.
 
 Worked example: 1,000 extensions with 10 reviews each = $0.80 + $0.80 = $1.60; without reviews $0.80.
 

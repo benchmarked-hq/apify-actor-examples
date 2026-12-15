@@ -42,35 +42,35 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 {
   "query": "wireless earbuds",
   "position": 1,
-  "title": "Bose QuietComfort Noise Cancelling Earbuds",
-  "price": 119,
+  "title": "Status Audio Status Pro X",
+  "price": 179,
   "currency": "USD",
-  "priceText": "$119.00",
-  "oldPrice": 179,
-  "discountPercent": 33,
-  "merchant": "Bose",
+  "priceText": "$179.00",
+  "oldPrice": 299,
+  "discountPercent": 40,
+  "merchant": "Status Audio",
   "moreSellers": true,
-  "rating": 4.2,
-  "reviews": 5300,
-  "delivery": "Free delivery",
-  "freeDelivery": true,
+  "rating": 5,
+  "reviews": 864,
+  "delivery": null,
+  "freeDelivery": null,
   "freeDeliveryMinimum": null,
   "returns": "30-day returns",
   "badges": [
-    "33% OFF"
+    "40% OFF"
   ],
   "condition": null,
-  "brand": "Bose",
-  "thumbnail": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRtIcDpK8pI2Jj9HBZUkfmtoIiMTh21UtVuVNeBpq_qUR0lW6nu3_wDSwf0RiZvNpGXbci0yWXWUw10edrRAOaNRiYhG49Y8WhVYi4NGDBTZOsMzX_gGcm_eQI",
-  "productId": "17575095872473881341",
-  "catalogId": "1043191619961644050",
-  "offerId": "10086605565629491293",
-  "groupId": "14541024020599492127",
+  "brand": "Status Audio",
+  "thumbnail": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTxQhcUcSaOoAP6QxzrUqw0MgbNtossFGxnZ1HOUSywxVtZ8w6jHERhpqjQb4snHxrf1doMc24wizhysuvFHUZJVgzNuIdlQq3fImqjRDXG1z9jXPpVpJhcA7VJ",
+  "productId": "11219534043814243997",
+  "catalogId": "12315029367843838772",
+  "offerId": "2324565536661329606",
+  "groupId": "16132089795475189775",
   "googlePosition": 1,
-  "productUrl": "https://www.google.com/search?ibp=oshop&q=Bose+QuietComfort+Noise+Cancelling+Earbuds&prds=catalogid:1043191619961644050,gpcid:14541024020599492127,headlineOfferDocid:10086605565629491293,productDocid:17575095872473881341,pvt:hg,pvo:3,rds:PC…",
+  "productUrl": "https://www.google.com/search?ibp=oshop&q=Status+Audio+Status+Pro+X&prds=catalogid:12315029367843838772,gpcid:16132089795475189775,headlineOfferDocid:2324565536661329606,productDocid:11219534043814243997,pvt:hg,pvo:3,rds:PC_1613208979547518…",
   "country": "us",
   "language": "en",
-  "scrapedAt": "2026-12-15T10:20:43Z"
+  "scrapedAt": "2026-12-15T19:17:55Z"
 }
 ```
 
@@ -93,7 +93,7 @@ Source: Apify Store public data, read 3 Dec 2026. Prices on the Free plan; paid 
 | Search results page | $0.006 | Each Google results page with products (40-55 products per page) |
 | All sellers (add-on) | $10.00 per 1,000 | Only when the add-on is on and sellers were returned |
 
-Bronze, Silver and Gold plans pay less on products: Gold is $1.20 per 1,000. Free: queries with no products, pages Google did not serve, products whose sellers could not be matched, all filters.
+Bronze, Silver and Gold plans pay less on products: Gold is $1.20 per 1,000. Free: error rows when the run also returns data, runs blocked on our side, pages Google did not serve, products whose sellers could not be matched, all filters. A run where no query has any product returns one `type: "empty"` summary row, charged as one product ($0.0015).
 
 Example: one query with 100 products = $0.15 + 2 pages x $0.006 = about $0.162.
 

@@ -43,16 +43,16 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "type": "product",
   "storeDomain": "www.allbirds.com",
   "storeName": "Allbirds",
-  "productId": 7216610836560,
-  "title": "Men's Wool Cruiser Waterproof - Dark Grey (Light Grey Sole)",
-  "handle": "mens-wool-cruiser-waterproof-dark-grey",
-  "url": "https://www.allbirds.com/products/mens-wool-cruiser-waterproof-dark-grey",
+  "productId": 7205191974992,
+  "title": "Men's Dasher NZ - Anthracite (Dark Anthracite Sole)",
+  "handle": "mens-dasher-nz-anthracite",
+  "url": "https://www.allbirds.com/products/mens-dasher-nz-anthracite",
   "vendor": "Allbirds",
   "productType": "Shoes",
   "tags": [
     "01/27 RESTOCK",
     "allbirds::carbon-score => undefined",
-    "allbirds::cfId => color-91b2f405e8089ce921b032f3bf6ab27c"
+    "allbirds::cfId => color-ec0dcc8441508c674c885b8c8a990cfa"
   ],
   "price": 140,
   "priceMin": 140,
@@ -62,9 +62,9 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "discountPercent": null,
   "currency": "USD",
   "storeCurrency": "USD",
-  "available": false,
+  "available": true,
   "variantsCount": 13,
-  "variantsAvailable": 0,
+  "variantsAvailable": 1,
   "inventoryTotal": null,
   "options": [
     {
@@ -78,9 +78,9 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   ],
   "variants": [
     {
-      "variantId": 41325624033360,
+      "variantId": 41271176757328,
       "title": "8",
-      "sku": "A11660M080",
+      "sku": "A12417M080",
       "barcode": null,
       "price": 140,
       "compareAtPrice": null,
@@ -89,18 +89,18 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "option1": "8",
       "option2": null,
       "option3": null,
-      "grams": 996,
+      "grams": 914,
       "requiresShipping": true,
       "taxable": true,
       "position": 1,
       "imageUrl": null,
-      "variantUrl": "https://www.allbirds.com/products/mens-wool-cruiser-waterproof-dark-grey?variant=41325624033360",
-      "updatedAt": "2026-12-15T02:17:30-08:00"
+      "variantUrl": "https://www.allbirds.com/products/mens-dasher-nz-anthracite?variant=41271176757328",
+      "updatedAt": "2026-12-15T11:14:26-08:00"
     },
     {
-      "variantId": 41325624066128,
+      "variantId": 41271176790096,
       "title": "8.5",
-      "sku": "A11660M085",
+      "sku": "A12417M085",
       "barcode": null,
       "price": 140,
       "compareAtPrice": null,
@@ -109,18 +109,18 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "option1": "8.5",
       "option2": null,
       "option3": null,
-      "grams": 956,
+      "grams": 927,
       "requiresShipping": true,
       "taxable": true,
       "position": 2,
       "imageUrl": null,
-      "variantUrl": "https://www.allbirds.com/products/mens-wool-cruiser-waterproof-dark-grey?variant=41325624066128",
-      "updatedAt": "2026-12-15T02:17:30-08:00"
+      "variantUrl": "https://www.allbirds.com/products/mens-dasher-nz-anthracite?variant=41271176790096",
+      "updatedAt": "2026-12-15T11:14:26-08:00"
     },
     {
-      "variantId": 41325624098896,
+      "variantId": 41271176822864,
       "title": "9",
-      "sku": "A11660M090",
+      "sku": "A12417M090",
       "barcode": null,
       "price": 140,
       "compareAtPrice": null,
@@ -129,54 +129,54 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "option1": "9",
       "option2": null,
       "option3": null,
-      "grams": 996,
+      "grams": 936,
       "requiresShipping": true,
       "taxable": true,
       "position": 3,
       "imageUrl": null,
-      "variantUrl": "https://www.allbirds.com/products/mens-wool-cruiser-waterproof-dark-grey?variant=41325624098896",
-      "updatedAt": "2026-12-15T02:17:30-08:00"
+      "variantUrl": "https://www.allbirds.com/products/mens-dasher-nz-anthracite?variant=41271176822864",
+      "updatedAt": "2026-12-15T11:14:26-08:00"
     }
   ],
-  "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11660_25Q3_Wool-Cruiser-Waterproof-Dark-Grey-Light-Grey-Sole_PDP_LEFT.png?v=1757024728",
+  "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12416_26Q1_Dasher-NZ-Anthracite-Dark-Anthr_PDP_LEFT.png?v=1768948005",
   "images": [
-    "https://cdn.shopify.com/s/files/1/1104/4168/files/A11660_25Q3_Wool-Cruiser-Waterproof-Dark-Grey-Light-Grey-Sole_PDP_LEFT.png?v=1757024728",
-    "https://cdn.shopify.com/s/files/1/1104/4168/files/A11660_25Q3_Wool-Cruiser-Waterproof-Dark-Grey-Light-Grey-Sole_PDP_BACK.png?v=1757024728",
-    "https://cdn.shopify.com/s/files/1/1104/4168/files/A11660_25Q3_Wool-Cruiser-Waterproof-Dark-Grey-Light-Grey-Sole_PDP_TD.png?v=1757024728"
+    "https://cdn.shopify.com/s/files/1/1104/4168/files/A12416_26Q1_Dasher-NZ-Anthracite-Dark-Anthr_PDP_LEFT.png?v=1768948005",
+    "https://cdn.shopify.com/s/files/1/1104/4168/files/A12416_26Q1_Dasher-NZ-Anthracite-Dark-Anthr_PDP_BACK.png?v=1768948005",
+    "https://cdn.shopify.com/s/files/1/1104/4168/files/A12416_26Q1_Dasher-NZ-Anthracite-Dark-Anthr_PDP_TD.png?v=1768948006"
   ],
   "imagesCount": 5,
   "imagesDetailed": [
     {
-      "src": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11660_25Q3_Wool-Cruiser-Waterproof-Dark-Grey-Light-Grey-Sole_PDP_LEFT.png?v=1757024728",
+      "src": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12416_26Q1_Dasher-NZ-Anthracite-Dark-Anthr_PDP_LEFT.png?v=1768948005",
       "width": 4000,
       "height": 4000,
       "position": 1,
       "variantIds": []
     },
     {
-      "src": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11660_25Q3_Wool-Cruiser-Waterproof-Dark-Grey-Light-Grey-Sole_PDP_BACK.png?v=1757024728",
+      "src": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12416_26Q1_Dasher-NZ-Anthracite-Dark-Anthr_PDP_BACK.png?v=1768948005",
       "width": 4000,
       "height": 4000,
       "position": 2,
       "variantIds": []
     },
     {
-      "src": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11660_25Q3_Wool-Cruiser-Waterproof-Dark-Grey-Light-Grey-Sole_PDP_TD.png?v=1757024728",
+      "src": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12416_26Q1_Dasher-NZ-Anthracite-Dark-Anthr_PDP_TD.png?v=1768948006",
       "width": 4000,
       "height": 4000,
       "position": 3,
       "variantIds": []
     }
   ],
-  "description": "Cruise into stormy season in style. Our sleek new low-profile sneaker features a waterproof Merino wool blend upper, plus a wrap-around natural rubber blend outsole and one-piece tongue design to help keep water where it belongs (outside of…",
-  "createdAt": "2025-09-04T09:03:28-07:00",
-  "publishedAt": "2026-12-14T09:13:59-08:00",
-  "updatedAt": "2026-12-15T02:17:30-08:00",
+  "description": "A new take on our fan-favorite Dasher, made for busy days and spontaneous plans. Lightweight, breathable comfort keeps you cool as you move, with added heel protection where it counts. Fast when you want. Comfortable always.",
+  "createdAt": "2025-08-06T18:54:33-07:00",
+  "publishedAt": "2026-12-15T09:04:20-08:00",
+  "updatedAt": "2026-12-15T11:14:26-08:00",
   "collection": null,
   "storeUrl": "https://www.allbirds.com",
   "source": "products.json",
   "inputUrl": "https://www.allbirds.com",
-  "scrapedAt": "2026-12-15T10:17:30.128Z"
+  "scrapedAt": "2026-12-15T19:14:25.878Z"
 }
 ```
 
@@ -198,11 +198,11 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 | Product | $0.30 per 1,000 | Each product saved to the dataset |
 | Inventory quantity | $0.30 per 1,000 | Only with the add-on on, only when the store exposed a quantity |
 
-Bronze, Silver and Gold plans pay less: Gold is $0.22 per 1,000. Free: run start, store rows, error rows (not Shopify, blocked, password page, not found), duplicates, products removed by your filters.
+Bronze, Silver and Gold plans pay less: Gold is $0.22 per 1,000. Free: run start, store rows, error rows when the run also returns data (not Shopify, blocked, password page, not found), duplicates, products removed by your filters. A run that finds nothing at all because of the input returns one summary row charged as one product ($0.0003 on the Free plan); a run blocked on our side costs $0.
 
 Example: 1,000 products = $0.30 on the Free plan, $0.22 on Gold.
 
-Price tracking adds no events: you pay only for products returned. Unchanged products that are not returned, error rows and `removed` rows are free.
+Price tracking adds no events: you pay only for products returned. Unchanged products that are not returned, error rows (when the run also returns data) and `removed` rows are free. A run with no changes at all returns one summary row charged as one product ($0.0003).
 
 ## What it can't do
 

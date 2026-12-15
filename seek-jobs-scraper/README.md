@@ -72,8 +72,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "salaryPeriod": "hour",
   "salaryCurrency": "AUD",
   "listingDate": "2026-12-10T22:10:48Z",
-  "listingDateDisplay": "3d ago",
-  "listedAtRelative": "3d ago",
+  "listingDateDisplay": "4d ago",
+  "listedAtRelative": "4d ago",
   "teaser": "Work from home anywhere in Australia! Join a national telehealth team providing clinical assessments, telephone triage and expert healthcare advice.",
   "bulletPoints": [
     "100% Work From Home, Australia-Wide",
@@ -89,7 +89,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "applyUrl": "https://www.seek.com.au/job/96413051/apply",
   "searchKeyword": "nurse",
   "searchLocation": "All Australia",
-  "scrapedAt": "2026-12-14T16:05:41.327Z"
+  "scrapedAt": "2026-12-15T19:14:11.265Z"
 }
 ```
 
@@ -111,7 +111,7 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 | Job | $0.40 per 1,000 | Each job saved to the dataset |
 | Job details | $0.40 per 1,000 | Only with Full job details on, only when the ad loaded |
 
-Gold pays $0.28 per 1,000 for each. Not charged: run start, empty searches, wrong inputs, duplicates, details that failed to load (the job itself counts as a job), jobs skipped in only-new mode. Filters are included. The run stops at your maximum cost per run.
+Gold pays $0.28 per 1,000 for each. A run that finds nothing at all because of the input (empty search, wrong inputs, nothing new) returns one summary row (`type: "empty"`, with the reason), charged as one job; a run blocked on our side costs $0. Not charged: run start, duplicates, details that failed to load (the job itself counts as a job), jobs skipped in only-new mode. Filters are included. The run stops at your maximum cost per run.
 
 Example: 1,000 jobs on the Free plan cost $0.40; with full details for all of them, $0.80.
 

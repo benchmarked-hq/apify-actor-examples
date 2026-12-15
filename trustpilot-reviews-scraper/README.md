@@ -49,15 +49,15 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "websiteUrl": "https://apify.com",
   "trustScore": 4.8,
   "stars": 5,
-  "totalReviews": 910,
+  "totalReviews": 912,
   "reviewsLast12Months": 580,
   "ratingDistribution": {
-    "total": 910,
+    "total": 912,
     "one": 18,
     "two": 4,
     "three": 4,
     "four": 74,
-    "five": 810
+    "five": 812
   },
   "categories": [
     "Software Company",
@@ -74,7 +74,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "de": 4,
     "en": 840,
     "es": 13,
-    "fr": 19,
+    "fr": 20,
     "id": 2,
     "it": 9,
     "ko": 1,
@@ -104,7 +104,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "zipCode": "110 00",
   "country": "CZ",
   "profileImageUrl": "<hidden in this sample>",
-  "scrapedAt": "2026-12-15T04:03:58.080Z"
+  "scrapedAt": "2026-12-15T16:03:29.296Z"
 }
 ```
 
@@ -126,14 +126,14 @@ Source: Apify Store public data, read 3 Dec 2026. Prices on the Free plan; paid 
 | Review | $0.0004 ($0.40 per 1,000) | each review returned |
 | Company row | $0.002 | each company profile returned |
 
-Bronze pays $0.0004 per review, Silver $0.00035, Gold $0.0003 ($0.30 per 1,000). Free: error rows, every filter, proxy traffic in normal use.
+Bronze pays $0.0004 per review, Silver $0.00035, Gold $0.0003 ($0.30 per 1,000). Free: error rows in a run that returns data, every filter, proxy traffic in normal use. A run that finds nothing is charged as one review.
 
-Worked example: 1,000 reviews of one company = $0.40 + $0.002 = $0.402 on the Free plan. There is no start fee, so in only-new mode a scheduled check that finds nothing new costs $0.
+Worked example: 1,000 reviews of one company = $0.40 + $0.002 = $0.402 on the Free plan. There is no start fee; in only-new mode a scheduled check that finds nothing new is charged as one review, $0.0004.
 
 ## What it can't do
 
 - **Full history of very large companies.** Trustpilot shows 200 reviews per filter; so the ceiling is 1,000 per language. Measured: apify.com 357 of 891 (mostly 5-star English). booking.com: language counts put it near 13,100 of 126,712 (about 10%); tested to 600 of 600.
-- **Always pass the bot check.** Failed in 2 of 19 runs before the 4 Dec fix, 0 of 9 after. A blocked run ends with a free error row and the status "bot check did not pass, please run again"; you pay only the start.
+- **Always pass the bot check.** Failed in 2 of 19 runs before the 4 Dec fix, 0 of 9 after. A blocked run ends with a free error row and the status "bot check did not pass, please run again"; it costs $0.
 - **A list of languages** (one code or all), **keyword search** inside reviews.
 - **Stable field names forever.** If Trustpilot changes its site, some fields can be empty until we update.
 

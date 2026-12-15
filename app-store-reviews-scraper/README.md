@@ -128,7 +128,7 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 | Review | $0.00008 ($0.08 per 1,000) | each review returned |
 | App details row | $0.0005 ($0.50 per 1,000) | each app and country if "Add an app details row" is on; each chart app |
 
-Bronze $0.07 per 1,000 reviews, Silver $0.06, Gold $0.05. Free: no start fee, wrong inputs, apps not found in a country, failed pages, reviews removed by your star or date filters, the proxy.
+Bronze $0.07 per 1,000 reviews, Silver $0.06, Gold $0.05. Free: no start fee, error rows for wrong inputs, apps not found in a country and failed pages (when the run also returns data), reviews removed by your star or date filters, the proxy. A run that finds nothing at all because of the input returns one summary row with the reason, charged as one review ($0.00008; one app details row, $0.0005, for a charts-only run). A run blocked on our side costs $0.
 
 Worked example: 1,000 reviews with one app details row = $0.08 + $0.0005 = $0.0805.
 

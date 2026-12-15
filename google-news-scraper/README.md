@@ -43,20 +43,20 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "input": "artificial intelligence",
   "inputType": "query",
   "position": 1,
-  "title": "Embodied AI as the Next Major Evolution of Artificial Intelligence",
-  "publisher": "Robotics Tomorrow",
-  "publisherUrl": "https://www.roboticstomorrow.com",
-  "publishedAt": "2026-12-15T08:11:09Z",
-  "url": "https://www.roboticstomorrow.com/article/2026/11/embodied-ai-as-the-next-major-evolution-of-artificial-intelligence/27424",
+  "title": "Why AI Still Struggles in the OR",
+  "publisher": "The University of Chicago Booth School of Business",
+  "publisherUrl": "https://www.chicagobooth.edu",
+  "publishedAt": "2026-12-15T16:31:26Z",
+  "url": "https://www.chicagobooth.edu/review/2026/december/why-ai-still-struggles-or",
   "urlResolved": true,
-  "googleNewsUrl": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnp…",
+  "googleNewsUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYWF3aTN1dlVzc0s1X1RaM1dWZkRqaG1DUmloWmlZVGNUYzNMM20xZTBJam5sTmp1YW5Va3BZMGxJcHQwZGdFUlBVSDZ6YnUxckNhTmNBZUxVVGF5ald4TUNWLVJaT1ZuQjRia3RUMzJTTkZxSjIyRDIyWVBkMWtENA?oc=5",
   "relatedArticles": [],
-  "articleId": "CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpW…",
+  "articleId": "CBMigAFBVV95cUxQYWF3aTN1dlVzc0s1X1RaM1dWZkRqaG1DUmloWmlZVGNUYzNMM20xZTBJam5sTmp1YW5Va3BZMGxJcHQwZGdFUlBVSDZ6YnUxckNhTmNBZUxVVGF5ald4TUNWLVJaT1ZuQjRia3RUMzJTTkZxSjIyRDIyWVBkMWtENA",
   "language": "en-US",
   "country": "US",
-  "scrapedAt": "2026-12-15T10:15:56Z",
-  "publisherDomain": "roboticstomorrow.com",
-  "ageHours": 2.1,
+  "scrapedAt": "2026-12-15T19:13:20Z",
+  "publisherDomain": "chicagobooth.edu",
+  "ageHours": 2.7,
   "query": "artificial intelligence when:7d"
 }
 ```
@@ -81,7 +81,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 Bronze, Silver and Gold plans pay less: on Gold an article is $0.90 per 1,000 and details $0.70.
 
-Free: the start, empty inputs, error rows, articles without a decoded URL, details from blocked pages, articles skipped by only-new mode, and going past 100 per input.
+Free: the start, error rows when the run also returns data, articles without a decoded URL, details from blocked pages, articles skipped by only-new mode, and going past 100 per input. A run that finds nothing at all because of the input (empty input, unknown topics, no article for any input, nothing new) returns one summary row with the reason, charged as one article ($0.0015). A run blocked on our side costs $0.
 
 Example: 1,000 articles = $1.50. 1,000 articles with details found on all = $2.50.
 

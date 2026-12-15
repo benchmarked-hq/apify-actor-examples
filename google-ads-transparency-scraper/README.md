@@ -44,18 +44,18 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "advertiserName": "Nike Retail BV",
   "advertiserLegalName": "Nike Retail BV",
   "advertiserCountry": "NL",
-  "creativeId": "CR01694563317818851329",
+  "creativeId": "CR00411773839110832129",
   "format": "TEXT",
-  "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/16425900628722219457",
+  "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/5096653288675367250",
   "previewUrl": null,
   "html": null,
   "width": 348,
-  "height": 248,
-  "firstShown": "2025-09-19T13:04:41.000Z",
-  "lastShown": "2026-12-15T09:50:48.000Z",
-  "daysShown": 453,
+  "height": 465,
+  "firstShown": "2021-10-25T07:00:00.000Z",
+  "lastShown": "2026-12-15T18:51:07.000Z",
+  "daysShown": 1839,
   "landingDomain": "nike.com",
-  "adUrl": "https://adstransparency.google.com/advertiser/AR18378488041124659201/creative/CR01694563317818851329",
+  "adUrl": "https://adstransparency.google.com/advertiser/AR18378488041124659201/creative/CR00411773839110832129",
   "advertiserUrl": "https://adstransparency.google.com/advertiser/AR18378488041124659201",
   "query": "nike.com",
   "queryType": "domain",
@@ -84,7 +84,7 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 
 Bronze, Silver and Gold plans pay less: on Gold an ad is $0.60 per 1,000, an ad with details $1.10, ad text $0.70.
 
-Free: the run start, failed or invalid queries, advertisers with no ads, ads without text, filters, ads already seen in only-new mode. Set a **max total charge** and the run stops cleanly when it is reached.
+Free: the run start, ads without text, filters, ads already seen in only-new mode, queries that failed on our side. A run that finds nothing at all because of the input returns one summary row charged as one ad ($0.0008). Set a **max total charge** and the run stops cleanly when it is reached.
 
 Worked example: 1,000 ads = $0.80. 1,000 ads with details = $1.50.
 

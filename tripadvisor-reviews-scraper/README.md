@@ -47,7 +47,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "url": "https://www.tripadvisor.com/Hotel_Review-g60763-d93450-Reviews-Hyatt_Grand_Central_New_York-New_York_City_New_York.html",
   "rating": 3.5,
   "reviewCount": 15101,
-  "reviewsInLanguage": 12861,
+  "reviewsInLanguage": 12862,
   "ranking": "#418 of 530 hotels in New York City",
   "rankingPosition": 418,
   "rankingTotal": 530,
@@ -81,7 +81,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "sleep": 3.9,
     "value": 3.4
   },
-  "photoCount": 4099,
+  "photoCount": 4101,
   "description": "Located in the heart of midtown Manhattan, elevate your stay at Hyatt Grand Central New York, the only hotel connected to the majesty and advantages of Grand Central Terminal. Our 42nd Street location places you within walking distance to t…",
   "cuisines": null,
   "diets": null,
@@ -123,7 +123,7 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 | Review | $0.00049 ($0.49 per 1,000) |
 | Place row | $0.001 per place |
 
-Bronze, Silver and Gold pay less: $0.45 / $0.40 / $0.35 per 1,000 reviews. Not charged: the run start, error rows, wrong or redirected URLs, searches with no match, reviews skipped by your filters, reviews seen before (only-new mode), duplicates.
+Bronze, Silver and Gold pay less: $0.45 / $0.40 / $0.35 per 1,000 reviews. Not charged: the run start, error rows when the run also returns data, reviews skipped by your filters, reviews seen before (only-new mode), duplicates. A run that finds nothing at all because of the input (only wrong or redirected URLs, searches with no match, nothing new) returns one summary row with the reason, charged as one review ($0.00049). A run blocked on our side costs $0.
 
 Worked example: 1,000 reviews of 10 hotels with place rows = $0.50 on the Free plan.
 

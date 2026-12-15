@@ -118,7 +118,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "playlistName": "Today’s Top Hits",
   "playlistId": "37i9dQZF1DXcBWIGoYBM5M",
   "playlistOwner": "Spotify",
-  "playlistFollowers": 33420878,
+  "playlistFollowers": 33420850,
   "playlistTracks": 50,
   "playlistOwnerId": "spotify",
   "playlistDescription": "The hottest 50. Cover: Don Toliver",
@@ -147,7 +147,7 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 
 Bronze, Silver and Gold plans pay less: on Gold a result is $0.50 per 1,000 and an artist $1.00.
 
-Free: the run start, wrong links, private or missing playlists, artists or podcasts, searches with no results, and every error row. Set a maximum cost per run in Apify and the scraper stops at that amount.
+Free: the run start, error rows when the run also returns data (wrong links, private or missing playlists, artists or podcasts, searches with no results), and runs blocked on our side. A run that finds nothing at all because of the input returns one summary row (`type: "empty"`, with the reason), charged as one result ($0.0008 on the Free plan). Set a maximum cost per run in Apify and the scraper stops at that amount.
 
 Example: a 50-track playlist plus one artist = 50 x $0.0008 + $0.0015 = $0.0415.
 

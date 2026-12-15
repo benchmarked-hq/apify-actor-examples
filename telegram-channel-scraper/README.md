@@ -45,20 +45,20 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "url": "https://t.me/telegram",
   "title": "Telegram News",
   "description": "The official Telegram on Telegram. Much recursion. Very Telegram. Wow.",
-  "subscribers": 8952354,
+  "subscribers": 8949363,
   "photos": 16,
   "videos": 228,
   "files": null,
   "links": 378,
   "verified": true,
-  "photo": "https://cdn1.telesco.pe/file/AlW6JNzVoxBbnaygRCjddcgPCu3AG7iBUkWoy8j0oHLUwSstp2VrhEk62ORG0WRrW3JcupxNWujbqkdYkLvveLqwNPia7YZZp72LX21OpgFB3YFfer1B4438XtRoKcco5CybSCgNcDBkQlbTo-3ZHqwXN9DH7Sx2Ez_425KJWHlbh_jPy3C4E2Ikne6XiIkCbeARXmZvPbHO0AmXqyt…",
+  "photo": "https://cdn1.telesco.pe/file/PAvmD75MALQ4Hmn0E3SxSu8fHQN0UJqPojyjqPzLte_Dx9tj7uxXy6yMTJSTVw91EIkpAfwZy7HpKSdhSMUmBBYQy30Fa8eUyT8ZXp_JuCz0v0ktwUp3rMRL8Vd1xmXUnESJoZDdIieTYJBCOG9mAh4d8UMks7URexWyBYr58veEli8HX-5pmeCSev_kjk5EtAHnVpWbXM6pfLxpfo7…",
   "avatarUrl": "<hidden in this sample>",
   "isScam": false,
   "isFake": false,
   "latestPostId": 460,
   "latestPostDate": "2026-08-26T19:12:34+00:00",
   "input": "telegram",
-  "scrapedAt": "2026-12-15T10:17:45+00:00"
+  "scrapedAt": "2026-12-15T19:14:44+00:00"
 }
 ```
 
@@ -82,13 +82,13 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 
 Bronze, Silver and Gold plans pay less: on Gold both events are $0.35 per 1,000.
 
-Free: error rows (private invite links, groups, users, channels that do not exist or hide their web preview), posts removed by the date or keyword filters, posts already seen in only-new mode, and the run start. A run where every channel fails costs $0 (tested: 5 failing inputs, 0 charged rows).
+Free: error rows when the run also returns data (private invite links, groups, users, channels that do not exist or hide their web preview), posts removed by the date or keyword filters, posts already seen in only-new mode, and the run start. A run that finds nothing at all because of the input (only wrong channels, nothing new, nothing matching your filters) returns one summary row with the reason, charged as one post ($0.0005). A run blocked on our side costs $0.
 
 Worked example: 1,000 posts from 10 channels = $0.50 + 10 channel rows ($0.005) = $0.505.
 
 ## What it can't do
 
-- Only **public channels** with the web preview turned on. Groups, private channels and invite links (`t.me/+...`) return a free error row.
+- Only **public channels** with the web preview turned on. Groups, private channels and invite links (`t.me/+...`) return an error row (free when the run also returns data).
 - No comments, no member lists, no search across all of Telegram.
 - Views and reaction counts above 1,000 come rounded ("11.6K"), as Telegram's web page shows them; no exact view count exists there.
 - The source of a forward is usually hidden by the web page: `forwardedFromName` was filled for 29 of 40 forwards, `forwardedFromUrl` for 19.

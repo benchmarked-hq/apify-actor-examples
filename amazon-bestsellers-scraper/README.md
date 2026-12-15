@@ -48,7 +48,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "currency": "USD",
   "offersCount": null,
   "rating": 4.4,
-  "ratingsCount": 282718,
+  "ratingsCount": 282719,
   "image": "https://images-na.ssl-images-amazon.com/images/I/31YHGbJsldL.png",
   "url": "https://www.amazon.com/dp/B08JHCVHTY",
   "listType": "bestsellers",
@@ -62,7 +62,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "categoryUrl": "https://www.amazon.com/gp/bestsellers/electronics",
   "marketplace": "amazon.com",
   "input": "Electronics",
-  "scrapedAt": "2026-12-15T10:20:05+00:00"
+  "scrapedAt": "2026-12-15T19:17:15+00:00"
 }
 ```
 
@@ -85,15 +85,15 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 
 Bronze, Silver and Gold plans pay less: Gold is $0.40 per 1,000 products.
 
-Free: run start, wrong inputs, categories not found, lists Amazon shows empty, blocked pages, all filters (list type, depth, limits).
+Free: run start, error rows when the run also returns data, runs blocked on our side, all filters (list type, depth, limits). A run that finds nothing at all because of the input (wrong inputs, categories not found, lists Amazon shows empty) returns one `type: "empty"` summary row, charged as one product ($0.0008).
 
 Worked example: one full top-100 list = 100 products = $0.08 on the Free plan, $0.04 on Gold.
 
 ## What it can't do
 
-- Movers & Shakers, Most Wished For and Gift Ideas: on 3-4 Dec 2026 Amazon showed these lists empty to logged-out visitors (.com, .ca, .in, .com.au). You get a free row saying so.
+- Movers & Shakers, Most Wished For and Gift Ideas: on 3-4 Dec 2026 Amazon showed these lists empty to logged-out visitors (.com, .ca, .in, .com.au). You get an error row saying so.
 - Amazon shows at most 100 products per list. For more, use subcategories (depth).
-- Other marketplaces: Lists returned, 3 per site, before → after the 4 Dec fix: .co.uk 2/2 → 3/3, .de 2/3 → 3/3, .fr 2/3 → 3/3, .ca 3/3 → 3/3, .in 3/3 → 3/3; blocked requests 17 of 30 → 3 of 18. A list that could not be fetched is a free error row.
+- Other marketplaces: Lists returned, 3 per site, before → after the 4 Dec fix: .co.uk 2/2 → 3/3, .de 2/3 → 3/3, .fr 2/3 → 3/3, .ca 3/3 → 3/3, .in 3/3 → 3/3; blocked requests 17 of 30 → 3 of 18. A list that could not be fetched is an error row (free).
 - The "Any Department" page has no single top-100 list. Use a department, or depth 1 from "all".
 
 ---

@@ -2,7 +2,7 @@
 
 <p><a href="https://apify.com/benchmarked/video-to-text-transcripts"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-video-to-text-transcripts-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-video-to-text-transcripts-light.png" alt="Video to Text: YouTube, TikTok, Instagram, Facebook Transcripts on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Paste video, channel or playlist links and get the spoken text back with timestamps and SRT/VTT, for content teams, AI builders and analysts: YouTube captions at $2.00 per 1,000 videos (the most used YouTube transcript scraper charges $2.75), and TikTok, Instagram Reels and Facebook transcribed by AI (Whisper) at $7.00 per 1,000. Videos that fail are free, and there is no start fee.
+Paste video, channel or playlist links and get the spoken text back with timestamps and SRT/VTT, for content teams, AI builders and analysts: YouTube captions at $2.00 per 1,000 videos (the most used YouTube transcript scraper charges $2.75), and TikTok, Instagram Reels and Facebook transcribed by AI (Whisper) at $7.00 per 1,000. Error rows are free when the run also returns data; a run that finds nothing at all because of the input returns one summary row, charged as one transcript ($0.002); a run blocked on our side costs $0. There is no start fee.
 
 [![Video to Text: YouTube, TikTok, Instagram, Facebook Transcripts: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-video-text.png?signature=1meISEy8jqiVHdImYqKjH&v=3)](https://github.com/benchmarked-hq/scrapeoff)
 
@@ -49,7 +49,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
   "channelUrl": "https://www.youtube.com/channel/UCLA_DiR1FfKNvjuUpBHmylQ",
   "durationSeconds": 64,
-  "viewCount": 477702,
+  "viewCount": 477762,
   "publishDate": null,
   "description": "The universe is calling. Will you answer?\n\nFor the first time since 2024, applications are open to join NASA's astronaut corps, who will expand the frontiers of discovery as we build a permanent presence on the Moon and prepare for humanity…",
   "keywords": null,
@@ -110,9 +110,9 @@ Source: Apify Store public data, read 3 Dec 2026. Prices on the Free plan; paid 
 
 These prices are the same on Bronze, Silver and Gold plans.
 
-One video costs exactly one of these: YouTube with captions $0.002 (any length, a 3-hour podcast too); AI transcription $0.007 for the first minute of audio plus $0.005 per started minute after it (a 4-minute TikTok = $0.022); audio with no speech $0.001; a failed video $0: error rows are written without any charge event. "Per 1,000" means per 1,000 videos returned with text, not per 1,000 links tried.
+One video costs exactly one of these: YouTube with captions $0.002 (any length, a 3-hour podcast too); AI transcription $0.007 for the first minute of audio plus $0.005 per started minute after it (a 4-minute TikTok = $0.022); audio with no speech $0.001; a failed video $0 when the run also returns data (error rows carry no charge event). A run that finds nothing at all because of the input returns one summary row with the reason, charged as one transcript ($0.002); a run blocked on our side costs $0. "Per 1,000" means per 1,000 videos returned with text, not per 1,000 links tried.
 
-Free: failed, deleted, private, age-restricted or caption-less videos, videos over your length limit, time-outs, channel listings, videos skipped in only-new mode.
+Free when the run also returns data: failed, deleted, private, age-restricted or caption-less videos, videos over your length limit, time-outs, channel listings, videos skipped in only-new mode. A run that returns nothing but such rows because of the input gets one summary row, charged as one transcript ($0.002). A run blocked on our side costs $0. There is no start fee.
 
 ## What it can't do
 

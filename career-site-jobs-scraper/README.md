@@ -73,7 +73,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "jobUrl": "https://jobs.lever.co/palantir/6ed76ce8-4156-4b60-b120-403538bd66cd",
   "applyUrl": "https://jobs.lever.co/palantir/6ed76ce8-4156-4b60-b120-403538bd66cd/apply",
   "sourceUrl": "https://jobs.lever.co/palantir",
-  "scrapedAt": "2026-12-15T10:16:11.928Z"
+  "scrapedAt": "2026-12-15T19:13:38.836Z"
 }
 ```
 
@@ -94,13 +94,13 @@ Source: Apify Store public data, read 3 Dec 2026. Prices on the Free plan; paid 
 |---|---|---|
 | Job | $0.50 per 1,000 ($0.0005 each) | One job saved, description and salary included |
 
-Bronze, Silver and Gold pay less: $0.45, $0.40 and $0.35 per 1,000 (Gold $0.35). Not charged: the run start, all filters, error rows (board not found, no supported ATS, blocked request), boards with no open jobs, duplicate jobs, jobs already seen in only-new mode, and closed-job rows. Set "Maximum cost per run" and the run stops there.
+Bronze, Silver and Gold pay less: $0.45, $0.40 and $0.35 per 1,000 (Gold $0.35). Not charged: the run start, all filters, error rows when the run also returns jobs, duplicate jobs, jobs already seen in only-new mode, and closed-job rows. A run that finds nothing at all because of the input (board not found, no supported ATS, no open jobs, nothing new) returns one summary row, charged as one job ($0.0005); a run blocked on our side costs $0. Set "Maximum cost per run" and the run stops there.
 
 Example: 1,000 jobs on the Free plan cost $0.50.
 
 ## What it can't do
 
-- Careers pages that load their job list with JavaScript and show no ATS link (cloudflare.com in our test). You get a free error row that says which kind of URL to paste instead.
+- Careers pages that load their job list with JavaScript and show no ATS link (cloudflare.com in our test). You get an error row that says which kind of URL to paste instead (free when the run also returns jobs).
 - Other ATSs (iCIMS, Taleo, SuccessFactors, BambooHR, viGlobal, CVMail and other niche legal ATSs) are not supported.
 - `experienceLevel` is empty on 56% of jobs (most ATSs do not publish it). No "0 years of experience" filter; use keywords such as `intern`, `junior`, `graduate`.
 - Keywords match the job title only, not the description.

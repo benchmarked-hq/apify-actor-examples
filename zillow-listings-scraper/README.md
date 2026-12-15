@@ -76,7 +76,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "imgSrc": "https://photos.zillowstatic.com/fp/4d725a95e9caddf8d55180f13ca38f3a-p_e.jpg",
   "has3DModel": true,
   "search": "Austin, TX",
-  "scrapedAt": "2026-12-15T10:24:30+00:00",
+  "scrapedAt": "2026-12-15T19:21:53+00:00",
   "listingType": "forSale",
   "statusType": "FOR_SALE",
   "listingSubType": "For Sale by Agent",
@@ -120,7 +120,7 @@ Source: Apify Store public data, read 3 Dec 2026. Prices on the Free plan; paid 
 | Listing | $1.00 per 1,000 ($0.001 each) | $0.90 / $0.80 / $0.70 per 1,000 |
 | Listing with details (instead of Listing, when "Property details" is on) | $2.00 per 1,000 | $1.80 / $1.60 / $1.40 per 1,000 |
 
-Not charged: empty searches, error rows, listings found twice or already seen (only-new mode). Filters are included. A details page that can't be read (for example an apartment building) is charged as a plain listing, with `detailsError`. Property URLs and zpids count as listings with details.
+Not charged: error rows when the run also returns data, listings found twice or already seen (only-new mode), and any run blocked on our side. A run that finds nothing at all because of the input is charged as one listing ($0.001) for its summary row. Filters are included. A details page that can't be read (for example an apartment building) is charged as a plain listing, with `detailsError`. Property URLs and zpids count as listings with details.
 
 Example: 1,000 listings = $1.00; with details, $2.00.
 

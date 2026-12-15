@@ -38,19 +38,21 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "jobId": "eTGwPAYL7EpVF5gxAAAAAA==",
-  "googleJobsUrl": "https://www.google.com/search?ibp=htl;jobs&q=nurse+jobs+in+Chicago&htidocid=eTGwPAYL7EpVF5gxAAAAAA%3D%3D&hl=en-US",
+  "jobId": "4aGEtHsLfdipVw42AAAAAA==",
+  "googleJobsUrl": "https://www.google.com/search?ibp=htl;jobs&q=nurse+jobs+in+Chicago&htidocid=4aGEtHsLfdipVw42AAAAAA%3D%3D&hl=en-US",
   "position": 1,
-  "scrapedAt": "2026-12-15T10:26:59.347847+00:00",
-  "title": "Registered Nurse - Plastic Surgery, BSN OR RN LICENSE REQUIRED",
+  "scrapedAt": "2026-12-15T19:25:02.367117+00:00",
+  "title": "RN (Registered Nurse)",
   "employmentType": "Full-time",
   "employmentTypes": [
     "Full-time"
   ],
   "scheduleType": "Full-time",
-  "isRemote": false,
-  "workArrangement": "on-site",
-  "company": "TLKM Plastic Surgery, LLC",
+  "degreeRequirement": "none",
+  "experienceLevel": "entry",
+  "yearsExperienceMin": 1,
+  "company": "Continental Nursing & Rehabilitation Center",
+  "companyLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF88qOaEURr5S0EJCSnbcR8ulrU2Rv6PH4QyAR&s=0",
   "location": "Chicago, IL",
   "city": "Chicago",
   "state": "IL",
@@ -58,68 +60,49 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "latitude": 41.85,
   "longitude": -87.65,
   "coordinatesPrecision": "city",
-  "postedAgo": "13 hours ago",
-  "postedAt": "2026-12-14T21:26:59.347847+00:00",
+  "postedAgo": "5 hours ago",
+  "postedAt": "2026-12-15T14:25:02.367117+00:00",
   "postedAtEstimated": true,
   "postedDaysAgo": 0,
-  "postedHoursAgo": 13,
-  "salaryText": "$1,440–$2,227 a week",
-  "salaryMin": 1440,
-  "salaryMax": 2227,
-  "salaryCurrency": "USD",
-  "salaryPeriod": "week",
-  "salaryYearlyMin": 74880,
-  "salaryYearlyMax": 115804,
-  "salaryDisclosed": true,
-  "salarySource": "google",
+  "postedHoursAgo": 5,
+  "salaryDisclosed": false,
   "descriptionIsPreview": false,
-  "description": "A renowned plastic surgery practice in the heart of Michigan Ave. in downtown Chicago is looking for an experienced nurse to work in a beautiful office setting. Any experience with plastic surgery or related surgical sub-specialties is pref…",
+  "description": "Registered Nurse (RN)\n\nNow Hiring - RN (Registered Nurse) to join our TEAM!!!\n\nAt Continental Nursing & Rehabilitation Center, you will find compassionate and caring staff dedicated to providing exceptional care while promoting independence…",
   "highlights": {
     "qualifications": [
-      "A commitment to patient care, willingness to work well as a team, and an energetic and positive attitude is a must",
-      "Great communication skills with a warm and friendly demeanor that inspires trust",
-      "Excellent interpersonal skills both verbal and written"
-    ],
-    "benefits": [
-      "We offer a competitive salary commensurate with experience",
-      "Medical and Dental Insurance",
-      "401K"
+      "Graduate from an accredited nursing program; minimum of 1 year of previous long-term care experience; or an equivalent combination of education and experience",
+      "Must be licensed in the state as a Registered Nurse (RN)"
     ],
     "responsibilities": [
-      "Daily tasks would include patient care, in-office procedure preparation and assistance, pre-operative visits and post-operative checks, management of office medical supplies, 2D and 3D photography, and developing a warm rapport with patient…",
-      "Provide essential patient pre- and post-operative education",
-      "Handle phone follow-ups and answering complicated or unique patient questions or problems"
+      "The primary purpose of the Registered Nurse (RN) is to provide direct and individualized nursing care to residents",
+      "The Registered Nurse (RN) will work as part of the nursing team to assess resident needs, plan and modify care and implement interventions",
+      "REGISTERED NURSE (RN) ESSENTIAL JOB FUNCTIONS include the following"
     ]
   },
-  "benefitTags": [
-    "Dental insurance",
-    "Health insurance",
-    "Paid time off"
-  ],
   "extensions": [
-    "13 hours ago",
-    "1,440–2,227 a week",
-    "Full-time"
+    "5 hours ago",
+    "Full-time",
+    "No Degree Mentioned"
   ],
   "applyOptions": [
     {
       "publisher": "Indeed",
-      "url": "https://www.indeed.com/viewjob?jk=c8a745f1a55a9cf6&utm_medium=organic",
+      "url": "https://www.indeed.com/viewjob?jk=e806e3ef51ab6840&utm_medium=organic",
       "isDirect": true
     },
     {
-      "publisher": "Jooble",
-      "url": "https://jooble.org/rjdp/2363160480790296799?utm_medium=organic",
-      "isDirect": false
+      "publisher": "ZipRecruiter",
+      "url": "https://www.ziprecruiter.com/c/Continental-Nursing-&-Rehabilitation-Center/Job/RN-(Registered-Nurse)/-in-Chicago,IL?jid=bef51a18b43c4d79&utm_medium=organic",
+      "isDirect": true
     },
     {
       "publisher": "SimplyHired",
-      "url": "https://www.simplyhired.com/job/PmWuX_-isqFCHQ32f9FI9-niWK0AkyhV4GdsgJSH7GQZT_5wgO4PEg?utm_medium=organic",
+      "url": "https://www.simplyhired.com/job/pTVdUXa0gPuAKPfpjtbyEBHdeTb3yMLHrspF8jhyD5K0If344MJlGg?utm_medium=organic",
       "isDirect": false
     }
   ],
-  "applyUrl": "https://www.indeed.com/viewjob?jk=c8a745f1a55a9cf6&utm_medium=organic",
-  "applyLinkCount": 5,
+  "applyUrl": "https://www.indeed.com/viewjob?jk=e806e3ef51ab6840&utm_medium=organic",
+  "applyLinkCount": 4,
   "via": "Indeed",
   "searchQuery": "nurse",
   "searchLocation": "Chicago",

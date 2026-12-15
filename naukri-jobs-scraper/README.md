@@ -86,7 +86,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "source": "crawled",
   "searchKeyword": "python developer",
   "searchLocation": null,
-  "scrapedAt": "2026-12-15T10:14:09.249Z"
+  "scrapedAt": "2026-12-15T19:10:56.422Z"
 }
 ```
 
@@ -111,7 +111,7 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 
 Total per 1,000 jobs on the Free plan: $0.30 without full details and $0.80 with full details, nothing else.
 
-Bronze, Silver and Gold pay less: on Gold, $0.22 per 1,000 jobs and $0.35 per 1,000 details. Not charged: empty searches, wrong inputs, duplicates, jobs dropped by "Posted within", jobs already seen in Only new mode, failed job pages.
+Bronze, Silver and Gold pay less: on Gold, $0.22 per 1,000 jobs and $0.35 per 1,000 details. A run that finds nothing at all because of the input returns one summary row, charged as one job ($0.0003). Not charged: duplicates, jobs dropped by "Posted within", jobs already seen in Only new mode, failed job pages.
 
 ## What it can't do
 

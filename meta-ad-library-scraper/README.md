@@ -46,7 +46,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "pageName": "Nike",
   "pageProfileUrl": "<hidden in this sample>",
   "pageProfilePictureUrl": "<hidden in this sample>",
-  "pageLikeCount": 39484146,
+  "pageLikeCount": 39482856,
   "pageCategories": [
     "Sportswear"
   ],
@@ -67,9 +67,9 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "ctaText": "Shop now",
   "ctaType": "SHOP_NOW",
   "imageUrls": [
-    "https://scontent-yyz1-1.xx.fbcdn.net/v/t39.35426-6/914558048_1569130598568838_1337012382391495723_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FWS_2bgQyssQ7kNvwF75FBI&_nc_oc=AdpGrJihJSp27hMMWiTVxFtgKxLGj9mOkM8E…",
-    "https://scontent-yyz1-1.xx.fbcdn.net/v/t39.35426-6/911398178_1679322707146705_1917290115815937462_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6dcGp2Yx8hEQ7kNvwFiHAGc&_nc_oc=Adp17wCVZ_eFlVMxnaiEINUCstzdeLT_6iGp…",
-    "https://scontent-yyz1-1.xx.fbcdn.net/v/t39.35426-6/911726912_1714034610281044_3481714651830247791_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dmIP1lcgg6UQ7kNvwHh01y8&_nc_oc=AdqhtrjJmbKeqQEQ8o1ZJ4hwfNqhMPgaGP4V…"
+    "https://scontent-atl3-1.xx.fbcdn.net/v/t39.35426-6/914558048_1569130598568838_1337012382391495723_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FWS_2bgQyssQ7kNvwHOfA-C&_nc_oc=AdoTy57TrgJqJRkXaHW6B_P75galDluRzH9R…",
+    "https://scontent-atl3-1.xx.fbcdn.net/v/t39.35426-6/911398178_1679322707146705_1917290115815937462_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6dcGp2Yx8hEQ7kNvwFYtb_7&_nc_oc=AdqOSEoxU2DFxPvsX4dozclnyLF6HCqEhlDz…",
+    "https://scontent-atl3-2.xx.fbcdn.net/v/t39.35426-6/911726912_1714034610281044_3481714651830247791_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dmIP1lcgg6UQ7kNvwEa2uuc&_nc_oc=AdoMS4VBV8Lro5PD8qeUSOUeEloKPynrkU_p…"
   ],
   "videoUrls": [],
   "videoPreviewImageUrls": [],
@@ -79,7 +79,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "body": "Ball’s in your court. Get the gear that never misses.",
       "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-001?dplnk=member",
       "ctaText": "Shop Now",
-      "imageUrl": "https://scontent-yyz1-1.xx.fbcdn.net/v/t39.35426-6/914558048_1569130598568838_1337012382391495723_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FWS_2bgQyssQ7kNvwF75FBI&_nc_oc=AdpGrJihJSp27hMMWiTVxFtgKxLGj9mOkM8E…",
+      "imageUrl": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.35426-6/914558048_1569130598568838_1337012382391495723_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FWS_2bgQyssQ7kNvwHOfA-C&_nc_oc=AdoTy57TrgJqJRkXaHW6B_P75galDluRzH9R…",
       "videoUrl": null
     },
     {
@@ -87,7 +87,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "body": "Ball’s in your court. Get the gear that never misses.",
       "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-101?dplnk=member",
       "ctaText": "Shop Now",
-      "imageUrl": "https://scontent-yyz1-1.xx.fbcdn.net/v/t39.35426-6/911398178_1679322707146705_1917290115815937462_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6dcGp2Yx8hEQ7kNvwFiHAGc&_nc_oc=Adp17wCVZ_eFlVMxnaiEINUCstzdeLT_6iGp…",
+      "imageUrl": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.35426-6/911398178_1679322707146705_1917290115815937462_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6dcGp2Yx8hEQ7kNvwFYtb_7&_nc_oc=AdqOSEoxU2DFxPvsX4dozclnyLF6HCqEhlDz…",
       "videoUrl": null
     },
     {
@@ -95,7 +95,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "body": "Ball’s in your court. Get the gear that never misses.",
       "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-102?dplnk=member",
       "ctaText": "Shop Now",
-      "imageUrl": "https://scontent-yyz1-1.xx.fbcdn.net/v/t39.35426-6/911726912_1714034610281044_3481714651830247791_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dmIP1lcgg6UQ7kNvwHh01y8&_nc_oc=AdqhtrjJmbKeqQEQ8o1ZJ4hwfNqhMPgaGP4V…",
+      "imageUrl": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.35426-6/911726912_1714034610281044_3481714651830247791_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dmIP1lcgg6UQ7kNvwEa2uuc&_nc_oc=AdoMS4VBV8Lro5PD8qeUSOUeEloKPynrkU_p…",
       "videoUrl": null
     }
   ],
@@ -111,7 +111,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "query": "nike",
   "queryType": "name",
   "country": "US",
-  "scrapedAt": "2026-12-15T10:26:19+00:00"
+  "scrapedAt": "2026-12-15T19:24:21+00:00"
 }
 ```
 
@@ -133,7 +133,7 @@ Source: Apify Store public data, read 3 Dec 2026. Prices on the Free plan; paid 
 | Ad | $0.50 | Each ad saved |
 | EU / UK reach | +$0.50 | Only for ads where the library shows EU / UK reach (`includeEuDetails` on) |
 
-Free: the run start, failed searches, pages not found, searches with 0 ads, ads outside your start-date range, ads without EU data.
+Free: the run start, failed searches when the run also returns ads, ads outside your start-date range, ads without EU data. A run that finds nothing at all because of the input (only pages not found, searches with 0 ads, no ad in your date range) returns one summary row (`type: "empty"`, with `input` and `reason`), charged as one ad ($0.0005). A run blocked on our side costs $0.
 
 Example: 1,000 ads = $0.50. 1,000 ads shown in the EU, with reach = $1.00.
 

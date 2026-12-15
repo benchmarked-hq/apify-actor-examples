@@ -71,7 +71,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "searchKeywords": "python developer",
   "searchLocation": "United States",
   "slice": null,
-  "scrapedAt": "2026-12-15T10:26:43Z",
+  "scrapedAt": "2026-12-15T19:24:43Z",
   "descriptionSalaryText": "$116,500.00 - $173,250.00 Annually",
   "descriptionSalaryMin": 116500,
   "descriptionSalaryMax": 173250,
@@ -103,7 +103,7 @@ Source: public Apify Store prices and run statistics, read 13 Dec 2026. Prices o
 | Company details, per 1,000 companies | $0.50 | $0.45 | $0.40 | $0.35 |
 | AI enrichment, per 1,000 jobs with a valid result | $1.00 | $1.00 | $1.00 | $1.00 |
 
-Company details are charged once per company per run, only when the option is on and the page was read. Not charged: error rows, empty searches, jobs dropped by filters, jobs found twice, jobs already returned in earlier runs (only-new mode), jobs whose details LinkedIn did not return. The full description is included; turning it or its HTML on or off does not change the price. Example: 1,000 jobs on the Free plan cost $0.30.
+Company details are charged once per company per run, only when the option is on and the page was read. Not charged: error rows when the run also returns data, jobs dropped by filters, jobs found twice, jobs already returned in earlier runs (only-new mode), jobs whose details LinkedIn did not return. A run that finds nothing at all because of the input (only empty searches, wrong URLs, nothing new, every job filtered out) returns one summary row with the reason, charged as one job ($0.0003). A run blocked on our side costs $0. The full description is included; turning it or its HTML on or off does not change the price. Example: 1,000 jobs on the Free plan cost $0.30.
 
 ## What it can't do
 

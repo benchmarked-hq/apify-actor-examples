@@ -40,31 +40,31 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "id": 11222951440,
-  "title": "Nike schuhe",
-  "price": 9,
+  "id": 11228813104,
+  "title": "Nike Trainingsshirt - L",
+  "price": 4,
   "currency": "EUR",
-  "buyerProtectionFee": 1.15,
-  "totalPrice": 10.15,
+  "buyerProtectionFee": 0.9,
+  "totalPrice": 4.9,
   "brand": "Nike",
   "brandId": "53",
-  "size": "36.5",
-  "condition": "Very good",
+  "size": "L",
+  "condition": "Good",
   "favourites": 0,
-  "photo": "https://images1.vinted.net/t/03_0067e_kEEGxS2Vq77esQNsbr6yM7eC/f800/a848f564.webp?s=1041945aa7d41f9103c527aa1daa083898b2d53e",
+  "photo": "https://images1.vinted.net/t/01_01f92_57MN7i5DsXKyLS8pyGpTEdzz/f800/15866fb2.webp?s=297664d19f31b7a4b39f71a8b6c54951025a7a4a",
   "photos": [
-    "https://images1.vinted.net/t/03_0067e_kEEGxS2Vq77esQNsbr6yM7eC/f800/a848f564.webp?s=1041945aa7d41f9103c527aa1daa083898b2d53e"
+    "https://images1.vinted.net/t/01_01f92_57MN7i5DsXKyLS8pyGpTEdzz/f800/15866fb2.webp?s=297664d19f31b7a4b39f71a8b6c54951025a7a4a"
   ],
-  "sellerId": 3202043518,
+  "sellerId": 3217551317,
   "sellerIsBusiness": false,
   "sellerProfileUrl": "<hidden in this sample>",
   "isPromoted": false,
   "isSold": false,
-  "url": "https://www.vinted.fr/items/11222951440-nike-schuhe",
+  "url": "https://www.vinted.fr/items/11228813104-nike-trainingsshirt-l",
   "country": "fr",
   "site": "www.vinted.fr",
   "search": "nike | fr",
-  "scrapedAt": "2026-12-15T10:23:02Z"
+  "scrapedAt": "2026-12-15T19:20:22Z"
 }
 ```
 
@@ -86,7 +86,7 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 | Listing | $0.80 per 1,000 | $0.70 | $0.60 | $0.50 |
 | Item details (add-on, only when on and the page loaded) | $1.20 per 1,000 | $1.00 | $0.90 | $0.80 |
 
-Free: the run start, searches with no listings, error rows, wrong URLs, failed or sold item pages, duplicates, all filters. Set a **max total charge** and the run stops cleanly when it is reached; the details add-on is charged only for listings that fit under it.
+Free: the run start, error rows and wrong URLs and searches with no listings (when the run also returns data), failed or sold item pages, duplicates, all filters. A run that finds nothing at all because of the input returns one summary row with the reason, charged as one listing ($0.0008). A run blocked on our side costs $0. Set a **max total charge** and the run stops cleanly when it is reached; the details add-on is charged only for listings that fit under it.
 
 Worked example: 1,000 listings = $0.80 on the Free plan; 1,000 listings with details = $2.00.
 

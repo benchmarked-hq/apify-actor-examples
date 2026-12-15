@@ -40,26 +40,26 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "reviewId": "762e89614d6cabd4",
+  "reviewId": "3bdd678ef2c6459d",
   "hotelId": 280149,
   "hotelName": "The Savoy",
   "hotelUrl": "https://www.booking.com/hotel/gb/the-savoy.html",
-  "score": 9,
-  "title": "Lovely stay",
-  "positiveText": "Beautiful interior, lovely staff too",
-  "negativeText": "The location is in a busy place",
+  "score": 10,
+  "title": null,
+  "positiveText": null,
+  "negativeText": null,
   "language": "en",
   "reviewerName": "<hidden in this sample>",
   "reviewerCountry": "<hidden in this sample>",
   "reviewerCountryCode": "<hidden in this sample>",
   "travelerType": "Couple",
-  "roomType": "Superior Queen Room",
+  "roomType": "Deluxe King Room",
   "nights": 2,
-  "checkinDate": "2026-12-12",
-  "checkoutDate": "2026-12-14",
-  "reviewDate": "2026-12-14T13:43:34Z",
+  "checkinDate": "2026-12-13",
+  "checkoutDate": "2026-12-15",
+  "reviewDate": "2026-12-15T15:47:45Z",
   "hotelResponse": null,
-  "helpfulVotes": 0,
+  "helpfulVotes": null,
   "photoUrls": [],
   "resolvedFrom": null,
   "travelerTypeCode": "COUPLES",
@@ -67,12 +67,12 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "stayStatus": "stayed",
   "photoCount": 0,
   "hotelScore": 9.39,
-  "hotelReviewCount": 1376,
+  "hotelReviewCount": 1377,
   "hotelScoreStaff": 9.68,
   "hotelScoreFacilities": 9.55,
   "hotelScoreCleanliness": 9.74,
   "hotelScoreComfort": 9.79,
-  "hotelScoreValue": 8.48,
+  "hotelScoreValue": 8.47,
   "hotelScoreLocation": 9.72,
   "hotelScoreWifi": 9.08
 }
@@ -96,7 +96,7 @@ Source: Apify Store public data, read 3 Dec 2026. Prices on the Free plan; paid 
 | Review | $0.001 ($1.00 per 1,000) | one review returned with data |
 | AI enrichment (optional) | $0.0005 ($0.50 per 1,000) | one review that got a valid AI result |
 
-Bronze $0.90 per 1,000, Silver $0.75, Gold $0.60. Free: invalid URLs, hotels not found, hotels with no reviews matching your filters, failed pages, reviews skipped as already seen in only-new mode. All filters are included. The run stops at your "max charge" limit.
+Bronze $0.90 per 1,000, Silver $0.75, Gold $0.60. Free: error rows (invalid URLs, hotels not found, hotels with no reviews matching your filters, failed pages) when the run also returns data, and reviews skipped as already seen in only-new mode. A run that finds nothing at all because of the input returns one summary row with the reason, charged as one review ($0.001). A run blocked on our side costs $0. There is no start fee. All filters are included. The run stops at your "max charge" limit.
 
 Worked example: 1,000 reviews = $1.00 on the Free plan, $0.60 on Gold.
 

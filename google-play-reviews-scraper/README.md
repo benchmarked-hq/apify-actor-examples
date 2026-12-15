@@ -54,15 +54,15 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "installs": "10,000,000,000+",
   "minInstalls": 10000000000,
   "realInstalls": 12612154298,
-  "rating": 4.636201,
-  "ratingsCount": 249674333,
-  "reviewsCount": 1928560,
+  "rating": 4.636204,
+  "ratingsCount": 249654687,
+  "reviewsCount": 1928558,
   "histogram": {
-    "1": 10044518,
-    "2": 3379144,
-    "3": 9044359,
-    "4": 22426957,
-    "5": 204779300
+    "1": 10043843,
+    "2": 3378908,
+    "3": 9043141,
+    "4": 22424830,
+    "5": 204763885
   },
   "price": 0,
   "currency": "USD",
@@ -113,14 +113,14 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 | `review` | $0.00009 ($0.09 per 1,000) | each review returned |
 | `app` | $0.0005 ($0.50 per 1,000) | each app details row, only if you ask for it |
 
-Bronze $0.08 per 1,000 reviews, Silver $0.07, Gold $0.06. Free: no start fee, error rows, invalid IDs, apps not found, empty results, every filter.
+Bronze $0.08 per 1,000 reviews, Silver $0.07, Gold $0.06. Free: no start fee, every filter, and error rows (invalid IDs, apps not found) when the run also returns data. A run that finds nothing at all because of the input returns one summary row with the reason, charged as one review ($0.00009). A run blocked on our side costs $0.
 
 Worked example: 1,000 reviews of one app with its details row = $0.09 + $0.0005 = $0.0905.
 
 ## What it can't do
 
 - One language and one country per run. Run it again for other markets.
-- No mainland China: Google Play does not operate there. `country: "cn"` stops the run at once with a clear message, free. Use `hk`, `tw` or `sg` with language `zh-HK` or `zh-TW`.
+- No mainland China: Google Play does not operate there. `country: "cn"` stops the run at once with a clear message, in one summary row charged as one review ($0.00009). Use `hk`, `tw` or `sg` with language `zh-HK` or `zh-TW`.
 - No top charts or category lists: you give the app IDs (an app list from charts is a different product).
 - Reviews come in the language you choose; other languages are not mixed in.
 - `version` on the app row is empty when Google shows "Varies with device" (35 of 74 test apps).

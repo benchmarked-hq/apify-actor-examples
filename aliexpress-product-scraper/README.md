@@ -40,59 +40,59 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "skuId": "12000060417142835",
-  "regularPrice": 28.64,
-  "sellerPrice": 57.28,
-  "soldExact": 465,
+  "skuId": "12000060246045966",
+  "regularPrice": 7.48,
+  "sellerPrice": 14.58,
+  "soldExact": 2138,
   "categoryId": "63705",
   "categoryIds": [
     "44",
     "100000306",
     "63705"
   ],
-  "isChoice": false,
+  "isChoice": true,
   "isTopSelling": false,
-  "freeShipping": true,
-  "shippingFee": 0,
-  "deliveryDaysMin": 4,
-  "deliveryDaysMax": 14,
-  "deliveryDateMin": "2026-12-19",
-  "deliveryDateMax": "2026-12-29",
+  "freeShipping": null,
+  "shippingFee": null,
+  "deliveryDaysMin": 7,
+  "deliveryDaysMax": 15,
+  "deliveryDateMin": "2026-12-22",
+  "deliveryDateMax": "2026-12-30",
   "isNewShopperPrice": true,
   "taxRate": null,
   "badges": [
-    "Local+",
+    "Choice",
     "Welcome deal"
   ],
-  "id": "1005013158620149",
-  "url": "https://www.aliexpress.com/item/1005013158620149.html",
-  "title": "2026 New Air 3【 Pro3 】 Bluetooth Wireless Earbuds With Heart Rate Monitoring, Active Noise Cancellation Headphones, Waterproof for Daily Use, For IPhone IOS Smartphone, Gaming /Sports /Fitness Earphones.",
-  "price": 18.95,
+  "id": "1005013111014319",
+  "url": "https://www.aliexpress.com/item/1005013111014319.html",
+  "title": "TWS True Wireless Stereo Headset Touch Contro With Charging Case Wireless Earphones  In-ear Smart Earbuds  With Microphone",
+  "price": 1.09,
   "originalPrice": null,
-  "discountPercent": 66,
+  "discountPercent": 92,
   "currency": "USD",
-  "priceText": "US $18.95",
+  "priceText": "US $1.09",
   "rating": 4.9,
   "reviewsCount": null,
-  "sold": 465,
-  "soldText": "465 sold",
+  "sold": 2000,
+  "soldText": "2K+ sold",
   "storeName": null,
   "storeId": null,
   "storeRating": null,
-  "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sa57a4580c1274b01988d5df3fa8e76cbx.jpg",
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb52dc1abf75e4777a2df3294034572d2X.jpg",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/Sa57a4580c1274b01988d5df3fa8e76cbx.jpg",
-    "https://ae-pic-a1.aliexpress-media.com/kf/Sd4e396cd1abe4e8abdd18af12559e993Y.jpg",
-    "https://ae-pic-a1.aliexpress-media.com/kf/S5aa455871a95472c965645aeb8b56df35.jpg"
+    "https://ae-pic-a1.aliexpress-media.com/kf/Sb52dc1abf75e4777a2df3294034572d2X.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S0b7c165485dd4040adeaca7341f04c67E.png",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S1e378d79c4104f148f8bc53e68fa26dbn.jpg"
   ],
   "isAd": false,
-  "shipFrom": "US",
-  "listedAt": "2026-09-09",
+  "shipFrom": "CN",
+  "listedAt": "2026-09-03",
   "position": 1,
   "shipTo": "US",
   "source": "wireless earbuds",
   "detailsIncluded": false,
-  "scrapedAt": "2026-12-15T10:25:45+00:00",
+  "scrapedAt": "2026-12-15T19:23:41+00:00",
   "isFreeGift": false
 }
 ```
@@ -115,7 +115,7 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 | Product returned | $0.50 per 1,000 ($0.0005 each) | $0.45 / $0.40 / $0.35 per 1,000 |
 | Add-on: full details (only when returned) | $1.00 per 1,000 | $1.00 per 1,000 |
 
-Not charged: the run start, free-gift items without a price (`isFreeGift: true`), error rows, searches with no products, wrong URLs, removed products, products found twice, and the details add-on when the details call fails. All filters are included.
+Not charged: the run start, free-gift items without a price (`isFreeGift: true`), error rows when the run also returns data, products found twice, and the details add-on when the details call fails. A run that finds nothing at all because of the input (only wrong URLs, removed products, searches with no products, nothing changed in tracking) returns one summary row with the reason, charged as one product ($0.0005). A run blocked on our side costs $0. All filters are included.
 
 Worked example: 1,000 products = $0.50 on the Free plan; with details $1.50.
 
@@ -124,7 +124,7 @@ Price tracking adds no events; unchanged products are hidden and free unless you
 ## What it can't do
 
 - AliExpress shows at most 60 pages of 60 products per search; split big searches by keyword or category.
-- Store pages (`/store/...`) are not supported. You get a free error row.
+- Store pages (`/store/...`) are not supported. You get an error row (free when the run also returns data).
 - Some search cards lack rating (79% filled) or original price (17%); store name, review count and shipping cost come only with details.
 - Store rating on 7 of 50 detailed products; no rating histogram (not in the product data).
 - Details are slower (about 5 s per product). A product whose details stay blocked keeps its search fields, gets `detailsError` and is charged as a product only.

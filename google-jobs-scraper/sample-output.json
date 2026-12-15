@@ -1,9 +1,83 @@
 [
   {
+    "jobId": "4aGEtHsLfdipVw42AAAAAA==",
+    "googleJobsUrl": "https://www.google.com/search?ibp=htl;jobs&q=nurse+jobs+in+Chicago&htidocid=4aGEtHsLfdipVw42AAAAAA%3D%3D&hl=en-US",
+    "position": 1,
+    "scrapedAt": "2026-12-15T19:25:02.367117+00:00",
+    "title": "RN (Registered Nurse)",
+    "employmentType": "Full-time",
+    "employmentTypes": [
+      "Full-time"
+    ],
+    "scheduleType": "Full-time",
+    "degreeRequirement": "none",
+    "experienceLevel": "entry",
+    "yearsExperienceMin": 1,
+    "company": "Continental Nursing & Rehabilitation Center",
+    "companyLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF88qOaEURr5S0EJCSnbcR8ulrU2Rv6PH4QyAR&s=0",
+    "location": "Chicago, IL",
+    "city": "Chicago",
+    "state": "IL",
+    "country": "US",
+    "latitude": 41.85,
+    "longitude": -87.65,
+    "coordinatesPrecision": "city",
+    "postedAgo": "5 hours ago",
+    "postedAt": "2026-12-15T14:25:02.367117+00:00",
+    "postedAtEstimated": true,
+    "postedDaysAgo": 0,
+    "postedHoursAgo": 5,
+    "salaryDisclosed": false,
+    "descriptionIsPreview": false,
+    "description": "Registered Nurse (RN)\n\nNow Hiring - RN (Registered Nurse) to join our TEAM!!!\n\nAt Continental Nursing & Rehabilitation Center, you will find compassionate and caring staff dedicated to providing exceptional care while promoting independence…",
+    "highlights": {
+      "qualifications": [
+        "Graduate from an accredited nursing program; minimum of 1 year of previous long-term care experience; or an equivalent combination of education and experience",
+        "Must be licensed in the state as a Registered Nurse (RN)"
+      ],
+      "responsibilities": [
+        "The primary purpose of the Registered Nurse (RN) is to provide direct and individualized nursing care to residents",
+        "The Registered Nurse (RN) will work as part of the nursing team to assess resident needs, plan and modify care and implement interventions",
+        "REGISTERED NURSE (RN) ESSENTIAL JOB FUNCTIONS include the following"
+      ]
+    },
+    "extensions": [
+      "5 hours ago",
+      "Full-time",
+      "No Degree Mentioned"
+    ],
+    "applyOptions": [
+      {
+        "publisher": "Indeed",
+        "url": "https://www.indeed.com/viewjob?jk=e806e3ef51ab6840&utm_medium=organic",
+        "isDirect": true
+      },
+      {
+        "publisher": "ZipRecruiter",
+        "url": "https://www.ziprecruiter.com/c/Continental-Nursing-&-Rehabilitation-Center/Job/RN-(Registered-Nurse)/-in-Chicago,IL?jid=bef51a18b43c4d79&utm_medium=organic",
+        "isDirect": true
+      },
+      {
+        "publisher": "SimplyHired",
+        "url": "https://www.simplyhired.com/job/pTVdUXa0gPuAKPfpjtbyEBHdeTb3yMLHrspF8jhyD5K0If344MJlGg?utm_medium=organic",
+        "isDirect": false
+      }
+    ],
+    "applyUrl": "https://www.indeed.com/viewjob?jk=e806e3ef51ab6840&utm_medium=organic",
+    "applyLinkCount": 4,
+    "via": "Indeed",
+    "searchQuery": "nurse",
+    "searchLocation": "Chicago",
+    "language": "en",
+    "googleDomain": "google.com",
+    "matchedQuery": "nurse",
+    "keywordMatchScore": 100
+  },
+  {
     "jobId": "eTGwPAYL7EpVF5gxAAAAAA==",
     "googleJobsUrl": "https://www.google.com/search?ibp=htl;jobs&q=nurse+jobs+in+Chicago&htidocid=eTGwPAYL7EpVF5gxAAAAAA%3D%3D&hl=en-US",
-    "position": 1,
-    "scrapedAt": "2026-12-15T10:26:59.347847+00:00",
+    "position": 2,
+    "scrapedAt": "2026-12-15T19:25:02.367117+00:00",
     "title": "Registered Nurse - Plastic Surgery, BSN OR RN LICENSE REQUIRED",
     "employmentType": "Full-time",
     "employmentTypes": [
@@ -20,11 +94,11 @@
     "latitude": 41.85,
     "longitude": -87.65,
     "coordinatesPrecision": "city",
-    "postedAgo": "13 hours ago",
-    "postedAt": "2026-12-14T21:26:59.347847+00:00",
+    "postedAgo": "22 hours ago",
+    "postedAt": "2026-12-14T21:25:02.367117+00:00",
     "postedAtEstimated": true,
     "postedDaysAgo": 0,
-    "postedHoursAgo": 13,
+    "postedHoursAgo": 22,
     "salaryText": "$1,440–$2,227 a week",
     "salaryMin": 1440,
     "salaryMax": 2227,
@@ -54,12 +128,12 @@
       ]
     },
     "benefitTags": [
-      "Dental insurance",
       "Health insurance",
+      "Dental insurance",
       "Paid time off"
     ],
     "extensions": [
-      "13 hours ago",
+      "22 hours ago",
       "1,440–2,227 a week",
       "Full-time"
     ],
@@ -91,25 +165,21 @@
     "keywordMatchScore": 100
   },
   {
-    "jobId": "PRkHcGaiGa-nxNckAAAAAA==",
-    "googleJobsUrl": "https://www.google.com/search?ibp=htl;jobs&q=nurse+jobs+in+Chicago&htidocid=PRkHcGaiGa-nxNckAAAAAA%3D%3D&hl=en-US",
-    "position": 2,
-    "scrapedAt": "2026-12-15T10:26:59.347847+00:00",
-    "title": "Private Duty Nurse (LPN/RN)-Chicago (near Midway Airport) / Multiple Shifts Days and Nights!!",
-    "employmentType": "Full-time",
+    "jobId": "FCOxfER-k6NmLnCKAAAAAA==",
+    "googleJobsUrl": "https://www.google.com/search?ibp=htl;jobs&q=nurse+jobs+in+Chicago&htidocid=FCOxfER-k6NmLnCKAAAAAA%3D%3D&hl=en-US",
+    "position": 3,
+    "scrapedAt": "2026-12-15T19:25:02.367117+00:00",
+    "title": "Registered Nurse (RN) - Telemetry - Per Diem PRN - $54.75 per hour",
+    "employmentType": "Contractor",
     "employmentTypes": [
-      "Full-time",
-      "Part-time",
       "Contractor"
     ],
-    "scheduleType": "Full-time",
-    "isRemote": false,
-    "workArrangement": "on-site",
+    "scheduleType": "Contractor",
     "degreeRequirement": "none",
     "experienceLevel": "entry",
     "yearsExperienceMin": 1,
-    "company": "BrightStar Care of Orland Park/Will County",
-    "companyLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQYjeDDfX6uW3U4U-ig98lqWfD2MNPyCzPqSbx4&s=0",
+    "company": "Nursa",
+    "companyLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtnk3OSMCKfG5lX4VZ8XT0IEgNci7PLRhUcpWo&s=0",
     "location": "Chicago, IL",
     "city": "Chicago",
     "state": "IL",
@@ -117,163 +187,59 @@
     "latitude": 41.85,
     "longitude": -87.65,
     "coordinatesPrecision": "city",
-    "postedAgo": "4 days ago",
-    "postedAt": "2026-12-11T10:26:59.347847+00:00",
+    "postedAgo": "2 days ago",
+    "postedAt": "2026-12-13T19:25:02.367117+00:00",
     "postedAtEstimated": true,
-    "postedDaysAgo": 4,
-    "postedHoursAgo": 96,
-    "salaryText": "$34–$40 an hour",
-    "salaryMin": 34,
-    "salaryMax": 40,
+    "postedDaysAgo": 2,
+    "postedHoursAgo": 48,
+    "salaryText": "$54.75 an hour",
+    "salaryMin": 54.75,
+    "salaryMax": 54.75,
     "salaryCurrency": "USD",
     "salaryPeriod": "hour",
-    "salaryYearlyMin": 70720,
-    "salaryYearlyMax": 83200,
+    "salaryYearlyMin": 113880,
+    "salaryYearlyMax": 113880,
     "salaryDisclosed": true,
     "salarySource": "google",
     "descriptionIsPreview": false,
-    "description": "Brightstar Care of Orland Park/Will County is looking for a home care nurse that is ready to make a difference in people's lives. We are a private duty home care agency that genuinely cares about our patients and we have immediate openings…",
+    "description": "Are you a Registered Nurse looking for great-paying and completely flexible per diem hospital work? We have multiple hospital shift opportunities for you throughout the Chicago, Illinois area!\n\nIf you are interested in per diem hospital opp…",
     "highlights": {
       "qualifications": [
-        "Care is for a 3-year-old female with complex medical needs including G-Tube, Trach and Vent",
-        "Unencumbered license as a LPN or RN in the state of Illinois",
-        "Certified CPR"
+        "Current, unrestricted Registered Nurse (RN) license in this state or a compact state license",
+        "Current Basic Life Support (BLS) and Advanced Cardiac Life Support (ACLS) certifications",
+        "Strong clinical assessment and decision-making skills"
       ],
       "benefits": [
-        "Part of a team with Registered Nurse (RN) Oversight",
-        "Employee referral bonus",
-        "Weekly pay via direct deposit"
+        "Competitive hourly rates",
+        "Fast and straightforward payments",
+        "Flexible scheduling to accommodate all preferences and lifestyles"
       ],
       "responsibilities": [
-        "She is non-verbal and non-ambulatory",
-        "Days: Monday - Friday 7am-5pm",
-        "Overnights: ALL NIGHTS 11pm-7am"
+        "Provide comprehensive, evidence-based nursing care to patients in the Telemetry Unit",
+        "Utilize the nursing process to assess, plan, implement and evaluate patient care according to the established protocols and guidelines of the hospital",
+        "Monitor and assess patients' health status, respond quickly to any changes and collaborate with the healthcare team to adjust treatment plans"
       ]
     },
-    "benefitTags": [
-      "Paid time off",
-      "Dental insurance",
-      "Health insurance"
-    ],
     "extensions": [
-      "4 days ago",
-      "34–40 an hour",
-      "Full-time, Part-time, and Contractor"
+      "2 days ago",
+      "54.75 an hour",
+      "Contractor"
     ],
     "applyOptions": [
       {
-        "publisher": "Indeed",
-        "url": "https://www.indeed.com/viewjob?jk=bbfcd81c39f1f1a2&utm_medium=organic",
-        "isDirect": true
-      },
-      {
-        "publisher": "SimplyHired",
-        "url": "https://www.simplyhired.com/job/aOzFQQSPCTBo21xXJDsENZrZPB1vANh2aZ4N7EFe_hNelh4AZTmMcQ?utm_medium=organic",
+        "publisher": "Nursa",
+        "url": "https://nursa.com/jobs/prn/registered-nurse/rn-tele/per-diem-chicago-il?utm_medium=organic",
         "isDirect": false
-      },
-      {
-        "publisher": "Glassdoor",
-        "url": "https://www.glassdoor.com/job-listing/jv?jl=1010352267363&utm_medium=organic",
-        "isDirect": true
       }
     ],
-    "applyUrl": "https://www.indeed.com/viewjob?jk=bbfcd81c39f1f1a2&utm_medium=organic",
-    "applyLinkCount": 4,
-    "via": "Indeed",
+    "applyUrl": "https://nursa.com/jobs/prn/registered-nurse/rn-tele/per-diem-chicago-il?utm_medium=organic",
+    "applyLinkCount": 1,
+    "via": "Nursa",
     "searchQuery": "nurse",
     "searchLocation": "Chicago",
     "language": "en",
     "googleDomain": "google.com",
     "matchedQuery": "nurse",
-    "keywordMatchScore": 100
-  },
-  {
-    "jobId": "juEK52yHD9sSIqrbAAAAAA==",
-    "googleJobsUrl": "https://www.google.com/search?ibp=htl;jobs&q=nurse+jobs+in+Chicago&htidocid=juEK52yHD9sSIqrbAAAAAA%3D%3D&hl=en-US",
-    "position": 4,
-    "scrapedAt": "2026-12-15T10:26:59.347847+00:00",
-    "title": "Registered Nurse All Shifts",
-    "employmentType": "Full-time",
-    "employmentTypes": [
-      "Full-time"
-    ],
-    "scheduleType": "Full-time",
-    "degreeRequirement": "none",
-    "company": "Alden Lincoln Park Rehabilitation and Health Care Center",
-    "companyLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTotAq4k9jx945RSWGvr8hBux1s16rUQ6kt8ODy&s=0",
-    "location": "Chicago, IL",
-    "city": "Chicago",
-    "state": "IL",
-    "country": "US",
-    "latitude": 41.85,
-    "longitude": -87.65,
-    "coordinatesPrecision": "city",
-    "salaryText": "$40–$44 an hour",
-    "salaryMin": 40,
-    "salaryMax": 44,
-    "salaryCurrency": "USD",
-    "salaryPeriod": "hour",
-    "salaryYearlyMin": 83200,
-    "salaryYearlyMax": 91520,
-    "salaryDisclosed": true,
-    "salarySource": "google",
-    "descriptionIsPreview": false,
-    "description": "JOB SUMMARY\n• Responsible to provide direct nursing care to the customer, and to supervise the day-to- day nursing activities performed by the nursing assistants. Such supervision must be in accordance with current Federal, State, and local…",
-    "highlights": {
-      "qualifications": [
-        "Must possess a current, unencumbered license to practice as a RN in the State of Illinois and/or Wisconsin",
-        "Must possess current CPR certificate or become certified within two weeks of employment",
-        "Must be knowledgeable of nursing and medical practices and procedures"
-      ],
-      "benefits": [
-        "Paid Holidays",
-        "Paid Sick Time",
-        "Paid Time Off"
-      ],
-      "responsibilities": [
-        "Responsible to provide direct nursing care to the customer, and to supervise the day-to- day nursing activities performed by the nursing assistants",
-        "Such supervision must be in accordance with current Federal, State, and local standards, guidelines and regulations, facility policies",
-        "The objective is to ensure the highest degree of quality care is maintained at all times"
-      ]
-    },
-    "benefitTags": [
-      "Health insurance",
-      "Dental insurance",
-      "Paid time off"
-    ],
-    "extensions": [
-      "40–44 an hour",
-      "Full-time",
-      "No Degree Mentioned"
-    ],
-    "applyOptions": [
-      {
-        "publisher": "Indeed",
-        "url": "https://www.indeed.com/viewjob?jk=efd977836a8072c2&utm_medium=organic",
-        "isDirect": true
-      },
-      {
-        "publisher": "ZipRecruiter",
-        "url": "https://www.ziprecruiter.com/c/Alden-Network/Job/Registered-Nurse/-in-Chicago,IL?jid=e4e6241fdd364a35&utm_medium=organic",
-        "isDirect": false
-      },
-      {
-        "publisher": "Talents By Vaia",
-        "url": "https://talents.vaia.com/companies/elevate-care-windsor-park/chicago/registered-nurse-rn-all-shifts-available-225146687/?utm_medium=organic",
-        "isDirect": true
-      }
-    ],
-    "applyUrl": "https://www.indeed.com/viewjob?jk=efd977836a8072c2&utm_medium=organic",
-    "applyLinkCount": 8,
-    "via": "Indeed",
-    "searchQuery": "nurse",
-    "searchLocation": "Chicago",
-    "language": "en",
-    "googleDomain": "google.com",
-    "matchedQuery": "nurse",
-    "skills": [
-      "Workday"
-    ],
     "keywordMatchScore": 100
   }
 ]

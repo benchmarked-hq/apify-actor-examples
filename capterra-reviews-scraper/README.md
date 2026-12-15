@@ -45,7 +45,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "site": "capterra",
   "name": "Slack",
   "rating": 4.7,
-  "reviewCount": 24242,
+  "reviewCount": 24699,
   "category": "Knowledge Management Software",
   "vendor": "Salesforce",
   "startingPrice": 8.75,
@@ -83,16 +83,16 @@ Source: Apify Store public data, read 3 Dec 2026. Prices on the Free plan; paid 
 | Review returned, Bronze / Silver / Gold | $0.60 / $0.55 / $0.50 per 1,000 |
 | Product row (name, rating, review count, category) | $0.001 each, all plans; turn off with "Add one product row" |
 
-Not charged: error rows, wrong or G2 URLs, blocked or empty products (no product row either), skipped or repeated reviews. Filters included, no start fee.
+Not charged: error rows when the run also returns data, blocked products (no product row either), skipped or repeated reviews, and any run blocked on our side. A run that finds nothing at all because of the input is charged as one review ($0.0007) for its summary row. Filters included, no start fee.
 
 Worked example: 1,000 reviews from 10 products on the Free plan cost $0.70 + $0.01 = $0.71.
 
 ## What it can't do
 
-- **No G2.** G2 URLs come back as free error rows.
+- **No G2.** G2 URLs come back as error rows (free when the run also returns data).
 - Name search: "Zoom" gives a small product named "ZooM", because Capterra's search does not list Zoom Workplace. Check `matchedProductName`; use the URL when it matters.
 - No vendor replies or helpful-vote counts: the Capterra pages we can reach do not show them.
-- Capterra shows a security check to a few requests (8 of 608 in the 12 Dec test). A product that stays blocked is free.
+- Capterra shows a security check to a few requests (8 of 608 in the 12 Dec test). A product that stays blocked is free, and a run where every product stays blocked costs $0.
 - Capterra's "newest" order follows publishing; the written date can be up to 22 days off. We sort each product's rows by written date.
 - Each extra star value, company size or country is one more pass over the pages. Country comes from the reviewer's role; 8% state none.
 

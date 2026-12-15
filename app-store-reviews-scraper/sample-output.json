@@ -80,14 +80,14 @@
     "userName": "<hidden in this sample>",
     "date": "2026-12-14T00:25:59Z",
     "isEdited": false,
-    "appVersion": null,
-    "voteSum": null,
-    "voteCount": null,
+    "appVersion": "590.1.0",
+    "voteSum": 0,
+    "voteCount": 0,
     "developerResponse": null,
     "developerResponseDate": null,
     "sort": "mostRecent",
     "input": "https://apps.apple.com/us/app/facebook/id284882215",
-    "userUrl": null,
+    "userUrl": "https://itunes.apple.com/us/reviews/id1251624359",
     "reviewUrl": "https://apps.apple.com/us/app/id284882215?see-all=reviews"
   }
 ]

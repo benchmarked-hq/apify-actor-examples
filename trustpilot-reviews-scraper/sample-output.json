@@ -9,15 +9,15 @@
     "websiteUrl": "https://apify.com",
     "trustScore": 4.8,
     "stars": 5,
-    "totalReviews": 910,
+    "totalReviews": 912,
     "reviewsLast12Months": 580,
     "ratingDistribution": {
-      "total": 910,
+      "total": 912,
       "one": 18,
       "two": 4,
       "three": 4,
       "four": 74,
-      "five": 810
+      "five": 812
     },
     "categories": [
       "Software Company",
@@ -34,7 +34,7 @@
       "de": 4,
       "en": 840,
       "es": 13,
-      "fr": 19,
+      "fr": 20,
       "id": 2,
       "it": 9,
       "ko": 1,
@@ -64,26 +64,26 @@
     "zipCode": "110 00",
     "country": "CZ",
     "profileImageUrl": "<hidden in this sample>",
-    "scrapedAt": "2026-12-15T04:03:58.080Z"
+    "scrapedAt": "2026-12-15T16:03:29.296Z"
   },
   {
     "type": "review",
     "companyDomain": "apify.com",
     "trustpilotDomain": "apify.com",
     "companyName": "Apify",
-    "reviewId": "6b2043eb38b4376911a7ff1a",
-    "reviewUrl": "https://www.trustpilot.com/reviews/6b2043eb38b4376911a7ff1a",
-    "rating": 4,
-    "title": "je l'aime vraiment",
-    "text": "je l'aime vraiment",
-    "language": "fr",
-    "publishedDate": "2026-12-14T21:30:51.000Z",
-    "experiencedDate": "2026-12-14T00:00:00.000Z",
+    "reviewId": "6b213de7cbdeef4e9ae5d318",
+    "reviewUrl": "https://www.trustpilot.com/reviews/6b213de7cbdeef4e9ae5d318",
+    "rating": 5,
+    "title": "Mình có trải nghiệm Apify hoạt động mượt mà, hiệu năng cao và đáp ứng tốt nhu cầu thực tế. Trải nghiệm người dùng tốt từ khâu thiết lập đến vận hành. Chắc chắn sẽ tiếp tục đồng hành lâu dài.rất tốt kh",
+    "text": "Mình có trải nghiệm rất tốt khi sử dụng Apify. Hệ sinh thái Actors đa dạng, khả năng chạy ổn định và giao diện quản lý trực quan giúp tiết kiệm rất nhiều thời gian khi tự động hóa và thu thập dữ liệu. Tài liệu hướng dẫn rõ ràng, dễ làm quen…",
+    "language": "vi",
+    "publishedDate": "2026-12-15T15:17:27.000Z",
+    "experiencedDate": "2026-12-08T00:00:00.000Z",
     "updatedDate": null,
     "isVerified": false,
-    "verificationLevel": "invited",
-    "verificationSource": "invitation",
-    "reviewSource": "BasicLink",
+    "verificationLevel": "not-verified",
+    "verificationSource": null,
+    "reviewSource": "Organic",
     "likes": 0,
     "authorName": "<hidden in this sample>",
     "authorId": "<hidden in this sample>",
@@ -95,6 +95,6 @@
     "authorImageUrl": "<hidden in this sample>",
     "companyReply": null,
     "companyReplyDate": null,
-    "scrapedAt": "2026-12-15T04:03:58.199Z"
+    "scrapedAt": "2026-12-15T16:03:29.631Z"
   }
 ]

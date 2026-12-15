@@ -38,14 +38,14 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "title": "Employee Wellness Specialist",
-  "company": "Syneos Health",
+  "title": "Account Executive, Supplier Network - 11996",
+  "company": "Coupa",
   "source": "Remote OK",
   "sourceId": "remoteok",
-  "jobKey": "syneoshealth|employeewellnessspecialist",
-  "url": "https://remoteOK.com/remote-jobs/remote-employee-wellness-specialist-syneos-health-1138921",
-  "applyUrl": "https://remoteOK.com/remote-jobs/remote-employee-wellness-specialist-syneos-health-1138921",
-  "location": "Asia",
+  "jobKey": "coupa|accountexecutivesuppliernetwork11996",
+  "url": "https://remoteOK.com/remote-jobs/remote-account-executive-supplier-network-11996-coupa-1138949",
+  "applyUrl": "https://remoteOK.com/remote-jobs/remote-account-executive-supplier-network-11996-coupa-1138949",
+  "location": "US Only",
   "locationRestrictions": [],
   "timezoneRestrictions": [],
   "worldwide": false,
@@ -54,23 +54,23 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "seniority": null,
   "experienceLevel": null,
   "category": null,
-  "categoryNormalized": "customer-support",
+  "categoryNormalized": "sales",
   "tags": [
-    "customer support"
+    "sales"
   ],
-  "salaryMin": null,
-  "salaryMax": null,
-  "salaryCurrency": null,
-  "salaryPeriod": null,
-  "postedAt": "2026-12-14T10:00:22.000Z",
+  "salaryMin": 100000,
+  "salaryMax": 113333,
+  "salaryCurrency": "USD",
+  "salaryPeriod": "yearly",
+  "postedAt": "2026-12-14T18:40:23.000Z",
   "expiresAt": null,
   "companyLogo": null,
   "companyWebsite": null,
   "companyProfileUrl": null,
   "contactEmail": null,
   "excerpt": null,
-  "description": "Employee Wellness Specialist\nSyneos HealthÂ® is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innovators at every point across the drug development and commercialization…",
-  "descriptionHtml": "Employee Wellness Specialist<p></p><p>Syneos Health® is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innovators at every point across the drug development and commercia…",
+  "description": "Coupa makes margins multiply through its community-generated AI and industry-leading total spend management platform for businesses large and small. Coupa AI is informed by trillions of dollars of direct and indirect spend data across a glo…",
+  "descriptionHtml": "<div>Coupa makes margins multiply through its community-generated AI and industry-leading total spend management platform for businesses large and small. Coupa AI is informed by trillions of dollars of direct and indirect spend data across…",
   "matchedKeywords": [],
   "searchQuery": null,
   "searchSources": [
@@ -78,8 +78,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   ],
   "alsoOn": [],
   "attribution": "Job from Remote OK (https://remoteok.com). Link back to the job URL when you show it.",
-  "sourceJobId": "1138921",
-  "scrapedAt": "2026-12-15T10:15:24.958Z"
+  "sourceJobId": "1138949",
+  "scrapedAt": "2026-12-15T19:12:46.562Z"
 }
 ```
 
@@ -101,7 +101,7 @@ Source: Apify Store public data, read 3 Dec 2026. Prices on the Free plan; paid 
 | Job | $0.50 per 1,000 ($0.0005 each) | Each unique job saved |
 | Run start | free | |
 
-Bronze, Silver and Gold pay $0.45, $0.40 and $0.35 per 1,000. Free: filters, descriptions, empty searches, duplicates, failed boards, jobs already seen in only-new mode. A maximum cost per run stops the actor there.
+Bronze, Silver and Gold pay $0.45, $0.40 and $0.35 per 1,000. Free: filters, descriptions, duplicates, failed boards, jobs already seen in only-new mode. A run that finds nothing at all because of the input returns one summary row, charged as one job ($0.0005). A maximum cost per run stops the actor there.
 
 Example: 1,000 jobs on the Free plan cost $0.50.
 

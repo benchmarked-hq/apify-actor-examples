@@ -48,18 +48,18 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "rating": 4.85,
   "reviewsCount": 603,
   "isNew": false,
-  "priceShown": "$215",
+  "priceShown": "$205",
   "priceQualifier": "for 2 nights",
-  "pricePerNight": 107.5,
-  "totalPrice": 215,
-  "nightlyRate": 107.43,
+  "pricePerNight": 102.5,
+  "totalPrice": 205,
+  "nightlyRate": 102.06,
   "originalPrice": 387,
-  "discount": 172,
-  "discountPct": 44.4,
+  "discount": 182,
+  "discountPct": 47,
   "priceBreakdown": [
     {
-      "label": "2 nights x $107.43",
-      "amount": 214.86
+      "label": "2 nights x $102.06",
+      "amount": 204.12
     }
   ],
   "priceNote": "Courtesy recently lowered the price for these dates (from the average rate for the past 60 nights).",
@@ -96,7 +96,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2027-01-05&checkout=2027-01-07&adults=2&currency=USD&locale=en&query=Lisbon",
   "matchedLocation": "Lisbon, Portugal",
   "position": 1,
-  "scrapedAt": "2026-12-15T10:19:26+00:00"
+  "scrapedAt": "2026-12-15T19:16:20+00:00"
 }
 ```
 
@@ -117,7 +117,7 @@ Source: Apify Store public data, read 3 Dec 2026. Prices on the Free plan; paid 
 |---|---|---|---|---|
 | Listing read with data | $1.00 per 1,000 | $0.80 | $0.65 | $0.50 |
 
-Free: the run start, wrong URLs, removed listings, searches with no listings, every filter, currencies, map splitting. A listing URL is one listing. Price tracking adds no events, but every listing checked is charged, also when it is hidden as unchanged. Set a **max total charge** and the run stops cleanly when it is reached.
+Free: error rows for wrong URLs, removed listings and searches with no listings (when the run also returns data), every filter, currencies, map splitting. A run that finds nothing at all because of the input returns one summary row with the reason, charged as one listing ($0.001); a run blocked on our side costs $0; there is no start fee. A listing URL is one listing. Price tracking adds no events, but every listing checked is charged, also when it is hidden as unchanged. Set a **max total charge** and the run stops cleanly when it is reached.
 
 Worked example: 400 listings in Paris = $0.40 on the Free plan.
 

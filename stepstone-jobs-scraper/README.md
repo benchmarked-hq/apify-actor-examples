@@ -89,7 +89,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "searchKeyword": "python",
   "searchLocation": "Berlin",
   "searchUrl": "https://www.stepstone.de/jobs/python/in-berlin?radius=30",
-  "scrapedAt": "2026-12-15T10:18:02.555Z"
+  "scrapedAt": "2026-12-15T19:14:59.765Z"
 }
 ```
 
@@ -111,7 +111,7 @@ Source: Apify Store public data, read 3 Dec 2026. Prices on the Free plan; paid 
 | Job | $0.30 per 1,000 ($0.0003 each) | One job saved to the dataset |
 | Job details | $0.30 per 1,000 ($0.0003 each) | Only with "Full job details" on, only for job pages that loaded |
 
-Gold pays $0.22 per 1,000 for each. Not charged: the run start, empty searches, wrong inputs, duplicates, look-alike jobs (unless asked for), known jobs in only-new mode, failed job pages.
+Gold pays $0.22 per 1,000 for each. A run that finds nothing at all because of the input (empty search, wrong inputs, nothing new) returns one summary row (`type: "empty"`, with the reason), charged as one job; a run blocked on our side costs $0. Not charged: the run start, duplicates, look-alike jobs (unless asked for), known jobs in only-new mode, failed job pages.
 
 Worked example: 1,000 jobs on the Free plan cost $0.30; with full details for all of them, $0.60.
 

@@ -90,7 +90,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "search": "was=Pflegefachkraft | wo=Berlin | umkreis=25",
   "searchKeywords": "Pflegefachkraft",
   "searchLocation": "Berlin",
-  "scrapedAt": "2026-12-15T10:23:53Z",
+  "scrapedAt": "2026-12-15T19:21:14Z",
   "detailsMissing": false,
   "emails": [],
   "phones": [],
@@ -121,7 +121,7 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 |---|---|---|
 | Job returned, full description included | $0.50 per 1,000 | $0.35 per 1,000 |
 
-Bronze and Silver pay between the two. Free: the run start, error rows, empty searches, jobs found twice, every filter, the salary summary. Set a **max total charge** and the run stops cleanly when it is reached.
+Bronze and Silver pay between the two. Free: error rows when the run also returns data, jobs found twice, every filter, the salary summary, and any run blocked on our side. A run that finds nothing at all because of the input is charged as one job ($0.0005) for its summary row. There is no start fee. Set a **max total charge** and the run stops cleanly when it is reached.
 
 Worked example: 1,000 jobs with descriptions = $0.50 on the Free plan.
 
@@ -132,7 +132,7 @@ Worked example: 1,000 jobs with descriptions = $0.50 on the Free plan.
 - No contact person, open positions, industry or qualifications fields: the current API does not give them. Emails, phones, languages and driving licence come from the ad text, so they are only as complete as the ad.
 - Salary only when the employer states it, in the salary field or the text (49% of 95 Tischler jobs, 83% of 500 Lagerhelfer jobs).
 - The Jobbörse's "published within" filter lets older ads through: we drop those rows (free), so a 3-day search returns fewer jobs than its Jobbörse total.
-- Depends on the Bundesagentur's public job service. If it changes, runs fail until we update; failed rows are free.
+- Depends on the Bundesagentur's public job service. If it changes, runs fail until we update; a run blocked on our side costs $0.
 
 ---
 Full documentation, all input options and the changelog: [https://apify.com/benchmarked/arbeitsagentur-jobs-scraper](https://apify.com/benchmarked/arbeitsagentur-jobs-scraper) · How we measure: [github.com/benchmarked-hq](https://github.com/benchmarked-hq)

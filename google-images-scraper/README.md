@@ -66,7 +66,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "duplicateOfQuery": null,
   "page": 1,
   "searchUrl": "https://www.google.com/search?q=red+fox&tbm=isch&hl=en&gl=us",
-  "scrapedAt": "2026-12-15T10:19:49Z"
+  "scrapedAt": "2026-12-15T19:16:54Z"
 }
 ```
 
@@ -88,7 +88,7 @@ Source: Apify Store public data, read 3 Dec 2026. Prices on the Free plan; paid 
 | Image | $0.40 per 1,000 ($0.0004 each) | Each image row returned |
 | Search page | $0.005 | Each Google results page that gave you at least one new image (up to ~100 images) |
 
-Bronze, Silver and Gold plans pay less: Gold is $0.28 per 1,000 images. Free: search terms that return no images, rows with an error, all filters.
+Bronze, Silver and Gold plans pay less: Gold is $0.28 per 1,000 images. Free: rows with an error when the run also returns data, runs blocked on our side, all filters. A run that finds nothing at all because of the input returns one `type: "empty"` summary row, charged as one image ($0.0004).
 
 With a max charge set, the page fee is taken only after a page's images are saved, so you never pay a page fee for a page that gave you no image.
 

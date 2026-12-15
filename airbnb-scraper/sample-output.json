@@ -8,18 +8,18 @@
     "rating": 4.85,
     "reviewsCount": 603,
     "isNew": false,
-    "priceShown": "$215",
+    "priceShown": "$205",
     "priceQualifier": "for 2 nights",
-    "pricePerNight": 107.5,
-    "totalPrice": 215,
-    "nightlyRate": 107.43,
+    "pricePerNight": 102.5,
+    "totalPrice": 205,
+    "nightlyRate": 102.06,
     "originalPrice": 387,
-    "discount": 172,
-    "discountPct": 44.4,
+    "discount": 182,
+    "discountPct": 47,
     "priceBreakdown": [
       {
-        "label": "2 nights x $107.43",
-        "amount": 214.86
+        "label": "2 nights x $102.06",
+        "amount": 204.12
       }
     ],
     "priceNote": "Courtesy recently lowered the price for these dates (from the average rate for the past 60 nights).",
@@ -56,65 +56,65 @@
     "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2027-01-05&checkout=2027-01-07&adults=2&currency=USD&locale=en&query=Lisbon",
     "matchedLocation": "Lisbon, Portugal",
     "position": 1,
-    "scrapedAt": "2026-12-15T10:19:26+00:00"
+    "scrapedAt": "2026-12-15T19:16:20+00:00"
   },
   {
-    "id": "20620802",
-    "name": "Chiado Loft 16 Boutique Suite Apartment",
-    "title": "Apartment in São Paulo",
-    "roomType": "Apartment",
-    "area": "São Paulo",
-    "rating": 4.95,
-    "reviewsCount": 491,
+    "id": "1679053245445309369",
+    "name": "Gat Rossio",
+    "title": "Gat Rossio",
+    "roomType": null,
+    "area": null,
+    "rating": 4.72,
+    "reviewsCount": 691,
     "isNew": false,
-    "priceShown": "$254",
+    "priceShown": "$125",
     "priceQualifier": "for 2 nights",
-    "pricePerNight": 127,
-    "totalPrice": 254,
-    "nightlyRate": 126.77,
-    "originalPrice": 367,
-    "discount": 113,
-    "discountPct": 30.8,
+    "pricePerNight": 62.5,
+    "totalPrice": 125,
+    "nightlyRate": 62.04,
+    "originalPrice": null,
+    "discount": null,
+    "discountPct": null,
     "priceBreakdown": [
       {
-        "label": "2 nights x $126.77",
-        "amount": 253.54
+        "label": "2 nights x $62.04",
+        "amount": 124.08
       }
     ],
-    "priceNote": "Pedro recently lowered the price for these dates (from the average rate for the past 60 nights).",
+    "priceNote": null,
     "currency": "USD",
     "checkIn": "2027-01-05",
     "checkOut": "2027-01-07",
     "nights": 2,
     "adults": 2,
     "bedrooms": null,
-    "beds": 1,
-    "bathrooms": 1,
-    "roomsText": "1 double bed · 1 bath",
-    "latitude": 38.71046,
-    "longitude": -9.14558,
+    "beds": null,
+    "bathrooms": null,
+    "roomsText": null,
+    "latitude": 38.7154,
+    "longitude": -9.1404,
     "isSuperhost": false,
-    "isGuestFavorite": true,
-    "freeCancellation": false,
+    "isGuestFavorite": false,
+    "freeCancellation": true,
     "payNothingUpfront": false,
     "badges": [
-      "Guest favorite"
+      "Featured hotel"
     ],
     "badgeTypes": [
-      "TOP_X_GUEST_FAVORITE"
+      "FEATURED_HOTEL"
     ],
     "nameLanguage": "en",
-    "thumbnail": "https://a0.muscache.com/im/pictures/98aa8bb2-d106-493b-ac1d-a03ba5c17f05.jpg",
+    "thumbnail": "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1698576250991138067/original/865d4676-a83d-4745-b7f6-8d8623e91f03.jpeg",
     "photos": [
-      "https://a0.muscache.com/im/pictures/98aa8bb2-d106-493b-ac1d-a03ba5c17f05.jpg",
-      "https://a0.muscache.com/im/pictures/3d5af855-6265-46bd-9faf-45694da980b9.jpg",
-      "https://a0.muscache.com/im/pictures/bc211f9e-5d53-4f7b-8354-0dcaeddbf7cf.jpg"
+      "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1698576250991138067/original/865d4676-a83d-4745-b7f6-8d8623e91f03.jpeg",
+      "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1698576250991138067/original/1d7f5dae-7546-48c4-bf3b-5a6dd88f4072.jpeg",
+      "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1698576250991138067/original/0b4cc421-6379-40c7-8f91-d7fe36ed5c17.jpeg"
     ],
-    "url": "https://www.airbnb.com/rooms/20620802?check_in=2027-01-05&check_out=2027-01-07&adults=2",
+    "url": "https://www.airbnb.com/rooms/1679053245445309369?check_in=2027-01-05&check_out=2027-01-07&adults=2",
     "searchQuery": "Lisbon",
     "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2027-01-05&checkout=2027-01-07&adults=2&currency=USD&locale=en&query=Lisbon",
     "matchedLocation": "Lisbon, Portugal",
     "position": 2,
-    "scrapedAt": "2026-12-15T10:19:26+00:00"
+    "scrapedAt": "2026-12-15T19:16:20+00:00"
   }
 ]

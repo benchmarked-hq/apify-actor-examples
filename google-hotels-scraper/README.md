@@ -40,136 +40,136 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "name": "Hôtel d'Orsay",
-  "entityId": "ChgI2ajtweSK7ZPpARoLL2cvMXR2M21fZnAQAQ",
-  "googleHotelId": "10647658413095380113",
-  "featureId": "0x47e66e2b387f7fbb:0xe927b456483b5459",
-  "latitude": 48.860389,
-  "longitude": 2.323112,
-  "hotelClass": 4,
-  "hotelClassText": "4-star tourist hotel",
-  "rating": 4.8,
-  "reviewsCount": 889,
+  "name": "Hôtel De La Porte Dorée",
+  "entityId": "ChcIzJfLkaXO4_tBGgsvZy8xdGtfajBkZBAB",
+  "googleHotelId": "18400278842967532931",
+  "featureId": "0x47e67260becc475d:0x41f78e725232cbcc",
+  "latitude": 48.8359125,
+  "longitude": 2.4059255999999998,
+  "hotelClass": 3,
+  "hotelClassText": "3-star tourist hotel",
+  "rating": 4.5,
+  "reviewsCount": 1114,
   "ratingDistribution": {
-    "1": 17,
-    "2": 5,
-    "3": 14,
-    "4": 100,
-    "5": 753
+    "1": 26,
+    "2": 30,
+    "3": 62,
+    "4": 258,
+    "5": 738
   },
   "checkInTime": "2:00 PM",
-  "checkOutTime": "12:00 PM",
-  "description": "Sophisticated hotel in 2 buildings from the 18th-century, offering polished rooms with free Wi-Fi.",
-  "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRABdBlh6cPXjZNou8_IMPLrwa_2Sc76bCzU_CzSnvfHnZuqKO66encarJrNGc9SWqK250cPKUmf4SCQDR6lp96Fs99qlbPi71HaGrzCbyeM_jsGOgrF5P_Vf-_e_c1BFqi0E3d3npvnxtTt4l96geTFfgETjVoExbm64vY_HNN_h4GU1hWPzOKbGPENpIj…",
+  "checkOutTime": "11:00 AM",
+  "description": "Sophisticated rooms & suites with antique furnishings in an elegant hotel, plus free Wi-Fi.",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAB2PzJCbtualHqF_mh85yOX8BKagEv1ea1fwxRhjPJnkmMmW3uwTUZmwAiA0r4pP1_VIwLw2f7erO_9N41w6XjZXFJ7ux_0vHkBtRHh7qNSBzbSA3tok6TNvU0yT8PlEheTjnpixIsPIGbVItrWJFZu_xVHRqKBH10GVodzqTt2RfiUyX6K5m4L=s150-…",
   "countryCode": "FR",
-  "address": "93 Rue de Lille, 75007 Paris, France",
+  "address": "273 Av. Daumesnil, 75012 Paris, France",
   "phone": "<hidden in this sample>",
-  "website": "https://www.esprit-de-france.com/fr/hotels/hotel-d-orsay?utm_source=google&utm_medium=gmb&utm_campaign=fiche",
+  "website": "http://hoteldelaportedoree.com/",
   "isVacationRental": false,
   "images": [
-    "https://lh3.googleusercontent.com/grass-proxy/AJKnRABdBlh6cPXjZNou8_IMPLrwa_2Sc76bCzU_CzSnvfHnZuqKO66encarJrNGc9SWqK250cPKUmf4SCQDR6lp96Fs99qlbPi71HaGrzCbyeM_jsGOgrF5P_Vf-_e_c1BFqi0E3d3npvnxtTt4l96geTFfgETjVoExbm64vY_HNN_h4GU1hWPzOKbGPENpIj…",
-    "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgu6Ko50bBDDRld2hYDQ7qQwnc5rXKZTpFN3ZsBkTzOrpQjU70ynnTHpL1ZzY8H7Fdx9AQTdlUJMQa0f-dUWMVdBspNOlL9k7xTdxwnPOM4GXEmtjwQWObhLs2HUV75McJRq6FLU3oJJiAx=s287-w287-h192-n-k-no-v1",
-    "https://lh3.googleusercontent.com/grass-proxy/AJKnRADCxzW-03bVV4orce8WcKqaR-3NHSiqZh3ONUa3H0Nb5WKqri8pS-9hHyn4EfYhcmPyJqNFrjfIEzu_bNqE3OX38F4NcJJZhz6ZRjae4wRdOcrtDJj3lT67g2KXLJ5PGukrgRkwK0-GiaNFvxIvJf-XiG4phAgJCgmDStXX-jfSawpJvsvj-lSeDtIfxC…"
+    "https://lh3.googleusercontent.com/grass-proxy/AJKnRAB2PzJCbtualHqF_mh85yOX8BKagEv1ea1fwxRhjPJnkmMmW3uwTUZmwAiA0r4pP1_VIwLw2f7erO_9N41w6XjZXFJ7ux_0vHkBtRHh7qNSBzbSA3tok6TNvU0yT8PlEheTjnpixIsPIGbVItrWJFZu_xVHRqKBH10GVodzqTt2RfiUyX6K5m4L=s287-…",
+    "https://lh3.googleusercontent.com/grass-cs/AL4_8WgEonOUAnwgCs_Y0R42sVilqWc2HVKsumsAhbBLgOWUQStW50v5ZXVwopOnI4wm54nwkcAW6YJEytuGWHjT75RKPDrJebBZBKQFr5qhUK2lE3fZ1pvNX6608K3x41zjghjqJqe9=s287-w287-h192-n-k-no-v1",
+    "https://lh3.googleusercontent.com/grass-cs/AL4_8Whkhfef5mxDnSEdQDMBAzp9rr_qyrLpXQDVC6VblCWmr21TqGMsP-woJ08HsR8k1apYLrKODFLpp2lfKb4YCZ1qEFg1b38Y3K3858QQjM1mCflPxmjgWpUl--chMYY4UhOckHpU=s287-w287-h192-n-k-no-v1"
   ],
-  "deal": null,
-  "dealPercentBelowUsual": null,
-  "isGreatDeal": null,
-  "lowestPriceWithTaxesText": "$235",
-  "lowestTotalPriceWithTaxes": 470.81,
-  "taxesAndFees": 74.28,
+  "deal": "30% less than usual",
+  "dealPercentBelowUsual": 30,
+  "isGreatDeal": true,
+  "lowestPriceWithTaxesText": "$72",
+  "lowestTotalPriceWithTaxes": 144.67,
+  "taxesAndFees": 13.14,
   "reviewAspects": [
     {
-      "aspect": "Service",
-      "mentions": 185,
-      "positive": 177,
+      "aspect": "Breakfast",
+      "mentions": 51,
+      "positive": 43,
       "negative": 5
     },
     {
-      "aspect": "Location",
-      "mentions": 159,
-      "positive": 149,
-      "negative": 4
+      "aspect": "Service",
+      "mentions": 113,
+      "positive": 105,
+      "negative": 7
     },
     {
-      "aspect": "Property",
-      "mentions": 175,
-      "positive": 164,
-      "negative": 8
+      "aspect": "Restaurant",
+      "mentions": 35,
+      "positive": 28,
+      "negative": 4
     }
   ],
   "nearbyPlaces": [
     {
-      "name": "Musée d'Orsay",
-      "time": "2 min"
+      "name": "Notre-Dame Cathedral of Paris",
+      "time": "18 min"
     },
     {
       "name": "Louvre Museum",
-      "time": "8 min"
+      "time": "25 min"
     },
     {
-      "name": "Eiffel Tower",
-      "time": "9 min"
+      "name": "The Centre Pompidou",
+      "time": "24 min"
     }
   ],
-  "lowestPricePerNight": 198.27,
-  "lowestPriceText": "$198",
+  "lowestPricePerNight": 65.76,
+  "lowestPriceText": "$66",
   "currency": "USD",
-  "placeId": "ChIJu39_OCtu5kcRWVQ7SFa0J-k",
+  "placeId": "ChIJXUfMvmBy5kcRzMsyUnKO90E",
   "prices": [
     {
-      "provider": "goseek.com",
-      "pricePerNight": 198.27,
-      "totalPrice": 396.53,
-      "pricePerNightText": "$198",
-      "totalPriceText": "$397",
-      "pricePerNightWithTaxes": 235.41,
-      "totalPriceWithTaxes": 470.81,
+      "provider": "Agoda",
+      "pricePerNight": 65.76,
+      "totalPrice": 131.52,
+      "pricePerNightText": "$66",
+      "totalPriceText": "$132",
+      "pricePerNightWithTaxes": 72.33,
+      "totalPriceWithTaxes": 144.67,
       "isOfficialSite": false,
-      "url": "https://deals.goseek.com/?sig=34c47a49c3e8320dca5a5dda0da2a460c1bc23afde972e2894a4ff0b6052fb53383131303836353931&turl=https%3A%2F%2Fwww.goseek.com%2FHotel%2FSearch%3FcheckIn%3D2027-01-05%26checkOut%3D2027-01-07%26currency%3DUSD%26forceCurre…"
+      "url": "https://www.agoda.com/partners/partnersearch.aspx?site_id=1917614&CkInDay=05&CkInMonth=01&CkInYear=2027&CkOutDay=07&campaignid=&CkOutMonth=01&CkOutYear=2027&SearchDateType=default&NumberOfAdults=2&LT=21&NumberOfChildren=0&childages=&NumberO…"
+    },
+    {
+      "provider": "HomeToGo",
+      "pricePerNight": 67.22,
+      "totalPrice": 134.44,
+      "pricePerNightText": "$67",
+      "totalPriceText": "$134",
+      "pricePerNightWithTaxes": 73.95,
+      "totalPriceWithTaxes": 147.9,
+      "isOfficialSite": false,
+      "url": "https://www.hometogo.com/search/59961f561add2?arrival=2027-01-05&duration=2&id=z02e6706ca503212f%40f%40s&adults=2&tpp=rsbgchfq.6b2087c3&adword=ghf/us/z02e6706ca503212f/ct=hs/n-a/n-a/59961f561add2&utm_source=ghf&hl=en_US&ghf_acc=htg_ghf&c=US…"
     },
     {
       "provider": "Vio.com",
-      "pricePerNight": 208.12,
-      "totalPrice": 416.23,
-      "pricePerNightText": "$208",
-      "totalPriceText": "$416",
-      "pricePerNightWithTaxes": 246.2,
-      "totalPriceWithTaxes": 492.39,
+      "pricePerNight": 70.95,
+      "totalPrice": 141.9,
+      "pricePerNightText": "$71",
+      "totalPriceText": "$142",
+      "pricePerNightWithTaxes": 77.69,
+      "totalPriceWithTaxes": 155.38,
       "isOfficialSite": false,
       "url": "https://deals.vio.com/?sig=73aca13c7f952d2641c156f3e69125e1eb497c325f122828ee5aa8797168b9a12d32303331333438363233&turl=https%3A%2F%2Fwww.vio.com%2FHotel%2FSearch%3FcheckIn%3D2027-01-05%26checkOut%3D2027-01-07%26currency%3DUSD%26forceCurrenc…"
-    },
-    {
-      "provider": "Etrip.net",
-      "pricePerNight": 208.12,
-      "totalPrice": 416.23,
-      "pricePerNightText": "$208",
-      "totalPriceText": "$416",
-      "pricePerNightWithTaxes": 246.2,
-      "totalPriceWithTaxes": 492.39,
-      "isOfficialSite": false,
-      "url": "https://deals.etrip.net/?sig=e9cc68956712e1e5d60f579a67e54afadd83f5d631dc9782cc50d47864de2f2c2d32303330363031313335&turl=https%3A%2F%2Fsearch.etrip.net%2FHotel%2FSearch%3FcheckIn%3D2027-01-05%26checkOut%3D2027-01-07%26currency%3DUSD%26force…"
     }
   ],
-  "providersCount": 17,
-  "cheapestProvider": "goseek.com",
-  "cheapestPrice": 198.27,
-  "cheapestTotalPrice": 396.53,
+  "providersCount": 20,
+  "cheapestProvider": "Agoda",
+  "cheapestPrice": 65.76,
+  "cheapestTotalPrice": 131.52,
   "amenities": [
-    "If you'd prefer to slowly wake up in the privacy of your room, opt for our continental breakfast room service."
+    "Le price of breakfast is 14 Euros per person."
   ],
-  "about": "Comprised of 2 stately 18th-century buildings, this refined, upscale hotel is 2 minutes' walk from Musée d'Orsay, 3 minutes' walk from the Assemblée National metro stop and 1.1 km from the Musée du Louvre. Sophisticated rooms feature satell…",
+  "about": "A 2-minute walk from Porte Dorée metro station, this sophisticated hotel is 2 km from the Parc Zoologique de Paris and 3 km from Château de Vincennes. Refined rooms feature antique furnishings and free Wi-Fi, as well as iPod docks, flat-scr…",
   "otherRatings": [
     {
       "source": "Tripadvisor",
-      "rating": 4.7,
+      "rating": 4.4,
       "maxRating": 5,
-      "reviewsCount": 1626
+      "reviewsCount": 1435
     },
     {
-      "source": "Tripadvisor",
-      "rating": 5,
+      "source": "Trip.com",
+      "rating": 4.5,
       "maxRating": 5,
-      "reviewsCount": 1
+      "reviewsCount": 83
     }
   ],
   "checkIn": "2027-01-05",
@@ -177,8 +177,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "nights": 2,
   "adults": 2,
   "searchLocation": "Paris",
-  "googleUrl": "https://www.google.com/travel/hotels/entity/ChgI2ajtweSK7ZPpARoLL2cvMXR2M21fZnAQAQ/prices?hl=en-US&gl=us&ts=CAESCgoCCAMKAggDEAAaIAoCGgASGhIUCgcI6w8QARgFEgcI6w8QARgHGAIyAhAAKgkKBToDVVNEGgA",
-  "scrapedAt": "2026-12-15T10:03:19Z"
+  "googleUrl": "https://www.google.com/travel/hotels/entity/ChcIzJfLkaXO4_tBGgsvZy8xdGtfajBkZBAB/prices?hl=en-US&gl=us&ts=CAESCgoCCAMKAggDEAAaIAoCGgASGhIUCgcI6w8QARgFEgcI6w8QARgHGAIyAhAAKgkKBToDVVNEGgA",
+  "scrapedAt": "2026-12-15T18:59:33Z"
 }
 ```
 
@@ -199,7 +199,7 @@ Source: Apify Store public data, read 3 Dec 2026. Prices on the Free plan; paid 
 |---|---|---|
 | Hotel with prices | $0.0025 ($2.50 per 1,000) | one hotel returned with data |
 
-Bronze $2.30 per 1,000, Silver $2.10, Gold $1.90. Free: hotel names not found, and rows where Google blocked the prices page (they carry an `error` field). Turning booking-site prices off does not change the price.
+Bronze $2.30 per 1,000, Silver $2.10, Gold $1.90. Error rows (names not found, prices page blocked; they carry an `error` field) are free when the run also returns data. A run that finds nothing at all because of the input returns one summary row with the reason, charged as one hotel ($0.0025). A run blocked on our side costs $0. There is no start fee. Turning booking-site prices off does not change the price.
 
 Worked example: 100 hotels in Paris = $0.25 on the Free plan.
 

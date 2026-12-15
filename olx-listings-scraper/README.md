@@ -40,40 +40,40 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "id": 1099355387,
-  "url": "https://www.olx.pl/d/oferta/nowy-iphone-17-pro-256gb-gwarancja-12-miesiecy-CID99-ID1coMyw.html",
-  "title": "# Nowy iPhone 17 Pro 256gb Gwarancja 12 miesiecy",
-  "price": 4750,
+  "id": 1103286780,
+  "url": "https://www.olx.pl/d/oferta/iphone-18-pro-256gb-czarny-wieksza-bateria-esim-CID99-ID1cFhi4.html",
+  "title": "iPhone 18 Pro 256GB Czarny (Większa bateria/eSIM)",
+  "price": 5500,
   "currency": "PLN",
   "negotiable": false,
   "priceType": "price",
   "previousPrice": null,
-  "priceLabel": "4 750 zł",
+  "priceLabel": "5 500 zł",
   "country": "pl",
   "categoryId": 2298,
   "category": "iPhone",
   "categoryPath": "elektronika/telefony/smartfony-telefony-komorkowe/iphone",
   "categoryType": "electronics",
-  "city": "Warszawa",
-  "district": "Praga-Południe",
-  "region": "Mazowieckie",
-  "latitude": 52.23876,
-  "longitude": 21.08553,
-  "createdAt": "2026-09-19T18:24:27+02:00",
-  "refreshedAt": "2026-11-29T19:02:40+01:00",
-  "validTo": "2026-12-18T17:24:28+01:00",
+  "city": "Częstochowa",
+  "district": "Północ",
+  "region": "Śląskie",
+  "latitude": 50.84602,
+  "longitude": 19.13554,
+  "createdAt": "2026-10-07T17:25:09+02:00",
+  "refreshedAt": "2026-12-14T19:09:52+01:00",
+  "validTo": "2027-01-05T16:25:09+01:00",
   "promoted": true,
   "topAd": true,
-  "highlighted": false,
+  "highlighted": true,
   "urgent": false,
   "status": "active",
   "condition": "Nowe",
-  "sellerName": "iSuperMen",
+  "sellerName": "Marek",
   "sellerType": "private",
   "sellerCompany": null,
-  "sellerId": 330413574,
-  "sellerMemberSince": "2018-12-20T18:51:40+01:00",
-  "sellerLastSeen": "2026-12-15T10:52:15+01:00",
+  "sellerId": 32988433,
+  "sellerMemberSince": "2015-07-23T11:21:05+02:00",
+  "sellerLastSeen": "2026-11-18T18:49:36+01:00",
   "sellerOnline": false,
   "sellerAbout": null,
   "sellerLogo": null,
@@ -81,9 +81,9 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "hasChat": true,
   "courierDelivery": false,
   "photos": [
-    "https://ireland.apollo.olxcdn.com:443/v1/files/38ages2kd18u-PL/image;s=750x1000",
-    "https://ireland.apollo.olxcdn.com:443/v1/files/g2jgvyiag8ho3-PL/image;s=1000x750",
-    "https://ireland.apollo.olxcdn.com:443/v1/files/8117p02fcric3-PL/image;s=750x1000"
+    "https://ireland.apollo.olxcdn.com:443/v1/files/mv3ps3rmzmdi1-PL/image;s=1000x750",
+    "https://ireland.apollo.olxcdn.com:443/v1/files/ep3zeeq24t2h2-PL/image;s=1000x750",
+    "https://ireland.apollo.olxcdn.com:443/v1/files/neyppmsr0bdc-PL/image;s=1000x750"
   ],
   "params": [
     {
@@ -95,8 +95,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     {
       "key": "phonemodel",
       "name": "Model telefonu",
-      "value": "iPhone 17 Pro",
-      "valueKey": "iphone-17-pro"
+      "value": "iPhone 18 Pro",
+      "valueKey": "iphone-18-pro"
     },
     {
       "key": "builtinmemory_phones",
@@ -105,7 +105,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "valueKey": "256gb"
     }
   ],
-  "description": "Uwaga \nMożliwość wysyłki za pobraniem kurierem Dpd \n\niPhone 17 Pro 256gb \nKolor pomarańczowy Orange \n\nNowy, włączony w celu sprawdzenia \n\nZakupiony w Niemczech, bez obciążeń kredytowych \n\nGwarancja Apple do 10/09/2027\n\nCena ostateczna",
+  "description": "iPhone 18 Pro 256 GB \n\nMam do zaoferowania fabrycznie nowego iPhone'a 18 Pro 256 GB w kompletnym zestawie. \n\nNa ekranie fabrycznie znajduje się ochronna naklejka.\n\nDostępne kolory:\n\n* Black (Czarny)\n\nKluczowe cechy oferty:\n\n* Model: iPhone…",
   "search": "iphone | pl",
   "attributes": {
     "state": "Nowe",
@@ -115,11 +115,10 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "coloriphone": "<hidden in this sample>",
     "guarantee": "Oferty z gwarancją",
     "phonecharger": "<hidden in this sample>",
-    "sim_options": "Dual SIM (SIM + eSIM)",
-    "phones_features": "<hidden in this sample>"
+    "sim_options": "eSIM"
   },
   "brand": null,
-  "model": "iPhone 17 Pro",
+  "model": "iPhone 18 Pro",
   "year": null,
   "mileageKm": null,
   "engineSizeCm3": null,
@@ -127,23 +126,23 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "transmission": null,
   "areaM2": null,
   "rooms": null,
-  "color": "Pomarańczowy",
-  "photoCount": 8,
+  "color": "Czarny",
+  "photoCount": 5,
   "exchange": false,
   "free": false,
   "previousPriceLabel": null,
-  "pushedUpAt": "2026-11-29T19:02:40+01:00",
+  "pushedUpAt": "2026-12-14T19:09:52+01:00",
   "offerType": "offer",
-  "cityId": 17871,
-  "districtId": 381,
-  "regionId": 2,
+  "cityId": 4765,
+  "districtId": 87,
+  "regionId": 6,
   "isBusiness": false,
-  "sellerUuid": "54e13866-777d-4661-853a-650118a63326",
+  "sellerUuid": "4b6bda7f-c1b1-4d73-96e4-1d91209cdf34",
   "sellerOtherAds": true,
-  "deliveryAvailable": false,
+  "deliveryAvailable": true,
   "externalUrl": null,
-  "descriptionHtml": "Uwaga <br />\nMożliwość wysyłki za pobraniem kurierem Dpd <br />\n<br />\niPhone 17 Pro 256gb <br />\nKolor pomarańczowy Orange <br />\n<br />\nNowy, włączony w celu sprawdzenia <br />\n<br />\nZakupiony w Niemczech, bez obciążeń kredytowych <br />…",
-  "scrapedAt": "2026-12-15T10:24:50+00:00"
+  "descriptionHtml": "iPhone 18 Pro 256 GB <br />\n<br />\nMam do zaoferowania fabrycznie nowego iPhone'a 18 Pro 256 GB w kompletnym zestawie. <br />\n<br />\nNa ekranie fabrycznie znajduje się ochronna naklejka.<br />\n<br />\nDostępne kolory:<br />\n<br />\n* Black (C…",
+  "scrapedAt": "2026-12-15T19:22:24+00:00"
 }
 ```
 
@@ -165,7 +164,7 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 | Listing returned, Free plan | $0.50 per 1,000 ($0.0005 each) |
 | Listing returned, Bronze / Silver / Gold | $0.45 / $0.40 / $0.35 per 1,000 |
 
-Not charged: empty searches, error rows (including removed single listings), wrong URLs, listings found twice, rows outside your filters. Filters and description included. No start fee.
+Not charged: error rows when the run also returns data (including removed single listings), listings found twice, rows outside your filters, and any run blocked on our side. A run that finds nothing at all because of the input (empty search, wrong URLs, nothing new) is charged as one listing ($0.0005) for its summary row. Filters and description included. No start fee.
 
 Example: 1,000 listings = $0.50.
 
