@@ -40,31 +40,31 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "id": 11214755278,
-  "title": "Nike Huarache",
-  "price": 7,
+  "id": 11222951440,
+  "title": "Nike schuhe",
+  "price": 9,
   "currency": "EUR",
-  "buyerProtectionFee": 1.05,
-  "totalPrice": 8.05,
+  "buyerProtectionFee": 1.15,
+  "totalPrice": 10.15,
   "brand": "Nike",
   "brandId": "53",
-  "size": "31",
-  "condition": "Good",
+  "size": "36.5",
+  "condition": "Very good",
   "favourites": 0,
-  "photo": "https://images1.vinted.net/t/04_011a2_NX8c787VESRkoghuyhDPC3r5/f800/1a6605a0.webp?s=1cc342f3f52f826e804323cec2875e0304445696",
+  "photo": "https://images1.vinted.net/t/03_0067e_kEEGxS2Vq77esQNsbr6yM7eC/f800/a848f564.webp?s=1041945aa7d41f9103c527aa1daa083898b2d53e",
   "photos": [
-    "https://images1.vinted.net/t/04_011a2_NX8c787VESRkoghuyhDPC3r5/f800/1a6605a0.webp?s=1cc342f3f52f826e804323cec2875e0304445696"
+    "https://images1.vinted.net/t/03_0067e_kEEGxS2Vq77esQNsbr6yM7eC/f800/a848f564.webp?s=1041945aa7d41f9103c527aa1daa083898b2d53e"
   ],
-  "sellerId": 294335560,
+  "sellerId": 3202043518,
   "sellerIsBusiness": false,
   "sellerProfileUrl": "<hidden in this sample>",
   "isPromoted": false,
   "isSold": false,
-  "url": "https://www.vinted.fr/items/11214755278-nike-huarache",
+  "url": "https://www.vinted.fr/items/11222951440-nike-schuhe",
   "country": "fr",
   "site": "www.vinted.fr",
   "search": "nike | fr",
-  "scrapedAt": "2026-12-14T16:12:10Z"
+  "scrapedAt": "2026-12-15T10:23:02Z"
 }
 ```
 

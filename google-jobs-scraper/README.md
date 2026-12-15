@@ -38,62 +38,94 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "jobId": "eMuRAa47p2zi03A8AAAAAA==",
-  "googleJobsUrl": "https://www.google.com/search?ibp=htl;jobs&q=Krankenpfleger+Jobs+in+Berlin&htidocid=eMuRAa47p2zi03A8AAAAAA%3D%3D&hl=de-DE",
+  "jobId": "eTGwPAYL7EpVF5gxAAAAAA==",
+  "googleJobsUrl": "https://www.google.com/search?ibp=htl;jobs&q=nurse+jobs+in+Chicago&htidocid=eTGwPAYL7EpVF5gxAAAAAA%3D%3D&hl=en-US",
   "position": 1,
-  "scrapedAt": "2026-12-14T20:27:09.725698+00:00",
-  "title": "Gesundheits- & Krankenpfleger (m/w/d) in Berlin – Direktvermittlung",
+  "scrapedAt": "2026-12-15T10:26:59.347847+00:00",
+  "title": "Registered Nurse - Plastic Surgery, BSN OR RN LICENSE REQUIRED",
   "employmentType": "Full-time",
   "employmentTypes": [
-    "Full-time",
-    "Part-time"
+    "Full-time"
   ],
   "scheduleType": "Full-time",
-  "company": "biac Personalservice GmbH NL Medizin/ Soziales",
-  "companyLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSAEUIspYj2g2TrqINNnOhsrRiiVIBoWbfkvLZA&s=0",
-  "location": "Berlin",
-  "city": "Berlin",
-  "country": "DE",
-  "latitude": 52.524,
-  "longitude": 13.411,
+  "isRemote": false,
+  "workArrangement": "on-site",
+  "company": "TLKM Plastic Surgery, LLC",
+  "location": "Chicago, IL",
+  "city": "Chicago",
+  "state": "IL",
+  "country": "US",
+  "latitude": 41.85,
+  "longitude": -87.65,
   "coordinatesPrecision": "city",
-  "postedAgo": "vor 5 Tagen",
-  "postedAt": "2026-12-09T20:27:09.725698+00:00",
+  "postedAgo": "13 hours ago",
+  "postedAt": "2026-12-14T21:26:59.347847+00:00",
   "postedAtEstimated": true,
-  "postedDaysAgo": 5,
-  "postedHoursAgo": 120,
-  "salaryDisclosed": false,
-  "descriptionIsPreview": true,
-  "description": "Gesundheits- & Krankenpfleger (m/w/d) in Berlin – Direktvermittlung\n\nStandort: Berlin\nAnstellungsart(en): Teilzeit, Vollzeit\n\nbiac Medizin & Soziales – miteinander. nebeneinander. füreinander.\n\nWieder einspringen statt abschalten?\nBereit fü…",
+  "postedDaysAgo": 0,
+  "postedHoursAgo": 13,
+  "salaryText": "$1,440–$2,227 a week",
+  "salaryMin": 1440,
+  "salaryMax": 2227,
+  "salaryCurrency": "USD",
+  "salaryPeriod": "week",
+  "salaryYearlyMin": 74880,
+  "salaryYearlyMax": 115804,
+  "salaryDisclosed": true,
+  "salarySource": "google",
+  "descriptionIsPreview": false,
+  "description": "A renowned plastic surgery practice in the heart of Michigan Ave. in downtown Chicago is looking for an experienced nurse to work in a beautiful office setting. Any experience with plastic surgery or related surgical sub-specialties is pref…",
+  "highlights": {
+    "qualifications": [
+      "A commitment to patient care, willingness to work well as a team, and an energetic and positive attitude is a must",
+      "Great communication skills with a warm and friendly demeanor that inspires trust",
+      "Excellent interpersonal skills both verbal and written"
+    ],
+    "benefits": [
+      "We offer a competitive salary commensurate with experience",
+      "Medical and Dental Insurance",
+      "401K"
+    ],
+    "responsibilities": [
+      "Daily tasks would include patient care, in-office procedure preparation and assistance, pre-operative visits and post-operative checks, management of office medical supplies, 2D and 3D photography, and developing a warm rapport with patient…",
+      "Provide essential patient pre- and post-operative education",
+      "Handle phone follow-ups and answering complicated or unique patient questions or problems"
+    ]
+  },
+  "benefitTags": [
+    "Dental insurance",
+    "Health insurance",
+    "Paid time off"
+  ],
   "extensions": [
-    "vor 5 Tagen",
-    "Vollzeit und Teilzeit"
+    "13 hours ago",
+    "1,440–2,227 a week",
+    "Full-time"
   ],
   "applyOptions": [
     {
-      "publisher": "Bundesagentur Für Arbeit",
-      "url": "https://www.arbeitsagentur.de/jobsuche/jobdetail/17803-GHV3331O3AR0POXZ-S?utm_medium=organic",
+      "publisher": "Indeed",
+      "url": "https://www.indeed.com/viewjob?jk=c8a745f1a55a9cf6&utm_medium=organic",
       "isDirect": true
     },
     {
       "publisher": "Jooble",
-      "url": "https://de.jooble.org/jdp/515964174301289404/Gesundheits+-%26-Krankenpfleger-Operationsdienst-(m%2Fw%2Fd)-in-Berlin-Berlin?utm_medium=organic",
-      "isDirect": true
+      "url": "https://jooble.org/rjdp/2363160480790296799?utm_medium=organic",
+      "isDirect": false
     },
     {
-      "publisher": "Adzuna.de",
-      "url": "https://www.adzuna.de/details/5802926284?utm_medium=organic",
+      "publisher": "SimplyHired",
+      "url": "https://www.simplyhired.com/job/PmWuX_-isqFCHQ32f9FI9-niWK0AkyhV4GdsgJSH7GQZT_5wgO4PEg?utm_medium=organic",
       "isDirect": false
     }
   ],
-  "applyUrl": "https://www.arbeitsagentur.de/jobsuche/jobdetail/17803-GHV3331O3AR0POXZ-S?utm_medium=organic",
-  "applyLinkCount": 8,
-  "via": "Bundesagentur Für Arbeit",
-  "searchQuery": "Krankenpfleger",
-  "searchLocation": "Berlin",
-  "language": "de",
+  "applyUrl": "https://www.indeed.com/viewjob?jk=c8a745f1a55a9cf6&utm_medium=organic",
+  "applyLinkCount": 5,
+  "via": "Indeed",
+  "searchQuery": "nurse",
+  "searchLocation": "Chicago",
+  "language": "en",
   "googleDomain": "google.com",
-  "matchedQuery": "Krankenpfleger",
+  "matchedQuery": "nurse",
   "keywordMatchScore": 100
 }
 ```

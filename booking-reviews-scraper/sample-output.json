@@ -27,62 +27,36 @@
     "stayStatus": "stayed",
     "photoCount": 0,
     "hotelScore": 9.39,
-    "hotelReviewCount": 1378,
+    "hotelReviewCount": 1376,
     "hotelScoreStaff": 9.68,
     "hotelScoreFacilities": 9.55,
     "hotelScoreCleanliness": 9.74,
     "hotelScoreComfort": 9.79,
     "hotelScoreValue": 8.48,
     "hotelScoreLocation": 9.72,
-    "hotelScoreWifi": 9.08,
-    "ai": {
-      "sentiment": "positive",
-      "topics": [
-        {
-          "topic": "room",
-          "polarity": "positive"
-        },
-        {
-          "topic": "staff",
-          "polarity": "positive"
-        },
-        {
-          "topic": "location",
-          "polarity": "negative"
-        }
-      ],
-      "complaintsEn": [
-        "Location is in a busy place"
-      ],
-      "praiseEn": [
-        "Beautiful interior",
-        "Lovely staff"
-      ],
-      "summaryEn": "The guest enjoyed the beautiful interior and lovely staff, but found the location busy.",
-      "languageDetected": "en"
-    }
+    "hotelScoreWifi": 9.08
   },
   {
-    "reviewId": "eadc269d3f062cc0",
+    "reviewId": "537635d99b200d0c",
     "hotelId": 280149,
     "hotelName": "The Savoy",
     "hotelUrl": "https://www.booking.com/hotel/gb/the-savoy.html",
-    "score": 10,
-    "title": null,
-    "positiveText": null,
-    "negativeText": null,
+    "score": 7,
+    "title": "Ok but not perfect",
+    "positiveText": "Had a upgrade to find we were looking at scaffolding not happy , had to change room",
+    "negativeText": "View disappointing for the price",
     "language": "en",
     "reviewerName": "<hidden in this sample>",
     "reviewerCountry": "<hidden in this sample>",
     "reviewerCountryCode": "<hidden in this sample>",
     "travelerType": "Couple",
-    "roomType": "One-Bedroom River View Suite",
+    "roomType": "Deluxe Room with 2 Twin Beds",
     "nights": 1,
-    "checkinDate": "2026-12-09",
-    "checkoutDate": "2026-12-10",
-    "reviewDate": "2026-12-14T10:36:48Z",
+    "checkinDate": "2026-12-12",
+    "checkoutDate": "2026-12-13",
+    "reviewDate": "2026-12-14T13:35:39Z",
     "hotelResponse": null,
-    "helpfulVotes": null,
+    "helpfulVotes": 0,
     "photoUrls": [],
     "resolvedFrom": null,
     "travelerTypeCode": "COUPLES",
@@ -90,7 +64,7 @@
     "stayStatus": "stayed",
     "photoCount": 0,
     "hotelScore": 9.39,
-    "hotelReviewCount": 1378,
+    "hotelReviewCount": 1376,
     "hotelScoreStaff": 9.68,
     "hotelScoreFacilities": 9.55,
     "hotelScoreCleanliness": 9.74,

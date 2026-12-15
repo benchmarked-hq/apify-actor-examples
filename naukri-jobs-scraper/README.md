@@ -69,7 +69,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "descriptionSnippet": "Qualification: Bachelors degree in Computer Science,Engineering,or a related field. . Key Skills \nExperience with logging and monitoring tools\n Python. OOP. Flask. Django. REST API Development. Backend Development. TDD. CI / CD. Unit Testin…",
   "postedAt": "2026-12-14T13:56:10.000Z",
   "postedTimestamp": 1797256570000,
-  "postedLabel": "Just Now",
+  "postedLabel": "1 Day Ago",
   "jobUrl": "https://www.naukri.com/job-listings-python-developer-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-141226504584",
   "applyType": "company_site",
   "applyUrl": "https://knowledgesprint.com/careers",
@@ -86,7 +86,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "source": "crawled",
   "searchKeyword": "python developer",
   "searchLocation": null,
-  "scrapedAt": "2026-12-14T16:03:26.665Z"
+  "scrapedAt": "2026-12-15T10:14:09.249Z"
 }
 ```
 

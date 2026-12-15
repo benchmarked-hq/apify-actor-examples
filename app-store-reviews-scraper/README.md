@@ -50,9 +50,9 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "developer": "Meta Platforms, Inc.",
   "developerId": 284882218,
   "rating": 4.53,
-  "ratingsCount": 29725756,
+  "ratingsCount": 29751685,
   "ratingCurrentVersion": 4.53,
-  "ratingsCountCurrentVersion": 29725756,
+  "ratingsCountCurrentVersion": 29751685,
   "price": 0,
   "currency": "USD",
   "formattedPrice": "Free",
@@ -95,11 +95,11 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   ],
   "supportedDevicesCount": 132,
   "ratingHistogram": {
-    "1": 2022924,
-    "2": 450430,
-    "3": 1065582,
-    "4": 2429490,
-    "5": 23767025
+    "1": 2023660,
+    "2": 450651,
+    "3": 1066054,
+    "4": 2430769,
+    "5": 23780551
   },
   "hasInAppPurchases": true,
   "subtitle": "Connection starts here",

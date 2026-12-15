@@ -40,151 +40,145 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "name": "Dandy Hotel",
-  "entityId": "ChoIxc3y6rGihNW1ARoNL2cvMTFxODkyNm1fNhAB",
-  "googleHotelId": "14067807598588621237",
-  "featureId": "0x47e66ff0a256395f:0xb5aa11131d5ca6c5",
-  "latitude": 48.86232580000001,
-  "longitude": 2.3495973,
+  "name": "Hôtel d'Orsay",
+  "entityId": "ChgI2ajtweSK7ZPpARoLL2cvMXR2M21fZnAQAQ",
+  "googleHotelId": "10647658413095380113",
+  "featureId": "0x47e66e2b387f7fbb:0xe927b456483b5459",
+  "latitude": 48.860389,
+  "longitude": 2.323112,
   "hotelClass": 4,
   "hotelClassText": "4-star tourist hotel",
-  "rating": 4.5,
-  "reviewsCount": 471,
+  "rating": 4.8,
+  "reviewsCount": 889,
   "ratingDistribution": {
-    "1": 21,
-    "2": 13,
-    "3": 20,
-    "4": 81,
-    "5": 336
+    "1": 17,
+    "2": 5,
+    "3": 14,
+    "4": 100,
+    "5": 753
   },
-  "checkInTime": "3:00 PM",
+  "checkInTime": "2:00 PM",
   "checkOutTime": "12:00 PM",
-  "description": null,
-  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLfG-cnMW4yjSTGxjL0wsp4X8Scx5n3EThXFroI5HqsZ7yZUgykFM84fxB9Z9Xu-017hz3gcSWEQVHL0tOGIfyOcw2mZSSxT7DtvEqcs0YWOEaytcP1ZuG8q1vmGc6zyjX9hJYUK0nGYhcpB=s150-w92-h150-n-k-no",
+  "description": "Sophisticated hotel in 2 buildings from the 18th-century, offering polished rooms with free Wi-Fi.",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRABdBlh6cPXjZNou8_IMPLrwa_2Sc76bCzU_CzSnvfHnZuqKO66encarJrNGc9SWqK250cPKUmf4SCQDR6lp96Fs99qlbPi71HaGrzCbyeM_jsGOgrF5P_Vf-_e_c1BFqi0E3d3npvnxtTt4l96geTFfgETjVoExbm64vY_HNN_h4GU1hWPzOKbGPENpIj…",
   "countryCode": "FR",
-  "address": "86 Rue St Denis, 75001 Paris, France",
+  "address": "93 Rue de Lille, 75007 Paris, France",
   "phone": "<hidden in this sample>",
-  "website": "https://www.dandyhotelparis.com/?utm_source=GMB&utm_medium=GMB&utm_content=GMB&utm_campaign=HotelDirectories",
+  "website": "https://www.esprit-de-france.com/fr/hotels/hotel-d-orsay?utm_source=google&utm_medium=gmb&utm_campaign=fiche",
   "isVacationRental": false,
   "images": [
-    "https://lh3.googleusercontent.com/grass-cs/AABkmLfG-cnMW4yjSTGxjL0wsp4X8Scx5n3EThXFroI5HqsZ7yZUgykFM84fxB9Z9Xu-017hz3gcSWEQVHL0tOGIfyOcw2mZSSxT7DtvEqcs0YWOEaytcP1ZuG8q1vmGc6zyjX9hJYUK0nGYhcpB=s287-w287-h192-n-k-no-v1",
-    "https://lh3.googleusercontent.com/grass-cs/AABkmLcEEJlBjf0jID5ekbFOr6zSb3GKw1GqD0fItWvq7n946dVqPyNrFpbaZSv9zCLQrJTTjU6iE9d09ejY9ffS9hKluM6dWEdZeMlEOeXpYcUjRjGO2GIQ6JbxX1YVIjyCHDFpQIU=s287-w287-h192-n-k-no-v1",
-    "https://lh3.googleusercontent.com/grass-cs/AABkmLdoHKE0czxiJyL0rQAANx_WWs0yW_3cVDss73H6SX7ZeDYttMpe05TKcpaeyMASiScwLY_WgmdSrqe-0keozSupt3MO9IS4OHW2GFYeApMLEe5p2sqb-BWyGnyRes0TV8AOfg7p=s287-w287-h192-n-k-no-v1"
+    "https://lh3.googleusercontent.com/grass-proxy/AJKnRABdBlh6cPXjZNou8_IMPLrwa_2Sc76bCzU_CzSnvfHnZuqKO66encarJrNGc9SWqK250cPKUmf4SCQDR6lp96Fs99qlbPi71HaGrzCbyeM_jsGOgrF5P_Vf-_e_c1BFqi0E3d3npvnxtTt4l96geTFfgETjVoExbm64vY_HNN_h4GU1hWPzOKbGPENpIj…",
+    "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgu6Ko50bBDDRld2hYDQ7qQwnc5rXKZTpFN3ZsBkTzOrpQjU70ynnTHpL1ZzY8H7Fdx9AQTdlUJMQa0f-dUWMVdBspNOlL9k7xTdxwnPOM4GXEmtjwQWObhLs2HUV75McJRq6FLU3oJJiAx=s287-w287-h192-n-k-no-v1",
+    "https://lh3.googleusercontent.com/grass-proxy/AJKnRADCxzW-03bVV4orce8WcKqaR-3NHSiqZh3ONUa3H0Nb5WKqri8pS-9hHyn4EfYhcmPyJqNFrjfIEzu_bNqE3OX38F4NcJJZhz6ZRjae4wRdOcrtDJj3lT67g2KXLJ5PGukrgRkwK0-GiaNFvxIvJf-XiG4phAgJCgmDStXX-jfSawpJvsvj-lSeDtIfxC…"
   ],
   "deal": null,
   "dealPercentBelowUsual": null,
   "isGreatDeal": null,
-  "lowestPriceWithTaxesText": "$192",
-  "lowestTotalPriceWithTaxes": 383.25,
-  "taxesAndFees": 70.02,
+  "lowestPriceWithTaxesText": "$235",
+  "lowestTotalPriceWithTaxes": 470.81,
+  "taxesAndFees": 74.28,
   "reviewAspects": [
     {
-      "aspect": "Wellness",
-      "mentions": 7,
-      "positive": 5,
-      "negative": 1
-    },
-    {
-      "aspect": "Spa",
-      "mentions": 6,
-      "positive": 4,
-      "negative": 1
+      "aspect": "Service",
+      "mentions": 185,
+      "positive": 177,
+      "negative": 5
     },
     {
       "aspect": "Location",
-      "mentions": 78,
-      "positive": 74,
-      "negative": 2
+      "mentions": 159,
+      "positive": 149,
+      "negative": 4
+    },
+    {
+      "aspect": "Property",
+      "mentions": 175,
+      "positive": 164,
+      "negative": 8
     }
   ],
   "nearbyPlaces": [
     {
+      "name": "Musée d'Orsay",
+      "time": "2 min"
+    },
+    {
       "name": "Louvre Museum",
-      "time": "12 min"
+      "time": "8 min"
     },
     {
-      "name": "Notre-Dame Cathedral of Paris",
+      "name": "Eiffel Tower",
       "time": "9 min"
-    },
-    {
-      "name": "The Centre Pompidou",
-      "time": "5 min"
     }
   ],
-  "lowestPricePerNight": 158.19,
-  "lowestPriceText": "$158",
+  "lowestPricePerNight": 198.27,
+  "lowestPriceText": "$198",
   "currency": "USD",
-  "placeId": "ChIJXzlWovBv5kcRxaZcHRMRqrU",
+  "placeId": "ChIJu39_OCtu5kcRWVQ7SFa0J-k",
   "prices": [
     {
-      "provider": "Vio.com",
-      "pricePerNight": 158.19,
-      "totalPrice": 316.38,
-      "pricePerNightText": "$158",
-      "totalPriceText": "$316",
-      "pricePerNightWithTaxes": 191.62,
-      "totalPriceWithTaxes": 383.25,
+      "provider": "goseek.com",
+      "pricePerNight": 198.27,
+      "totalPrice": 396.53,
+      "pricePerNightText": "$198",
+      "totalPriceText": "$397",
+      "pricePerNightWithTaxes": 235.41,
+      "totalPriceWithTaxes": 470.81,
       "isOfficialSite": false,
-      "url": "https://deals.vio.com/?sig=73aca13c7f952d2641c156f3e69125e1eb497c325f122828ee5aa8797168b9a12d32303331333438363233&turl=https%3A%2F%2Fwww.vio.com%2FHotel%2FSearch%3FcheckIn%3D2027-01-04%26checkOut%3D2027-01-06%26currency%3DUSD%26forceCurrenc…"
+      "url": "https://deals.goseek.com/?sig=34c47a49c3e8320dca5a5dda0da2a460c1bc23afde972e2894a4ff0b6052fb53383131303836353931&turl=https%3A%2F%2Fwww.goseek.com%2FHotel%2FSearch%3FcheckIn%3D2027-01-05%26checkOut%3D2027-01-07%26currency%3DUSD%26forceCurre…"
     },
     {
-      "provider": "goseek.com",
-      "pricePerNight": 158.19,
-      "totalPrice": 316.38,
-      "pricePerNightText": "$158",
-      "totalPriceText": "$316",
-      "pricePerNightWithTaxes": 191.62,
-      "totalPriceWithTaxes": 383.25,
+      "provider": "Vio.com",
+      "pricePerNight": 208.12,
+      "totalPrice": 416.23,
+      "pricePerNightText": "$208",
+      "totalPriceText": "$416",
+      "pricePerNightWithTaxes": 246.2,
+      "totalPriceWithTaxes": 492.39,
       "isOfficialSite": false,
-      "url": "https://deals.goseek.com/?sig=34c47a49c3e8320dca5a5dda0da2a460c1bc23afde972e2894a4ff0b6052fb53383131303836353931&turl=https%3A%2F%2Fwww.goseek.com%2FHotel%2FSearch%3FcheckIn%3D2027-01-04%26checkOut%3D2027-01-06%26currency%3DUSD%26forceCurre…"
+      "url": "https://deals.vio.com/?sig=73aca13c7f952d2641c156f3e69125e1eb497c325f122828ee5aa8797168b9a12d32303331333438363233&turl=https%3A%2F%2Fwww.vio.com%2FHotel%2FSearch%3FcheckIn%3D2027-01-05%26checkOut%3D2027-01-07%26currency%3DUSD%26forceCurrenc…"
     },
     {
       "provider": "Etrip.net",
-      "pricePerNight": 158.19,
-      "totalPrice": 316.38,
-      "pricePerNightText": "$158",
-      "totalPriceText": "$316",
-      "pricePerNightWithTaxes": 191.62,
-      "totalPriceWithTaxes": 383.25,
+      "pricePerNight": 208.12,
+      "totalPrice": 416.23,
+      "pricePerNightText": "$208",
+      "totalPriceText": "$416",
+      "pricePerNightWithTaxes": 246.2,
+      "totalPriceWithTaxes": 492.39,
       "isOfficialSite": false,
-      "url": "https://deals.etrip.net/?sig=e9cc68956712e1e5d60f579a67e54afadd83f5d631dc9782cc50d47864de2f2c2d32303330363031313335&turl=https%3A%2F%2Fsearch.etrip.net%2FHotel%2FSearch%3FcheckIn%3D2027-01-04%26checkOut%3D2027-01-06%26currency%3DUSD%26force…"
+      "url": "https://deals.etrip.net/?sig=e9cc68956712e1e5d60f579a67e54afadd83f5d631dc9782cc50d47864de2f2c2d32303330363031313335&turl=https%3A%2F%2Fsearch.etrip.net%2FHotel%2FSearch%3FcheckIn%3D2027-01-05%26checkOut%3D2027-01-07%26currency%3DUSD%26force…"
     }
   ],
-  "providersCount": 19,
-  "cheapestProvider": "Vio.com",
-  "cheapestPrice": 158.19,
-  "cheapestTotalPrice": 316.38,
+  "providersCount": 17,
+  "cheapestProvider": "goseek.com",
+  "cheapestPrice": 198.27,
+  "cheapestTotalPrice": 396.53,
   "amenities": [
-    "Complimentary breakfast for one person"
+    "If you'd prefer to slowly wake up in the privacy of your room, opt for our continental breakfast room service."
   ],
-  "about": null,
+  "about": "Comprised of 2 stately 18th-century buildings, this refined, upscale hotel is 2 minutes' walk from Musée d'Orsay, 3 minutes' walk from the Assemblée National metro stop and 1.1 km from the Musée du Louvre. Sophisticated rooms feature satell…",
   "otherRatings": [
     {
-      "source": "Priceline",
-      "rating": 9.55,
-      "maxRating": 10,
-      "reviewsCount": 11
+      "source": "Tripadvisor",
+      "rating": 4.7,
+      "maxRating": 5,
+      "reviewsCount": 1626
     },
     {
       "source": "Tripadvisor",
-      "rating": 4.2,
+      "rating": 5,
       "maxRating": 5,
-      "reviewsCount": 60
-    },
-    {
-      "source": "Trip.com",
-      "rating": 4.4,
-      "maxRating": 5,
-      "reviewsCount": 108
+      "reviewsCount": 1
     }
   ],
-  "checkIn": "2027-01-04",
-  "checkOut": "2027-01-06",
+  "checkIn": "2027-01-05",
+  "checkOut": "2027-01-07",
   "nights": 2,
   "adults": 2,
   "searchLocation": "Paris",
-  "googleUrl": "https://www.google.com/travel/hotels/entity/ChoIxc3y6rGihNW1ARoNL2cvMTFxODkyNm1fNhAB/prices?hl=en-US&gl=us&ts=CAESCgoCCAMKAggDEAAaIAoCGgASGhIUCgcI6w8QARgEEgcI6w8QARgGGAIyAhAAKgkKBToDVVNEGgA",
-  "scrapedAt": "2026-12-14T16:02:35Z"
+  "googleUrl": "https://www.google.com/travel/hotels/entity/ChgI2ajtweSK7ZPpARoLL2cvMXR2M21fZnAQAQ/prices?hl=en-US&gl=us&ts=CAESCgoCCAMKAggDEAAaIAoCGgASGhIUCgcI6w8QARgFEgcI6w8QARgHGAIyAhAAKgkKBToDVVNEGgA",
+  "scrapedAt": "2026-12-15T10:03:19Z"
 }
 ```
 

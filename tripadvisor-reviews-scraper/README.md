@@ -48,9 +48,9 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "rating": 3.5,
   "reviewCount": 15101,
   "reviewsInLanguage": 12861,
-  "ranking": "#418 of 529 hotels in New York City",
+  "ranking": "#418 of 530 hotels in New York City",
   "rankingPosition": 418,
-  "rankingTotal": 529,
+  "rankingTotal": 530,
   "address": "109 East 42nd Street Grand Central Terminal, New York City, NY 10017-8500",
   "city": "New York City",
   "country": "US",
@@ -93,7 +93,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "Fitness Center with Gym / Workout Room"
   ],
   "hotelClass": 3,
-  "priceMin": 223,
+  "priceMin": 221,
   "priceMax": 770,
   "priceCurrency": "$",
   "neighborhoods": [

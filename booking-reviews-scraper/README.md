@@ -67,40 +67,14 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "stayStatus": "stayed",
   "photoCount": 0,
   "hotelScore": 9.39,
-  "hotelReviewCount": 1378,
+  "hotelReviewCount": 1376,
   "hotelScoreStaff": 9.68,
   "hotelScoreFacilities": 9.55,
   "hotelScoreCleanliness": 9.74,
   "hotelScoreComfort": 9.79,
   "hotelScoreValue": 8.48,
   "hotelScoreLocation": 9.72,
-  "hotelScoreWifi": 9.08,
-  "ai": {
-    "sentiment": "positive",
-    "topics": [
-      {
-        "topic": "room",
-        "polarity": "positive"
-      },
-      {
-        "topic": "staff",
-        "polarity": "positive"
-      },
-      {
-        "topic": "location",
-        "polarity": "negative"
-      }
-    ],
-    "complaintsEn": [
-      "Location is in a busy place"
-    ],
-    "praiseEn": [
-      "Beautiful interior",
-      "Lovely staff"
-    ],
-    "summaryEn": "The guest enjoyed the beautiful interior and lovely staff, but found the location busy.",
-    "languageDetected": "en"
-  }
+  "hotelScoreWifi": 9.08
 }
 ```
 

@@ -45,7 +45,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "url": "https://t.me/telegram",
   "title": "Telegram News",
   "description": "The official Telegram on Telegram. Much recursion. Very Telegram. Wow.",
-  "subscribers": 8956566,
+  "subscribers": 8952354,
   "photos": 16,
   "videos": 228,
   "files": null,
@@ -58,7 +58,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "latestPostId": 460,
   "latestPostDate": "2026-08-26T19:12:34+00:00",
   "input": "telegram",
-  "scrapedAt": "2026-12-14T16:06:11+00:00"
+  "scrapedAt": "2026-12-15T10:17:45+00:00"
 }
 ```
 

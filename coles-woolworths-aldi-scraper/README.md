@@ -94,7 +94,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "position": 1,
   "search": "milk",
   "currency": "AUD",
-  "scrapedAt": "2026-12-14T16:10:50Z"
+  "scrapedAt": "2026-12-15T10:21:35Z"
 }
 ```
 

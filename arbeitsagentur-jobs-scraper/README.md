@@ -90,7 +90,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "search": "was=Pflegefachkraft | wo=Berlin | umkreis=25",
   "searchKeywords": "Pflegefachkraft",
   "searchLocation": "Berlin",
-  "scrapedAt": "2026-12-14T16:12:57Z",
+  "scrapedAt": "2026-12-15T10:23:53Z",
   "detailsMissing": false,
   "emails": [],
   "phones": [],

@@ -40,44 +40,44 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "id": "32541843",
-  "name": "Madalena 133 C - 1 Bedroom Apartment",
+  "id": "3493819",
+  "name": "Luxury Apartment with Amazing River View - Alfama",
   "title": "Apartment in Lisbon",
   "roomType": "Apartment",
   "area": "Lisbon",
-  "rating": 4.88,
-  "reviewsCount": 319,
+  "rating": 4.85,
+  "reviewsCount": 603,
   "isNew": false,
-  "priceShown": "$225",
+  "priceShown": "$215",
   "priceQualifier": "for 2 nights",
-  "pricePerNight": 112.5,
-  "totalPrice": 225,
-  "nightlyRate": 112.16,
-  "originalPrice": null,
-  "discount": null,
-  "discountPct": null,
+  "pricePerNight": 107.5,
+  "totalPrice": 215,
+  "nightlyRate": 107.43,
+  "originalPrice": 387,
+  "discount": 172,
+  "discountPct": 44.4,
   "priceBreakdown": [
     {
-      "label": "2 nights x $112.16",
-      "amount": 224.31
+      "label": "2 nights x $107.43",
+      "amount": 214.86
     }
   ],
-  "priceNote": null,
+  "priceNote": "Courtesy recently lowered the price for these dates (from the average rate for the past 60 nights).",
   "currency": "USD",
-  "checkIn": "2027-01-04",
-  "checkOut": "2027-01-06",
+  "checkIn": "2027-01-05",
+  "checkOut": "2027-01-07",
   "nights": 2,
   "adults": 2,
   "bedrooms": 1,
   "beds": 1,
-  "bathrooms": 1,
-  "roomsText": "1 bedroom · 1 double bed · 1 bath",
-  "latitude": 38.7102,
-  "longitude": -9.1354,
+  "bathrooms": 1.5,
+  "roomsText": "1 bedroom · 1 double bed · 1.5 baths",
+  "latitude": 38.7122,
+  "longitude": -9.1333,
   "isSuperhost": false,
   "isGuestFavorite": true,
-  "freeCancellation": true,
-  "payNothingUpfront": true,
+  "freeCancellation": false,
+  "payNothingUpfront": false,
   "badges": [
     "Guest favorite"
   ],
@@ -85,18 +85,18 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "GUEST_FAVORITE"
   ],
   "nameLanguage": "en",
-  "thumbnail": "https://a0.muscache.com/im/pictures/0fe99ae3-be1a-4bb8-8b6b-3fc8c27fb7e5.jpg",
+  "thumbnail": "https://a0.muscache.com/im/pictures/84751156/9ac16a7d_original.jpg",
   "photos": [
-    "https://a0.muscache.com/im/pictures/0fe99ae3-be1a-4bb8-8b6b-3fc8c27fb7e5.jpg",
-    "https://a0.muscache.com/im/pictures/93689d1b-8229-496b-8d86-e81628ae7658.jpg",
-    "https://a0.muscache.com/im/pictures/edb249f7-fc5e-4fef-8827-2d0d74823afb.jpg"
+    "https://a0.muscache.com/im/pictures/84751156/9ac16a7d_original.jpg",
+    "https://a0.muscache.com/im/pictures/ed13d397-eb25-497a-ba20-a491f548bacd.jpg",
+    "https://a0.muscache.com/im/pictures/d46153d3-ce5b-44e9-a3ee-1d918a37d494.jpg"
   ],
-  "url": "https://www.airbnb.com/rooms/32541843?check_in=2027-01-04&check_out=2027-01-06&adults=2",
+  "url": "https://www.airbnb.com/rooms/3493819?check_in=2027-01-05&check_out=2027-01-07&adults=2",
   "searchQuery": "Lisbon",
-  "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2027-01-04&checkout=2027-01-06&adults=2&currency=USD&locale=en&query=Lisbon",
+  "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2027-01-05&checkout=2027-01-07&adults=2&currency=USD&locale=en&query=Lisbon",
   "matchedLocation": "Lisbon, Portugal",
   "position": 1,
-  "scrapedAt": "2026-12-14T16:07:45+00:00"
+  "scrapedAt": "2026-12-15T10:19:26+00:00"
 }
 ```
 

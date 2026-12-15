@@ -8,7 +8,7 @@
     "currency": "USD",
     "offersCount": null,
     "rating": 4.4,
-    "ratingsCount": 282698,
+    "ratingsCount": 282718,
     "image": "https://images-na.ssl-images-amazon.com/images/I/31YHGbJsldL.png",
     "url": "https://www.amazon.com/dp/B08JHCVHTY",
     "listType": "bestsellers",
@@ -22,20 +22,20 @@
     "categoryUrl": "https://www.amazon.com/gp/bestsellers/electronics",
     "marketplace": "amazon.com",
     "input": "Electronics",
-    "scrapedAt": "2026-12-14T16:08:21+00:00"
+    "scrapedAt": "2026-12-15T10:20:05+00:00"
   },
   {
     "rank": 2,
-    "asin": "B0HJB76H2V",
-    "title": "Apple AirPods 5 with Active Noise Cancellation and Wireless Charging Case | Wireless Earbuds, Wireless Charging Case, Personalized Spatial Audio, Live Translation, H2 Chip",
-    "price": 178,
-    "priceText": "$178.00",
+    "asin": "B0FQFB8FMG",
+    "title": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation | Live Translation, Heart Rate Sensing, Hearing Aid Feature, Bluetooth Headphones, Spatial Audio, USB-C Charging",
+    "price": 149,
+    "priceText": "$149.00",
     "currency": "USD",
-    "offersCount": 1,
+    "offersCount": null,
     "rating": 4.5,
-    "ratingsCount": 977,
-    "image": "https://images-na.ssl-images-amazon.com/images/I/61UysjAXuXL.jpg",
-    "url": "https://www.amazon.com/dp/B0HJB76H2V",
+    "ratingsCount": 19764,
+    "image": "https://images-na.ssl-images-amazon.com/images/I/61solmQSSlL.jpg",
+    "url": "https://www.amazon.com/dp/B0FQFB8FMG",
     "listType": "bestsellers",
     "listTypeName": "Best Sellers",
     "categoryName": "Electronics",
@@ -47,6 +47,6 @@
     "categoryUrl": "https://www.amazon.com/gp/bestsellers/electronics",
     "marketplace": "amazon.com",
     "input": "Electronics",
-    "scrapedAt": "2026-12-14T16:08:21+00:00"
+    "scrapedAt": "2026-12-15T10:20:05+00:00"
   }
 ]

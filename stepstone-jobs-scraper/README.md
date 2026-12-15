@@ -54,8 +54,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "Bremen"
   ],
   "postalCode": null,
-  "postedAt": "2026-12-09T06:13:18+01:00",
-  "postedAgo": "5 days ago",
+  "postedAt": "2026-12-09T06:21:36+01:00",
+  "postedAgo": "6 days ago",
   "validUntil": null,
   "salaryText": null,
   "salaryMin": null,
@@ -89,7 +89,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "searchKeyword": "python",
   "searchLocation": "Berlin",
   "searchUrl": "https://www.stepstone.de/jobs/python/in-berlin?radius=30",
-  "scrapedAt": "2026-12-14T16:06:27.023Z"
+  "scrapedAt": "2026-12-15T10:18:02.555Z"
 }
 ```
 

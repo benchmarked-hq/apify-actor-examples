@@ -46,14 +46,14 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "pageName": "Nike",
   "pageProfileUrl": "<hidden in this sample>",
   "pageProfilePictureUrl": "<hidden in this sample>",
-  "pageLikeCount": 39485829,
+  "pageLikeCount": 39484146,
   "pageCategories": [
     "Sportswear"
   ],
   "isActive": true,
   "startDate": "2026-11-18",
-  "endDate": "2026-12-14",
-  "daysRunning": 27,
+  "endDate": "2026-12-15",
+  "daysRunning": 28,
   "publisherPlatforms": [
     "facebook",
     "instagram"
@@ -67,9 +67,9 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "ctaText": "Shop now",
   "ctaType": "SHOP_NOW",
   "imageUrls": [
-    "https://scontent.famm2-3.fna.fbcdn.net/v/t39.35426-6/914558048_1569130598568838_1337012382391495723_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FWS_2bgQyssQ7kNvwEcvz1P&_nc_oc=AdoF_O7iXnPfxJG25snkpZCaFcHDN3Jyyh…",
-    "https://scontent.fadj1-1.fna.fbcdn.net/v/t39.35426-6/911398178_1679322707146705_1917290115815937462_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=1-89c9_kAa8Q7kNvwGy6AiL&_nc_oc=Adrd69gWEVP5vkDyhNa8QTjOdwTDfiKZKo…",
-    "https://scontent.famm9-1.fna.fbcdn.net/v/t39.35426-6/911726912_1714034610281044_3481714651830247791_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dmIP1lcgg6UQ7kNvwHUHAb2&_nc_oc=AdrOfsE59JVw6WuDZWiU3ZBj1kbpZjmGSC…"
+    "https://scontent-yyz1-1.xx.fbcdn.net/v/t39.35426-6/914558048_1569130598568838_1337012382391495723_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FWS_2bgQyssQ7kNvwF75FBI&_nc_oc=AdpGrJihJSp27hMMWiTVxFtgKxLGj9mOkM8E…",
+    "https://scontent-yyz1-1.xx.fbcdn.net/v/t39.35426-6/911398178_1679322707146705_1917290115815937462_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6dcGp2Yx8hEQ7kNvwFiHAGc&_nc_oc=Adp17wCVZ_eFlVMxnaiEINUCstzdeLT_6iGp…",
+    "https://scontent-yyz1-1.xx.fbcdn.net/v/t39.35426-6/911726912_1714034610281044_3481714651830247791_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dmIP1lcgg6UQ7kNvwHh01y8&_nc_oc=AdqhtrjJmbKeqQEQ8o1ZJ4hwfNqhMPgaGP4V…"
   ],
   "videoUrls": [],
   "videoPreviewImageUrls": [],
@@ -79,7 +79,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "body": "Ball’s in your court. Get the gear that never misses.",
       "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-001?dplnk=member",
       "ctaText": "Shop Now",
-      "imageUrl": "https://scontent.famm2-3.fna.fbcdn.net/v/t39.35426-6/914558048_1569130598568838_1337012382391495723_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FWS_2bgQyssQ7kNvwEcvz1P&_nc_oc=AdoF_O7iXnPfxJG25snkpZCaFcHDN3Jyyh…",
+      "imageUrl": "https://scontent-yyz1-1.xx.fbcdn.net/v/t39.35426-6/914558048_1569130598568838_1337012382391495723_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FWS_2bgQyssQ7kNvwF75FBI&_nc_oc=AdpGrJihJSp27hMMWiTVxFtgKxLGj9mOkM8E…",
       "videoUrl": null
     },
     {
@@ -87,7 +87,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "body": "Ball’s in your court. Get the gear that never misses.",
       "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-101?dplnk=member",
       "ctaText": "Shop Now",
-      "imageUrl": "https://scontent.fadj1-1.fna.fbcdn.net/v/t39.35426-6/911398178_1679322707146705_1917290115815937462_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=1-89c9_kAa8Q7kNvwGy6AiL&_nc_oc=Adrd69gWEVP5vkDyhNa8QTjOdwTDfiKZKo…",
+      "imageUrl": "https://scontent-yyz1-1.xx.fbcdn.net/v/t39.35426-6/911398178_1679322707146705_1917290115815937462_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6dcGp2Yx8hEQ7kNvwFiHAGc&_nc_oc=Adp17wCVZ_eFlVMxnaiEINUCstzdeLT_6iGp…",
       "videoUrl": null
     },
     {
@@ -95,7 +95,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "body": "Ball’s in your court. Get the gear that never misses.",
       "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-102?dplnk=member",
       "ctaText": "Shop Now",
-      "imageUrl": "https://scontent.famm9-1.fna.fbcdn.net/v/t39.35426-6/911726912_1714034610281044_3481714651830247791_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dmIP1lcgg6UQ7kNvwHUHAb2&_nc_oc=AdrOfsE59JVw6WuDZWiU3ZBj1kbpZjmGSC…",
+      "imageUrl": "https://scontent-yyz1-1.xx.fbcdn.net/v/t39.35426-6/911726912_1714034610281044_3481714651830247791_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dmIP1lcgg6UQ7kNvwHh01y8&_nc_oc=AdqhtrjJmbKeqQEQ8o1ZJ4hwfNqhMPgaGP4V…",
       "videoUrl": null
     }
   ],
@@ -111,7 +111,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "query": "nike",
   "queryType": "name",
   "country": "US",
-  "scrapedAt": "2026-12-14T16:17:11+00:00"
+  "scrapedAt": "2026-12-15T10:26:19+00:00"
 }
 ```
 

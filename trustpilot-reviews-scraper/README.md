@@ -2,7 +2,7 @@
 
 <p><a href="https://apify.com/benchmarked/trustpilot-reviews-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-trustpilot-reviews-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-trustpilot-reviews-scraper-light.png" alt="Trustpilot Reviews Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Trustpilot reviews and company profiles (TrustScore, rating distribution, contacts) by domain or URL, for brand teams, agencies and analysts: $0.40 per 1,000 reviews, against $0.575 for the most used alternative, with a $0.003 start fee instead of $0.005.
+Trustpilot reviews and company profiles (TrustScore, rating distribution, contacts) by domain or URL, for brand teams, agencies and analysts: $0.40 per 1,000 reviews, against $0.575 for the most used alternative, with no start fee (the alternatives charge $0.005 per run).
 
 [![Trustpilot Reviews Scraper & New Review Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-trustpilot.png?signature=1yZhGKu61ij5uBJ65m6zP&v=3)](https://github.com/benchmarked-hq/scrapeoff)
 
@@ -49,15 +49,15 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "websiteUrl": "https://apify.com",
   "trustScore": 4.8,
   "stars": 5,
-  "totalReviews": 908,
-  "reviewsLast12Months": 578,
+  "totalReviews": 910,
+  "reviewsLast12Months": 580,
   "ratingDistribution": {
-    "total": 908,
+    "total": 910,
     "one": 18,
     "two": 4,
     "three": 4,
-    "four": 73,
-    "five": 809
+    "four": 74,
+    "five": 810
   },
   "categories": [
     "Software Company",
@@ -72,9 +72,9 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "negativeReviewsWithReplyCount": 0,
   "reviewLanguages": {
     "de": 4,
-    "en": 839,
+    "en": 840,
     "es": 13,
-    "fr": 18,
+    "fr": 19,
     "id": 2,
     "it": 9,
     "ko": 1,
@@ -104,7 +104,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "zipCode": "110 00",
   "country": "CZ",
   "profileImageUrl": "<hidden in this sample>",
-  "scrapedAt": "2026-12-14T16:02:55.939Z"
+  "scrapedAt": "2026-12-15T04:03:58.080Z"
 }
 ```
 
@@ -112,7 +112,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 | Actor | Price per 1,000 (Free plan) | Start fee | Runs succeeded (30 days) |
 |---|---|---|---|
-| This actor | $0.40 | $0.003 | new (test: 100%) |
+| This actor | $0.40 | none | new (test: 100%) |
 | Most used alternative | $0.575 | $0.005 | 98.3% |
 | 2nd most used alternative | $0.65 | $0.005 | 92.9% |
 | 3rd most used alternative | $0.25 | $0.005 | 99.7% |
@@ -123,13 +123,12 @@ Source: Apify Store public data, read 3 Dec 2026. Prices on the Free plan; paid 
 
 | Event | Price (Free plan) | When |
 |---|---|---|
-| Run started | $0.003 | once per run |
 | Review | $0.0004 ($0.40 per 1,000) | each review returned |
 | Company row | $0.002 | each company profile returned |
 
 Bronze pays $0.0004 per review, Silver $0.00035, Gold $0.0003 ($0.30 per 1,000). Free: error rows, every filter, proxy traffic in normal use.
 
-Worked example: 1,000 reviews of one company = $0.003 + $0.40 + $0.002 = $0.405 on the Free plan. In only-new mode, a scheduled check that finds nothing new costs only the start event, $0.003.
+Worked example: 1,000 reviews of one company = $0.40 + $0.002 = $0.402 on the Free plan. There is no start fee, so in only-new mode a scheduled check that finds nothing new costs $0.
 
 ## What it can't do
 

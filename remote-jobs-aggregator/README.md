@@ -38,39 +38,39 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "title": "Staff Backend Engineer, Unified Search and Query API",
-  "company": "GitLab",
+  "title": "Employee Wellness Specialist",
+  "company": "Syneos Health",
   "source": "Remote OK",
   "sourceId": "remoteok",
-  "jobKey": "gitlab|staffbackendengineerunifiedsearchandqueryapi",
-  "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-unified-search-and-query-api-gitlab-1138907",
-  "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-unified-search-and-query-api-gitlab-1138907",
-  "location": "US Only",
+  "jobKey": "syneoshealth|employeewellnessspecialist",
+  "url": "https://remoteOK.com/remote-jobs/remote-employee-wellness-specialist-syneos-health-1138921",
+  "applyUrl": "https://remoteOK.com/remote-jobs/remote-employee-wellness-specialist-syneos-health-1138921",
+  "location": "Asia",
   "locationRestrictions": [],
   "timezoneRestrictions": [],
   "worldwide": false,
   "jobType": null,
   "employmentType": null,
   "seniority": null,
-  "experienceLevel": "lead",
+  "experienceLevel": null,
   "category": null,
-  "categoryNormalized": "software-development",
+  "categoryNormalized": "customer-support",
   "tags": [
-    "programming"
+    "customer support"
   ],
   "salaryMin": null,
   "salaryMax": null,
   "salaryCurrency": null,
   "salaryPeriod": null,
-  "postedAt": "2026-12-13T01:40:16.000Z",
+  "postedAt": "2026-12-14T10:00:22.000Z",
   "expiresAt": null,
   "companyLogo": null,
   "companyWebsite": null,
   "companyProfileUrl": null,
   "contactEmail": null,
   "excerpt": null,
-  "description": "GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformation. Mor…",
-  "descriptionHtml": "<div><p>GitLab is the intelligent orchestration platform for DevSecOps. GitLab enables organizations to increase developer productivity, improve operational efficiency, reduce security and compliance risk, and accelerate digital transformat…",
+  "description": "Employee Wellness Specialist\nSyneos HealthÂ® is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innovators at every point across the drug development and commercialization…",
+  "descriptionHtml": "Employee Wellness Specialist<p></p><p>Syneos Health® is a leading fully-integrated life sciences services organization built to accelerate customer success. We partner with innovators at every point across the drug development and commercia…",
   "matchedKeywords": [],
   "searchQuery": null,
   "searchSources": [
@@ -78,8 +78,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   ],
   "alsoOn": [],
   "attribution": "Job from Remote OK (https://remoteok.com). Link back to the job URL when you show it.",
-  "sourceJobId": "1138907",
-  "scrapedAt": "2026-12-14T16:04:23.265Z"
+  "sourceJobId": "1138921",
+  "scrapedAt": "2026-12-15T10:15:24.958Z"
 }
 ```
 

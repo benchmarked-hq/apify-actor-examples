@@ -9,15 +9,15 @@
     "websiteUrl": "https://apify.com",
     "trustScore": 4.8,
     "stars": 5,
-    "totalReviews": 908,
-    "reviewsLast12Months": 578,
+    "totalReviews": 910,
+    "reviewsLast12Months": 580,
     "ratingDistribution": {
-      "total": 908,
+      "total": 910,
       "one": 18,
       "two": 4,
       "three": 4,
-      "four": 73,
-      "five": 809
+      "four": 74,
+      "five": 810
     },
     "categories": [
       "Software Company",
@@ -32,9 +32,9 @@
     "negativeReviewsWithReplyCount": 0,
     "reviewLanguages": {
       "de": 4,
-      "en": 839,
+      "en": 840,
       "es": 13,
-      "fr": 18,
+      "fr": 19,
       "id": 2,
       "it": 9,
       "ko": 1,
@@ -64,21 +64,21 @@
     "zipCode": "110 00",
     "country": "CZ",
     "profileImageUrl": "<hidden in this sample>",
-    "scrapedAt": "2026-12-14T16:02:55.939Z"
+    "scrapedAt": "2026-12-15T04:03:58.080Z"
   },
   {
     "type": "review",
     "companyDomain": "apify.com",
     "trustpilotDomain": "apify.com",
     "companyName": "Apify",
-    "reviewId": "6b1e8f136c908b3eca3be4de",
-    "reviewUrl": "https://www.trustpilot.com/reviews/6b1e8f136c908b3eca3be4de",
-    "rating": 5,
-    "title": "The 5 usd balance each month is very…",
-    "text": "The 5 usd balance each month is very useful",
-    "language": "en",
-    "publishedDate": "2026-12-13T14:27:00.000Z",
-    "experiencedDate": "2026-12-13T00:00:00.000Z",
+    "reviewId": "6b2043eb38b4376911a7ff1a",
+    "reviewUrl": "https://www.trustpilot.com/reviews/6b2043eb38b4376911a7ff1a",
+    "rating": 4,
+    "title": "je l'aime vraiment",
+    "text": "je l'aime vraiment",
+    "language": "fr",
+    "publishedDate": "2026-12-14T21:30:51.000Z",
+    "experiencedDate": "2026-12-14T00:00:00.000Z",
     "updatedDate": null,
     "isVerified": false,
     "verificationLevel": "invited",
@@ -92,9 +92,9 @@
     "authorReviewCount": 1,
     "authorIsVerified": false,
     "authorReviewsOnThisCompany": 1,
-    "authorImageUrl": null,
+    "authorImageUrl": "<hidden in this sample>",
     "companyReply": null,
     "companyReplyDate": null,
-    "scrapedAt": "2026-12-14T16:02:56.081Z"
+    "scrapedAt": "2026-12-15T04:03:58.199Z"
   }
 ]
