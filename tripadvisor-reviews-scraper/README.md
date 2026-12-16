@@ -4,7 +4,7 @@
 
 Tripadvisor reviews for hotels, restaurants and attractions, by place URL or by name + city, for owners, agencies and analysts: $0.49 per 1,000 reviews, against $5.00 for the most used alternative, with no start fee, 44 fields per review, an optional 39-field place row and an only-new mode.
 
-[![Tripadvisor Reviews Scraper & New Review Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-tripadvisor.png?signature=MKZfa4WP0tiAUSPqkBPr&v=3)](https://github.com/benchmarked-hq/scrapeoff)
+[![Tripadvisor Reviews Scraper & New Review Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-tripadvisor.png?signature=MKZfa4WP0tiAUSPqkBPr&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/tripadvisor-reviews-scraper](https://apify.com/benchmarked/tripadvisor-reviews-scraper)**
 
@@ -46,11 +46,11 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "name": "Hyatt Grand Central New York",
   "url": "https://www.tripadvisor.com/Hotel_Review-g60763-d93450-Reviews-Hyatt_Grand_Central_New_York-New_York_City_New_York.html",
   "rating": 3.5,
-  "reviewCount": 15101,
-  "reviewsInLanguage": 12862,
-  "ranking": "#418 of 530 hotels in New York City",
+  "reviewCount": 15102,
+  "reviewsInLanguage": 12863,
+  "ranking": "#418 of 532 hotels in New York City",
   "rankingPosition": 418,
-  "rankingTotal": 530,
+  "rankingTotal": 532,
   "address": "109 East 42nd Street Grand Central Terminal, New York City, NY 10017-8500",
   "city": "New York City",
   "country": "US",
@@ -64,7 +64,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "region": "New York",
   "email": null,
   "ratingHistogram": {
-    "1": 1685,
+    "1": 1686,
     "2": 1718,
     "3": 2963,
     "4": 4341,
@@ -93,7 +93,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "Fitness Center with Gym / Workout Room"
   ],
   "hotelClass": 3,
-  "priceMin": 221,
+  "priceMin": 220,
   "priceMax": 770,
   "priceCurrency": "$",
   "neighborhoods": [

@@ -4,7 +4,7 @@
 
 Facebook and Instagram ads of any advertiser or keyword from the public Meta Ad Library, with ad text, link, button, images, videos, dates and, on request, EU / UK reach by country, age and gender, for marketers and agencies watching competitors: $0.50 per 1,000 ads, against $5.80 for the most used alternative, with no start fee.
 
-[![Meta Ad Library Scraper (Facebook & Instagram Ads) + EU Reach: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-meta-ad-library.png?signature=UDObb1nepMnZXQ7tw8PO&v=3)](https://github.com/benchmarked-hq/scrapeoff)
+[![Meta Ad Library Scraper (Facebook & Instagram Ads) + EU Reach: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-meta-ad-library.png?signature=UDObb1nepMnZXQ7tw8PO&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/meta-ad-library-scraper](https://apify.com/benchmarked/meta-ad-library-scraper)**
 
@@ -46,14 +46,14 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "pageName": "Nike",
   "pageProfileUrl": "<hidden in this sample>",
   "pageProfilePictureUrl": "<hidden in this sample>",
-  "pageLikeCount": 39482856,
+  "pageLikeCount": 39482149,
   "pageCategories": [
     "Sportswear"
   ],
   "isActive": true,
   "startDate": "2026-11-18",
-  "endDate": "2026-12-15",
-  "daysRunning": 28,
+  "endDate": "2026-12-16",
+  "daysRunning": 29,
   "publisherPlatforms": [
     "facebook",
     "instagram"
@@ -67,9 +67,9 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "ctaText": "Shop now",
   "ctaType": "SHOP_NOW",
   "imageUrls": [
-    "https://scontent-atl3-1.xx.fbcdn.net/v/t39.35426-6/914558048_1569130598568838_1337012382391495723_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FWS_2bgQyssQ7kNvwHOfA-C&_nc_oc=AdoTy57TrgJqJRkXaHW6B_P75galDluRzH9R…",
-    "https://scontent-atl3-1.xx.fbcdn.net/v/t39.35426-6/911398178_1679322707146705_1917290115815937462_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6dcGp2Yx8hEQ7kNvwFYtb_7&_nc_oc=AdqOSEoxU2DFxPvsX4dozclnyLF6HCqEhlDz…",
-    "https://scontent-atl3-2.xx.fbcdn.net/v/t39.35426-6/911726912_1714034610281044_3481714651830247791_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dmIP1lcgg6UQ7kNvwEa2uuc&_nc_oc=AdoMS4VBV8Lro5PD8qeUSOUeEloKPynrkU_p…"
+    "https://scontent.fbog2-4.fna.fbcdn.net/v/t39.35426-6/914558048_1569130598568838_1337012382391495723_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FWS_2bgQyssQ7kNvwEVf-Dk&_nc_oc=AdpB4sC2jnSGpGt-Lqm9tMAZXehacbKexb…",
+    "https://scontent.fbog2-4.fna.fbcdn.net/v/t39.35426-6/911398178_1679322707146705_1917290115815937462_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6dcGp2Yx8hEQ7kNvwHoEV5S&_nc_oc=AdrnqNyyCsJpY-mEvFxGE4icRulwz82jAo…",
+    "https://scontent.fbog2-3.fna.fbcdn.net/v/t39.35426-6/911726912_1714034610281044_3481714651830247791_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dmIP1lcgg6UQ7kNvwEkOhIR&_nc_oc=Adqd4nfd-TJl23LTQHYZHwDD00tmyBwa-W…"
   ],
   "videoUrls": [],
   "videoPreviewImageUrls": [],
@@ -79,7 +79,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "body": "Ball’s in your court. Get the gear that never misses.",
       "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-001?dplnk=member",
       "ctaText": "Shop Now",
-      "imageUrl": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.35426-6/914558048_1569130598568838_1337012382391495723_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FWS_2bgQyssQ7kNvwHOfA-C&_nc_oc=AdoTy57TrgJqJRkXaHW6B_P75galDluRzH9R…",
+      "imageUrl": "https://scontent.fbog2-4.fna.fbcdn.net/v/t39.35426-6/914558048_1569130598568838_1337012382391495723_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FWS_2bgQyssQ7kNvwEVf-Dk&_nc_oc=AdpB4sC2jnSGpGt-Lqm9tMAZXehacbKexb…",
       "videoUrl": null
     },
     {
@@ -87,7 +87,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "body": "Ball’s in your court. Get the gear that never misses.",
       "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-101?dplnk=member",
       "ctaText": "Shop Now",
-      "imageUrl": "https://scontent-atl3-1.xx.fbcdn.net/v/t39.35426-6/911398178_1679322707146705_1917290115815937462_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6dcGp2Yx8hEQ7kNvwFYtb_7&_nc_oc=AdqOSEoxU2DFxPvsX4dozclnyLF6HCqEhlDz…",
+      "imageUrl": "https://scontent.fbog2-4.fna.fbcdn.net/v/t39.35426-6/911398178_1679322707146705_1917290115815937462_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6dcGp2Yx8hEQ7kNvwHoEV5S&_nc_oc=AdrnqNyyCsJpY-mEvFxGE4icRulwz82jAo…",
       "videoUrl": null
     },
     {
@@ -95,7 +95,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "body": "Ball’s in your court. Get the gear that never misses.",
       "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-102?dplnk=member",
       "ctaText": "Shop Now",
-      "imageUrl": "https://scontent-atl3-2.xx.fbcdn.net/v/t39.35426-6/911726912_1714034610281044_3481714651830247791_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dmIP1lcgg6UQ7kNvwEa2uuc&_nc_oc=AdoMS4VBV8Lro5PD8qeUSOUeEloKPynrkU_p…",
+      "imageUrl": "https://scontent.fbog2-3.fna.fbcdn.net/v/t39.35426-6/911726912_1714034610281044_3481714651830247791_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dmIP1lcgg6UQ7kNvwEkOhIR&_nc_oc=Adqd4nfd-TJl23LTQHYZHwDD00tmyBwa-W…",
       "videoUrl": null
     }
   ],
@@ -111,7 +111,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "query": "nike",
   "queryType": "name",
   "country": "US",
-  "scrapedAt": "2026-12-15T19:24:21+00:00"
+  "scrapedAt": "2026-12-16T16:20:06+00:00"
 }
 ```
 

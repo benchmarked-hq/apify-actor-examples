@@ -1,56 +1,56 @@
 [
   {
-    "id": 11228813104,
-    "title": "Nike Trainingsshirt - L",
+    "id": 11237707240,
+    "title": "Nike workout shirt set",
     "price": 4,
     "currency": "EUR",
     "buyerProtectionFee": 0.9,
     "totalPrice": 4.9,
     "brand": "Nike",
     "brandId": "53",
-    "size": "L",
-    "condition": "Good",
+    "size": "M",
+    "condition": "New without tags",
     "favourites": 0,
-    "photo": "https://images1.vinted.net/t/01_01f92_57MN7i5DsXKyLS8pyGpTEdzz/f800/15866fb2.webp?s=297664d19f31b7a4b39f71a8b6c54951025a7a4a",
+    "photo": "https://images1.vinted.net/t/04_0125a_uHJ9Gp6aYigzRCV2CkAE9yMb/f800/e25e69be.webp?s=db258325c4f76cfe9b87dfb1bb7d5476c194a875",
     "photos": [
-      "https://images1.vinted.net/t/01_01f92_57MN7i5DsXKyLS8pyGpTEdzz/f800/15866fb2.webp?s=297664d19f31b7a4b39f71a8b6c54951025a7a4a"
+      "https://images1.vinted.net/t/04_0125a_uHJ9Gp6aYigzRCV2CkAE9yMb/f800/e25e69be.webp?s=db258325c4f76cfe9b87dfb1bb7d5476c194a875"
     ],
-    "sellerId": 3217551317,
+    "sellerId": 288946755,
     "sellerIsBusiness": false,
     "sellerProfileUrl": "<hidden in this sample>",
     "isPromoted": false,
     "isSold": false,
-    "url": "https://www.vinted.fr/items/11228813104-nike-trainingsshirt-l",
+    "url": "https://www.vinted.fr/items/11237707240-nike-workout-shirt-set",
     "country": "fr",
     "site": "www.vinted.fr",
     "search": "nike | fr",
-    "scrapedAt": "2026-12-15T19:20:22Z"
+    "scrapedAt": "2026-12-16T16:14:46Z"
   },
   {
-    "id": 11228815264,
-    "title": "Nike Pullover",
-    "price": 12,
+    "id": 11237698318,
+    "title": "Nike x Nocta Zoom Drive Trainers",
+    "price": 130,
     "currency": "EUR",
-    "buyerProtectionFee": 1.3,
-    "totalPrice": 13.3,
-    "brand": "Nike",
-    "brandId": "53",
-    "size": "L",
-    "condition": "Very good",
+    "buyerProtectionFee": 7.2,
+    "totalPrice": 137.2,
+    "brand": "Nike x Nocta",
+    "brandId": "5839230",
+    "size": "S",
+    "condition": "Good",
     "favourites": 0,
-    "photo": "https://images1.vinted.net/t/02_0106d_oKiAXfBrjR9gAa8j9gjqt96E/f800/c15e076c.webp?s=e331f24e3dbed445959799cbb7c2e96d81a41228",
+    "photo": "https://images1.vinted.net/t/03_0161e_csi5uwskQk2ZaWWTYBxBc5wy/f800/0a970866.webp?s=1cbf1dbf2058dddb0c71667f96c679738f2b3890",
     "photos": [
-      "https://images1.vinted.net/t/02_0106d_oKiAXfBrjR9gAa8j9gjqt96E/f800/c15e076c.webp?s=e331f24e3dbed445959799cbb7c2e96d81a41228"
+      "https://images1.vinted.net/t/03_0161e_csi5uwskQk2ZaWWTYBxBc5wy/f800/0a970866.webp?s=1cbf1dbf2058dddb0c71667f96c679738f2b3890"
     ],
-    "sellerId": 47049672,
+    "sellerId": 158429692,
     "sellerIsBusiness": false,
     "sellerProfileUrl": "<hidden in this sample>",
     "isPromoted": false,
     "isSold": false,
-    "url": "https://www.vinted.fr/items/11228815264-nike-pullover",
+    "url": "https://www.vinted.fr/items/11237698318-nike-x-nocta-zoom-drive-trainers",
     "country": "fr",
     "site": "www.vinted.fr",
     "search": "nike | fr",
-    "scrapedAt": "2026-12-15T19:20:22Z"
+    "scrapedAt": "2026-12-16T16:14:46Z"
   }
 ]

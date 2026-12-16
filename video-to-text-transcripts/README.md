@@ -4,7 +4,7 @@
 
 Paste video, channel or playlist links and get the spoken text back with timestamps and SRT/VTT, for content teams, AI builders and analysts: YouTube captions at $2.00 per 1,000 videos (the most used YouTube transcript scraper charges $2.75), and TikTok, Instagram Reels and Facebook transcribed by AI (Whisper) at $7.00 per 1,000. Error rows are free when the run also returns data; a run that finds nothing at all because of the input returns one summary row, charged as one transcript ($0.002); a run blocked on our side costs $0. There is no start fee.
 
-[![Video to Text: YouTube, TikTok, Instagram, Facebook Transcripts: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-video-text.png?signature=1meISEy8jqiVHdImYqKjH&v=3)](https://github.com/benchmarked-hq/scrapeoff)
+[![Video to Text: YouTube, TikTok, Instagram, Facebook Transcripts: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-video-text.png?signature=1meISEy8jqiVHdImYqKjH&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/video-to-text-transcripts](https://apify.com/benchmarked/video-to-text-transcripts)**
 
@@ -49,7 +49,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "channelId": "UCLA_DiR1FfKNvjuUpBHmylQ",
   "channelUrl": "https://www.youtube.com/channel/UCLA_DiR1FfKNvjuUpBHmylQ",
   "durationSeconds": 64,
-  "viewCount": 477762,
+  "viewCount": 477911,
   "publishDate": null,
   "description": "The universe is calling. Will you answer?\n\nFor the first time since 2024, applications are open to join NASA's astronaut corps, who will expand the frontiers of discovery as we build a permanent presence on the Moon and prepare for humanity…",
   "keywords": null,

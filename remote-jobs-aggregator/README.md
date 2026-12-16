@@ -38,39 +38,41 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "title": "Account Executive, Supplier Network - 11996",
-  "company": "Coupa",
+  "title": "Staff Engineer AI Native Commerce",
+  "company": "Reign",
   "source": "Remote OK",
   "sourceId": "remoteok",
-  "jobKey": "coupa|accountexecutivesuppliernetwork11996",
-  "url": "https://remoteOK.com/remote-jobs/remote-account-executive-supplier-network-11996-coupa-1138949",
-  "applyUrl": "https://remoteOK.com/remote-jobs/remote-account-executive-supplier-network-11996-coupa-1138949",
-  "location": "US Only",
+  "jobKey": "reign|staffengineerainativecommerce",
+  "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-ai-native-commerce-reign-1139015",
+  "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-engineer-ai-native-commerce-reign-1139015",
+  "location": "U.S.",
   "locationRestrictions": [],
   "timezoneRestrictions": [],
   "worldwide": false,
   "jobType": null,
   "employmentType": null,
   "seniority": null,
-  "experienceLevel": null,
+  "experienceLevel": "lead",
   "category": null,
-  "categoryNormalized": "sales",
+  "categoryNormalized": "data",
   "tags": [
-    "sales"
+    "marketing",
+    "ops",
+    "engineer"
   ],
-  "salaryMin": 100000,
-  "salaryMax": 113333,
-  "salaryCurrency": "USD",
-  "salaryPeriod": "yearly",
-  "postedAt": "2026-12-14T18:40:23.000Z",
+  "salaryMin": null,
+  "salaryMax": null,
+  "salaryCurrency": null,
+  "salaryPeriod": null,
+  "postedAt": "2026-12-15T16:00:22.000Z",
   "expiresAt": null,
   "companyLogo": null,
   "companyWebsite": null,
   "companyProfileUrl": null,
   "contactEmail": null,
   "excerpt": null,
-  "description": "Coupa makes margins multiply through its community-generated AI and industry-leading total spend management platform for businesses large and small. Coupa AI is informed by trillions of dollars of direct and indirect spend data across a glo…",
-  "descriptionHtml": "<div>Coupa makes margins multiply through its community-generated AI and industry-leading total spend management platform for businesses large and small. Coupa AI is informed by trillions of dollars of direct and indirect spend data across…",
+  "description": "Reign is the Autonomous Commerce Platform for DTC founders. We unify storefronts, checkout, payments, and operations into one AI-native platform where agents handle the operational grind and merchants focus on growth: making the most money,…",
+  "descriptionHtml": "Reign is the Autonomous Commerce Platform for DTC founders. We unify storefronts, checkout, payments, and operations into one AI-native platform where agents handle the operational grind and merchants focus on growth: making the most money,…",
   "matchedKeywords": [],
   "searchQuery": null,
   "searchSources": [
@@ -78,8 +80,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   ],
   "alsoOn": [],
   "attribution": "Job from Remote OK (https://remoteok.com). Link back to the job URL when you show it.",
-  "sourceJobId": "1138949",
-  "scrapedAt": "2026-12-15T19:12:46.562Z"
+  "sourceJobId": "1139015",
+  "scrapedAt": "2026-12-16T16:04:19.279Z"
 }
 ```
 
@@ -107,11 +109,11 @@ Example: 1,000 jobs on the Free plan cost $0.50.
 
 ## What it can't do
 
-- **Only what the boards publish in their public feeds.** Himalayas and Jobicy are searched by keyword; Remote OK gives ~100 plus tag feeds, We Work Remotely ~1,900, Working Nomads ~40. Newest first, so with no keyword most rows are Himalayas (1,934 of 2,000 in our test).
+- **Only what the boards publish publicly.** Himalayas and Jobicy are searched by keyword; Remote OK gives ~100 plus results by tag, We Work Remotely ~1,900, Working Nomads ~40. Newest first, so with no keyword most rows are Himalayas (1,934 of 2,000 in our test).
 - **Word-based matching** on title, tags, category, company and description. Wide words (`ai`, `growth`) match many jobs.
 - Time zones and country lists come only from Himalayas. Salary only when the employer shows it.
 - 100 keywords take about 4 minutes.
-- Himalayas and We Work Remotely pages show a Cloudflare check to scripts: links work in a browser, a plain GET gets 403. Link test: Jobicy 10/10 and Remote OK 10/10 answer 200, Working Nomads 7/10 (3 end on an employer site that blocks scripts).
+- Himalayas and We Work Remotely pages may require you to open links manually. Link test: Jobicy 10/10 and Remote OK 10/10 answer 200, Working Nomads 7/10 (3 end on an employer site that blocks scripts).
 - With a date filter, a job without a date is left out (0 such jobs in our tests).
 - `companyWebsite` and `contactEmail` only when the ad itself has them; no extra requests are made.
 - Not LinkedIn, Indeed or career pages.

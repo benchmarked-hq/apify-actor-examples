@@ -4,7 +4,7 @@
 
 Open jobs straight from company career sites on Greenhouse, Lever, Ashby, Workable, SmartRecruiters, Workday, Recruitee, Personio and Teamtailor, in one schema with salary and plain-text description, for job boards, recruiters and sales teams: $0.50 per 1,000 jobs, against $12.00 for the most used alternative, with no start fee.
 
-[![Career Site Jobs Scraper & Hiring Tracker (9 ATS): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-career-sites.png?signature=1LcmRiRUZkHFmP8yh78Tp&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![Career Site Jobs Scraper & Hiring Tracker (9 ATS): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-career-sites.png?signature=1LcmRiRUZkHFmP8yh78Tp&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/career-site-jobs-scraper](https://apify.com/benchmarked/career-site-jobs-scraper)**
 
@@ -73,7 +73,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "jobUrl": "https://jobs.lever.co/palantir/6ed76ce8-4156-4b60-b120-403538bd66cd",
   "applyUrl": "https://jobs.lever.co/palantir/6ed76ce8-4156-4b60-b120-403538bd66cd/apply",
   "sourceUrl": "https://jobs.lever.co/palantir",
-  "scrapedAt": "2026-12-15T19:13:38.836Z"
+  "scrapedAt": "2026-12-16T16:05:14.858Z"
 }
 ```
 

@@ -4,7 +4,7 @@
 
 Products, prices, compare-at prices, variants with SKU and stock status, images and store currency from any Shopify store or collection, for price trackers, competitor research and catalog imports: $0.30 per 1,000 products, against $1.00 for the most used alternative, with no start fee. Sites that are not Shopify get a free error row instead of a failed run.
 
-[![Shopify Store Products Scraper & Price Tracker: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-shopify.png?signature=H0day5YzkJblbeUaXgoS&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![Shopify Store Products Scraper & Price Tracker: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-shopify.png?signature=H0day5YzkJblbeUaXgoS&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/shopify-products-scraper](https://apify.com/benchmarked/shopify-products-scraper)**
 
@@ -95,7 +95,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "position": 1,
       "imageUrl": null,
       "variantUrl": "https://www.allbirds.com/products/mens-dasher-nz-anthracite?variant=41271176757328",
-      "updatedAt": "2026-12-15T11:14:26-08:00"
+      "updatedAt": "2026-12-16T08:06:09-08:00"
     },
     {
       "variantId": 41271176790096,
@@ -115,7 +115,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "position": 2,
       "imageUrl": null,
       "variantUrl": "https://www.allbirds.com/products/mens-dasher-nz-anthracite?variant=41271176790096",
-      "updatedAt": "2026-12-15T11:14:26-08:00"
+      "updatedAt": "2026-12-16T08:06:09-08:00"
     },
     {
       "variantId": 41271176822864,
@@ -135,7 +135,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "position": 3,
       "imageUrl": null,
       "variantUrl": "https://www.allbirds.com/products/mens-dasher-nz-anthracite?variant=41271176822864",
-      "updatedAt": "2026-12-15T11:14:26-08:00"
+      "updatedAt": "2026-12-16T08:06:09-08:00"
     }
   ],
   "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12416_26Q1_Dasher-NZ-Anthracite-Dark-Anthr_PDP_LEFT.png?v=1768948005",
@@ -171,12 +171,12 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "description": "A new take on our fan-favorite Dasher, made for busy days and spontaneous plans. Lightweight, breathable comfort keeps you cool as you move, with added heel protection where it counts. Fast when you want. Comfortable always.",
   "createdAt": "2025-08-06T18:54:33-07:00",
   "publishedAt": "2026-12-15T09:04:20-08:00",
-  "updatedAt": "2026-12-15T11:14:26-08:00",
+  "updatedAt": "2026-12-16T08:06:09-08:00",
   "collection": null,
   "storeUrl": "https://www.allbirds.com",
   "source": "products.json",
   "inputUrl": "https://www.allbirds.com",
-  "scrapedAt": "2026-12-15T19:14:25.878Z"
+  "scrapedAt": "2026-12-16T16:06:09.399Z"
 }
 ```
 
@@ -206,11 +206,11 @@ Price tracking adds no events: you pay only for products returned. Unchanged pro
 
 ## What it can't do
 
-- **Stores that closed the public feed.** About a third of the big-brand stores we tried (Gymshark, Patagonia, Yeti, Mejuri and others) run a custom front end or turn the feed off. On 4 Dec we could not open any of 12 such stores (their product pages are not served by Shopify). You get a free error row that says what each step answered.
+- **Restricted catalogs.** About a third of the big brands we tried limit access to product data. On 4 Dec, none of 12 such stores returned products. You get a free error row with the reason.
 - **Shopify's bot check.** 3 of 49 open stores answered with a bot check on the test day; those inputs are free error rows.
 - **Inventory quantities** are exposed by only some stores; where hidden, `inventoryQuantity` stays `null` and you are not charged. At your maximum cost per run, quantities are charged only for products that were really saved.
 - **Changed since** uses Shopify's update time, which moves on any edit, not only price changes.
-- No reviews, metafields or sales numbers: Shopify does not publish them in the public feed.
+- No reviews, metafields or sales numbers: Shopify does not publish them in the catalog.
 
 ---
 Full documentation, all input options and the changelog: [https://apify.com/benchmarked/shopify-products-scraper](https://apify.com/benchmarked/shopify-products-scraper) · How we measure: [github.com/benchmarked-hq](https://github.com/benchmarked-hq)

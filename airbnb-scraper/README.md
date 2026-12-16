@@ -4,7 +4,9 @@
 
 Airbnb listings for any place or search URL, with the price for your dates, rating, beds and coordinates, for property managers, analysts and price trackers: $1.00 per 1,000 listings, against $4.00 for the most used alternative, with no start fee.
 
-[![Airbnb Scraper & Price Tracker (Any Currency): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-airbnb.png?signature=aMML1vxKZu9V33FDnUdR&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+> **New in 0.6: optional add-ons**: availability calendar, guest review texts, AI review summary, every photo, host details and listings, price breakdown with local taxes, several date windows in one run, price alerts to Slack or Discord. **The listing price is unchanged** and every add-on is off by default: you pay for one only if you turn it on. All add-ons are **free until 30 December 2026**; the AI review summary starts that day.
+
+[![Airbnb Scraper & Price Tracker (Any Currency): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-airbnb.png?signature=aMML1vxKZu9V33FDnUdR&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/airbnb-scraper](https://apify.com/benchmarked/airbnb-scraper)**
 
@@ -40,63 +42,63 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "id": "3493819",
-  "name": "Luxury Apartment with Amazing River View - Alfama",
-  "title": "Apartment in Lisbon",
-  "roomType": "Apartment",
+  "id": "19171082",
+  "name": "Bairro Alto Suites",
+  "title": "Room in Lisbon",
+  "roomType": "Room",
   "area": "Lisbon",
-  "rating": 4.85,
-  "reviewsCount": 603,
+  "rating": 4.71,
+  "reviewsCount": 1347,
   "isNew": false,
-  "priceShown": "$205",
+  "priceShown": "$111",
   "priceQualifier": "for 2 nights",
-  "pricePerNight": 102.5,
-  "totalPrice": 205,
-  "nightlyRate": 102.06,
-  "originalPrice": 387,
-  "discount": 182,
-  "discountPct": 47,
+  "pricePerNight": 55.5,
+  "totalPrice": 111,
+  "nightlyRate": 55.41,
+  "originalPrice": 130,
+  "discount": 19,
+  "discountPct": 14.6,
   "priceBreakdown": [
     {
-      "label": "2 nights x $102.06",
-      "amount": 204.12
+      "label": "2 nights x $55.41",
+      "amount": 110.82
     }
   ],
-  "priceNote": "Courtesy recently lowered the price for these dates (from the average rate for the past 60 nights).",
+  "priceNote": "Bairro Alto Suites recently lowered the price for these dates (from the average rate for the past 60 nights).",
   "currency": "USD",
-  "checkIn": "2027-01-05",
-  "checkOut": "2027-01-07",
+  "checkIn": "2027-01-06",
+  "checkOut": "2027-01-08",
   "nights": 2,
   "adults": 2,
-  "bedrooms": 1,
+  "bedrooms": null,
   "beds": 1,
-  "bathrooms": 1.5,
-  "roomsText": "1 bedroom · 1 double bed · 1.5 baths",
-  "latitude": 38.7122,
-  "longitude": -9.1333,
-  "isSuperhost": false,
-  "isGuestFavorite": true,
+  "bathrooms": 1,
+  "roomsText": "1 king bed · 1 bath",
+  "latitude": 38.71453,
+  "longitude": -9.14533,
+  "isSuperhost": true,
+  "isGuestFavorite": false,
   "freeCancellation": false,
   "payNothingUpfront": false,
   "badges": [
-    "Guest favorite"
+    "Superhost"
   ],
   "badgeTypes": [
-    "GUEST_FAVORITE"
+    "SUPERHOST"
   ],
   "nameLanguage": "en",
-  "thumbnail": "https://a0.muscache.com/im/pictures/84751156/9ac16a7d_original.jpg",
+  "thumbnail": "https://a0.muscache.com/im/pictures/prohost-api/Hosting-19171082/original/4e4d7741-9c24-47e2-a353-82a42503779e.png",
   "photos": [
-    "https://a0.muscache.com/im/pictures/84751156/9ac16a7d_original.jpg",
-    "https://a0.muscache.com/im/pictures/ed13d397-eb25-497a-ba20-a491f548bacd.jpg",
-    "https://a0.muscache.com/im/pictures/d46153d3-ce5b-44e9-a3ee-1d918a37d494.jpg"
+    "https://a0.muscache.com/im/pictures/prohost-api/Hosting-19171082/original/4e4d7741-9c24-47e2-a353-82a42503779e.png",
+    "https://a0.muscache.com/im/pictures/prohost-api/Hosting-19171082/original/1e4d6753-a274-46ec-995b-23ff9355dcd8.png",
+    "https://a0.muscache.com/im/pictures/prohost-api/Hosting-19171082/original/2896cae8-7405-40bd-8a1d-6dcdf3ca9ca2.png"
   ],
-  "url": "https://www.airbnb.com/rooms/3493819?check_in=2027-01-05&check_out=2027-01-07&adults=2",
+  "url": "https://www.airbnb.com/rooms/19171082?check_in=2027-01-06&check_out=2027-01-08&adults=2",
   "searchQuery": "Lisbon",
-  "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2027-01-05&checkout=2027-01-07&adults=2&currency=USD&locale=en&query=Lisbon",
+  "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2027-01-06&checkout=2027-01-08&adults=2&currency=USD&locale=en&query=Lisbon",
   "matchedLocation": "Lisbon, Portugal",
   "position": 1,
-  "scrapedAt": "2026-12-15T19:16:20+00:00"
+  "scrapedAt": "2026-12-16T16:08:44+00:00"
 }
 ```
 
@@ -117,14 +119,25 @@ Source: Apify Store public data, read 3 Dec 2026. Prices on the Free plan; paid 
 |---|---|---|---|---|
 | Listing read with data | $1.00 per 1,000 | $0.80 | $0.65 | $0.50 |
 
+Optional add-ons (free until 30 December 2026, when the AI review summary also starts; same price on every plan; nothing is charged for an add-on you leave off, or when it returns nothing):
+
+| Add-on | Price |
+|---|---|
+| Availability calendar (`calendarMonths`), per listing | $1.00 per 1,000 listings |
+| Guest review texts (`maxReviews`), per review returned | $0.20 per 1,000 reviews |
+| AI review summary (`aiReviewSummary`), per listing summarised | $2.00 per 1,000 listings |
+| Every photo (`includePhotos`), per listing | $0.50 per 1,000 listings |
+| Host details (`includeHost`), per listing | $0.50 per 1,000 listings |
+| Price breakdown and local taxes, filters, language, date windows, alerts, host listings | included (host listings are charged as listings) |
+
 Free: error rows for wrong URLs, removed listings and searches with no listings (when the run also returns data), every filter, currencies, map splitting. A run that finds nothing at all because of the input returns one summary row with the reason, charged as one listing ($0.001); a run blocked on our side costs $0; there is no start fee. A listing URL is one listing. Price tracking adds no events, but every listing checked is charged, also when it is hidden as unchanged. Set a **max total charge** and the run stops cleanly when it is reached.
 
 Worked example: 400 listings in Paris = $0.40 on the Free plan.
 
 ## What it can't do
 
-- Description, amenities, house rules, host and max guests come only from listing URLs (53 s per 100). Listing pages carry no price, and multi-unit hotels show no bedrooms or description there (bedrooms 25 of 100, description 62 of 100). No review texts.
-- On the US pages Apify servers get, cleaning and service fees are inside the total, not separate lines; host type (individual or business) is not shown, so not returned.
+- By default, description, amenities, house rules, host and max guests come only from listing URLs (53 s per 100). The initial room page has no quote. Multi-unit hotels can lack bedrooms and descriptions (bedrooms 25 of 100, description 62 of 100).
+- Host type (individual or business) is unavailable. Fee itemization depends on the quote.
 - `isSuperhost` is true only when Airbnb shows the Superhost badge.
 - Airbnb's search always guesses a place; unmatched text goes through Airbnb's search-box suggestions (Köln becomes Cologne). Half-invented text with a real word can still match ("xqzzptl nowhere qwv 123" matched a road in Athens, GA, charged): check `matchedLocation`.
 - One search stops at about 270 listings; with map splitting we tested up to 400 in Paris.

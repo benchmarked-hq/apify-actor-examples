@@ -4,7 +4,7 @@
 
 Posts from any public Telegram channel (text, date, views, reactions, media URLs, link previews, forwards, replies) plus the exact subscriber count, for analysts, media monitors and researchers: $0.50 per 1,000 posts, against $0.87 for the most used alternative, with no start fee, no login and no API keys.
 
-[![Telegram Channel Scraper & New Post Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-telegram.png?signature=1sJ66vNJtJYbsMKyUIs5M&v=3)](https://github.com/benchmarked-hq/scrapeoff)
+[![Telegram Channel Scraper & New Post Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-telegram.png?signature=1sJ66vNJtJYbsMKyUIs5M&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/telegram-channel-scraper](https://apify.com/benchmarked/telegram-channel-scraper)**
 
@@ -45,20 +45,20 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "url": "https://t.me/telegram",
   "title": "Telegram News",
   "description": "The official Telegram on Telegram. Much recursion. Very Telegram. Wow.",
-  "subscribers": 8949363,
+  "subscribers": 8944788,
   "photos": 16,
   "videos": 228,
   "files": null,
   "links": 378,
   "verified": true,
-  "photo": "https://cdn1.telesco.pe/file/PAvmD75MALQ4Hmn0E3SxSu8fHQN0UJqPojyjqPzLte_Dx9tj7uxXy6yMTJSTVw91EIkpAfwZy7HpKSdhSMUmBBYQy30Fa8eUyT8ZXp_JuCz0v0ktwUp3rMRL8Vd1xmXUnESJoZDdIieTYJBCOG9mAh4d8UMks7URexWyBYr58veEli8HX-5pmeCSev_kjk5EtAHnVpWbXM6pfLxpfo7…",
+  "photo": "https://cdn1.telesco.pe/file/II-1T4JTg0XN--6KidMdn84Yj0JO8i35hGKg2Zba0XdVyoXjN9ePsTzp3cIRORckio8nEm4rJe_lp9-eSL-awvU0f4CnlI4On-5DE3BBeh7HEi_opV5YR4FSDNUBEOZvRY0o6iMkU3fJ-SJuyjYoYbLXIcrnMXylQh6y8t5pRohoWlp68qxnlYnU5ecij89XU1uacGF2vfsiMGnwwz_…",
   "avatarUrl": "<hidden in this sample>",
   "isScam": false,
   "isFake": false,
   "latestPostId": 460,
   "latestPostDate": "2026-08-26T19:12:34+00:00",
   "input": "telegram",
-  "scrapedAt": "2026-12-15T19:14:44+00:00"
+  "scrapedAt": "2026-12-16T16:06:27+00:00"
 }
 ```
 

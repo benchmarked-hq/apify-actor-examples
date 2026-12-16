@@ -4,7 +4,7 @@
 
 Google Images results for any search term, with the full-size image URL, width and height, source page, site and title, and Google's own size, color, type, time and license filters, for dataset builders, brand teams and SEO analysts: $0.40 per 1,000 images plus $0.005 per results page (about $0.45 per 1,000 at 100 per search), against $3.50 for the most used alternative, with no start fee.
 
-[![Google Images Scraper: Full-Size Image URLs: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-google-images.png?signature=1cauJcRJ8AJBxS1BbinwQ&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![Google Images Scraper: Full-Size Image URLs: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-google-images.png?signature=1cauJcRJ8AJBxS1BbinwQ&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/google-images-scraper](https://apify.com/benchmarked/google-images-scraper)**
 
@@ -66,7 +66,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "duplicateOfQuery": null,
   "page": 1,
   "searchUrl": "https://www.google.com/search?q=red+fox&tbm=isch&hl=en&gl=us",
-  "scrapedAt": "2026-12-15T19:16:54Z"
+  "scrapedAt": "2026-12-16T16:09:12Z"
 }
 ```
 

@@ -4,7 +4,7 @@
 
 Spotify playlists, artists, albums, podcasts and search results with play counts, monthly listeners, BPM and key, for music marketers, labels and podcast researchers: $0.80 per 1,000 rows ($1.50 per 1,000 artists), against $4.00 per 1,000 for the most used comparable alternative, with no start fee.
 
-[![Spotify Scraper: Play Counts, Monthly Listeners, ISRC: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-spotify.png?signature=unFeua3DNDfO7tHecmam&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![Spotify Scraper: Play Counts, Monthly Listeners, ISRC: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-spotify.png?signature=unFeua3DNDfO7tHecmam&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/spotify-scraper](https://apify.com/benchmarked/spotify-scraper)**
 
@@ -49,8 +49,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "releaseDate": "2026-12-04",
   "duration": "3:08",
   "durationMs": 187906,
-  "playcount": 29826826,
-  "popularity": 88,
+  "playcount": 32340824,
+  "popularity": 89,
   "isrc": "USAT22608971",
   "explicit": true,
   "addedAt": "2026-12-04T05:01:26.637Z",
@@ -118,7 +118,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "playlistName": "Today’s Top Hits",
   "playlistId": "37i9dQZF1DXcBWIGoYBM5M",
   "playlistOwner": "Spotify",
-  "playlistFollowers": 33420850,
+  "playlistFollowers": 33415854,
   "playlistTracks": 50,
   "playlistOwnerId": "spotify",
   "playlistDescription": "The hottest 50. Cover: Don Toliver",

@@ -4,7 +4,7 @@
 
 Google News articles by keyword, topic or publisher, in any language and country, each with the publisher's real article URL, for PR teams, analysts and news monitors: $1.50 per 1,000 articles, against $4.00 for the most used alternative, with no start fee.
 
-[![Google News Scraper & News Monitor (Real Article URLs): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-google-news.png?signature=1kdZE9THZXv5PUDJUvKZT&v=3)](https://github.com/benchmarked-hq/scrapeoff)
+[![Google News Scraper & News Monitor (Real Article URLs): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-google-news.png?signature=1kdZE9THZXv5PUDJUvKZT&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/google-news-scraper](https://apify.com/benchmarked/google-news-scraper)**
 
@@ -43,20 +43,20 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "input": "artificial intelligence",
   "inputType": "query",
   "position": 1,
-  "title": "Why AI Still Struggles in the OR",
-  "publisher": "The University of Chicago Booth School of Business",
-  "publisherUrl": "https://www.chicagobooth.edu",
-  "publishedAt": "2026-12-15T16:31:26Z",
-  "url": "https://www.chicagobooth.edu/review/2026/december/why-ai-still-struggles-or",
+  "title": "The 3,000-Year-Old Law That Could Tame AI",
+  "publisher": "Time Magazine",
+  "publisherUrl": "https://time.com",
+  "publishedAt": "2026-12-16T15:12:55Z",
+  "url": "https://time.com/article/2026/12/16/the-3-000-year-old-law-that-could-tame-ai/",
   "urlResolved": true,
-  "googleNewsUrl": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQYWF3aTN1dlVzc0s1X1RaM1dWZkRqaG1DUmloWmlZVGNUYzNMM20xZTBJam5sTmp1YW5Va3BZMGxJcHQwZGdFUlBVSDZ6YnUxckNhTmNBZUxVVGF5ald4TUNWLVJaT1ZuQjRia3RUMzJTTkZxSjIyRDIyWVBkMWtENA?oc=5",
+  "googleNewsUrl": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQnNRMk1pRUtpazNOSDRBSFBCV2FwczZsdnByclRwNWRBWXpRZVJQdjVGTnNJTHJjMEptVzlUWlpTYlc1aURmUzZSVkd5OFZXUUEtWFpPaDVKRk1Bb0hmcEs2T0pDRGlkV3JnTmowcVBmdFpyVDRWaTRsNGxzaTlvTC04WVM?oc=5",
   "relatedArticles": [],
-  "articleId": "CBMigAFBVV95cUxQYWF3aTN1dlVzc0s1X1RaM1dWZkRqaG1DUmloWmlZVGNUYzNMM20xZTBJam5sTmp1YW5Va3BZMGxJcHQwZGdFUlBVSDZ6YnUxckNhTmNBZUxVVGF5ald4TUNWLVJaT1ZuQjRia3RUMzJTTkZxSjIyRDIyWVBkMWtENA",
+  "articleId": "CBMihAFBVV95cUxQQnNRMk1pRUtpazNOSDRBSFBCV2FwczZsdnByclRwNWRBWXpRZVJQdjVGTnNJTHJjMEptVzlUWlpTYlc1aURmUzZSVkd5OFZXUUEtWFpPaDVKRk1Bb0hmcEs2T0pDRGlkV3JnTmowcVBmdFpyVDRWaTRsNGxzaTlvTC04WVM",
   "language": "en-US",
   "country": "US",
-  "scrapedAt": "2026-12-15T19:13:20Z",
-  "publisherDomain": "chicagobooth.edu",
-  "ageHours": 2.7,
+  "scrapedAt": "2026-12-16T16:04:51Z",
+  "publisherDomain": "time.com",
+  "ageHours": 0.9,
   "query": "artificial intelligence when:7d"
 }
 ```
@@ -88,10 +88,10 @@ Example: 1,000 articles = $1.50. 1,000 articles with details found on all = $2.5
 ## What it can't do
 
 - One Google News search holds at most about 100 articles per day of the time range (we measured 84 to 100 per day for "bitcoin"), so the ceiling is about 100 × the number of days per query. Use several narrower queries for more.
-- Topic feeds hold about 30 to 70 current headlines and have no history.
-- No image, snippet or text without the add-on: Google's feeds do not carry them.
+- Topics show about 30 to 70 current headlines and have no history.
+- Images, snippets and full text require the article details add-on.
 - The add-on reads the publisher's page. Sites with bot checks, paywalls or consent walls give no details or only the free part: 15 of 50 English articles (30%: forbes.com, reuters.com, bloomberg.com, wsj.com, marketwatch.com) and 17 of 60 German ones (28%: zeit.de, finanzen.net, sueddeutsche.de). Those are not charged for details.
-- Only-new mode does not stop paging early: Google's feeds are not strictly newest first, so each run reads the whole feed (the cost is the feed, not the known articles).
+- Only-new mode checks all results because articles can appear out of date order.
 
 ---
 Full documentation, all input options and the changelog: [https://apify.com/benchmarked/google-news-scraper](https://apify.com/benchmarked/google-news-scraper) · How we measure: [github.com/benchmarked-hq](https://github.com/benchmarked-hq)

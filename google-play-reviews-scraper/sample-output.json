@@ -13,16 +13,16 @@
     "privacyPolicy": "https://www.whatsapp.com/legal/privacy-policy",
     "installs": "10,000,000,000+",
     "minInstalls": 10000000000,
-    "realInstalls": 12612154298,
-    "rating": 4.636204,
-    "ratingsCount": 249654687,
-    "reviewsCount": 1928558,
+    "realInstalls": 12614943509,
+    "rating": 4.6361866,
+    "ratingsCount": 249756380,
+    "reviewsCount": 1928284,
     "histogram": {
-      "1": 10043843,
-      "2": 3378908,
-      "3": 9043141,
-      "4": 22424830,
-      "5": 204763885
+      "1": 10047393,
+      "2": 3382899,
+      "3": 9046236,
+      "4": 22433792,
+      "5": 204845980
     },
     "price": 0,
     "currency": "USD",
@@ -56,20 +56,25 @@
   {
     "type": "review",
     "appId": "com.whatsapp",
-    "reviewId": "bf93840e-95bb-42e7-b0cd-c5ccd91c7e14",
+    "reviewId": "0eafc0b0-39e2-4d7e-99b4-280a56b838ff",
     "userName": "<hidden in this sample>",
-    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjW_2xbvtpT-Y5HWuW8NRW8ylu4i4oK2g76zxqAkeDnIfr3NE2Y",
+    "userImage": "https://play-lh.googleusercontent.com/a-/ALV-UjUnb8jfuWrk0DRD_xfJgTWJu-liLgiaptJeMLcppKFVTUNrBa4",
     "stars": 5,
-    "text": "Good apps",
-    "date": "2026-12-13T05:24:58Z",
-    "thumbsUp": 96,
-    "appVersion": "2.26.48.74",
+    "text": "now very easy to update messages to new added members to a group",
+    "date": "2026-12-15T16:02:07Z",
+    "thumbsUp": 0,
+    "appVersion": null,
     "replyText": null,
     "replyDate": null,
-    "criterias": null,
+    "criterias": [
+      {
+        "criteria": "vaf_app_quality_battery_heat",
+        "rating": 2
+      }
+    ],
     "language": "en",
     "country": "us",
-    "reviewUrl": "https://play.google.com/store/apps/details?id=com.whatsapp&reviewId=bf93840e-95bb-42e7-b0cd-c5ccd91c7e14",
+    "reviewUrl": "https://play.google.com/store/apps/details?id=com.whatsapp&reviewId=0eafc0b0-39e2-4d7e-99b4-280a56b838ff",
     "appTitle": "WhatsApp"
   }
 ]

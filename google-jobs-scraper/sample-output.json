@@ -3,7 +3,7 @@
     "jobId": "4aGEtHsLfdipVw42AAAAAA==",
     "googleJobsUrl": "https://www.google.com/search?ibp=htl;jobs&q=nurse+jobs+in+Chicago&htidocid=4aGEtHsLfdipVw42AAAAAA%3D%3D&hl=en-US",
     "position": 1,
-    "scrapedAt": "2026-12-15T19:25:02.367117+00:00",
+    "scrapedAt": "2026-12-16T16:20:57.988538+00:00",
     "title": "RN (Registered Nurse)",
     "employmentType": "Full-time",
     "employmentTypes": [
@@ -22,11 +22,11 @@
     "latitude": 41.85,
     "longitude": -87.65,
     "coordinatesPrecision": "city",
-    "postedAgo": "5 hours ago",
-    "postedAt": "2026-12-15T14:25:02.367117+00:00",
+    "postedAgo": "1 day ago",
+    "postedAt": "2026-12-15T16:20:57.988538+00:00",
     "postedAtEstimated": true,
-    "postedDaysAgo": 0,
-    "postedHoursAgo": 5,
+    "postedDaysAgo": 1,
+    "postedHoursAgo": 24,
     "salaryDisclosed": false,
     "descriptionIsPreview": false,
     "description": "Registered Nurse (RN)\n\nNow Hiring - RN (Registered Nurse) to join our TEAM!!!\n\nAt Continental Nursing & Rehabilitation Center, you will find compassionate and caring staff dedicated to providing exceptional care while promoting independence…",
@@ -42,7 +42,7 @@
       ]
     },
     "extensions": [
-      "5 hours ago",
+      "1 day ago",
       "Full-time",
       "No Degree Mentioned"
     ],
@@ -64,7 +64,7 @@
       }
     ],
     "applyUrl": "https://www.indeed.com/viewjob?jk=e806e3ef51ab6840&utm_medium=organic",
-    "applyLinkCount": 4,
+    "applyLinkCount": 6,
     "via": "Indeed",
     "searchQuery": "nurse",
     "searchLocation": "Chicago",
@@ -74,11 +74,11 @@
     "keywordMatchScore": 100
   },
   {
-    "jobId": "eTGwPAYL7EpVF5gxAAAAAA==",
-    "googleJobsUrl": "https://www.google.com/search?ibp=htl;jobs&q=nurse+jobs+in+Chicago&htidocid=eTGwPAYL7EpVF5gxAAAAAA%3D%3D&hl=en-US",
+    "jobId": "iIX6oxhQQfQVcrpLAAAAAA==",
+    "googleJobsUrl": "https://www.google.com/search?ibp=htl;jobs&q=nurse+jobs+in+Chicago&htidocid=iIX6oxhQQfQVcrpLAAAAAA%3D%3D&hl=en-US",
     "position": 2,
-    "scrapedAt": "2026-12-15T19:25:02.367117+00:00",
-    "title": "Registered Nurse - Plastic Surgery, BSN OR RN LICENSE REQUIRED",
+    "scrapedAt": "2026-12-16T16:20:57.988538+00:00",
+    "title": "Dermatology Registered Nurse/Licensed Practical Nurse",
     "employmentType": "Full-time",
     "employmentTypes": [
       "Full-time"
@@ -86,7 +86,11 @@
     "scheduleType": "Full-time",
     "isRemote": false,
     "workArrangement": "on-site",
-    "company": "TLKM Plastic Surgery, LLC",
+    "degreeRequirement": "none",
+    "experienceLevel": "entry",
+    "yearsExperienceMin": 1,
+    "company": "Illinois Dermatology Institute",
+    "companyLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQF88qOaEURr5S0EJCSnbcR8ulrU2Rv6PH4QyAR&s=0",
     "location": "Chicago, IL",
     "city": "Chicago",
     "state": "IL",
@@ -94,67 +98,67 @@
     "latitude": 41.85,
     "longitude": -87.65,
     "coordinatesPrecision": "city",
-    "postedAgo": "22 hours ago",
-    "postedAt": "2026-12-14T21:25:02.367117+00:00",
+    "postedAgo": "23 hours ago",
+    "postedAt": "2026-12-15T17:20:57.988538+00:00",
     "postedAtEstimated": true,
     "postedDaysAgo": 0,
-    "postedHoursAgo": 22,
-    "salaryText": "$1,440–$2,227 a week",
-    "salaryMin": 1440,
-    "salaryMax": 2227,
+    "postedHoursAgo": 23,
+    "salaryText": "$25–$30 an hour",
+    "salaryMin": 25,
+    "salaryMax": 30,
     "salaryCurrency": "USD",
-    "salaryPeriod": "week",
-    "salaryYearlyMin": 74880,
-    "salaryYearlyMax": 115804,
+    "salaryPeriod": "hour",
+    "salaryYearlyMin": 52000,
+    "salaryYearlyMax": 62400,
     "salaryDisclosed": true,
     "salarySource": "google",
     "descriptionIsPreview": false,
-    "description": "A renowned plastic surgery practice in the heart of Michigan Ave. in downtown Chicago is looking for an experienced nurse to work in a beautiful office setting. Any experience with plastic surgery or related surgical sub-specialties is pref…",
+    "description": "Position Overview\n\nWe at (Lakeview) are seeking a RN/LPN to join our growing healthcare team. This position plays a vital role in delivering exceptional patient care within a fast-paced dermatology and cosmetic medical practice. The ideal c…",
     "highlights": {
       "qualifications": [
-        "A commitment to patient care, willingness to work well as a team, and an energetic and positive attitude is a must",
-        "Great communication skills with a warm and friendly demeanor that inspires trust",
-        "Excellent interpersonal skills both verbal and written"
+        "The ideal candidate will possess strong clinical skills, experience with electronic health records (EHR), and a commitment to providing outstanding patient service",
+        "Current certification or registration as a Medical Assistant or Certified Dermatology Technician required",
+        "Knowledge of medical terminology, anatomy, physiology, and ICD coding"
       ],
       "benefits": [
-        "We offer a competitive salary commensurate with experience",
-        "Medical and Dental Insurance",
-        "401K"
+        "We offer competitive compensation and a comprehensive benefits package for full-time employees, including:",
+        "Medical, dental, and life insurance",
+        "Paid Time Off (PTO)"
       ],
       "responsibilities": [
-        "Daily tasks would include patient care, in-office procedure preparation and assistance, pre-operative visits and post-operative checks, management of office medical supplies, 2D and 3D photography, and developing a warm rapport with patient…",
-        "Provide essential patient pre- and post-operative education",
-        "Handle phone follow-ups and answering complicated or unique patient questions or problems"
+        "This position plays a vital role in delivering exceptional patient care within a fast-paced dermatology and cosmetic medical practice",
+        "Perform patient intake, including obtaining vital signs and documenting medical histories",
+        "Assist providers with dermatologic and cosmetic procedures while ensuring patient comfort and safety"
       ]
     },
     "benefitTags": [
       "Health insurance",
-      "Dental insurance",
-      "Paid time off"
+      "Paid time off",
+      "Dental insurance"
     ],
     "extensions": [
-      "22 hours ago",
-      "1,440–2,227 a week",
+      "23 hours ago",
+      "25–30 an hour",
       "Full-time"
     ],
     "applyOptions": [
       {
         "publisher": "Indeed",
-        "url": "https://www.indeed.com/viewjob?jk=c8a745f1a55a9cf6&utm_medium=organic",
+        "url": "https://www.indeed.com/viewjob?jk=bb0522bc07326b3c&utm_medium=organic",
         "isDirect": true
       },
       {
-        "publisher": "Jooble",
-        "url": "https://jooble.org/rjdp/2363160480790296799?utm_medium=organic",
+        "publisher": "Nursing Jobs - Vital Hire Med",
+        "url": "https://nursingjobs.vitalhiremed.com/joblistingpage/f8d7admv387n-3b36828b12581-0766a8b614-aef-3ac427?utm_medium=organic",
         "isDirect": false
       },
       {
         "publisher": "SimplyHired",
-        "url": "https://www.simplyhired.com/job/PmWuX_-isqFCHQ32f9FI9-niWK0AkyhV4GdsgJSH7GQZT_5wgO4PEg?utm_medium=organic",
+        "url": "https://www.simplyhired.com/job/uIV3FZor5ZlJinvMxSwTNz7ZMmo0kHwPSkC64ijAn5XWtPys8Lfi8w?utm_medium=organic",
         "isDirect": false
       }
     ],
-    "applyUrl": "https://www.indeed.com/viewjob?jk=c8a745f1a55a9cf6&utm_medium=organic",
+    "applyUrl": "https://www.indeed.com/viewjob?jk=bb0522bc07326b3c&utm_medium=organic",
     "applyLinkCount": 5,
     "via": "Indeed",
     "searchQuery": "nurse",
@@ -162,24 +166,27 @@
     "language": "en",
     "googleDomain": "google.com",
     "matchedQuery": "nurse",
+    "skills": [
+      "EHR"
+    ],
     "keywordMatchScore": 100
   },
   {
-    "jobId": "FCOxfER-k6NmLnCKAAAAAA==",
-    "googleJobsUrl": "https://www.google.com/search?ibp=htl;jobs&q=nurse+jobs+in+Chicago&htidocid=FCOxfER-k6NmLnCKAAAAAA%3D%3D&hl=en-US",
-    "position": 3,
-    "scrapedAt": "2026-12-15T19:25:02.367117+00:00",
-    "title": "Registered Nurse (RN) - Telemetry - Per Diem PRN - $54.75 per hour",
-    "employmentType": "Contractor",
+    "jobId": "UK1-D2yRKdKzcJj2AAAAAA==",
+    "googleJobsUrl": "https://www.google.com/search?ibp=htl;jobs&q=nurse+jobs+in+Chicago&htidocid=UK1-D2yRKdKzcJj2AAAAAA%3D%3D&hl=en-US",
+    "position": 4,
+    "scrapedAt": "2026-12-16T16:20:57.988538+00:00",
+    "title": "Registered Nurse I, (Ambulatory) Hematology",
+    "employmentType": "Full-time",
     "employmentTypes": [
-      "Contractor"
+      "Full-time"
     ],
-    "scheduleType": "Contractor",
-    "degreeRequirement": "none",
-    "experienceLevel": "entry",
-    "yearsExperienceMin": 1,
-    "company": "Nursa",
-    "companyLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtnk3OSMCKfG5lX4VZ8XT0IEgNci7PLRhUcpWo&s=0",
+    "scheduleType": "Full-time",
+    "experienceLevel": "mid",
+    "yearsExperienceMin": 2,
+    "company": "Ann & Robert H. Lurie Children's Hospital of Chicago",
+    "companyWebsite": "https://luriechildrens.org/",
+    "companyDomain": "luriechildrens.org",
     "location": "Chicago, IL",
     "city": "Chicago",
     "state": "IL",
@@ -187,54 +194,54 @@
     "latitude": 41.85,
     "longitude": -87.65,
     "coordinatesPrecision": "city",
-    "postedAgo": "2 days ago",
-    "postedAt": "2026-12-13T19:25:02.367117+00:00",
-    "postedAtEstimated": true,
-    "postedDaysAgo": 2,
-    "postedHoursAgo": 48,
-    "salaryText": "$54.75 an hour",
-    "salaryMin": 54.75,
-    "salaryMax": 54.75,
+    "salaryText": "$36.00-$59.40 Hourly",
+    "salaryMin": 36,
+    "salaryMax": 59.4,
     "salaryCurrency": "USD",
     "salaryPeriod": "hour",
-    "salaryYearlyMin": 113880,
-    "salaryYearlyMax": 113880,
+    "salaryYearlyMin": 74880,
+    "salaryYearlyMax": 123552,
     "salaryDisclosed": true,
-    "salarySource": "google",
+    "salarySource": "description",
     "descriptionIsPreview": false,
-    "description": "Are you a Registered Nurse looking for great-paying and completely flexible per diem hospital work? We have multiple hospital shift opportunities for you throughout the Chicago, Illinois area!\n\nIf you are interested in per diem hospital opp…",
+    "description": "Ann & Robert H. Lurie Children’s Hospital of Chicago provides superior pediatric care in a setting that offers the latest benefits and innovations in medical technology, research and family-friendly design. As the largest pediatric provider…",
     "highlights": {
       "qualifications": [
-        "Current, unrestricted Registered Nurse (RN) license in this state or a compact state license",
-        "Current Basic Life Support (BLS) and Advanced Cardiac Life Support (ACLS) certifications",
-        "Strong clinical assessment and decision-making skills"
+        "Bachelor's degree in nursing or higher required",
+        "For positions that are identified as difficult to fill, CNO may allow approval for hiring of candidates with Associates degree in nursing with equivalent experience in lieu of BSN or above",
+        "Current licensure as a registered nurse in the State of Illinois"
       ],
       "benefits": [
-        "Competitive hourly rates",
-        "Fast and straightforward payments",
-        "Flexible scheduling to accommodate all preferences and lifestyles"
+        "Pay Range",
+        "$36.00-$59.40 Hourly",
+        "At Lurie Children’s, we are committed to competitive and fair compensation aligned with market rates and internal equity, reflecting individual contributions, experience, and expertise"
       ],
       "responsibilities": [
-        "Provide comprehensive, evidence-based nursing care to patients in the Telemetry Unit",
-        "Utilize the nursing process to assess, plan, implement and evaluate patient care according to the established protocols and guidelines of the hospital",
-        "Monitor and assess patients' health status, respond quickly to any changes and collaborate with the healthcare team to adjust treatment plans"
+        "This RN will work 4 9-hour shifts with a start time of 8 am",
+        "Performs nursing assessments utilizing a variety of assessment methods and/or area-specific tools",
+        "Develops or individualizes existing plans of care and develops goals relative to family needs"
       ]
     },
+    "benefitTags": [
+      "Paid time off",
+      "Dental insurance",
+      "Health insurance"
+    ],
     "extensions": [
-      "2 days ago",
-      "54.75 an hour",
-      "Contractor"
+      "Full-time",
+      "Paid time off",
+      "Dental insurance"
     ],
     "applyOptions": [
       {
-        "publisher": "Nursa",
-        "url": "https://nursa.com/jobs/prn/registered-nurse/rn-tele/per-diem-chicago-il?utm_medium=organic",
+        "publisher": "Careers At Lurie Children's",
+        "url": "https://jobs.luriechildrens.org/us/en/job/JR2026-884/Registered-Nurse-I-Ambulatory-Hematology?utm_medium=organic",
         "isDirect": false
       }
     ],
-    "applyUrl": "https://nursa.com/jobs/prn/registered-nurse/rn-tele/per-diem-chicago-il?utm_medium=organic",
+    "applyUrl": "https://jobs.luriechildrens.org/us/en/job/JR2026-884/Registered-Nurse-I-Ambulatory-Hematology?utm_medium=organic",
     "applyLinkCount": 1,
-    "via": "Nursa",
+    "via": "Careers At Lurie Children's",
     "searchQuery": "nurse",
     "searchLocation": "Chicago",
     "language": "en",

@@ -4,7 +4,7 @@
 
 Booking.com hotel reviews with score, liked and disliked text, guest country, traveler type, room, stay dates and the hotel's reply, for hotel managers, revenue teams and researchers: $1.00 per 1,000 reviews, against $2.00 for the most used alternative, with no start fee.
 
-[![Booking.com Reviews Scraper & New Review Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-booking-reviews.png?signature=z9kCIRbSLiqTG7Vt4DlN&v=3)](https://github.com/benchmarked-hq/scrapeoff)
+[![Booking.com Reviews Scraper & New Review Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-booking-reviews.png?signature=z9kCIRbSLiqTG7Vt4DlN&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/booking-reviews-scraper](https://apify.com/benchmarked/booking-reviews-scraper)**
 
@@ -40,7 +40,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "reviewId": "3bdd678ef2c6459d",
+  "reviewId": "0afea69572f53cf4",
   "hotelId": 280149,
   "hotelName": "The Savoy",
   "hotelUrl": "https://www.booking.com/hotel/gb/the-savoy.html",
@@ -53,11 +53,11 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "reviewerCountry": "<hidden in this sample>",
   "reviewerCountryCode": "<hidden in this sample>",
   "travelerType": "Couple",
-  "roomType": "Deluxe King Room",
-  "nights": 2,
-  "checkinDate": "2026-12-13",
+  "roomType": "Luxury King Room with Garden View",
+  "nights": 1,
+  "checkinDate": "2026-12-14",
   "checkoutDate": "2026-12-15",
-  "reviewDate": "2026-12-15T15:47:45Z",
+  "reviewDate": "2026-12-16T07:54:15Z",
   "hotelResponse": null,
   "helpfulVotes": null,
   "photoUrls": [],
@@ -71,10 +71,10 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "hotelScoreStaff": 9.68,
   "hotelScoreFacilities": 9.55,
   "hotelScoreCleanliness": 9.74,
-  "hotelScoreComfort": 9.79,
-  "hotelScoreValue": 8.47,
+  "hotelScoreComfort": 9.8,
+  "hotelScoreValue": 8.48,
   "hotelScoreLocation": 9.72,
-  "hotelScoreWifi": 9.08
+  "hotelScoreWifi": 9.07
 }
 ```
 
@@ -107,7 +107,7 @@ Worked example: 1,000 reviews = $1.00 on the Free plan, $0.60 on Gold.
 - Review language codes are Booking's own; a few are odd (`xu`).
 - No hotel address or room prices. No link to a single review: Booking gives each review only a key (`reviewId`).
 - About half of Booking reviews are a score without text; they come back with empty text fields unless "With text only" is on.
-- Keep the default proxy setting on; it is included in every plan.
+- Keep the default setting; it is included in every plan.
 
 ---
 Full documentation, all input options and the changelog: [https://apify.com/benchmarked/booking-reviews-scraper](https://apify.com/benchmarked/booking-reviews-scraper) · How we measure: [github.com/benchmarked-hq](https://github.com/benchmarked-hq)

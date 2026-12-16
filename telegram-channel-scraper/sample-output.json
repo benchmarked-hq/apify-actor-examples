@@ -5,20 +5,20 @@
     "url": "https://t.me/telegram",
     "title": "Telegram News",
     "description": "The official Telegram on Telegram. Much recursion. Very Telegram. Wow.",
-    "subscribers": 8949363,
+    "subscribers": 8944788,
     "photos": 16,
     "videos": 228,
     "files": null,
     "links": 378,
     "verified": true,
-    "photo": "https://cdn1.telesco.pe/file/PAvmD75MALQ4Hmn0E3SxSu8fHQN0UJqPojyjqPzLte_Dx9tj7uxXy6yMTJSTVw91EIkpAfwZy7HpKSdhSMUmBBYQy30Fa8eUyT8ZXp_JuCz0v0ktwUp3rMRL8Vd1xmXUnESJoZDdIieTYJBCOG9mAh4d8UMks7URexWyBYr58veEli8HX-5pmeCSev_kjk5EtAHnVpWbXM6pfLxpfo7…",
+    "photo": "https://cdn1.telesco.pe/file/II-1T4JTg0XN--6KidMdn84Yj0JO8i35hGKg2Zba0XdVyoXjN9ePsTzp3cIRORckio8nEm4rJe_lp9-eSL-awvU0f4CnlI4On-5DE3BBeh7HEi_opV5YR4FSDNUBEOZvRY0o6iMkU3fJ-SJuyjYoYbLXIcrnMXylQh6y8t5pRohoWlp68qxnlYnU5ecij89XU1uacGF2vfsiMGnwwz_…",
     "avatarUrl": "<hidden in this sample>",
     "isScam": false,
     "isFake": false,
     "latestPostId": 460,
     "latestPostDate": "2026-08-26T19:12:34+00:00",
     "input": "telegram",
-    "scrapedAt": "2026-12-15T19:14:44+00:00"
+    "scrapedAt": "2026-12-16T16:06:27+00:00"
   },
   {
     "type": "post",
@@ -31,8 +31,8 @@
     "text": "For all the info from today's update and a look back at 13 years of Telegram features — check out our blog:\nhttps://telegram.org/blog/welcome-messages-buttons-TG-13\n\nAugust Features\n1 • 2 • 3 • 4 • 5 • More",
     "textHtml": "For all the info from today's update and a look back at <b>13 years of Telegram features</b> — check out our blog:<br><a href=\"https://telegram.org/blog/welcome-messages-buttons-TG-13\" target=\"_blank\" rel=\"noopener\">https://telegram.org/blo…",
     "mentions": [],
-    "views": 3220000,
-    "viewsText": "3.22M",
+    "views": 3240000,
+    "viewsText": "3.24M",
     "author": null,
     "mediaType": "text",
     "media": [],
@@ -79,6 +79,6 @@
     "albumPostIds": null,
     "channelUsername": "<hidden in this sample>",
     "channelTitle": "Telegram News",
-    "scrapedAt": "2026-12-15T19:14:43+00:00"
+    "scrapedAt": "2026-12-16T16:06:27+00:00"
   }
 ]

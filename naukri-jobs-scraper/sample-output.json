@@ -29,7 +29,7 @@
     "descriptionSnippet": "Qualification: Bachelors degree in Computer Science,Engineering,or a related field. . Key Skills \nExperience with logging and monitoring tools\n Python. OOP. Flask. Django. REST API Development. Backend Development. TDD. CI / CD. Unit Testin…",
     "postedAt": "2026-12-14T13:56:10.000Z",
     "postedTimestamp": 1797256570000,
-    "postedLabel": "1 Day Ago",
+    "postedLabel": "2 Days Ago",
     "jobUrl": "https://www.naukri.com/job-listings-python-developer-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-141226504584",
     "applyType": "company_site",
     "applyUrl": "https://knowledgesprint.com/careers",
@@ -46,10 +46,10 @@
     "source": "crawled",
     "searchKeyword": "python developer",
     "searchLocation": null,
-    "scrapedAt": "2026-12-15T19:10:56.422Z"
+    "scrapedAt": "2026-12-16T16:03:27.239Z"
   },
   {
-    "jobId": "091226500874",
+    "jobId": "161226500893",
     "title": "Python Developer",
     "companyName": "Knowledgesprint Technologies",
     "companyId": "4677414",
@@ -71,15 +71,15 @@
     "salaryDisclosed": false,
     "salaryVariablePct": null,
     "skills": [
-      "Full Stack",
-      "Javascript",
-      "Architecture"
+      "Process",
+      "Code review",
+      "Handling"
     ],
-    "descriptionSnippet": "Python Developer with React.js - Strong proficiency in Python programming with hands-on experience in developing web applications\nExperience with Django and Flask frameworks for backend development\nHands-on experience with React.js and Next…",
-    "postedAt": "2026-12-09T10:52:33.000Z",
-    "postedTimestamp": 1796813553000,
-    "postedLabel": "6 Days Ago",
-    "jobUrl": "https://www.naukri.com/job-listings-python-developer-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-091226500874",
+    "descriptionSnippet": "Excellent attention to detail. . Good verbal and written communication.",
+    "postedAt": "2026-12-16T10:48:36.000Z",
+    "postedTimestamp": 1797418116000,
+    "postedLabel": "Few Hours Ago",
+    "jobUrl": "https://www.naukri.com/job-listings-python-developer-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-161226500893",
     "applyType": "company_site",
     "applyUrl": "https://knowledgesprint.com/careers",
     "walkIn": false,
@@ -95,6 +95,6 @@
     "source": "crawled",
     "searchKeyword": "python developer",
     "searchLocation": null,
-    "scrapedAt": "2026-12-15T19:10:56.422Z"
+    "scrapedAt": "2026-12-16T16:03:27.239Z"
   }
 ]

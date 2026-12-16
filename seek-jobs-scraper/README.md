@@ -4,7 +4,7 @@
 
 SEEK Australia and New Zealand job listings with advertiser, location, classification, work type, salary (text and numbers) and optional full description, for recruiters, job boards and salary researchers: $0.40 per 1,000 jobs, against $2.00 plus a $0.01 start fee for the most used alternative, with no start fee.
 
-[![SEEK Jobs Scraper (AU & NZ): New Jobs + Salary Stats: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-seek.png?signature=18Bq55S5rv116aVGXCryO&v=3)](https://github.com/benchmarked-hq/scrapeoff)
+[![SEEK Jobs Scraper (AU & NZ): New Jobs + Salary Stats: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-seek.png?signature=18Bq55S5rv116aVGXCryO&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/seek-jobs-scraper](https://apify.com/benchmarked/seek-jobs-scraper)**
 
@@ -71,9 +71,9 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "salaryMax": 99,
   "salaryPeriod": "hour",
   "salaryCurrency": "AUD",
-  "listingDate": "2026-12-10T22:10:48Z",
-  "listingDateDisplay": "4d ago",
-  "listedAtRelative": "4d ago",
+  "listingDate": "2026-12-10T22:10:48.000Z",
+  "listingDateDisplay": "5d ago",
+  "listedAtRelative": "5d ago",
   "teaser": "Work from home anywhere in Australia! Join a national telehealth team providing clinical assessments, telephone triage and expert healthcare advice.",
   "bulletPoints": [
     "100% Work From Home, Australia-Wide",
@@ -89,7 +89,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "applyUrl": "https://www.seek.com.au/job/96413051/apply",
   "searchKeyword": "nurse",
   "searchLocation": "All Australia",
-  "scrapedAt": "2026-12-15T19:14:11.265Z"
+  "scrapedAt": "2026-12-16T16:05:55.142Z"
 }
 ```
 
@@ -123,7 +123,7 @@ Example: 1,000 jobs on the Free plan cost $0.40; with full details for all of th
 - SEEK's salary filter also uses pay the advertiser hid, so jobs with no shown salary still appear (235 of 300 at minimum 100,000).
 - `phoneNumber` was filled on 0 of 50 test ads; `contactEmails` / `contactPhones` come only from the ad text.
 - Company rating, size and website: only employers with a SEEK profile (about 30%). No applicant counts.
-- Leave the proxy setting off.
+- Keep the default settings.
 
 ---
 Full documentation, all input options and the changelog: [https://apify.com/benchmarked/seek-jobs-scraper](https://apify.com/benchmarked/seek-jobs-scraper) · How we measure: [github.com/benchmarked-hq](https://github.com/benchmarked-hq)

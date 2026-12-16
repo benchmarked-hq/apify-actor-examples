@@ -4,7 +4,7 @@
 
 LinkedIn jobs with the full description, seniority, employment type, applicants, pay found in the text and optional company details, for recruiters, job boards and market researchers: $0.30 per 1,000 jobs, against $2.00 for the most used alternative, with no start fee. No login, no cookies, no LinkedIn account.
 
-[![LinkedIn Jobs Scraper: Salary + Company Data, No Login: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-linkedin-jobs.png?signature=2pmxdIohvriZiFBOAg6A&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![LinkedIn Jobs Scraper: Salary + Company Data, No Login: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-linkedin-jobs.png?signature=2pmxdIohvriZiFBOAg6A&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/linkedin-jobs-scraper](https://apify.com/benchmarked/linkedin-jobs-scraper)**
 
@@ -71,7 +71,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "searchKeywords": "python developer",
   "searchLocation": "United States",
   "slice": null,
-  "scrapedAt": "2026-12-15T19:24:43Z",
+  "scrapedAt": "2026-12-16T16:20:40Z",
   "descriptionSalaryText": "$116,500.00 - $173,250.00 Annually",
   "descriptionSalaryMin": 116500,
   "descriptionSalaryMax": 173250,

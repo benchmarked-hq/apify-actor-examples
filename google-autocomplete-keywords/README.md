@@ -4,7 +4,7 @@
 
 Keyword ideas from Google autocomplete, plus YouTube, Amazon and Bing suggestions, with a-z and question expansions, for SEO writers, marketers and sellers: $0.10 per 1,000 unique keywords, against $0.90 for the most used alternative, priced per keyword (not per query) with no start fee.
 
-[![Google Autocomplete Keyword Scraper + YouTube, Amazon, Bing: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-google-autocomplete.png?signature=1eZZBi99S9OhFTwCQPS7O&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![Google Autocomplete Keyword Scraper + YouTube, Amazon, Bing: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-google-autocomplete.png?signature=1eZZBi99S9OhFTwCQPS7O&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/google-autocomplete-keywords](https://apify.com/benchmarked/google-autocomplete-keywords)**
 
@@ -51,7 +51,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "wordCount": 4,
   "language": "en",
   "country": "us",
-  "scrapedAt": "2026-12-15T19:15:31+00:00",
+  "scrapedAt": "2026-12-16T16:07:12+00:00",
   "modifierType": "plain",
   "modifier": "",
   "parentKeyword": "coffee maker",
@@ -88,7 +88,7 @@ Example: 1,000 keywords = $0.10 on the Free plan, $0.07 on Gold. A full expansio
 - Amazon suggests only shopping words: "how to learn python" gave 2 Amazon keywords against 509 from Google.
 - Amazon stores: us, ca, mx, br, gb, de, fr, it, es, nl, in, jp, au. Other countries use amazon.com.
 - Nonsense seeds return an empty error row on Amazon and Bing. Google often still completes them with something loosely related.
-- Very large runs (thousands of seeds) take minutes to hours, because Google slows down busy IPs.
+- Very large runs (thousands of seeds) take minutes to hours, because Google limits frequent searches.
 - `isQuestion` knows question words in English and a few big European languages only; `depth` is 0 or 1 (no recursive expansion).
 
 ---

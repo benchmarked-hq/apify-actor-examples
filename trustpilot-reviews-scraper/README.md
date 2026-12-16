@@ -4,7 +4,7 @@
 
 Trustpilot reviews and company profiles (TrustScore, rating distribution, contacts) by domain or URL, for brand teams, agencies and analysts: $0.40 per 1,000 reviews, against $0.575 for the most used alternative, with no start fee (the alternatives charge $0.005 per run).
 
-[![Trustpilot Reviews Scraper & New Review Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-trustpilot.png?signature=1yZhGKu61ij5uBJ65m6zP&v=3)](https://github.com/benchmarked-hq/scrapeoff)
+[![Trustpilot Reviews Scraper & New Review Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-trustpilot.png?signature=1yZhGKu61ij5uBJ65m6zP&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/trustpilot-reviews-scraper](https://apify.com/benchmarked/trustpilot-reviews-scraper)**
 
@@ -49,15 +49,15 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "websiteUrl": "https://apify.com",
   "trustScore": 4.8,
   "stars": 5,
-  "totalReviews": 912,
-  "reviewsLast12Months": 580,
+  "totalReviews": 916,
+  "reviewsLast12Months": 582,
   "ratingDistribution": {
-    "total": 912,
-    "one": 18,
+    "total": 916,
+    "one": 19,
     "two": 4,
     "three": 4,
     "four": 74,
-    "five": 812
+    "five": 815
   },
   "categories": [
     "Software Company",
@@ -72,7 +72,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "negativeReviewsWithReplyCount": 0,
   "reviewLanguages": {
     "de": 4,
-    "en": 840,
+    "en": 844,
     "es": 13,
     "fr": 20,
     "id": 2,
@@ -83,6 +83,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "pt": 12,
     "ru": 1,
     "tr": 2,
+    "vi": 1,
     "zh": 3
   },
   "isCollectingReviews": false,
@@ -104,7 +105,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "zipCode": "110 00",
   "country": "CZ",
   "profileImageUrl": "<hidden in this sample>",
-  "scrapedAt": "2026-12-15T16:03:29.296Z"
+  "scrapedAt": "2026-12-16T16:02:57.600Z"
 }
 ```
 
@@ -126,7 +127,7 @@ Source: Apify Store public data, read 3 Dec 2026. Prices on the Free plan; paid 
 | Review | $0.0004 ($0.40 per 1,000) | each review returned |
 | Company row | $0.002 | each company profile returned |
 
-Bronze pays $0.0004 per review, Silver $0.00035, Gold $0.0003 ($0.30 per 1,000). Free: error rows in a run that returns data, every filter, proxy traffic in normal use. A run that finds nothing is charged as one review.
+Bronze pays $0.0004 per review, Silver $0.00035, Gold $0.0003 ($0.30 per 1,000). Free: error rows in a run that returns data, every filter. A run that finds nothing is charged as one review.
 
 Worked example: 1,000 reviews of one company = $0.40 + $0.002 = $0.402 on the Free plan. There is no start fee; in only-new mode a scheduled check that finds nothing new is charged as one review, $0.0004.
 

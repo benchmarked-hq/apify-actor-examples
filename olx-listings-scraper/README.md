@@ -4,7 +4,7 @@
 
 OLX listings from olx.pl, olx.ro, olx.pt, olx.bg, olx.ua, olx.kz and olx.uz with price, seller, photos, every param (brand, model, year, mileage, area, rooms…) and the full description, for resellers, property analysts and buyers watching a search: $0.50 per 1,000 listings, against $1.00 for the most used alternative covering the same sites, with no start fee.
 
-[![OLX Scraper & New Listings Monitor (7 Countries): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-olx.png?signature=jbrE5d8E9wHDfYTr8qdy&v=3)](https://github.com/benchmarked-hq/scrapeoff)
+[![OLX Scraper & New Listings Monitor (7 Countries): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-olx.png?signature=jbrE5d8E9wHDfYTr8qdy&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/olx-listings-scraper](https://apify.com/benchmarked/olx-listings-scraper)**
 
@@ -40,40 +40,40 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "id": 1103286780,
-  "url": "https://www.olx.pl/d/oferta/iphone-18-pro-256gb-czarny-wieksza-bateria-esim-CID99-ID1cFhi4.html",
-  "title": "iPhone 18 Pro 256GB Czarny (Większa bateria/eSIM)",
-  "price": 5500,
+  "id": 1119357287,
+  "url": "https://www.olx.pl/d/oferta/apple-iphone-16-pro-256-gb-white-titanium-bateria-89-komplet-CID99-ID1dKHXN.html",
+  "title": "Apple iPhone 16 Pro 256 GB | White Titanium | Bateria 89% | Komplet",
+  "price": 2650,
   "currency": "PLN",
-  "negotiable": false,
-  "priceType": "price",
+  "negotiable": true,
+  "priceType": "arranged",
   "previousPrice": null,
-  "priceLabel": "5 500 zł",
+  "priceLabel": "2 650 zł",
   "country": "pl",
   "categoryId": 2298,
   "category": "iPhone",
   "categoryPath": "elektronika/telefony/smartfony-telefony-komorkowe/iphone",
   "categoryType": "electronics",
-  "city": "Częstochowa",
-  "district": "Północ",
-  "region": "Śląskie",
-  "latitude": 50.84602,
-  "longitude": 19.13554,
-  "createdAt": "2026-10-07T17:25:09+02:00",
-  "refreshedAt": "2026-12-14T19:09:52+01:00",
-  "validTo": "2027-01-05T16:25:09+01:00",
+  "city": "Łódź",
+  "district": "Polesie",
+  "region": "Łódzkie",
+  "latitude": 51.76454,
+  "longitude": 19.41237,
+  "createdAt": "2026-12-16T14:06:49+01:00",
+  "refreshedAt": "2026-12-16T14:11:02+01:00",
+  "validTo": "2027-01-15T14:06:50+01:00",
   "promoted": true,
   "topAd": true,
   "highlighted": true,
   "urgent": false,
   "status": "active",
-  "condition": "Nowe",
-  "sellerName": "Marek",
+  "condition": "Używane",
+  "sellerName": "Bartek",
   "sellerType": "private",
   "sellerCompany": null,
-  "sellerId": 32988433,
-  "sellerMemberSince": "2015-07-23T11:21:05+02:00",
-  "sellerLastSeen": "2026-11-18T18:49:36+01:00",
+  "sellerId": 19310797,
+  "sellerMemberSince": "2014-01-20T16:50:10+01:00",
+  "sellerLastSeen": "2026-12-16T14:06:50+01:00",
   "sellerOnline": false,
   "sellerAbout": null,
   "sellerLogo": null,
@@ -81,22 +81,22 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "hasChat": true,
   "courierDelivery": false,
   "photos": [
-    "https://ireland.apollo.olxcdn.com:443/v1/files/mv3ps3rmzmdi1-PL/image;s=1000x750",
-    "https://ireland.apollo.olxcdn.com:443/v1/files/ep3zeeq24t2h2-PL/image;s=1000x750",
-    "https://ireland.apollo.olxcdn.com:443/v1/files/neyppmsr0bdc-PL/image;s=1000x750"
+    "https://ireland.apollo.olxcdn.com:443/v1/files/fgiuauzj18br2-PL/image;s=3024x4032",
+    "https://ireland.apollo.olxcdn.com:443/v1/files/vin2fc97ncu4-PL/image;s=3024x4032",
+    "https://ireland.apollo.olxcdn.com:443/v1/files/40sao0mgh6qi3-PL/image;s=4032x3024"
   ],
   "params": [
     {
       "key": "state",
       "name": "Stan",
-      "value": "Nowe",
-      "valueKey": "new"
+      "value": "Używane",
+      "valueKey": "used"
     },
     {
       "key": "phonemodel",
       "name": "Model telefonu",
-      "value": "iPhone 18 Pro",
-      "valueKey": "iphone-18-pro"
+      "value": "iPhone 16 Pro",
+      "valueKey": "iphone-16pro"
     },
     {
       "key": "builtinmemory_phones",
@@ -105,20 +105,17 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
       "valueKey": "256gb"
     }
   ],
-  "description": "iPhone 18 Pro 256 GB \n\nMam do zaoferowania fabrycznie nowego iPhone'a 18 Pro 256 GB w kompletnym zestawie. \n\nNa ekranie fabrycznie znajduje się ochronna naklejka.\n\nDostępne kolory:\n\n* Black (Czarny)\n\nKluczowe cechy oferty:\n\n* Model: iPhone…",
+  "description": "Apple iPhone 16 Pro 256 GB | White Titanium | Bateria 89% | Komplet\nWitam,\n\nNa sprzedaż oferuję mój prywatny Apple iPhone 16 Pro 256 GB w eleganckim kolorze White Titanium (biały tytan).\n\nTelefon w dobrym stanie wizualnym, z normalnymi ślad…",
   "search": "iphone | pl",
   "attributes": {
-    "state": "Nowe",
+    "state": "Używane",
     "phonemodel": "<hidden in this sample>",
     "builtinmemory_phones": "<hidden in this sample>",
-    "rammemory_phones": "<hidden in this sample>",
     "coloriphone": "<hidden in this sample>",
-    "guarantee": "Oferty z gwarancją",
-    "phonecharger": "<hidden in this sample>",
-    "sim_options": "eSIM"
+    "phonecharger": "<hidden in this sample>"
   },
   "brand": null,
-  "model": "iPhone 18 Pro",
+  "model": "iPhone 16 Pro",
   "year": null,
   "mileageKm": null,
   "engineSizeCm3": null,
@@ -126,23 +123,23 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "transmission": null,
   "areaM2": null,
   "rooms": null,
-  "color": "Czarny",
-  "photoCount": 5,
+  "color": "Biały",
+  "photoCount": 6,
   "exchange": false,
   "free": false,
   "previousPriceLabel": null,
-  "pushedUpAt": "2026-12-14T19:09:52+01:00",
+  "pushedUpAt": null,
   "offerType": "offer",
-  "cityId": 4765,
-  "districtId": 87,
-  "regionId": 6,
+  "cityId": 10609,
+  "districtId": 295,
+  "regionId": 7,
   "isBusiness": false,
-  "sellerUuid": "4b6bda7f-c1b1-4d73-96e4-1d91209cdf34",
+  "sellerUuid": "070b2907-ce09-4cc6-8ae1-0ba80a341cf2",
   "sellerOtherAds": true,
-  "deliveryAvailable": true,
+  "deliveryAvailable": false,
   "externalUrl": null,
-  "descriptionHtml": "iPhone 18 Pro 256 GB <br />\n<br />\nMam do zaoferowania fabrycznie nowego iPhone'a 18 Pro 256 GB w kompletnym zestawie. <br />\n<br />\nNa ekranie fabrycznie znajduje się ochronna naklejka.<br />\n<br />\nDostępne kolory:<br />\n<br />\n* Black (C…",
-  "scrapedAt": "2026-12-15T19:22:24+00:00"
+  "descriptionHtml": "Apple iPhone 16 Pro 256 GB | White Titanium | Bateria 89% | Komplet<br />\nWitam,<br />\n<br />\nNa sprzedaż oferuję mój prywatny Apple iPhone 16 Pro 256 GB w eleganckim kolorze White Titanium (biały tytan).<br />\n<br />\nTelefon w dobrym stani…",
+  "scrapedAt": "2026-12-16T16:17:36+00:00"
 }
 ```
 

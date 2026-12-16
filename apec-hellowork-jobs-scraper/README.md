@@ -4,7 +4,7 @@
 
 French job listings from apec.fr (managers and executives) and hellowork.com (all jobs) in one run, with salary min/max, contract (CDI, CDD, interim...), telework level, posted date and the full description, for recruiters, staffing agencies and salary analysts: $0.60 per 1,000 jobs ($0.45 on Gold), against $0.80 for the most used alternative (one board only), with no start fee.
 
-[![APEC & HelloWork Jobs Scraper: New French Jobs Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-jobs-france.png?signature=10uZ0OKtXL7CJiSwcafCL&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![APEC & HelloWork Jobs Scraper: New French Jobs Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-jobs-france.png?signature=10uZ0OKtXL7CJiSwcafCL&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/apec-hellowork-jobs-scraper](https://apify.com/benchmarked/apec-hellowork-jobs-scraper)**
 
@@ -82,7 +82,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "companyLogo": "https://f.hellowork.com/img/entreprises/160_160/206669.png",
   "url": "https://www.hellowork.com/fr-fr/emplois/82986866.html",
   "search": "data analyst | Paris",
-  "scrapedAt": "2026-12-15T19:20:47Z",
+  "scrapedAt": "2026-12-16T16:15:13Z",
   "reference": "6edf7dc598fbcae1903b50fddf763228",
   "companyId": "158110",
   "companyLegalName": null,
@@ -131,7 +131,7 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 | Job returned, Free plan | $0.60 per 1,000 ($0.0006 each) |
 | Job returned, Bronze / Silver / Gold | $0.55 / $0.50 / $0.45 per 1,000 |
 
-A run that finds nothing at all because of the input (no jobs match, nothing new, only wrong URLs) returns one summary row with the reason, charged as one job ($0.0006); a run blocked on our side costs $0. Otherwise not charged: searches with no jobs and error rows (when the run also returns data), jobs your filters skip, jobs found twice, jobs whose page failed (`detailError`), jobs already seen in only-new mode. Filters, description and proxies are included.
+A run that finds nothing at all because of the input (no jobs match, nothing new, only wrong URLs) returns one summary row with the reason, charged as one job ($0.0006); a run blocked on our side costs $0. Otherwise not charged: searches with no jobs and error rows (when the run also returns data), jobs your filters skip, jobs found twice, jobs whose page failed (`detailError`), jobs already seen in only-new mode. Filters and description are included.
 
 Example: 1,000 jobs = $0.60.
 

@@ -4,7 +4,7 @@
 
 Zillow listings for sale, by owner, for rent and sold, by city, ZIP, map URL or property URL: price, sold date, Zestimate, beds, baths, days on Zillow, price cuts, broker, and with details agent phone and description, for investors, agents and analysts: $1.00 per 1,000 listings ($0.70 on Gold), against $3.60 for the most used alternative, with no start fee.
 
-[![Zillow Scraper: For Sale, Rent, Sold + New Listings: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-zillow.png?signature=cEck5N9XZj45RE2Slt6H&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![Zillow Scraper: For Sale, Rent, Sold + New Listings: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-zillow.png?signature=cEck5N9XZj45RE2Slt6H&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/zillow-listings-scraper](https://apify.com/benchmarked/zillow-listings-scraper)**
 
@@ -63,7 +63,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "homeType": "SINGLE_FAMILY",
   "status": "FOR_SALE",
   "statusText": "Active",
-  "daysOnZillow": 16,
+  "daysOnZillow": 17,
   "broker": "eXp Realty, LLC",
   "taxAssessedValue": 681289,
   "priceReduction": null,
@@ -76,7 +76,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "imgSrc": "https://photos.zillowstatic.com/fp/4d725a95e9caddf8d55180f13ca38f3a-p_e.jpg",
   "has3DModel": true,
   "search": "Austin, TX",
-  "scrapedAt": "2026-12-15T19:21:53+00:00",
+  "scrapedAt": "2026-12-16T16:16:08+00:00",
   "listingType": "forSale",
   "statusType": "FOR_SALE",
   "listingSubType": "For Sale by Agent",

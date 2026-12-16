@@ -4,7 +4,7 @@
 
 Jobs from the Bundesagentur für Arbeit Jobbörse (about 1 million German job ads) with employer, salary, address with GPS, working time, contract, start date and the full description, for recruiters, job boards and labour-market researchers: $0.50 per 1,000 jobs, against $0.79 for the most used alternative, with no start fee and the description included.
 
-[![Arbeitsagentur Jobs Scraper & New Jobs Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-arbeitsagentur.png?signature=JywQnwSomfOyGBOsdlIn&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![Arbeitsagentur Jobs Scraper & New Jobs Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-arbeitsagentur.png?signature=JywQnwSomfOyGBOsdlIn&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/arbeitsagentur-jobs-scraper](https://apify.com/benchmarked/arbeitsagentur-jobs-scraper)**
 
@@ -90,7 +90,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "search": "was=Pflegefachkraft | wo=Berlin | umkreis=25",
   "searchKeywords": "Pflegefachkraft",
   "searchLocation": "Berlin",
-  "scrapedAt": "2026-12-15T19:21:14Z",
+  "scrapedAt": "2026-12-16T16:15:33Z",
   "detailsMissing": false,
   "emails": [],
   "phones": [],
@@ -129,7 +129,7 @@ Worked example: 1,000 jobs with descriptions = $0.50 on the Free plan.
 
 - One search pages through at most 10,000 jobs (a Jobbörse limit). Split bigger pulls by location, keyword or occupation field.
 - The Jobbörse home-office filter returns 0 jobs on its own (Dec 2026), so it is not offered; each row has a `homeOffice` flag, set on few ads.
-- No contact person, open positions, industry or qualifications fields: the current API does not give them. Emails, phones, languages and driving licence come from the ad text, so they are only as complete as the ad.
+- No contact person, open positions, industry or qualifications fields: these details are unavailable. Emails, phones, languages and driving licence come from the ad text, so they are only as complete as the ad.
 - Salary only when the employer states it, in the salary field or the text (49% of 95 Tischler jobs, 83% of 500 Lagerhelfer jobs).
 - The Jobbörse's "published within" filter lets older ads through: we drop those rows (free), so a 3-day search returns fewer jobs than its Jobbörse total.
 - Depends on the Bundesagentur's public job service. If it changes, runs fail until we update; a run blocked on our side costs $0.

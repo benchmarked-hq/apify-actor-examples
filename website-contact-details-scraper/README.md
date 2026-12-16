@@ -4,7 +4,7 @@
 
 Paste a list of websites and get one row per site with its emails, phones, social profiles, contact page and address, for sales teams, agencies and researchers: $0.70 per 1,000 sites where contacts are found, against $1.00 for the most used alternative that also charges per site (the most used one overall charges per page: $2.00 per 1,000 pages). Failed sites are free when the run also returns data, and there is no start fee.
 
-[![Website Contact Details Scraper: Emails, Phones, Socials: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-contact-details.png?signature=1jRZ49sO69DC5QZBTmu7c&v=4)](https://github.com/benchmarked-hq/scrapeoff)
+[![Website Contact Details Scraper: Emails, Phones, Socials: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-contact-details.png?signature=1jRZ49sO69DC5QZBTmu7c&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/website-contact-details-scraper](https://apify.com/benchmarked/website-contact-details-scraper)**
 
@@ -96,7 +96,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "privacy@37signals.com": "https://37signals.com/policies/privacy"
   },
   "pagesCrawled": 6,
-  "crawlSeconds": 1,
+  "crawlSeconds": 0.7,
   "error": null,
   "fetchedVia": "direct"
 }
@@ -127,7 +127,7 @@ Worked example: 1,000 sites submitted with 82% having contacts = 820 charged = a
 
 ## What it can't do
 
-- About 10% of sites in our tests (mostly big online shops) block Apify servers with HTTP 403 or 429, and which ones changes from run to run.
+- About 10% of sites in our tests (mostly big online shops) limited access. The affected sites can vary between runs.
 - Many businesses publish only a contact form, no email. Of 99 test sites, 9 that opened fine still had no email anywhere we could read (2 of them were bot-check or JavaScript-only pages): `contactFormFound` tells you a form exists.
 - Pages built only with JavaScript give few or no contacts.
 - Phone numbers in national format without a "Phone" or "Tel" label are hidden by default to avoid junk (`includeUncertainPhones` turns them on).

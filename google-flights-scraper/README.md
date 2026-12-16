@@ -4,7 +4,7 @@
 
 Every itinerary Google Flights shows for a route and date, with price, airlines, flight numbers, times, stops, layovers, aircraft, CO2 and a booking link, for travel agencies, deal sites and fare watchers: $0.50 per 1,000 flights, against $1.00 for the most used alternative, with no start fee. Flights without a price and error rows are free when the run also returns data; a run that finds nothing at all because of the input returns one summary row charged as one flight.
 
-[![Google Flights Scraper & Fare Tracker (Date Ranges): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-google-flights.png?signature=1gBqWkawjDNtowN6B5N6W&v=3)](https://github.com/benchmarked-hq/scrapeoff)
+[![Google Flights Scraper & Fare Tracker (Date Ranges): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-google-flights.png?signature=1gBqWkawjDNtowN6B5N6W&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/google-flights-scraper](https://apify.com/benchmarked/google-flights-scraper)**
 
@@ -40,105 +40,20 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "type": "flight",
   "origin": "JFK",
   "destination": "LHR",
+  "departureDate": "2027-01-15",
+  "returnDate": null,
   "tripType": "one_way",
   "cabinClass": "economy",
-  "rank": 1,
-  "bestFlight": true,
-  "price": 315,
-  "airlines": [
-    "American"
-  ],
-  "flightNumbers": [
-    "AA100"
-  ],
-  "departure": "2027-01-14T18:25",
-  "arrival": "2027-01-15T06:20",
-  "from": "JFK",
-  "to": "LHR",
-  "arrivalDayOffset": 1,
-  "durationMinutes": 415,
-  "stops": 0,
-  "layovers": [],
-  "co2Grams": 486000,
-  "co2TypicalGrams": 475000,
-  "co2DiffPercent": 2,
-  "selfTransfer": null,
-  "legs": [
-    {
-      "from": "JFK",
-      "fromName": "John F. Kennedy International Airport",
-      "to": "LHR",
-      "toName": "Heathrow Airport",
-      "departure": "2027-01-14T18:25",
-      "arrival": "2027-01-15T06:20",
-      "durationMinutes": 415,
-      "airlineCode": "AA",
-      "flightNumber": "AA100",
-      "airline": "American",
-      "operatedBy": null,
-      "aircraft": "Boeing 777",
-      "legroom": "31 in"
-    }
-  ],
-  "firstAirline": "American",
-  "lastAirline": "American",
-  "stopAirports": "",
-  "layoverMinutesTotal": 0,
-  "overnightLayover": false,
-  "airportChange": false,
-  "co2Kg": 486,
-  "co2TypicalKg": 475,
-  "carryOnIncluded": true,
-  "priceCurrency": "USD",
-  "aircraft": "Boeing 777",
-  "segments": [
-    {
-      "from": "JFK",
-      "fromName": "John F. Kennedy International Airport",
-      "to": "LHR",
-      "toName": "Heathrow Airport",
-      "departure": "2027-01-14T18:25",
-      "arrival": "2027-01-15T06:20",
-      "durationMinutes": 415,
-      "airlineCode": "AA",
-      "flightNumber": "AA100",
-      "airline": "American",
-      "operatedBy": null,
-      "aircraft": "Boeing 777",
-      "legroom": "31 in",
-      "legroomInches": 31,
-      "wifi": "paid",
-      "power": "plug_and_usb",
-      "co2Grams": 486163
-    }
-  ],
-  "priceType": "one_way",
-  "currency": "USD",
-  "priceLevel": "typical",
-  "typicalPriceLow": 205,
-  "typicalPriceHigh": 315,
-  "bookingUrl": "https://www.google.com/travel/flights/booking?tfs=CBwQAho_EgoyMDI3LTAxLTE0Ih8KA0pGSxIKMjAyNy0wMS0xNBoDTEhSKgJBQTIDMTAwagcIARIDSkZLcgcIARIDTEhSQAFIAXABggELCP___________wGYAQI&hl=en&curr=USD",
-  "googleFlightsUrl": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTE0agcIARIDSkZLcgcIARIDTEhSQAFIAXABmAEC&hl=en&gl=US&curr=USD",
-  "departureDate": "2027-01-14",
-  "returnDate": null,
-  "search": {
-    "origin": "JFK",
-    "destination": "LHR",
-    "departureDate": "2027-01-14",
-    "returnDate": null,
-    "tripType": "one_way",
-    "cabinClass": "economy",
-    "adults": 1,
-    "children": 0,
-    "infantsOnLap": 0,
-    "infantsInSeat": 0,
-    "stopsFilter": "any"
-  },
+  "adults": 1,
+  "children": 0,
+  "infantsOnLap": 0,
+  "infantsInSeat": 0,
+  "stopsFilter": "any",
   "searchIndex": 0,
-  "scrapedAt": "2026-12-15T19:16:05.371833Z"
+  "error": "No flights found for this search",
+  "googleFlightsUrl": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTE1agcIARIDSkZLcgcIARIDTEhSQAFIAXABmAEC&hl=en&gl=US&curr=USD"
 }
 ```
 

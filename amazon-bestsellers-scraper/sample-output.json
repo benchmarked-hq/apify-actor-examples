@@ -8,7 +8,7 @@
     "currency": "USD",
     "offersCount": null,
     "rating": 4.4,
-    "ratingsCount": 282719,
+    "ratingsCount": 282717,
     "image": "https://images-na.ssl-images-amazon.com/images/I/31YHGbJsldL.png",
     "url": "https://www.amazon.com/dp/B08JHCVHTY",
     "listType": "bestsellers",
@@ -22,7 +22,7 @@
     "categoryUrl": "https://www.amazon.com/gp/bestsellers/electronics",
     "marketplace": "amazon.com",
     "input": "Electronics",
-    "scrapedAt": "2026-12-15T19:17:15+00:00"
+    "scrapedAt": "2026-12-16T16:09:33+00:00"
   },
   {
     "rank": 2,
@@ -33,7 +33,7 @@
     "currency": "USD",
     "offersCount": null,
     "rating": 4.5,
-    "ratingsCount": 19777,
+    "ratingsCount": 19790,
     "image": "https://images-na.ssl-images-amazon.com/images/I/61solmQSSlL.jpg",
     "url": "https://www.amazon.com/dp/B0FQFB8FMG",
     "listType": "bestsellers",
@@ -47,6 +47,6 @@
     "categoryUrl": "https://www.amazon.com/gp/bestsellers/electronics",
     "marketplace": "amazon.com",
     "input": "Electronics",
-    "scrapedAt": "2026-12-15T19:17:15+00:00"
+    "scrapedAt": "2026-12-16T16:09:33+00:00"
   }
 ]

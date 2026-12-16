@@ -4,7 +4,7 @@
 
 Google Shopping products for any search and country, with price, old price, seller, rating, reviews, delivery, brand and image, for repricing teams, shops and market researchers: $1.50 per 1,000 products plus $0.006 per results page (about $1.62 per 1,000 at 100 products per query), against $3.50 for the most used alternative, with no start fee.
 
-[![Google Shopping Scraper & Price Tracker: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-google-shopping.png?signature=vnHGKbcdLQqDPAqzkb8h&v=3)](https://github.com/benchmarked-hq/scrapeoff)
+[![Google Shopping Scraper & Price Tracker: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-google-shopping.png?signature=vnHGKbcdLQqDPAqzkb8h&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/google-shopping-scraper](https://apify.com/benchmarked/google-shopping-scraper)**
 
@@ -42,35 +42,33 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 {
   "query": "wireless earbuds",
   "position": 1,
-  "title": "Status Audio Status Pro X",
+  "title": "Google Pixel Buds Pro 2 Wireless Earbuds",
   "price": 179,
   "currency": "USD",
   "priceText": "$179.00",
-  "oldPrice": 299,
-  "discountPercent": 40,
-  "merchant": "Status Audio",
+  "oldPrice": 229,
+  "discountPercent": 22,
+  "merchant": "Google Store",
   "moreSellers": true,
-  "rating": 5,
-  "reviews": 864,
-  "delivery": null,
-  "freeDelivery": null,
+  "rating": 3.8,
+  "reviews": 1700,
+  "delivery": "Free delivery",
+  "freeDelivery": true,
   "freeDeliveryMinimum": null,
-  "returns": "30-day returns",
-  "badges": [
-    "40% OFF"
-  ],
+  "returns": "Free 15-day returns",
+  "badges": [],
   "condition": null,
-  "brand": "Status Audio",
-  "thumbnail": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTxQhcUcSaOoAP6QxzrUqw0MgbNtossFGxnZ1HOUSywxVtZ8w6jHERhpqjQb4snHxrf1doMc24wizhysuvFHUZJVgzNuIdlQq3fImqjRDXG1z9jXPpVpJhcA7VJ",
-  "productId": "11219534043814243997",
-  "catalogId": "12315029367843838772",
-  "offerId": "2324565536661329606",
-  "groupId": "16132089795475189775",
+  "brand": "Google",
+  "thumbnail": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSsZJwRuXXXViTjEwUXIrsDwJcAJ6O0Q4kdBx_Q0dJjRyJGoeDKfTp9Q87fXtGFmof8vwJMIzleoAWdKoFvtncBiteQETELx3xHd11gwobPiLYrJBgmAxj6",
+  "productId": "17822389797611963944",
+  "catalogId": "6461254824474991531",
+  "offerId": "12097071575651234666",
+  "groupId": "441617373495509551",
   "googlePosition": 1,
-  "productUrl": "https://www.google.com/search?ibp=oshop&q=Status+Audio+Status+Pro+X&prds=catalogid:12315029367843838772,gpcid:16132089795475189775,headlineOfferDocid:2324565536661329606,productDocid:11219534043814243997,pvt:hg,pvo:3,rds:PC_1613208979547518…",
+  "productUrl": "https://www.google.com/search?ibp=oshop&q=Google+Pixel+Buds+Pro+2+Wireless+Earbuds&prds=catalogid:6461254824474991531,gpcid:441617373495509551,headlineOfferDocid:12097071575651234666,productDocid:17822389797611963944,pvt:hg,pvo:3,rds:PC_441…",
   "country": "us",
   "language": "en",
-  "scrapedAt": "2026-12-15T19:17:55Z"
+  "scrapedAt": "2026-12-16T16:11:17Z"
 }
 ```
 

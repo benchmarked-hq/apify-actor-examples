@@ -4,7 +4,7 @@
 
 Capterra software reviews with rating, sub-ratings, pros, cons, full text, date, reviewer job title, country, industry, company size, review source and "switched from", for product marketers, SaaS founders and sales teams: $0.70 per 1,000 reviews, against $1.99 for the most used alternative, with no start fee.
 
-[![Capterra Reviews Scraper & New Review Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-g2-capterra.png?signature=1aDi14pjVFUH3LFpcin4c&v=3)](https://github.com/benchmarked-hq/scrapeoff)
+[![Capterra Reviews Scraper & New Review Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-g2-capterra.png?signature=1aDi14pjVFUH3LFpcin4c&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/capterra-reviews-scraper](https://apify.com/benchmarked/capterra-reviews-scraper)**
 

@@ -4,7 +4,7 @@
 
 Indeed jobs from 58 country sites with salary min/max, company rating, job type, remote flag and full description, for recruiters, job boards and salary analysts: $0.08 per 1,000 jobs ($0.05 on Gold), against $0.10 plus a start fee for the most used alternative, with no start fee.
 
-[![Indeed Jobs Scraper: New Jobs Only + Salary Stats: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-indeed.png?signature=m4txxkVzzSIE85Sorpf5&v=4)](https://github.com/benchmarked-hq/scrapeoff)
+[![Indeed Jobs Scraper: New Jobs Only + Salary Stats: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-indeed.png?signature=m4txxkVzzSIE85Sorpf5&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/indeed-jobs-scraper](https://apify.com/benchmarked/indeed-jobs-scraper)**
 
@@ -40,74 +40,74 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "jobKey": "345a0273d8ac11b4",
-  "title": "Full Stack Engineer",
-  "company": "Perzsi LLC",
+  "jobKey": "c3740684bc94b89e",
+  "title": "New Grad Software Engineer",
+  "company": "Authentic Insurance Services, Inc.",
   "companyRating": null,
   "companyReviewCount": null,
-  "companyUrl": "https://www.indeed.com/cmp/Perzsi-LLC",
+  "companyUrl": "https://www.indeed.com/cmp/Authentic-Insurance-Services,-Inc.",
   "companyIndustry": null,
   "companySize": null,
   "companyRevenue": null,
-  "companyWebsite": null,
-  "companyLogo": null,
-  "location": "New York, NY 10040",
+  "companyWebsite": "https://authenticinsurance.com/",
+  "companyLogo": "https://d2q79iu7y748jz.cloudfront.net/s/_squarelogo/256x256/0eb33e672676f7190a97f11c76e93893",
+  "location": "New York, NY",
   "city": "New York",
   "region": "NY",
-  "postalCode": "10040",
+  "postalCode": null,
   "countryCode": "US",
-  "latitude": 40.85837,
-  "longitude": -73.927475,
-  "salaryText": "USD 120,000 - 160,000 per year",
-  "salaryMin": 120000,
-  "salaryMax": 160000,
+  "latitude": 40.71427,
+  "longitude": -74.00597,
+  "salaryText": "USD 130,000 - 145,000 per year",
+  "salaryMin": 130000,
+  "salaryMax": 145000,
   "salaryCurrency": "USD",
   "salaryPeriod": "year",
   "salaryIsEstimate": false,
-  "salaryYearlyMin": 120000,
+  "salaryYearlyMin": 130000,
   "jobTypes": [
     "Full-time"
   ],
   "remote": false,
-  "postedAt": "2026-12-10T09:34:31Z",
-  "firstPublishedAt": "2026-12-10T09:34:31Z",
-  "snippet": "*Full-Stack EngineerLocation New YorkCompensation* $130,000 – $200,000 + Equity + Bonus *Primary Responsibilities* * Develop and enhance a modern web platform for uploading, analyzing, and managing experimental and research data. * Work acr…",
+  "postedAt": "2026-12-09T22:53:01Z",
+  "firstPublishedAt": "2026-11-02T06:00:00Z",
+  "snippet": "Authentic is a tech-enabled MGA (managing general agent). We design and run insurance programs for specific kinds of businesses, like restaurants, gyms, and power producers. Brokers bring us the businesses that need coverage, and carriers b…",
   "attributes": [
-    "Performance tuning",
-    "Computer science",
-    "Software engineering"
+    "Software engineering",
+    "UI development",
+    "Computer Science"
   ],
   "occupations": [
     "Software Development Occupations",
     "Technology Occupations",
     "Software Development & Architecture Occupations"
   ],
-  "url": "https://www.indeed.com/viewjob?jk=345a0273d8ac11b4",
-  "applyUrl": "http://www.indeed.com/job/full-stack-engineer-345a0273d8ac11b4",
+  "url": "https://www.indeed.com/viewjob?jk=c3740684bc94b89e",
+  "applyUrl": "https://grnh.se/dtjyb2tl9us",
   "searchKeywords": "software engineer",
   "searchLocation": "New York, NY",
   "searchCountry": "us",
   "workSetting": "on-site",
   "hybrid": false,
-  "experienceLevel": "Mid-level",
+  "experienceLevel": "Entry level",
   "benefits": [
-    "Performance bonus",
+    "Paid parental leave",
     "Health insurance",
-    "Dental insurance"
+    "Unlimited paid time off"
   ],
   "easyApply": true,
   "urgentlyHiring": false,
   "highVolumeHiring": false,
   "expired": false,
   "expiresAt": null,
-  "postedAtTimestamp": 1796895271065,
-  "normalizedTitle": "full stack developer",
+  "postedAtTimestamp": 1796856781376,
+  "normalizedTitle": "software engineer",
   "language": "en",
-  "jobSource": "Indeed",
+  "jobSource": "Authentic",
   "countryName": "United States",
   "streetAddress": null,
-  "companyId": "a687caea435b35fe",
-  "companyDescription": null,
+  "companyId": "1d17d6197527ea51",
+  "companyDescription": "Authentic builds the infrastructure that program insurance runs on. We partner with leading brokerages to design and manage custom insurance programs, backed by A and A- rated carriers operating natio",
   "companyCeo": null,
   "companyHeadquarters": null
 }

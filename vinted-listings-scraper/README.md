@@ -4,7 +4,7 @@
 
 Vinted listings from 23 country sites with price, total with buyer protection, brand, size, condition, photo and favourites, for resellers, price trackers and market researchers: $0.80 per 1,000 listings, against $1.50 plus a start fee for the most used alternative, with no start fee.
 
-[![Vinted Scraper: New Listings & Price Drops (23 Countries): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-vinted.png?signature=2BarWbN3ENcv2t9Fj2ca&v=3)](https://github.com/benchmarked-hq/scrapeoff)
+[![Vinted Scraper: New Listings & Price Drops (23 Countries): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-vinted.png?signature=2BarWbN3ENcv2t9Fj2ca&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/vinted-listings-scraper](https://apify.com/benchmarked/vinted-listings-scraper)**
 
@@ -40,31 +40,31 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "id": 11228813104,
-  "title": "Nike Trainingsshirt - L",
+  "id": 11237707240,
+  "title": "Nike workout shirt set",
   "price": 4,
   "currency": "EUR",
   "buyerProtectionFee": 0.9,
   "totalPrice": 4.9,
   "brand": "Nike",
   "brandId": "53",
-  "size": "L",
-  "condition": "Good",
+  "size": "M",
+  "condition": "New without tags",
   "favourites": 0,
-  "photo": "https://images1.vinted.net/t/01_01f92_57MN7i5DsXKyLS8pyGpTEdzz/f800/15866fb2.webp?s=297664d19f31b7a4b39f71a8b6c54951025a7a4a",
+  "photo": "https://images1.vinted.net/t/04_0125a_uHJ9Gp6aYigzRCV2CkAE9yMb/f800/e25e69be.webp?s=db258325c4f76cfe9b87dfb1bb7d5476c194a875",
   "photos": [
-    "https://images1.vinted.net/t/01_01f92_57MN7i5DsXKyLS8pyGpTEdzz/f800/15866fb2.webp?s=297664d19f31b7a4b39f71a8b6c54951025a7a4a"
+    "https://images1.vinted.net/t/04_0125a_uHJ9Gp6aYigzRCV2CkAE9yMb/f800/e25e69be.webp?s=db258325c4f76cfe9b87dfb1bb7d5476c194a875"
   ],
-  "sellerId": 3217551317,
+  "sellerId": 288946755,
   "sellerIsBusiness": false,
   "sellerProfileUrl": "<hidden in this sample>",
   "isPromoted": false,
   "isSold": false,
-  "url": "https://www.vinted.fr/items/11228813104-nike-trainingsshirt-l",
+  "url": "https://www.vinted.fr/items/11237707240-nike-workout-shirt-set",
   "country": "fr",
   "site": "www.vinted.fr",
   "search": "nike | fr",
-  "scrapedAt": "2026-12-15T19:20:22Z"
+  "scrapedAt": "2026-12-16T16:14:46Z"
 }
 ```
 

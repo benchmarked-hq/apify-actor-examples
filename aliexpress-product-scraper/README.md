@@ -4,7 +4,7 @@
 
 AliExpress products from keyword searches, category pages or product URLs, with price, discount, rating, exact sold count, badges and delivery estimate, for dropshippers, sellers and price trackers: $0.50 per 1,000 products, against $2.49 plus a $0.05 start fee for the most used alternative, with no start fee here.
 
-[![AliExpress Product Scraper & Price Tracker: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-aliexpress.png?signature=1gF2lG5pLk29o64JXJ8v6&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![AliExpress Product Scraper & Price Tracker: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-aliexpress.png?signature=1gF2lG5pLk29o64JXJ8v6&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/aliexpress-product-scraper](https://apify.com/benchmarked/aliexpress-product-scraper)**
 
@@ -40,59 +40,59 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "skuId": "12000060246045966",
-  "regularPrice": 7.48,
-  "sellerPrice": 14.58,
-  "soldExact": 2138,
+  "skuId": "12000059561835287",
+  "regularPrice": 18.32,
+  "sellerPrice": 36.65,
+  "soldExact": 50,
   "categoryId": "63705",
   "categoryIds": [
     "44",
     "100000306",
     "63705"
   ],
-  "isChoice": true,
+  "isChoice": false,
   "isTopSelling": false,
-  "freeShipping": null,
-  "shippingFee": null,
-  "deliveryDaysMin": 7,
-  "deliveryDaysMax": 15,
-  "deliveryDateMin": "2026-12-22",
-  "deliveryDateMax": "2026-12-30",
+  "freeShipping": true,
+  "shippingFee": 0,
+  "deliveryDaysMin": 4,
+  "deliveryDaysMax": 13,
+  "deliveryDateMin": "2026-12-20",
+  "deliveryDateMax": "2026-12-29",
   "isNewShopperPrice": true,
   "taxRate": null,
   "badges": [
-    "Choice",
+    "Local+",
     "Welcome deal"
   ],
-  "id": "1005013111014319",
-  "url": "https://www.aliexpress.com/item/1005013111014319.html",
-  "title": "TWS True Wireless Stereo Headset Touch Contro With Charging Case Wireless Earphones  In-ear Smart Earbuds  With Microphone",
-  "price": 1.09,
+  "id": "1005012865893399",
+  "url": "https://www.aliexpress.com/item/1005012865893399.html",
+  "title": "INSONIXN SK55 Mini Invisible Wireless Bluetooth Earbuds For Small Ears Sleep Music School Supply",
+  "price": 6.56,
   "originalPrice": null,
-  "discountPercent": 92,
+  "discountPercent": 82,
   "currency": "USD",
-  "priceText": "US $1.09",
+  "priceText": "US $6.56",
   "rating": 4.9,
   "reviewsCount": null,
-  "sold": 2000,
-  "soldText": "2K+ sold",
+  "sold": 50,
+  "soldText": "50 sold",
   "storeName": null,
   "storeId": null,
   "storeRating": null,
-  "image": "https://ae-pic-a1.aliexpress-media.com/kf/Sb52dc1abf75e4777a2df3294034572d2X.jpg",
+  "image": "https://ae-pic-a1.aliexpress-media.com/kf/S193bc4910b4c41d2b81f7ea9f2cae922T.jpg",
   "images": [
-    "https://ae-pic-a1.aliexpress-media.com/kf/Sb52dc1abf75e4777a2df3294034572d2X.jpg",
-    "https://ae-pic-a1.aliexpress-media.com/kf/S0b7c165485dd4040adeaca7341f04c67E.png",
-    "https://ae-pic-a1.aliexpress-media.com/kf/S1e378d79c4104f148f8bc53e68fa26dbn.jpg"
+    "https://ae-pic-a1.aliexpress-media.com/kf/S193bc4910b4c41d2b81f7ea9f2cae922T.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S79fe7ffd975c46a0802fd5b867c4126bW.jpg",
+    "https://ae-pic-a1.aliexpress-media.com/kf/S86cf240d8b6f460da039e6cdd780a944y.jpg"
   ],
   "isAd": false,
-  "shipFrom": "CN",
-  "listedAt": "2026-09-03",
+  "shipFrom": "US",
+  "listedAt": "2026-08-05",
   "position": 1,
   "shipTo": "US",
   "source": "wireless earbuds",
   "detailsIncluded": false,
-  "scrapedAt": "2026-12-15T19:23:41+00:00",
+  "scrapedAt": "2026-12-16T16:19:28+00:00",
   "isFreeGift": false
 }
 ```

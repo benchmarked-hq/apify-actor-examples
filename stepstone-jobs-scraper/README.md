@@ -4,7 +4,7 @@
 
 Job listings from StepStone Germany, Austria, Belgium and the Netherlands (title, company, location, dates, home office, labels and, on request, the full description with contacts and coordinates), for recruiters, sales teams and labour-market analysts: $0.30 per 1,000 jobs, against $0.40 plus a $0.001 start fee for the most used alternative, with no start fee.
 
-[![StepStone Jobs Scraper & New Jobs Monitor (DE, AT, BE, NL): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-stepstone.png?signature=yEBYoL0TYqG4GJRqjaJ5&v=4)](https://github.com/benchmarked-hq/scrapeoff)
+[![StepStone Jobs Scraper & New Jobs Monitor (DE, AT, BE, NL): graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-stepstone.png?signature=yEBYoL0TYqG4GJRqjaJ5&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/stepstone-jobs-scraper](https://apify.com/benchmarked/stepstone-jobs-scraper)**
 
@@ -40,30 +40,29 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "jobId": "14858333",
-  "jobGlobalId": "808dfd5e-9307-4f18-afea-850e0aa0e6c8",
-  "title": "Senior Fullstack Developer (m/w/d) – Python & TypeScript",
-  "companyName": "HAPEKO Deutschland GmbH",
-  "companyId": "22545",
-  "companyUrl": "https://www.stepstone.de/cmp/de/hapeko-deutschland-gmbh-22545/jobs",
-  "companyLogo": "https://www.stepstone.de/upload_DE/logo/F/logoHAPEKO-Hanseatisches-Personalkontor-GmbH-22545DE-2207151306.gif",
-  "location": "Hamburg, Kiel, Bremen, Hannover, Berlin, Schwerin, Lübeck",
+  "jobId": "14828293",
+  "jobGlobalId": "94851c4e-ee24-4932-ba7b-3a4579f36f82",
+  "title": "(Senior) Full Stack Python Developer – Fokus Transaction Advisory Tech (m/w/d)",
+  "companyName": "RSM Ebner Stolz",
+  "companyId": "75975",
+  "companyUrl": "https://www.stepstone.de/cmp/de/rsm-ebner-stolz-75975/jobs",
+  "companyLogo": "https://www.stepstone.de/upload_DE/logo/B/logoEbner-Stolz-Wirtschaftsprufer-Steuerberater-Rechtsanwaelte-Partnerschaft-mbB-75975DE-2310041559.gif",
+  "location": "Berlin, Stuttgart",
   "locations": [
-    "Hamburg",
-    "Kiel",
-    "Bremen"
+    "Berlin",
+    "Stuttgart"
   ],
   "postalCode": null,
-  "postedAt": "2026-12-09T06:21:36+01:00",
-  "postedAgo": "6 days ago",
+  "postedAt": "2026-12-16T02:31:06+01:00",
+  "postedAgo": "today",
   "validUntil": null,
   "salaryText": null,
   "salaryMin": null,
   "salaryMax": null,
   "salaryCurrency": null,
   "salaryPeriod": null,
-  "workFromHome": "Partial home office",
-  "homeOffice": true,
+  "workFromHome": null,
+  "homeOffice": null,
   "employmentType": null,
   "labels": [
     "Anschreiben nicht erforderlich"
@@ -74,22 +73,23 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "quickApply": false,
   "applyType": null,
   "matchType": "main",
-  "snippet": "HAPEKO gehört zu den führenden Personalberatungen Deutschlands. Seit unserer Gründung 2003 haben wir uns zu einem der größten Anbieter für die Besetzung von Fach- und Führungspositionen im deutschen Mittelstand entwickelt. Heute arbeiten ru…",
-  "benefits": "- Sicherheit und Perspektive: Ein langfristig angelegter Arbeitsplatz in einem wirtschaftlich stabilen Unternehmen, das seit über 20 Jahren erfolgreich am Markt ist und kontinuierlich in seine technologische Zukunft investiert.\n- Flexibilit…",
+  "snippet": "Willst du wissen, was Unternehmen erfolgreich macht? Direkt mit Entscheidern am Tisch sitzen? Unmittelbar erleben, was dein Können bewirkt? Gemeinsam mit dir bringt RSM Ebner Stolz den Mittelstand voran – in Wirtschaftsprüfung, Steuer-, Rec…",
+  "benefits": "Mitgestaltung und Digitalisierung: Bei uns treibst du die digitale Financial Due Diligence aktiv voran – kurze Entscheidungswege, echter Gestaltungsspielraum und sichtbarer Impact in einem wachsenden Tech-Bereich, den du von Anfang an mitpr…",
   "benefitsList": [
-    "Flexibilität und Vertrauen: Bis zu 95 % Remote-Arbeit, wenn du möchtest, Vertrauensarbeitszeit und viel Eigenverantwortung bei der Gestaltung deines Arbeitsalltags.",
-    "Zeit für dich: 28 Urlaubstage plus zwei zusätzliche freie Tage für deine persönliche Erholung und eine gute Vereinbarkeit von Beruf und Privatleben."
+    "Mitgestaltung und Digitalisierung:",
+    "Zukunftsorientiertes Aufgabenfeld:",
+    "Onboarding:"
   ],
   "isSponsored": false,
   "isTopJob": false,
   "isAnonymous": false,
   "searchRank": 1,
-  "jobUrl": "https://www.stepstone.de/stellenangebote--Senior-Fullstack-Developer-m-w-d-Python-TypeScript-Hamburg-Kiel-Bremen-Hannover-Berlin-Schwerin-Luebeck-HAPEKO-Deutschland-GmbH--14858333-inline.html",
+  "jobUrl": "https://www.stepstone.de/stellenangebote--Senior-Full-Stack-Python-Developer-Fokus-Transaction-Advisory-Tech-m-w-d-Berlin-Stuttgart-RSM-Ebner-Stolz--14828293-inline.html",
   "country": "de",
   "searchKeyword": "python",
   "searchLocation": "Berlin",
   "searchUrl": "https://www.stepstone.de/jobs/python/in-berlin?radius=30",
-  "scrapedAt": "2026-12-15T19:14:59.765Z"
+  "scrapedAt": "2026-12-16T16:06:43.355Z"
 }
 ```
 

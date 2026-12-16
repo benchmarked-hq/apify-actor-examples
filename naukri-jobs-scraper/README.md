@@ -4,7 +4,7 @@
 
 Job listings from Naukri.com (India) with title, company, AmbitionBox rating, salary in INR, experience, skills, work mode and apply link, for recruiters, HR-tech products and salary researchers: $0.30 per 1,000 jobs, against $0.40 for the most used alternative, with no start fee.
 
-[![Naukri Jobs Scraper: New Jobs Only + Salary Stats: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-naukri.png?signature=HkZcBSGECSkMNXyYQvcm&v=3)](https://github.com/benchmarked-hq/scrapeoff)
+[![Naukri Jobs Scraper: New Jobs Only + Salary Stats: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-naukri.png?signature=HkZcBSGECSkMNXyYQvcm&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/naukri-jobs-scraper](https://apify.com/benchmarked/naukri-jobs-scraper)**
 
@@ -69,7 +69,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "descriptionSnippet": "Qualification: Bachelors degree in Computer Science,Engineering,or a related field. . Key Skills \nExperience with logging and monitoring tools\n Python. OOP. Flask. Django. REST API Development. Backend Development. TDD. CI / CD. Unit Testin…",
   "postedAt": "2026-12-14T13:56:10.000Z",
   "postedTimestamp": 1797256570000,
-  "postedLabel": "1 Day Ago",
+  "postedLabel": "2 Days Ago",
   "jobUrl": "https://www.naukri.com/job-listings-python-developer-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-141226504584",
   "applyType": "company_site",
   "applyUrl": "https://knowledgesprint.com/careers",
@@ -86,7 +86,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "source": "crawled",
   "searchKeyword": "python developer",
   "searchLocation": null,
-  "scrapedAt": "2026-12-15T19:10:56.422Z"
+  "scrapedAt": "2026-12-16T16:03:27.239Z"
 }
 ```
 

@@ -4,7 +4,7 @@
 
 Every public Google ad of an advertiser or website from the Google Ads Transparency Center (format, images, first/last shown, regions), for marketers, agencies and brand protection teams: $0.80 per 1,000 ads, against $2.00 for the most used alternative, with no start fee.
 
-[![Google Ads Transparency Center Scraper & New Ads Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-google-ads-transparency.png?signature=capsLsUT29JTwpU0KjWs&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![Google Ads Transparency Center Scraper & New Ads Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-google-ads-transparency.png?signature=capsLsUT29JTwpU0KjWs&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/google-ads-transparency-scraper](https://apify.com/benchmarked/google-ads-transparency-scraper)**
 
@@ -44,18 +44,18 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "advertiserName": "Nike Retail BV",
   "advertiserLegalName": "Nike Retail BV",
   "advertiserCountry": "NL",
-  "creativeId": "CR00411773839110832129",
+  "creativeId": "CR05153511312642277377",
   "format": "TEXT",
-  "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/5096653288675367250",
+  "imageUrl": "https://tpc.googlesyndication.com/archive/simgad/4487914006114976000",
   "previewUrl": null,
   "html": null,
   "width": 348,
-  "height": 465,
-  "firstShown": "2021-10-25T07:00:00.000Z",
-  "lastShown": "2026-12-15T18:51:07.000Z",
-  "daysShown": 1839,
+  "height": 330,
+  "firstShown": "2025-10-24T10:58:02.000Z",
+  "lastShown": "2026-12-16T15:28:19.000Z",
+  "daysShown": 301,
   "landingDomain": "nike.com",
-  "adUrl": "https://adstransparency.google.com/advertiser/AR18378488041124659201/creative/CR00411773839110832129",
+  "adUrl": "https://adstransparency.google.com/advertiser/AR18378488041124659201/creative/CR05153511312642277377",
   "advertiserUrl": "https://adstransparency.google.com/advertiser/AR18378488041124659201",
   "query": "nike.com",
   "queryType": "domain",

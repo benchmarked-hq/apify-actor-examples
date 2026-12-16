@@ -56,7 +56,7 @@
       "privacy@37signals.com": "https://37signals.com/policies/privacy"
     },
     "pagesCrawled": 6,
-    "crawlSeconds": 1,
+    "crawlSeconds": 0.7,
     "error": null,
     "fetchedVia": "direct"
   },
@@ -152,7 +152,7 @@
       "https://x.com/carryology": "https://bellroy.com/customer-care/contact-us"
     },
     "pagesCrawled": 6,
-    "crawlSeconds": 1.5,
+    "crawlSeconds": 1.4,
     "error": null,
     "fetchedVia": "direct"
   }

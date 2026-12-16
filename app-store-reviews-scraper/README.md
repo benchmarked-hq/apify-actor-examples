@@ -2,9 +2,9 @@
 
 <p><a href="https://apify.com/benchmarked/app-store-reviews-scraper"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-app-store-reviews-scraper-dark.png"><img src="https://raw.githubusercontent.com/benchmarked-hq/apify-actor-examples/main/assets/card-app-store-reviews-scraper-light.png" alt="App Store Reviews Scraper on Apify: price against the most used alternative" width="920"></picture></a></p>
 
-Apple App Store reviews for any app and country, with stars, date, app version, helpful votes and the developer's reply, for app teams, researchers and agencies: $0.08 per 1,000 reviews, against $0.10 for the most used alternative, with no start fee. It is not stuck at the 500 reviews of Apple's RSS feed.
+Apple App Store reviews for any app and country, with stars, date, app version, helpful votes and the developer's reply, for app teams, researchers and agencies: $0.08 per 1,000 reviews, against $0.10 for the most used alternative, with no start fee. You can collect more than 500 reviews.
 
-[![App Store Reviews Scraper & New Review Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-app-store.png?signature=1er42Rq6PyeplKtNEhlrz&v=3)](https://github.com/benchmarked-hq/scrapeoff)
+[![App Store Reviews Scraper & New Review Monitor: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-app-store.png?signature=1er42Rq6PyeplKtNEhlrz&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/app-store-reviews-scraper](https://apify.com/benchmarked/app-store-reviews-scraper)**
 
@@ -95,11 +95,11 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   ],
   "supportedDevicesCount": 132,
   "ratingHistogram": {
-    "1": 2023660,
-    "2": 450651,
-    "3": 1066054,
-    "4": 2430769,
-    "5": 23780551
+    "1": 2024761,
+    "2": 450947,
+    "3": 1066602,
+    "4": 2432642,
+    "5": 23799515
   },
   "hasInAppPurchases": true,
   "subtitle": "Connection starts here",
@@ -128,7 +128,7 @@ Source: public Apify Store prices and run statistics, read 3 Dec 2026. Prices on
 | Review | $0.00008 ($0.08 per 1,000) | each review returned |
 | App details row | $0.0005 ($0.50 per 1,000) | each app and country if "Add an app details row" is on; each chart app |
 
-Bronze $0.07 per 1,000 reviews, Silver $0.06, Gold $0.05. Free: no start fee, error rows for wrong inputs, apps not found in a country and failed pages (when the run also returns data), reviews removed by your star or date filters, the proxy. A run that finds nothing at all because of the input returns one summary row with the reason, charged as one review ($0.00008; one app details row, $0.0005, for a charts-only run). A run blocked on our side costs $0.
+Bronze $0.07 per 1,000 reviews, Silver $0.06, Gold $0.05. Free: no start fee, error rows for wrong inputs, apps not found in a country and failed pages (when the run also returns data), reviews removed by your star or date filters. A run that finds nothing at all because of the input returns one summary row with the reason, charged as one review ($0.00008; one app details row, $0.0005, for a charts-only run). A run blocked on our side costs $0.
 
 Worked example: 1,000 reviews with one app details row = $0.08 + $0.0005 = $0.0805.
 

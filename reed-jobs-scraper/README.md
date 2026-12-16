@@ -4,7 +4,7 @@
 
 Reed.co.uk job listings with salary min/max and period, contract type, full/part time, remote/hybrid/on-site, posted and expiry dates, for UK recruiters, agencies and salary analysts: $0.18 per 1,000 jobs ($0.12 on Gold), against $0.50 for the most used alternative, with no start fee.
 
-[![Reed Jobs Scraper (UK): New Jobs Only + Salary Stats: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-reed.png?signature=UWTtZWG8kY4Q1Uv7Iw1E&v=2)](https://github.com/benchmarked-hq/scrapeoff)
+[![Reed Jobs Scraper (UK): New Jobs Only + Salary Stats: graded by scrapeoff, every response checked by falseok](https://api.apify.com/v2/key-value-stores/1apDggvxZL6ooYGNu/records/grade-reed.png?signature=UWTtZWG8kY4Q1Uv7Iw1E&v=5)](https://github.com/benchmarked-hq/scrapeoff)
 
 **Run it on Apify: [benchmarked/reed-jobs-scraper](https://apify.com/benchmarked/reed-jobs-scraper)**
 
@@ -80,7 +80,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "salaryYearlyEstimateMin": 40000,
   "salaryYearlyEstimateMax": 55000,
   "postedAtUtc": "2026-12-07T09:46:30Z",
-  "postedAgo": "8 days ago",
+  "postedAgo": "9 days ago",
   "updatedAt": "2026-12-15T09:47:17"
 }
 ```
