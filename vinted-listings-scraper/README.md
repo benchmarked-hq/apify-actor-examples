@@ -40,31 +40,31 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "id": 11237707240,
-  "title": "Nike workout shirt set",
-  "price": 4,
+  "id": 11248079050,
+  "title": "Nike nocta Hose",
+  "price": 15,
   "currency": "EUR",
-  "buyerProtectionFee": 0.9,
-  "totalPrice": 4.9,
-  "brand": "Nike",
-  "brandId": "53",
-  "size": "M",
-  "condition": "New without tags",
+  "buyerProtectionFee": 1.45,
+  "totalPrice": 16.45,
+  "brand": "Nike x Nocta",
+  "brandId": "5839230",
+  "size": "S",
+  "condition": "Very good",
   "favourites": 0,
-  "photo": "https://images1.vinted.net/t/04_0125a_uHJ9Gp6aYigzRCV2CkAE9yMb/f800/e25e69be.webp?s=db258325c4f76cfe9b87dfb1bb7d5476c194a875",
+  "photo": "https://images1.vinted.net/t/01_024cd_m7oFxKS4En99GbobqwqAZ8Pt/f800/b1446f12.webp?s=597af6e94c3586299c0258e5beef3817ccf94fc9",
   "photos": [
-    "https://images1.vinted.net/t/04_0125a_uHJ9Gp6aYigzRCV2CkAE9yMb/f800/e25e69be.webp?s=db258325c4f76cfe9b87dfb1bb7d5476c194a875"
+    "https://images1.vinted.net/t/01_024cd_m7oFxKS4En99GbobqwqAZ8Pt/f800/b1446f12.webp?s=597af6e94c3586299c0258e5beef3817ccf94fc9"
   ],
-  "sellerId": 288946755,
+  "sellerId": 3229525819,
   "sellerIsBusiness": false,
   "sellerProfileUrl": "<hidden in this sample>",
   "isPromoted": false,
   "isSold": false,
-  "url": "https://www.vinted.fr/items/11237707240-nike-workout-shirt-set",
+  "url": "https://www.vinted.fr/items/11248079050-nike-nocta-hose",
   "country": "fr",
   "site": "www.vinted.fr",
   "search": "nike | fr",
-  "scrapedAt": "2026-12-16T16:14:46Z"
+  "scrapedAt": "2026-12-17T16:15:05Z"
 }
 ```
 

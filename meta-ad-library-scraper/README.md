@@ -40,62 +40,63 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "adArchiveId": "961697016789294",
-  "adLibraryUrl": "https://www.facebook.com/ads/library/?id=961697016789294",
-  "pageId": "15087023444",
-  "pageName": "Nike",
+  "adArchiveId": "2477382536357824",
+  "adLibraryUrl": "https://www.facebook.com/ads/library/?id=2477382536357824",
+  "pageId": "9465008123",
+  "pageName": "Amazon.com",
   "pageProfileUrl": "<hidden in this sample>",
   "pageProfilePictureUrl": "<hidden in this sample>",
-  "pageLikeCount": 39482149,
+  "pageLikeCount": 29662146,
   "pageCategories": [
-    "Sportswear"
+    "Retail company"
   ],
   "isActive": true,
-  "startDate": "2026-11-18",
-  "endDate": "2026-12-16",
-  "daysRunning": 29,
+  "startDate": "2026-12-11",
+  "endDate": "2026-12-17",
+  "daysRunning": 7,
   "publisherPlatforms": [
     "facebook",
-    "instagram"
+    "instagram",
+    "threads"
   ],
   "displayFormat": "DPA",
-  "body": "Ball’s in your court. Get the gear that never misses.",
-  "title": "Nike Air Monarch IV",
+  "body": "Shop women's shoes for everyday wear.",
+  "title": "Brooks Women's Glycerin Running Shoe",
   "linkDescription": null,
-  "caption": "NIKE.COM",
-  "linkUrl": "https://www.nike.com/",
+  "caption": "amazon.com",
+  "linkUrl": "https://www.amazon.com/?tag=igcmaplco-us-20&ascsubtag=pig-CMAPCONS-1-9-rzzb3gm4ntdadlpo&mcid=28db69b41e453c7dada173aef6d2eea4&cobena=true",
   "ctaText": "Shop now",
   "ctaType": "SHOP_NOW",
   "imageUrls": [
-    "https://scontent.fbog2-4.fna.fbcdn.net/v/t39.35426-6/914558048_1569130598568838_1337012382391495723_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FWS_2bgQyssQ7kNvwEVf-Dk&_nc_oc=AdpB4sC2jnSGpGt-Lqm9tMAZXehacbKexb…",
-    "https://scontent.fbog2-4.fna.fbcdn.net/v/t39.35426-6/911398178_1679322707146705_1917290115815937462_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6dcGp2Yx8hEQ7kNvwHoEV5S&_nc_oc=AdrnqNyyCsJpY-mEvFxGE4icRulwz82jAo…",
-    "https://scontent.fbog2-3.fna.fbcdn.net/v/t39.35426-6/911726912_1714034610281044_3481714651830247791_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dmIP1lcgg6UQ7kNvwEkOhIR&_nc_oc=Adqd4nfd-TJl23LTQHYZHwDD00tmyBwa-W…"
+    "https://scontent.fbru5-1.fna.fbcdn.net/v/t39.35426-6/935472293_1688698762901887_6364845671950890068_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=WyoSXBowXYEQ7kNvwFlu-Av&_nc_oc=AdrVmPPgtMreFX5sMpER0BGGVu1Il7d4Lc…",
+    "https://scontent.fbru4-1.fna.fbcdn.net/v/t39.35426-6/933131621_1727145668796565_6708465576505005578_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=WcFhpg_62b8Q7kNvwFfV14R&_nc_oc=AdpKbaRXIIxT3n-lbEc05QwiZoK_vDPe6r…",
+    "https://scontent.fbru1-1.fna.fbcdn.net/v/t39.35426-6/934670527_1631774062311926_3997092644633219695_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=U2R446iPVLAQ7kNvwGXPs_D&_nc_oc=AdpzyWIk_RcRqu_Mb-gctZMjKu8pPHtblC…"
   ],
   "videoUrls": [],
   "videoPreviewImageUrls": [],
   "cards": [
     {
-      "title": "Nike Air Monarch IV",
-      "body": "Ball’s in your court. Get the gear that never misses.",
-      "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-001?dplnk=member",
+      "title": "Brooks Women's Glycerin Running Shoe",
+      "body": "Shop women's shoes for everyday wear.",
+      "linkUrl": "https://www.amazon.com/dp/B0F5NBD6JB?smal=en_US&ref_=pfb_spv01_30458241419f5bf06f84f3691a2f200c",
       "ctaText": "Shop Now",
-      "imageUrl": "https://scontent.fbog2-4.fna.fbcdn.net/v/t39.35426-6/914558048_1569130598568838_1337012382391495723_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FWS_2bgQyssQ7kNvwEVf-Dk&_nc_oc=AdpB4sC2jnSGpGt-Lqm9tMAZXehacbKexb…",
+      "imageUrl": "https://scontent.fbru5-1.fna.fbcdn.net/v/t39.35426-6/935472293_1688698762901887_6364845671950890068_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=WyoSXBowXYEQ7kNvwFlu-Av&_nc_oc=AdrVmPPgtMreFX5sMpER0BGGVu1Il7d4Lc…",
       "videoUrl": null
     },
     {
-      "title": "Nike Air Monarch IV",
-      "body": "Ball’s in your court. Get the gear that never misses.",
-      "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-101?dplnk=member",
+      "title": "Haifago Womens Platform Sandals",
+      "body": "Shop women's shoes for everyday wear.",
+      "linkUrl": "https://www.amazon.com/dp/B0D3GY1KW3?smal=en_US&ref_=pfb_spv01_41f5abfa86d785977c8a03a23d30b8a0&cobsel=true&psc=1",
       "ctaText": "Shop Now",
-      "imageUrl": "https://scontent.fbog2-4.fna.fbcdn.net/v/t39.35426-6/911398178_1679322707146705_1917290115815937462_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6dcGp2Yx8hEQ7kNvwHoEV5S&_nc_oc=AdrnqNyyCsJpY-mEvFxGE4icRulwz82jAo…",
+      "imageUrl": "https://scontent.fbru4-1.fna.fbcdn.net/v/t39.35426-6/933131621_1727145668796565_6708465576505005578_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=WcFhpg_62b8Q7kNvwFfV14R&_nc_oc=AdpKbaRXIIxT3n-lbEc05QwiZoK_vDPe6r…",
       "videoUrl": null
     },
     {
-      "title": "Nike Air Monarch IV",
-      "body": "Ball’s in your court. Get the gear that never misses.",
-      "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-102?dplnk=member",
+      "title": "New Balance Fresh Foam Shoes",
+      "body": "Shop women's shoes for everyday wear.",
+      "linkUrl": "https://www.amazon.com/dp/B0DJVCZJ8Z?smal=en_US&ref_=pfb_spv01_d86ab77c15edf13c01aa6aca9734ad13",
       "ctaText": "Shop Now",
-      "imageUrl": "https://scontent.fbog2-3.fna.fbcdn.net/v/t39.35426-6/911726912_1714034610281044_3481714651830247791_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dmIP1lcgg6UQ7kNvwEkOhIR&_nc_oc=Adqd4nfd-TJl23LTQHYZHwDD00tmyBwa-W…",
+      "imageUrl": "https://scontent.fbru1-1.fna.fbcdn.net/v/t39.35426-6/934670527_1631774062311926_3997092644633219695_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=U2R446iPVLAQ7kNvwGXPs_D&_nc_oc=AdpzyWIk_RcRqu_Mb-gctZMjKu8pPHtblC…",
       "videoUrl": null
     }
   ],
@@ -108,10 +109,10 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "impressionsText": null,
   "reachEstimate": null,
   "targetedOrReachedCountries": [],
-  "query": "nike",
-  "queryType": "name",
+  "query": "running shoes",
+  "queryType": "keyword",
   "country": "US",
-  "scrapedAt": "2026-12-16T16:20:06+00:00"
+  "scrapedAt": "2026-12-17T16:19:40+00:00"
 }
 ```
 

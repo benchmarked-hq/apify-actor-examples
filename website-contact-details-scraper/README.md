@@ -98,7 +98,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "pagesCrawled": 6,
   "crawlSeconds": 0.7,
   "error": null,
-  "fetchedVia": "direct"
+  "fetchedVia": "automatic"
 }
 ```
 

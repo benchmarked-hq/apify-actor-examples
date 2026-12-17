@@ -63,7 +63,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "homeType": "SINGLE_FAMILY",
   "status": "FOR_SALE",
   "statusText": "Active",
-  "daysOnZillow": 17,
+  "daysOnZillow": 18,
   "broker": "eXp Realty, LLC",
   "taxAssessedValue": 681289,
   "priceReduction": null,
@@ -76,7 +76,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "imgSrc": "https://photos.zillowstatic.com/fp/4d725a95e9caddf8d55180f13ca38f3a-p_e.jpg",
   "has3DModel": true,
   "search": "Austin, TX",
-  "scrapedAt": "2026-12-16T16:16:08+00:00",
+  "scrapedAt": "2026-12-17T16:16:36+00:00",
   "listingType": "forSale",
   "statusType": "FOR_SALE",
   "listingSubType": "For Sale by Agent",
@@ -98,7 +98,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "unit": null,
   "newConstructionType": null,
   "mlsId": "5361606",
-  "fetchedVia": "residential"
+  "fetchedVia": "automatic"
 }
 ```
 

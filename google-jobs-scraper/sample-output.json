@@ -3,7 +3,7 @@
     "jobId": "4aGEtHsLfdipVw42AAAAAA==",
     "googleJobsUrl": "https://www.google.com/search?ibp=htl;jobs&q=nurse+jobs+in+Chicago&htidocid=4aGEtHsLfdipVw42AAAAAA%3D%3D&hl=en-US",
     "position": 1,
-    "scrapedAt": "2026-12-16T16:20:57.988538+00:00",
+    "scrapedAt": "2026-12-17T16:20:23.477944+00:00",
     "title": "RN (Registered Nurse)",
     "employmentType": "Full-time",
     "employmentTypes": [
@@ -22,11 +22,11 @@
     "latitude": 41.85,
     "longitude": -87.65,
     "coordinatesPrecision": "city",
-    "postedAgo": "1 day ago",
-    "postedAt": "2026-12-15T16:20:57.988538+00:00",
+    "postedAgo": "2 days ago",
+    "postedAt": "2026-12-15T16:20:23.477944+00:00",
     "postedAtEstimated": true,
-    "postedDaysAgo": 1,
-    "postedHoursAgo": 24,
+    "postedDaysAgo": 2,
+    "postedHoursAgo": 48,
     "salaryDisclosed": false,
     "descriptionIsPreview": false,
     "description": "Registered Nurse (RN)\n\nNow Hiring - RN (Registered Nurse) to join our TEAM!!!\n\nAt Continental Nursing & Rehabilitation Center, you will find compassionate and caring staff dedicated to providing exceptional care while promoting independence…",
@@ -42,7 +42,7 @@
       ]
     },
     "extensions": [
-      "1 day ago",
+      "2 days ago",
       "Full-time",
       "No Degree Mentioned"
     ],
@@ -64,7 +64,94 @@
       }
     ],
     "applyUrl": "https://www.indeed.com/viewjob?jk=e806e3ef51ab6840&utm_medium=organic",
-    "applyLinkCount": 6,
+    "applyLinkCount": 7,
+    "via": "Indeed",
+    "searchQuery": "nurse",
+    "searchLocation": "Chicago",
+    "language": "en",
+    "googleDomain": "google.com",
+    "matchedQuery": "nurse",
+    "keywordMatchScore": 100
+  },
+  {
+    "jobId": "pJfNtcAv3IKXw-igAAAAAA==",
+    "googleJobsUrl": "https://www.google.com/search?ibp=htl;jobs&q=nurse+jobs+in+Chicago&htidocid=pJfNtcAv3IKXw-igAAAAAA%3D%3D&hl=en-US",
+    "position": 2,
+    "scrapedAt": "2026-12-17T16:20:23.477944+00:00",
+    "title": "Clinical Nurse - Radiology Full-time Evenings",
+    "employmentType": "Full-time",
+    "employmentTypes": [
+      "Full-time"
+    ],
+    "scheduleType": "Full-time",
+    "company": "Northwestern Memorial Healthcare",
+    "companyLogo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsN9IwZviERZqAkxqHBltBxk-wPEytldRhY-xO&s=0",
+    "location": "Chicago, IL",
+    "city": "Chicago",
+    "state": "IL",
+    "country": "US",
+    "latitude": 41.85,
+    "longitude": -87.65,
+    "coordinatesPrecision": "city",
+    "postedAgo": "3 days ago",
+    "postedAt": "2026-12-14T16:20:23.477944+00:00",
+    "postedAtEstimated": true,
+    "postedDaysAgo": 3,
+    "postedHoursAgo": 72,
+    "salaryText": "$36.50–$58.40 an hour",
+    "salaryMin": 36.5,
+    "salaryMax": 58.4,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "hour",
+    "salaryYearlyMin": 75920,
+    "salaryYearlyMax": 121472,
+    "salaryDisclosed": true,
+    "salarySource": "google",
+    "descriptionIsPreview": false,
+    "description": "Company Description\n\nAt Northwestern Medicine, every patient interaction makes a difference in cultivating a positive workplace. This patient-first approach is what sets us apart as a leader in the healthcare industry. As an integral part o…",
+    "highlights": {
+      "qualifications": [
+        "Consistently demonstrates interpersonal connections with patients and families from introduction through discharge",
+        "Is a member of a professional organization or participates on an Northwestern Memorial committee or taskforce at the hospital-wide, departmental, or unit level",
+        "Assumes personal responsibility for meeting internal (i.e. Best People profile, ELMs, CPR, and health requirements) and external regulatory and accreditation requirements"
+      ],
+      "benefits": [
+        "We pride ourselves on providing competitive benefits: from tuition reimbursement and loan forgiveness to 401(k) matching and lifecycle benefits, our goal is to take care of our employees",
+        "We offer a wide range of benefits that provide employees with tools and resources to improve their physical, emotional, and financial well-being while providing protection for unexpected life events"
+      ],
+      "responsibilities": [
+        "The Clinical Nurse reflects the mission, vision, and values of NM, adheres to the organization’s Code of Ethics and Corporate Compliance Program, and complies with all relevant policies, procedures, guidelines and all other regulatory and a…",
+        "Based on the NMH framework for practice, the registered professional clinical nurse (RN) is accountable and responsible for the provision and coordination of clinically competent, evidence-based care for an assigned group of patients that i…",
+        "The nurse adheres to the ANA Scope and Standards of Professional Nursing, the Code of Ethics, and the Nursing Social Policy Statement"
+      ]
+    },
+    "benefitTags": [
+      "Health insurance"
+    ],
+    "extensions": [
+      "3 days ago",
+      "36.50–58.40 an hour",
+      "Full-time"
+    ],
+    "applyOptions": [
+      {
+        "publisher": "Indeed",
+        "url": "https://www.indeed.com/viewjob?jk=c805d850dda691fe&utm_medium=organic",
+        "isDirect": true
+      },
+      {
+        "publisher": "Northwestern Medicine",
+        "url": "https://jobs.nm.org/job/chicago/clinical-nurse-radiology-full-time-evenings/27763/104601519040?utm_medium=organic",
+        "isDirect": false
+      },
+      {
+        "publisher": "ZipRecruiter",
+        "url": "https://www.ziprecruiter.com/c/northwestern-memorial-hospital/Job/Clinical-Nurse-Radiology-Full-time-Evenings/-in-Chicago,IL?jid=dfb62b527bd32976&utm_medium=organic",
+        "isDirect": false
+      }
+    ],
+    "applyUrl": "https://www.indeed.com/viewjob?jk=c805d850dda691fe&utm_medium=organic",
+    "applyLinkCount": 8,
     "via": "Indeed",
     "searchQuery": "nurse",
     "searchLocation": "Chicago",
@@ -76,8 +163,8 @@
   {
     "jobId": "iIX6oxhQQfQVcrpLAAAAAA==",
     "googleJobsUrl": "https://www.google.com/search?ibp=htl;jobs&q=nurse+jobs+in+Chicago&htidocid=iIX6oxhQQfQVcrpLAAAAAA%3D%3D&hl=en-US",
-    "position": 2,
-    "scrapedAt": "2026-12-16T16:20:57.988538+00:00",
+    "position": 3,
+    "scrapedAt": "2026-12-17T16:20:23.477944+00:00",
     "title": "Dermatology Registered Nurse/Licensed Practical Nurse",
     "employmentType": "Full-time",
     "employmentTypes": [
@@ -98,11 +185,11 @@
     "latitude": 41.85,
     "longitude": -87.65,
     "coordinatesPrecision": "city",
-    "postedAgo": "23 hours ago",
-    "postedAt": "2026-12-15T17:20:57.988538+00:00",
+    "postedAgo": "2 days ago",
+    "postedAt": "2026-12-15T16:20:23.477944+00:00",
     "postedAtEstimated": true,
-    "postedDaysAgo": 0,
-    "postedHoursAgo": 23,
+    "postedDaysAgo": 2,
+    "postedHoursAgo": 48,
     "salaryText": "$25–$30 an hour",
     "salaryMin": 25,
     "salaryMax": 30,
@@ -133,11 +220,11 @@
     },
     "benefitTags": [
       "Health insurance",
-      "Paid time off",
-      "Dental insurance"
+      "Dental insurance",
+      "Paid time off"
     ],
     "extensions": [
-      "23 hours ago",
+      "2 days ago",
       "25–30 an hour",
       "Full-time"
     ],
@@ -169,84 +256,6 @@
     "skills": [
       "EHR"
     ],
-    "keywordMatchScore": 100
-  },
-  {
-    "jobId": "UK1-D2yRKdKzcJj2AAAAAA==",
-    "googleJobsUrl": "https://www.google.com/search?ibp=htl;jobs&q=nurse+jobs+in+Chicago&htidocid=UK1-D2yRKdKzcJj2AAAAAA%3D%3D&hl=en-US",
-    "position": 4,
-    "scrapedAt": "2026-12-16T16:20:57.988538+00:00",
-    "title": "Registered Nurse I, (Ambulatory) Hematology",
-    "employmentType": "Full-time",
-    "employmentTypes": [
-      "Full-time"
-    ],
-    "scheduleType": "Full-time",
-    "experienceLevel": "mid",
-    "yearsExperienceMin": 2,
-    "company": "Ann & Robert H. Lurie Children's Hospital of Chicago",
-    "companyWebsite": "https://luriechildrens.org/",
-    "companyDomain": "luriechildrens.org",
-    "location": "Chicago, IL",
-    "city": "Chicago",
-    "state": "IL",
-    "country": "US",
-    "latitude": 41.85,
-    "longitude": -87.65,
-    "coordinatesPrecision": "city",
-    "salaryText": "$36.00-$59.40 Hourly",
-    "salaryMin": 36,
-    "salaryMax": 59.4,
-    "salaryCurrency": "USD",
-    "salaryPeriod": "hour",
-    "salaryYearlyMin": 74880,
-    "salaryYearlyMax": 123552,
-    "salaryDisclosed": true,
-    "salarySource": "description",
-    "descriptionIsPreview": false,
-    "description": "Ann & Robert H. Lurie Children’s Hospital of Chicago provides superior pediatric care in a setting that offers the latest benefits and innovations in medical technology, research and family-friendly design. As the largest pediatric provider…",
-    "highlights": {
-      "qualifications": [
-        "Bachelor's degree in nursing or higher required",
-        "For positions that are identified as difficult to fill, CNO may allow approval for hiring of candidates with Associates degree in nursing with equivalent experience in lieu of BSN or above",
-        "Current licensure as a registered nurse in the State of Illinois"
-      ],
-      "benefits": [
-        "Pay Range",
-        "$36.00-$59.40 Hourly",
-        "At Lurie Children’s, we are committed to competitive and fair compensation aligned with market rates and internal equity, reflecting individual contributions, experience, and expertise"
-      ],
-      "responsibilities": [
-        "This RN will work 4 9-hour shifts with a start time of 8 am",
-        "Performs nursing assessments utilizing a variety of assessment methods and/or area-specific tools",
-        "Develops or individualizes existing plans of care and develops goals relative to family needs"
-      ]
-    },
-    "benefitTags": [
-      "Paid time off",
-      "Dental insurance",
-      "Health insurance"
-    ],
-    "extensions": [
-      "Full-time",
-      "Paid time off",
-      "Dental insurance"
-    ],
-    "applyOptions": [
-      {
-        "publisher": "Careers At Lurie Children's",
-        "url": "https://jobs.luriechildrens.org/us/en/job/JR2026-884/Registered-Nurse-I-Ambulatory-Hematology?utm_medium=organic",
-        "isDirect": false
-      }
-    ],
-    "applyUrl": "https://jobs.luriechildrens.org/us/en/job/JR2026-884/Registered-Nurse-I-Ambulatory-Hematology?utm_medium=organic",
-    "applyLinkCount": 1,
-    "via": "Careers At Lurie Children's",
-    "searchQuery": "nurse",
-    "searchLocation": "Chicago",
-    "language": "en",
-    "googleDomain": "google.com",
-    "matchedQuery": "nurse",
     "keywordMatchScore": 100
   }
 ]

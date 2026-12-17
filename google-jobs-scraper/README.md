@@ -41,7 +41,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "jobId": "4aGEtHsLfdipVw42AAAAAA==",
   "googleJobsUrl": "https://www.google.com/search?ibp=htl;jobs&q=nurse+jobs+in+Chicago&htidocid=4aGEtHsLfdipVw42AAAAAA%3D%3D&hl=en-US",
   "position": 1,
-  "scrapedAt": "2026-12-16T16:20:57.988538+00:00",
+  "scrapedAt": "2026-12-17T16:20:23.477944+00:00",
   "title": "RN (Registered Nurse)",
   "employmentType": "Full-time",
   "employmentTypes": [
@@ -60,11 +60,11 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "latitude": 41.85,
   "longitude": -87.65,
   "coordinatesPrecision": "city",
-  "postedAgo": "1 day ago",
-  "postedAt": "2026-12-15T16:20:57.988538+00:00",
+  "postedAgo": "2 days ago",
+  "postedAt": "2026-12-15T16:20:23.477944+00:00",
   "postedAtEstimated": true,
-  "postedDaysAgo": 1,
-  "postedHoursAgo": 24,
+  "postedDaysAgo": 2,
+  "postedHoursAgo": 48,
   "salaryDisclosed": false,
   "descriptionIsPreview": false,
   "description": "Registered Nurse (RN)\n\nNow Hiring - RN (Registered Nurse) to join our TEAM!!!\n\nAt Continental Nursing & Rehabilitation Center, you will find compassionate and caring staff dedicated to providing exceptional care while promoting independence…",
@@ -80,7 +80,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     ]
   },
   "extensions": [
-    "1 day ago",
+    "2 days ago",
     "Full-time",
     "No Degree Mentioned"
   ],
@@ -102,7 +102,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     }
   ],
   "applyUrl": "https://www.indeed.com/viewjob?jk=e806e3ef51ab6840&utm_medium=organic",
-  "applyLinkCount": 6,
+  "applyLinkCount": 7,
   "via": "Indeed",
   "searchQuery": "nurse",
   "searchLocation": "Chicago",

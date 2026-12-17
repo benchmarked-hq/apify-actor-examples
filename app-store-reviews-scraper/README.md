@@ -50,9 +50,9 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "developer": "Meta Platforms, Inc.",
   "developerId": 284882218,
   "rating": 4.53,
-  "ratingsCount": 29751685,
+  "ratingsCount": 29789565,
   "ratingCurrentVersion": 4.53,
-  "ratingsCountCurrentVersion": 29751685,
+  "ratingsCountCurrentVersion": 29789565,
   "price": 0,
   "currency": "USD",
   "formattedPrice": "Free",
@@ -60,12 +60,12 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "genres": [
     "Social Networking"
   ],
-  "version": "590.1.0",
-  "currentVersionReleaseDate": "2026-12-10T21:26:11Z",
+  "version": "591.0.0",
+  "currentVersionReleaseDate": "2026-12-17T10:29:28Z",
   "releaseNotes": "Our teams have solved many crashes, fixed issues you’ve reported and made the app faster.",
   "releaseDate": "2019-02-05T08:00:00Z",
-  "sizeBytes": 578651136,
-  "sizeMb": 551.8,
+  "sizeBytes": 577501184,
+  "sizeMb": 550.7,
   "minimumOsVersion": "15.1",
   "contentRating": "12+",
   "languages": [
@@ -74,14 +74,14 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "CS"
   ],
   "sellerUrl": "http://www.facebook.com/mobile",
-  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/83/d8/26/83d8260a-7349-bcca-6980-52a13154f51d/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+  "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/e5/3b/aa/e53baaed-2cb9-2fea-c17c-44ae9755e437/Icon-Production-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
   "url": "https://apps.apple.com/us/app/facebook/id284882215",
   "description": "Where real people propel your curiosity. Whether you’re thrifting gear, showing reels to that group who gets it, or sharing laughs over fun images reimagined by AI, Facebook helps you make things happen like no other social network.\n\nExplor…",
   "developerUrl": "https://apps.apple.com/us/developer/meta-platforms-inc/id284882218",
   "contentAdvisories": [
     "Infrequent/Mild Mature/Suggestive Themes",
     "Infrequent/Mild Alcohol, Tobacco, or Drug Use or References",
-    "Infrequent/Mild Profanity or Crude Humor"
+    "Infrequent/Mild Sexual Content and Nudity"
   ],
   "screenshots": [
     "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ec/d3/9c/ecd39c66-4b07-f453-c811-6513d6e05e8d/1-iOS-Marketplace.png/320x480bb.jpg",
@@ -95,11 +95,11 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   ],
   "supportedDevicesCount": 132,
   "ratingHistogram": {
-    "1": 2024761,
-    "2": 450947,
-    "3": 1066602,
-    "4": 2432642,
-    "5": 23799515
+    "1": 2025370,
+    "2": 451128,
+    "3": 1067062,
+    "4": 2433911,
+    "5": 23812094
   },
   "hasInAppPurchases": true,
   "subtitle": "Connection starts here",

@@ -71,7 +71,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "searchKeywords": "python developer",
   "searchLocation": "United States",
   "slice": null,
-  "scrapedAt": "2026-12-16T16:20:40Z",
+  "scrapedAt": "2026-12-17T16:20:04Z",
   "descriptionSalaryText": "$116,500.00 - $173,250.00 Annually",
   "descriptionSalaryMin": 116500,
   "descriptionSalaryMax": 173250,

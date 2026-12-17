@@ -3,28 +3,28 @@
     "type": "product",
     "storeDomain": "www.allbirds.com",
     "storeName": "Allbirds",
-    "productId": 7205191974992,
-    "title": "Men's Dasher NZ - Anthracite (Dark Anthracite Sole)",
-    "handle": "mens-dasher-nz-anthracite",
-    "url": "https://www.allbirds.com/products/mens-dasher-nz-anthracite",
+    "productId": 7216610836560,
+    "title": "Men's Wool Cruiser Waterproof - Dark Grey (Light Grey Sole)",
+    "handle": "mens-wool-cruiser-waterproof-dark-grey",
+    "url": "https://www.allbirds.com/products/mens-wool-cruiser-waterproof-dark-grey",
     "vendor": "Allbirds",
     "productType": "Shoes",
     "tags": [
       "01/27 RESTOCK",
       "allbirds::carbon-score => undefined",
-      "allbirds::cfId => color-ec0dcc8441508c674c885b8c8a990cfa"
+      "allbirds::cfId => color-91b2f405e8089ce921b032f3bf6ab27c"
     ],
-    "price": 140,
-    "priceMin": 140,
-    "priceMax": 140,
-    "compareAtPrice": null,
-    "onSale": false,
-    "discountPercent": null,
+    "price": 112,
+    "priceMin": 112,
+    "priceMax": 112,
+    "compareAtPrice": 140,
+    "onSale": true,
+    "discountPercent": 20,
     "currency": "USD",
     "storeCurrency": "USD",
-    "available": true,
+    "available": false,
     "variantsCount": 13,
-    "variantsAvailable": 1,
+    "variantsAvailable": 0,
     "inventoryTotal": null,
     "options": [
       {
@@ -38,105 +38,105 @@
     ],
     "variants": [
       {
-        "variantId": 41271176757328,
+        "variantId": 41325624033360,
         "title": "8",
-        "sku": "A12417M080",
+        "sku": "A11660M080",
         "barcode": null,
-        "price": 140,
-        "compareAtPrice": null,
+        "price": 112,
+        "compareAtPrice": 140,
         "available": false,
         "inventoryQuantity": null,
         "option1": "8",
         "option2": null,
         "option3": null,
-        "grams": 914,
+        "grams": 996,
         "requiresShipping": true,
         "taxable": true,
         "position": 1,
         "imageUrl": null,
-        "variantUrl": "https://www.allbirds.com/products/mens-dasher-nz-anthracite?variant=41271176757328",
-        "updatedAt": "2026-12-16T08:06:09-08:00"
+        "variantUrl": "https://www.allbirds.com/products/mens-wool-cruiser-waterproof-dark-grey?variant=41325624033360",
+        "updatedAt": "2026-12-17T08:08:33-08:00"
       },
       {
-        "variantId": 41271176790096,
+        "variantId": 41325624066128,
         "title": "8.5",
-        "sku": "A12417M085",
+        "sku": "A11660M085",
         "barcode": null,
-        "price": 140,
-        "compareAtPrice": null,
+        "price": 112,
+        "compareAtPrice": 140,
         "available": false,
         "inventoryQuantity": null,
         "option1": "8.5",
         "option2": null,
         "option3": null,
-        "grams": 927,
+        "grams": 956,
         "requiresShipping": true,
         "taxable": true,
         "position": 2,
         "imageUrl": null,
-        "variantUrl": "https://www.allbirds.com/products/mens-dasher-nz-anthracite?variant=41271176790096",
-        "updatedAt": "2026-12-16T08:06:09-08:00"
+        "variantUrl": "https://www.allbirds.com/products/mens-wool-cruiser-waterproof-dark-grey?variant=41325624066128",
+        "updatedAt": "2026-12-17T08:08:33-08:00"
       },
       {
-        "variantId": 41271176822864,
+        "variantId": 41325624098896,
         "title": "9",
-        "sku": "A12417M090",
+        "sku": "A11660M090",
         "barcode": null,
-        "price": 140,
-        "compareAtPrice": null,
+        "price": 112,
+        "compareAtPrice": 140,
         "available": false,
         "inventoryQuantity": null,
         "option1": "9",
         "option2": null,
         "option3": null,
-        "grams": 936,
+        "grams": 996,
         "requiresShipping": true,
         "taxable": true,
         "position": 3,
         "imageUrl": null,
-        "variantUrl": "https://www.allbirds.com/products/mens-dasher-nz-anthracite?variant=41271176822864",
-        "updatedAt": "2026-12-16T08:06:09-08:00"
+        "variantUrl": "https://www.allbirds.com/products/mens-wool-cruiser-waterproof-dark-grey?variant=41325624098896",
+        "updatedAt": "2026-12-17T08:08:33-08:00"
       }
     ],
-    "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12416_26Q1_Dasher-NZ-Anthracite-Dark-Anthr_PDP_LEFT.png?v=1768948005",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11660_25Q3_Wool-Cruiser-Waterproof-Dark-Grey-Light-Grey-Sole_PDP_LEFT.png?v=1757024728",
     "images": [
-      "https://cdn.shopify.com/s/files/1/1104/4168/files/A12416_26Q1_Dasher-NZ-Anthracite-Dark-Anthr_PDP_LEFT.png?v=1768948005",
-      "https://cdn.shopify.com/s/files/1/1104/4168/files/A12416_26Q1_Dasher-NZ-Anthracite-Dark-Anthr_PDP_BACK.png?v=1768948005",
-      "https://cdn.shopify.com/s/files/1/1104/4168/files/A12416_26Q1_Dasher-NZ-Anthracite-Dark-Anthr_PDP_TD.png?v=1768948006"
+      "https://cdn.shopify.com/s/files/1/1104/4168/files/A11660_25Q3_Wool-Cruiser-Waterproof-Dark-Grey-Light-Grey-Sole_PDP_LEFT.png?v=1757024728",
+      "https://cdn.shopify.com/s/files/1/1104/4168/files/A11660_25Q3_Wool-Cruiser-Waterproof-Dark-Grey-Light-Grey-Sole_PDP_BACK.png?v=1757024728",
+      "https://cdn.shopify.com/s/files/1/1104/4168/files/A11660_25Q3_Wool-Cruiser-Waterproof-Dark-Grey-Light-Grey-Sole_PDP_TD.png?v=1757024728"
     ],
     "imagesCount": 5,
     "imagesDetailed": [
       {
-        "src": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12416_26Q1_Dasher-NZ-Anthracite-Dark-Anthr_PDP_LEFT.png?v=1768948005",
+        "src": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11660_25Q3_Wool-Cruiser-Waterproof-Dark-Grey-Light-Grey-Sole_PDP_LEFT.png?v=1757024728",
         "width": 4000,
         "height": 4000,
         "position": 1,
         "variantIds": []
       },
       {
-        "src": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12416_26Q1_Dasher-NZ-Anthracite-Dark-Anthr_PDP_BACK.png?v=1768948005",
+        "src": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11660_25Q3_Wool-Cruiser-Waterproof-Dark-Grey-Light-Grey-Sole_PDP_BACK.png?v=1757024728",
         "width": 4000,
         "height": 4000,
         "position": 2,
         "variantIds": []
       },
       {
-        "src": "https://cdn.shopify.com/s/files/1/1104/4168/files/A12416_26Q1_Dasher-NZ-Anthracite-Dark-Anthr_PDP_TD.png?v=1768948006",
+        "src": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11660_25Q3_Wool-Cruiser-Waterproof-Dark-Grey-Light-Grey-Sole_PDP_TD.png?v=1757024728",
         "width": 4000,
         "height": 4000,
         "position": 3,
         "variantIds": []
       }
     ],
-    "description": "A new take on our fan-favorite Dasher, made for busy days and spontaneous plans. Lightweight, breathable comfort keeps you cool as you move, with added heel protection where it counts. Fast when you want. Comfortable always.",
-    "createdAt": "2025-08-06T18:54:33-07:00",
-    "publishedAt": "2026-12-15T09:04:20-08:00",
-    "updatedAt": "2026-12-16T08:06:09-08:00",
+    "description": "Cruise into stormy season in style. Our sleek new low-profile sneaker features a waterproof Merino wool blend upper, plus a wrap-around natural rubber blend outsole and one-piece tongue design to help keep water where it belongs (outside of…",
+    "createdAt": "2025-09-04T09:03:28-07:00",
+    "publishedAt": "2026-12-16T09:47:31-08:00",
+    "updatedAt": "2026-12-17T08:08:33-08:00",
     "collection": null,
     "storeUrl": "https://www.allbirds.com",
-    "source": "products.json",
+    "source": "Shopify",
     "inputUrl": "https://www.allbirds.com",
-    "scrapedAt": "2026-12-16T16:06:09.399Z"
+    "scrapedAt": "2026-12-17T16:08:33.867Z"
   },
   {
     "type": "store",
@@ -150,7 +150,7 @@
     "province": "California",
     "city": "Beverly Hills",
     "description": "The world’s most comfortable shoes, made with natural materials like merino wool, eucalyptus tree fiber, and sugar cane, Allbirds has created the comfiest shoes on the planet.",
-    "productsPublished": 301,
+    "productsPublished": 292,
     "collectionsPublished": 1356,
     "shipsToCountries": [
       "AT",
@@ -159,6 +159,6 @@
     ],
     "productsSaved": 5,
     "inputUrl": "https://www.allbirds.com",
-    "scrapedAt": "2026-12-16T16:06:09.526Z"
+    "scrapedAt": "2026-12-17T16:08:33.980Z"
   }
 ]

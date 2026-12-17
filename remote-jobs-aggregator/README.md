@@ -38,14 +38,14 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "title": "Staff Engineer AI Native Commerce",
-  "company": "Reign",
+  "title": "Principal Technical Support Engineer",
+  "company": "Red Hat",
   "source": "Remote OK",
   "sourceId": "remoteok",
-  "jobKey": "reign|staffengineerainativecommerce",
-  "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-ai-native-commerce-reign-1139015",
-  "applyUrl": "https://remoteOK.com/remote-jobs/remote-staff-engineer-ai-native-commerce-reign-1139015",
-  "location": "U.S.",
+  "jobKey": "redhat|principaltechnicalsupportengineer",
+  "url": "https://remoteOK.com/remote-jobs/remote-principal-technical-support-engineer-red-hat-1139062",
+  "applyUrl": "https://remoteOK.com/remote-jobs/remote-principal-technical-support-engineer-red-hat-1139062",
+  "location": "Asia",
   "locationRestrictions": [],
   "timezoneRestrictions": [],
   "worldwide": false,
@@ -54,25 +54,23 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "seniority": null,
   "experienceLevel": "lead",
   "category": null,
-  "categoryNormalized": "data",
+  "categoryNormalized": "customer-support",
   "tags": [
-    "marketing",
-    "ops",
-    "engineer"
+    "customer support"
   ],
   "salaryMin": null,
   "salaryMax": null,
   "salaryCurrency": null,
   "salaryPeriod": null,
-  "postedAt": "2026-12-15T16:00:22.000Z",
+  "postedAt": "2026-12-16T14:40:08.000Z",
   "expiresAt": null,
   "companyLogo": null,
   "companyWebsite": null,
   "companyProfileUrl": null,
-  "contactEmail": null,
+  "contactEmail": "<hidden in this sample>",
   "excerpt": null,
-  "description": "Reign is the Autonomous Commerce Platform for DTC founders. We unify storefronts, checkout, payments, and operations into one AI-native platform where agents handle the operational grind and merchants focus on growth: making the most money,…",
-  "descriptionHtml": "Reign is the Autonomous Commerce Platform for DTC founders. We unify storefronts, checkout, payments, and operations into one AI-native platform where agents handle the operational grind and merchants focus on growth: making the most money,…",
+  "description": "About the Job:\n\nAs an L3 Care Engineer, you will be responsible for the performance, availability and reliability of our cloud-based services and underlying infrastructure, acting as a critical technical subject matter expert. You will lead…",
+  "descriptionHtml": "<p><br /><br /></p><p><b>About the Job:</b><br /><br />As an L3 Care Engineer, you will be responsible for the performance, availability and reliability of our cloud-based services and underlying infrastructure, acting as a critical technic…",
   "matchedKeywords": [],
   "searchQuery": null,
   "searchSources": [
@@ -80,8 +78,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   ],
   "alsoOn": [],
   "attribution": "Job from Remote OK (https://remoteok.com). Link back to the job URL when you show it.",
-  "sourceJobId": "1139015",
-  "scrapedAt": "2026-12-16T16:04:19.279Z"
+  "sourceJobId": "1139062",
+  "scrapedAt": "2026-12-17T16:06:48.466Z"
 }
 ```
 

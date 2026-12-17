@@ -23,7 +23,7 @@
     "homeType": "SINGLE_FAMILY",
     "status": "FOR_SALE",
     "statusText": "Active",
-    "daysOnZillow": 17,
+    "daysOnZillow": 18,
     "broker": "eXp Realty, LLC",
     "taxAssessedValue": 681289,
     "priceReduction": null,
@@ -36,7 +36,7 @@
     "imgSrc": "https://photos.zillowstatic.com/fp/4d725a95e9caddf8d55180f13ca38f3a-p_e.jpg",
     "has3DModel": true,
     "search": "Austin, TX",
-    "scrapedAt": "2026-12-16T16:16:08+00:00",
+    "scrapedAt": "2026-12-17T16:16:36+00:00",
     "listingType": "forSale",
     "statusType": "FOR_SALE",
     "listingSubType": "For Sale by Agent",
@@ -58,7 +58,7 @@
     "unit": null,
     "newConstructionType": null,
     "mlsId": "5361606",
-    "fetchedVia": "residential"
+    "fetchedVia": "automatic"
   },
   {
     "zpid": "29434579",
@@ -84,7 +84,7 @@
     "homeType": "SINGLE_FAMILY",
     "status": "FOR_SALE",
     "statusText": "Active",
-    "daysOnZillow": 95,
+    "daysOnZillow": 96,
     "broker": "Sprout Realty",
     "taxAssessedValue": 315112,
     "priceReduction": "$7,900 (Nov 12)",
@@ -97,7 +97,7 @@
     "imgSrc": "https://photos.zillowstatic.com/fp/8c39775c61383a44fe29c4878a34efbf-p_e.jpg",
     "has3DModel": true,
     "search": "Austin, TX",
-    "scrapedAt": "2026-12-16T16:16:08+00:00",
+    "scrapedAt": "2026-12-17T16:16:36+00:00",
     "listingType": "forSale",
     "statusType": "FOR_SALE",
     "listingSubType": "For Sale by Agent",
@@ -119,6 +119,6 @@
     "unit": null,
     "newConstructionType": null,
     "mlsId": "7104193",
-    "fetchedVia": "residential"
+    "fetchedVia": "automatic"
   }
 ]

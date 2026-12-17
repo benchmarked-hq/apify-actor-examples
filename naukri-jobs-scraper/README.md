@@ -40,21 +40,21 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "jobId": "141226504584",
+  "jobId": "171226500274",
   "title": "Python Developer",
-  "companyName": "Knowledgesprint Technologies",
-  "companyId": "4677414",
-  "companyRating": 4.7,
-  "companyReviewsCount": 20,
-  "companyReviewsUrl": "https://www.ambitionbox.com/reviews/knowledge-sprint-technologies-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri",
-  "companyLogo": "https://img.naukimg.com/logo_images/groups/v1/9065363.gif",
+  "companyName": "Novisync Solutions India",
+  "companyId": "5383762",
+  "companyRating": 4.6,
+  "companyReviewsCount": 7,
+  "companyReviewsUrl": "https://www.ambitionbox.com/reviews/novisync-solutions-india-private-limited-reviews?utm_campaign=srp_ratings&utm_medium=desktop&utm_source=naukri",
+  "companyLogo": "https://img.naukimg.com/logo_images/groups/v1/4844495.gif",
   "locations": [
-    "Hyderabad"
+    "Bengaluru"
   ],
   "workMode": null,
-  "experienceText": "0-3 Yrs",
+  "experienceText": "0-2 Yrs",
   "experienceMin": 0,
-  "experienceMax": 3,
+  "experienceMax": 2,
   "salaryText": "Not disclosed",
   "salaryMin": null,
   "salaryMax": null,
@@ -62,31 +62,31 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "salaryDisclosed": false,
   "salaryVariablePct": null,
   "skills": [
-    "API",
-    "Management",
-    "Backend Development"
+    "Software development",
+    "Python Development",
+    "API"
   ],
-  "descriptionSnippet": "Qualification: Bachelors degree in Computer Science,Engineering,or a related field. . Key Skills \nExperience with logging and monitoring tools\n Python. OOP. Flask. Django. REST API Development. Backend Development. TDD. CI / CD. Unit Testin…",
-  "postedAt": "2026-12-14T13:56:10.000Z",
-  "postedTimestamp": 1797256570000,
-  "postedLabel": "2 Days Ago",
-  "jobUrl": "https://www.naukri.com/job-listings-python-developer-knowledgesprint-technologies-india-pvt-ltd-hyderabad-0-to-3-years-141226504584",
+  "descriptionSnippet": "The ideal candidate should have strong problem-solving skills and a good understanding of software development and backend architecture. . Disclaimer: This job posting has been aggregated from external source",
+  "postedAt": "2026-12-17T11:58:04.000Z",
+  "postedTimestamp": 1797508684000,
+  "postedLabel": "Few Hours Ago",
+  "jobUrl": "https://www.naukri.com/job-listings-python-developer-novisync-solutions-india-private-limited-bengaluru-0-to-2-years-171226500274",
   "applyType": "company_site",
-  "applyUrl": "https://knowledgesprint.com/careers",
+  "applyUrl": "https://novisync.com/about/careers/",
   "walkIn": false,
   "walkInDetails": null,
   "openings": null,
   "roleCategoryId": "1028",
   "roleCategory": "Software Development",
-  "companyGroupId": "9065363",
-  "companyPageUrl": "https://www.naukri.com/knowledgesprint-technologies-jobs-careers-4677414",
+  "companyGroupId": "4844495",
+  "companyPageUrl": "https://www.naukri.com/novisync-solutions-india-jobs-careers-5383762",
   "consultantJob": false,
   "hiringFor": null,
   "tags": [],
   "source": "crawled",
   "searchKeyword": "python developer",
   "searchLocation": null,
-  "scrapedAt": "2026-12-16T16:03:27.239Z"
+  "scrapedAt": "2026-12-17T16:05:53.243Z"
 }
 ```
 

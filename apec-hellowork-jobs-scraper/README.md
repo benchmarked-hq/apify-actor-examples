@@ -82,7 +82,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "companyLogo": "https://f.hellowork.com/img/entreprises/160_160/206669.png",
   "url": "https://www.hellowork.com/fr-fr/emplois/82986866.html",
   "search": "data analyst | Paris",
-  "scrapedAt": "2026-12-16T16:15:13Z",
+  "scrapedAt": "2026-12-17T16:15:32Z",
   "reference": "6edf7dc598fbcae1903b50fddf763228",
   "companyId": "158110",
   "companyLegalName": null,

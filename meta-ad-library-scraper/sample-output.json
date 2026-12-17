@@ -1,61 +1,62 @@
 [
   {
-    "adArchiveId": "961697016789294",
-    "adLibraryUrl": "https://www.facebook.com/ads/library/?id=961697016789294",
-    "pageId": "15087023444",
-    "pageName": "Nike",
+    "adArchiveId": "2477382536357824",
+    "adLibraryUrl": "https://www.facebook.com/ads/library/?id=2477382536357824",
+    "pageId": "9465008123",
+    "pageName": "Amazon.com",
     "pageProfileUrl": "<hidden in this sample>",
     "pageProfilePictureUrl": "<hidden in this sample>",
-    "pageLikeCount": 39482149,
+    "pageLikeCount": 29662146,
     "pageCategories": [
-      "Sportswear"
+      "Retail company"
     ],
     "isActive": true,
-    "startDate": "2026-11-18",
-    "endDate": "2026-12-16",
-    "daysRunning": 29,
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-17",
+    "daysRunning": 7,
     "publisherPlatforms": [
       "facebook",
-      "instagram"
+      "instagram",
+      "threads"
     ],
     "displayFormat": "DPA",
-    "body": "Ball’s in your court. Get the gear that never misses.",
-    "title": "Nike Air Monarch IV",
+    "body": "Shop women's shoes for everyday wear.",
+    "title": "Brooks Women's Glycerin Running Shoe",
     "linkDescription": null,
-    "caption": "NIKE.COM",
-    "linkUrl": "https://www.nike.com/",
+    "caption": "amazon.com",
+    "linkUrl": "https://www.amazon.com/?tag=igcmaplco-us-20&ascsubtag=pig-CMAPCONS-1-9-rzzb3gm4ntdadlpo&mcid=28db69b41e453c7dada173aef6d2eea4&cobena=true",
     "ctaText": "Shop now",
     "ctaType": "SHOP_NOW",
     "imageUrls": [
-      "https://scontent.fbog2-4.fna.fbcdn.net/v/t39.35426-6/914558048_1569130598568838_1337012382391495723_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FWS_2bgQyssQ7kNvwEVf-Dk&_nc_oc=AdpB4sC2jnSGpGt-Lqm9tMAZXehacbKexb…",
-      "https://scontent.fbog2-4.fna.fbcdn.net/v/t39.35426-6/911398178_1679322707146705_1917290115815937462_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6dcGp2Yx8hEQ7kNvwHoEV5S&_nc_oc=AdrnqNyyCsJpY-mEvFxGE4icRulwz82jAo…",
-      "https://scontent.fbog2-3.fna.fbcdn.net/v/t39.35426-6/911726912_1714034610281044_3481714651830247791_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dmIP1lcgg6UQ7kNvwEkOhIR&_nc_oc=Adqd4nfd-TJl23LTQHYZHwDD00tmyBwa-W…"
+      "https://scontent.fbru5-1.fna.fbcdn.net/v/t39.35426-6/935472293_1688698762901887_6364845671950890068_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=WyoSXBowXYEQ7kNvwFlu-Av&_nc_oc=AdrVmPPgtMreFX5sMpER0BGGVu1Il7d4Lc…",
+      "https://scontent.fbru4-1.fna.fbcdn.net/v/t39.35426-6/933131621_1727145668796565_6708465576505005578_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=WcFhpg_62b8Q7kNvwFfV14R&_nc_oc=AdpKbaRXIIxT3n-lbEc05QwiZoK_vDPe6r…",
+      "https://scontent.fbru1-1.fna.fbcdn.net/v/t39.35426-6/934670527_1631774062311926_3997092644633219695_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=U2R446iPVLAQ7kNvwGXPs_D&_nc_oc=AdpzyWIk_RcRqu_Mb-gctZMjKu8pPHtblC…"
     ],
     "videoUrls": [],
     "videoPreviewImageUrls": [],
     "cards": [
       {
-        "title": "Nike Air Monarch IV",
-        "body": "Ball’s in your court. Get the gear that never misses.",
-        "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-001?dplnk=member",
+        "title": "Brooks Women's Glycerin Running Shoe",
+        "body": "Shop women's shoes for everyday wear.",
+        "linkUrl": "https://www.amazon.com/dp/B0F5NBD6JB?smal=en_US&ref_=pfb_spv01_30458241419f5bf06f84f3691a2f200c",
         "ctaText": "Shop Now",
-        "imageUrl": "https://scontent.fbog2-4.fna.fbcdn.net/v/t39.35426-6/914558048_1569130598568838_1337012382391495723_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=FWS_2bgQyssQ7kNvwEVf-Dk&_nc_oc=AdpB4sC2jnSGpGt-Lqm9tMAZXehacbKexb…",
+        "imageUrl": "https://scontent.fbru5-1.fna.fbcdn.net/v/t39.35426-6/935472293_1688698762901887_6364845671950890068_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=WyoSXBowXYEQ7kNvwFlu-Av&_nc_oc=AdrVmPPgtMreFX5sMpER0BGGVu1Il7d4Lc…",
         "videoUrl": null
       },
       {
-        "title": "Nike Air Monarch IV",
-        "body": "Ball’s in your court. Get the gear that never misses.",
-        "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-101?dplnk=member",
+        "title": "Haifago Womens Platform Sandals",
+        "body": "Shop women's shoes for everyday wear.",
+        "linkUrl": "https://www.amazon.com/dp/B0D3GY1KW3?smal=en_US&ref_=pfb_spv01_41f5abfa86d785977c8a03a23d30b8a0&cobsel=true&psc=1",
         "ctaText": "Shop Now",
-        "imageUrl": "https://scontent.fbog2-4.fna.fbcdn.net/v/t39.35426-6/911398178_1679322707146705_1917290115815937462_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6dcGp2Yx8hEQ7kNvwHoEV5S&_nc_oc=AdrnqNyyCsJpY-mEvFxGE4icRulwz82jAo…",
+        "imageUrl": "https://scontent.fbru4-1.fna.fbcdn.net/v/t39.35426-6/933131621_1727145668796565_6708465576505005578_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=WcFhpg_62b8Q7kNvwFfV14R&_nc_oc=AdpKbaRXIIxT3n-lbEc05QwiZoK_vDPe6r…",
         "videoUrl": null
       },
       {
-        "title": "Nike Air Monarch IV",
-        "body": "Ball’s in your court. Get the gear that never misses.",
-        "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-102?dplnk=member",
+        "title": "New Balance Fresh Foam Shoes",
+        "body": "Shop women's shoes for everyday wear.",
+        "linkUrl": "https://www.amazon.com/dp/B0DJVCZJ8Z?smal=en_US&ref_=pfb_spv01_d86ab77c15edf13c01aa6aca9734ad13",
         "ctaText": "Shop Now",
-        "imageUrl": "https://scontent.fbog2-3.fna.fbcdn.net/v/t39.35426-6/911726912_1714034610281044_3481714651830247791_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=dmIP1lcgg6UQ7kNvwEkOhIR&_nc_oc=Adqd4nfd-TJl23LTQHYZHwDD00tmyBwa-W…",
+        "imageUrl": "https://scontent.fbru1-1.fna.fbcdn.net/v/t39.35426-6/934670527_1631774062311926_3997092644633219695_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=U2R446iPVLAQ7kNvwGXPs_D&_nc_oc=AdpzyWIk_RcRqu_Mb-gctZMjKu8pPHtblC…",
         "videoUrl": null
       }
     ],
@@ -68,68 +69,69 @@
     "impressionsText": null,
     "reachEstimate": null,
     "targetedOrReachedCountries": [],
-    "query": "nike",
-    "queryType": "name",
+    "query": "running shoes",
+    "queryType": "keyword",
     "country": "US",
-    "scrapedAt": "2026-12-16T16:20:06+00:00"
+    "scrapedAt": "2026-12-17T16:19:40+00:00"
   },
   {
-    "adArchiveId": "40110553955225884",
-    "adLibraryUrl": "https://www.facebook.com/ads/library/?id=40110553955225884",
-    "pageId": "15087023444",
-    "pageName": "Nike",
+    "adArchiveId": "2040797563259785",
+    "adLibraryUrl": "https://www.facebook.com/ads/library/?id=2040797563259785",
+    "pageId": "238939146624",
+    "pageName": "On",
     "pageProfileUrl": "<hidden in this sample>",
     "pageProfilePictureUrl": "<hidden in this sample>",
-    "pageLikeCount": 39482149,
+    "pageLikeCount": 1313466,
     "pageCategories": [
-      "Sportswear"
+      "Sports & Recreation"
     ],
     "isActive": true,
-    "startDate": "2026-11-18",
-    "endDate": "2026-12-16",
-    "daysRunning": 29,
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-17",
+    "daysRunning": 16,
     "publisherPlatforms": [
       "facebook",
-      "instagram"
+      "instagram",
+      "audience_network"
     ],
     "displayFormat": "DPA",
-    "body": "Ball’s in your court. Get the gear that never misses.",
-    "title": "Nike Air Monarch IV",
-    "linkDescription": null,
-    "caption": "NIKE.COM",
-    "linkUrl": "https://www.nike.com/",
+    "body": "Discover performance-driven shoes, apparel and accessories. Designed to power your every move.",
+    "title": "Club Long-T White",
+    "linkDescription": "Free Shipping on Orders $50+",
+    "caption": "on.com",
+    "linkUrl": "http://www.on.com/",
     "ctaText": "Shop now",
     "ctaType": "SHOP_NOW",
     "imageUrls": [
-      "https://scontent.fbog2-4.fna.fbcdn.net/v/t39.35426-6/913555862_2097289514320686_5017242038913225882_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=7OX3RQkny00Q7kNvwGRi3R5&_nc_oc=Adr_i-gewN_NjQ5E1MRTCXheh6sRQzBoxu…",
-      "https://scontent.fbog2-5.fna.fbcdn.net/v/t39.35426-6/912763795_1663132778817034_8571480626230335671_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=ipfJW_7J2UUQ7kNvwGHra3Z&_nc_oc=Ado4DUaU_fYXwBONhEG7Fdp9p73JHUY_7J…",
-      "https://scontent.fbog2-3.fna.fbcdn.net/v/t39.35426-6/914356763_1805305754053779_2779433726047238920_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=UfTYbqMmtm0Q7kNvwFn2HIQ&_nc_oc=Adr8mMwsZwwi2re0LdD2gHA5oQvIZccHP8…"
+      "https://scontent.fbru4-1.fna.fbcdn.net/v/t39.35426-6/931937998_1216629500720337_6765770042038220471_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6DoE9oIXLqUQ7kNvwHY0wDY&_nc_oc=AdoeAC6IgOj95hq6qPC8NdAdtoVmWrFsHl…",
+      "https://scontent.fbru1-1.fna.fbcdn.net/v/t39.35426-6/931736264_29964717803132405_8055228750069660294_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=GB8HUITZvlMQ7kNvwFdXett&_nc_oc=Adpjyh-cadVI40X4puivxnIhpmTyNjyFM…",
+      "https://scontent.fbru4-1.fna.fbcdn.net/v/t39.35426-6/932254265_1835351050880736_7249562059602876649_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=aN7HiSIXhZkQ7kNvwHBEssK&_nc_oc=Adp_cZOq9COcSRHXxM7DLhTYSqcn3j--yZ…"
     ],
     "videoUrls": [],
     "videoPreviewImageUrls": [],
     "cards": [
       {
-        "title": "Nike Air Monarch IV",
-        "body": "Ball’s in your court. Get the gear that never misses.",
-        "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-001?dplnk=member",
+        "title": "Club Long-T White",
+        "body": "Discover performance-driven shoes, apparel and accessories. Designed to power your every move.",
+        "linkUrl": "https://www.on.com/en-us/products/club-long-t-1me3012/mens/white-apparel-1ME30120069",
         "ctaText": "Shop Now",
-        "imageUrl": "https://scontent.fbog2-4.fna.fbcdn.net/v/t39.35426-6/913555862_2097289514320686_5017242038913225882_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=7OX3RQkny00Q7kNvwGRi3R5&_nc_oc=Adr_i-gewN_NjQ5E1MRTCXheh6sRQzBoxu…",
+        "imageUrl": "https://scontent.fbru4-1.fna.fbcdn.net/v/t39.35426-6/931937998_1216629500720337_6765770042038220471_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=6DoE9oIXLqUQ7kNvwHY0wDY&_nc_oc=AdoeAC6IgOj95hq6qPC8NdAdtoVmWrFsHl…",
         "videoUrl": null
       },
       {
-        "title": "Nike Air Monarch IV",
-        "body": "Ball’s in your court. Get the gear that never misses.",
-        "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-101?dplnk=member",
+        "title": "Club Pants Crater",
+        "body": "Discover performance-driven shoes, apparel and accessories. Designed to power your every move.",
+        "linkUrl": "https://www.on.com/en-us/products/club-pant-1me1004/mens/crater-apparel-1ME10041756",
         "ctaText": "Shop Now",
-        "imageUrl": "https://scontent.fbog2-5.fna.fbcdn.net/v/t39.35426-6/912763795_1663132778817034_8571480626230335671_n.jpg?_nc_cat=103&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=ipfJW_7J2UUQ7kNvwGHra3Z&_nc_oc=Ado4DUaU_fYXwBONhEG7Fdp9p73JHUY_7J…",
+        "imageUrl": "https://scontent.fbru1-1.fna.fbcdn.net/v/t39.35426-6/931736264_29964717803132405_8055228750069660294_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=GB8HUITZvlMQ7kNvwFdXett&_nc_oc=Adpjyh-cadVI40X4puivxnIhpmTyNjyFM…",
         "videoUrl": null
       },
       {
-        "title": "Nike Air Monarch IV",
-        "body": "Ball’s in your court. Get the gear that never misses.",
-        "linkUrl": "https://www.nike.com/t/air-monarch-iv-mens-workout-shoes-extra-wide-p8qNlT/416355-102?dplnk=member",
+        "title": "Club Pants Desert",
+        "body": "Discover performance-driven shoes, apparel and accessories. Designed to power your every move.",
+        "linkUrl": "https://www.on.com/en-us/products/club-pant-1me1004/mens/desert-apparel-1ME10040603",
         "ctaText": "Shop Now",
-        "imageUrl": "https://scontent.fbog2-3.fna.fbcdn.net/v/t39.35426-6/914356763_1805305754053779_2779433726047238920_n.jpg?_nc_cat=104&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=UfTYbqMmtm0Q7kNvwFn2HIQ&_nc_oc=Adr8mMwsZwwi2re0LdD2gHA5oQvIZccHP8…",
+        "imageUrl": "https://scontent.fbru4-1.fna.fbcdn.net/v/t39.35426-6/932254265_1835351050880736_7249562059602876649_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=aN7HiSIXhZkQ7kNvwHBEssK&_nc_oc=Adp_cZOq9COcSRHXxM7DLhTYSqcn3j--yZ…",
         "videoUrl": null
       }
     ],
@@ -142,9 +144,9 @@
     "impressionsText": null,
     "reachEstimate": null,
     "targetedOrReachedCountries": [],
-    "query": "nike",
-    "queryType": "name",
+    "query": "running shoes",
+    "queryType": "keyword",
     "country": "US",
-    "scrapedAt": "2026-12-16T16:20:06+00:00"
+    "scrapedAt": "2026-12-17T16:19:40+00:00"
   }
 ]

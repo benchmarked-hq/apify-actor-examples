@@ -42,7 +42,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 {
   "origin": "JFK",
   "destination": "LHR",
-  "departureDate": "2027-01-15",
+  "departureDate": "2027-01-16",
   "returnDate": null,
   "tripType": "one_way",
   "cabinClass": "economy",
@@ -53,7 +53,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "stopsFilter": "any",
   "searchIndex": 0,
   "error": "No flights found for this search",
-  "googleFlightsUrl": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTE1agcIARIDSkZLcgcIARIDTEhSQAFIAXABmAEC&hl=en&gl=US&curr=USD"
+  "googleFlightsUrl": "https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTAxLTE2agcIARIDSkZLcgcIARIDTEhSQAFIAXABmAEC&hl=en&gl=US&curr=USD"
 }
 ```
 
