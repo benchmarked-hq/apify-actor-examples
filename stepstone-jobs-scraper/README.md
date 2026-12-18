@@ -40,21 +40,20 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "jobId": "14828293",
-  "jobGlobalId": "94851c4e-ee24-4932-ba7b-3a4579f36f82",
-  "title": "(Senior) Full Stack Python Developer – Fokus Transaction Advisory Tech (m/w/d)",
-  "companyName": "RSM Ebner Stolz",
-  "companyId": "75975",
-  "companyUrl": "https://www.stepstone.de/cmp/de/rsm-ebner-stolz-75975/jobs",
-  "companyLogo": "https://www.stepstone.de/upload_DE/logo/B/logoEbner-Stolz-Wirtschaftsprufer-Steuerberater-Rechtsanwaelte-Partnerschaft-mbB-75975DE-2310041559.gif",
-  "location": "Berlin, Stuttgart",
+  "jobId": "14920659",
+  "jobGlobalId": "87fc459e-53c5-46bb-ab1d-fbbd61fb1b38",
+  "title": "Softwareentwickler Backend Python (m/w/d)",
+  "companyName": "lekker Energie GmbH",
+  "companyId": "19266",
+  "companyUrl": "https://www.stepstone.de/cmp/de/lekker-energie-gmbh-19266/jobs",
+  "companyLogo": "https://www.stepstone.de/upload_DE/logo/L/logolekker-Energie-GmbH-Berlin-19266DE.gif",
+  "location": "Berlin",
   "locations": [
-    "Berlin",
-    "Stuttgart"
+    "Berlin"
   ],
   "postalCode": null,
-  "postedAt": "2026-12-16T00:39:13+01:00",
-  "postedAgo": "1 day ago",
+  "postedAt": "2026-12-18T00:27:21+01:00",
+  "postedAgo": "today",
   "validUntil": null,
   "salaryText": null,
   "salaryMin": null,
@@ -64,32 +63,27 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "workFromHome": null,
   "homeOffice": null,
   "employmentType": null,
-  "labels": [
-    "Anschreiben nicht erforderlich"
-  ],
-  "labelTypes": [
-    "NO_COVER_LETTER"
-  ],
+  "labels": [],
+  "labelTypes": [],
   "quickApply": false,
   "applyType": null,
   "matchType": "main",
-  "snippet": "Willst du wissen, was Unternehmen erfolgreich macht? Direkt mit Entscheidern am Tisch sitzen? Unmittelbar erleben, was dein Können bewirkt? Gemeinsam mit dir bringt RSM Ebner Stolz den Mittelstand voran – in Wirtschaftsprüfung, Steuer-, Rec…",
-  "benefits": "Mitgestaltung und Digitalisierung: Bei uns treibst du die digitale Financial Due Diligence aktiv voran – kurze Entscheidungswege, echter Gestaltungsspielraum und sichtbarer Impact in einem wachsenden Tech-Bereich, den du von Anfang an mitpr…",
+  "snippet": "Du hast Lust auf einen Digital-Job ohne Alphatiere? Bei lekker geht das! Hier findest du helfende Hände statt Ellenbogen, offene Ohren statt verschlossener Türen. Du arbeitest in einem vielfältigen Team, das auf Augenhöhe kommuniziert und g…",
+  "benefits": "Arbeite bei einer Top Company\nZum fünften Mal in Folge sind wir Top Company bei kununu – weil wir das leben, was wir versprechen: Zusammenhalt, Vertrauen und Energie, die verbindet. Überzeuge dich selbst vom lekker Spirit.\n Erwarte eine fai…",
   "benefitsList": [
-    "Mitgestaltung und Digitalisierung:",
-    "Zukunftsorientiertes Aufgabenfeld:",
-    "Onboarding:"
+    "Arbeite bei einer Top Company",
+    "Genieße ein Team, das Persönlichkeit lebt"
   ],
   "isSponsored": false,
   "isTopJob": false,
   "isAnonymous": false,
   "searchRank": 1,
-  "jobUrl": "https://www.stepstone.de/stellenangebote--Senior-Full-Stack-Python-Developer-Fokus-Transaction-Advisory-Tech-m-w-d-Berlin-Stuttgart-RSM-Ebner-Stolz--14828293-inline.html",
+  "jobUrl": "https://www.stepstone.de/stellenangebote--Softwareentwickler-Backend-Python-m-w-d-Berlin-lekker-Energie-GmbH--14920659-inline.html",
   "country": "de",
   "searchKeyword": "python",
   "searchLocation": "Berlin",
   "searchUrl": "https://www.stepstone.de/jobs/python/in-berlin?radius=30",
-  "scrapedAt": "2026-12-17T16:09:07.605Z"
+  "scrapedAt": "2026-12-18T16:08:25.211Z"
 }
 ```
 

@@ -40,63 +40,63 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "adArchiveId": "2477382536357824",
-  "adLibraryUrl": "https://www.facebook.com/ads/library/?id=2477382536357824",
-  "pageId": "9465008123",
-  "pageName": "Amazon.com",
+  "adArchiveId": "1093753449889637",
+  "adLibraryUrl": "https://www.facebook.com/ads/library/?id=1093753449889637",
+  "pageId": "15087023444",
+  "pageName": "Nike",
   "pageProfileUrl": "<hidden in this sample>",
   "pageProfilePictureUrl": "<hidden in this sample>",
-  "pageLikeCount": 29662146,
+  "pageLikeCount": 39473232,
   "pageCategories": [
-    "Retail company"
+    "Sportswear"
   ],
   "isActive": true,
-  "startDate": "2026-12-11",
-  "endDate": "2026-12-17",
-  "daysRunning": 7,
+  "startDate": "2026-08-31",
+  "endDate": "2026-12-18",
+  "daysRunning": 110,
   "publisherPlatforms": [
     "facebook",
     "instagram",
-    "threads"
+    "audience_network"
   ],
   "displayFormat": "DPA",
-  "body": "Shop women's shoes for everyday wear.",
-  "title": "Brooks Women's Glycerin Running Shoe",
-  "linkDescription": null,
-  "caption": "amazon.com",
-  "linkUrl": "https://www.amazon.com/?tag=igcmaplco-us-20&ascsubtag=pig-CMAPCONS-1-9-rzzb3gm4ntdadlpo&mcid=28db69b41e453c7dada173aef6d2eea4&cobena=true",
-  "ctaText": "Shop now",
-  "ctaType": "SHOP_NOW",
+  "body": "Bring sports more fully into your day with the Nike App.",
+  "title": "The Best of Nike - Personalized to You",
+  "linkDescription": "Unlock the latest from Nike & Jordan. Shop sneakers & apparel for all athletes.",
+  "caption": "play.google.com",
+  "linkUrl": "http://play.google.com/store/apps/details?id=com.nike.omega",
+  "ctaText": "Install now",
+  "ctaType": "INSTALL_MOBILE_APP",
   "imageUrls": [
-    "https://scontent.fbru5-1.fna.fbcdn.net/v/t39.35426-6/935472293_1688698762901887_6364845671950890068_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=WyoSXBowXYEQ7kNvwFlu-Av&_nc_oc=AdrVmPPgtMreFX5sMpER0BGGVu1Il7d4Lc…",
-    "https://scontent.fbru4-1.fna.fbcdn.net/v/t39.35426-6/933131621_1727145668796565_6708465576505005578_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=WcFhpg_62b8Q7kNvwFfV14R&_nc_oc=AdpKbaRXIIxT3n-lbEc05QwiZoK_vDPe6r…",
-    "https://scontent.fbru1-1.fna.fbcdn.net/v/t39.35426-6/934670527_1631774062311926_3997092644633219695_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=U2R446iPVLAQ7kNvwGXPs_D&_nc_oc=AdpzyWIk_RcRqu_Mb-gctZMjKu8pPHtblC…"
+    "https://scontent-qro3-1.xx.fbcdn.net/v/t39.35426-6/552291476_31527738480203136_1727299533847958683_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=sU4PL3fortEQ7kNvwGpmPz3&_nc_oc=AdpiKNQufE2azzhrqO33sGz6xx8-APmBUji…",
+    "https://scontent-qro1-1.xx.fbcdn.net/v/t39.35426-6/553480375_792409036712439_125191449059019409_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=QhFYni5CHU0Q7kNvwEytoW9&_nc_oc=Adq-EkofhTrt8w3mhtw5-gqUWhUWVPVESpQHq5…",
+    "https://scontent-qro1-1.xx.fbcdn.net/v/t39.35426-6/554038606_740568282296004_3309299604898446788_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=062-_CskxYQQ7kNvwERdSu0&_nc_oc=Adq8gzKY8ZqBidL0R3LMLkHZVsPZ7j1cyLw7S…"
   ],
   "videoUrls": [],
   "videoPreviewImageUrls": [],
   "cards": [
     {
-      "title": "Brooks Women's Glycerin Running Shoe",
-      "body": "Shop women's shoes for everyday wear.",
-      "linkUrl": "https://www.amazon.com/dp/B0F5NBD6JB?smal=en_US&ref_=pfb_spv01_30458241419f5bf06f84f3691a2f200c",
-      "ctaText": "Shop Now",
-      "imageUrl": "https://scontent.fbru5-1.fna.fbcdn.net/v/t39.35426-6/935472293_1688698762901887_6364845671950890068_n.jpg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=WyoSXBowXYEQ7kNvwFlu-Av&_nc_oc=AdrVmPPgtMreFX5sMpER0BGGVu1Il7d4Lc…",
+      "title": "The Best of Nike - Personalized to You",
+      "body": "Bring sports more fully into your day with the Nike App.",
+      "linkUrl": "https://www.nike.com/ph/t/court-legacy-lift-shoes-1zLxsK/DM7590-101",
+      "ctaText": "Install Now",
+      "imageUrl": "https://scontent-qro3-1.xx.fbcdn.net/v/t39.35426-6/552291476_31527738480203136_1727299533847958683_n.jpg?_nc_cat=111&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=sU4PL3fortEQ7kNvwGpmPz3&_nc_oc=AdpiKNQufE2azzhrqO33sGz6xx8-APmBUji…",
       "videoUrl": null
     },
     {
-      "title": "Haifago Womens Platform Sandals",
-      "body": "Shop women's shoes for everyday wear.",
-      "linkUrl": "https://www.amazon.com/dp/B0D3GY1KW3?smal=en_US&ref_=pfb_spv01_41f5abfa86d785977c8a03a23d30b8a0&cobsel=true&psc=1",
-      "ctaText": "Shop Now",
-      "imageUrl": "https://scontent.fbru4-1.fna.fbcdn.net/v/t39.35426-6/933131621_1727145668796565_6708465576505005578_n.jpg?_nc_cat=107&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=WcFhpg_62b8Q7kNvwFfV14R&_nc_oc=AdpKbaRXIIxT3n-lbEc05QwiZoK_vDPe6r…",
+      "title": "The Best of Nike - Personalized to You",
+      "body": "Bring sports more fully into your day with the Nike App.",
+      "linkUrl": "https://www.nike.com/ph/t/guard-stay-2-football-sleeve-3CHkLx/SE0047-001",
+      "ctaText": "Install Now",
+      "imageUrl": "https://scontent-qro1-1.xx.fbcdn.net/v/t39.35426-6/553480375_792409036712439_125191449059019409_n.jpg?_nc_cat=102&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=QhFYni5CHU0Q7kNvwEytoW9&_nc_oc=Adq-EkofhTrt8w3mhtw5-gqUWhUWVPVESpQHq5…",
       "videoUrl": null
     },
     {
-      "title": "New Balance Fresh Foam Shoes",
-      "body": "Shop women's shoes for everyday wear.",
-      "linkUrl": "https://www.amazon.com/dp/B0DJVCZJ8Z?smal=en_US&ref_=pfb_spv01_d86ab77c15edf13c01aa6aca9734ad13",
-      "ctaText": "Shop Now",
-      "imageUrl": "https://scontent.fbru1-1.fna.fbcdn.net/v/t39.35426-6/934670527_1631774062311926_3997092644633219695_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=U2R446iPVLAQ7kNvwGXPs_D&_nc_oc=AdpzyWIk_RcRqu_Mb-gctZMjKu8pPHtblC…",
+      "title": "The Best of Nike - Personalized to You",
+      "body": "Bring sports more fully into your day with the Nike App.",
+      "linkUrl": "https://www.nike.com/ph/t/j-football-shinguards-8MpGrw/SP0040-419",
+      "ctaText": "Install Now",
+      "imageUrl": "https://scontent-qro1-1.xx.fbcdn.net/v/t39.35426-6/554038606_740568282296004_3309299604898446788_n.jpg?_nc_cat=110&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=c53f8f&_nc_ohc=062-_CskxYQQ7kNvwERdSu0&_nc_oc=Adq8gzKY8ZqBidL0R3LMLkHZVsPZ7j1cyLw7S…",
       "videoUrl": null
     }
   ],
@@ -109,10 +109,10 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "impressionsText": null,
   "reachEstimate": null,
   "targetedOrReachedCountries": [],
-  "query": "running shoes",
-  "queryType": "keyword",
-  "country": "US",
-  "scrapedAt": "2026-12-17T16:19:40+00:00"
+  "query": "nike",
+  "queryType": "name",
+  "country": "ALL",
+  "scrapedAt": "2026-12-18T20:07:40+00:00"
 }
 ```
 

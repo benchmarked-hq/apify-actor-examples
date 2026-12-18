@@ -72,8 +72,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "salaryPeriod": "hour",
   "salaryCurrency": "AUD",
   "listingDate": "2026-12-10T22:10:48.000Z",
-  "listingDateDisplay": "6d ago",
-  "listedAtRelative": "6d ago",
+  "listingDateDisplay": "7d ago",
+  "listedAtRelative": "7d ago",
   "teaser": "Work from home anywhere in Australia! Join a national telehealth team providing clinical assessments, telephone triage and expert healthcare advice.",
   "bulletPoints": [
     "100% Work From Home, Australia-Wide",
@@ -89,7 +89,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "applyUrl": "https://www.seek.com.au/job/96413051/apply",
   "searchKeyword": "nurse",
   "searchLocation": "All Australia",
-  "scrapedAt": "2026-12-17T16:08:19.036Z"
+  "scrapedAt": "2026-12-18T16:07:36.602Z"
 }
 ```
 

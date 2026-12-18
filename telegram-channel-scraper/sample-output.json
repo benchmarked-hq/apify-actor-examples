@@ -5,20 +5,20 @@
     "url": "https://t.me/telegram",
     "title": "Telegram News",
     "description": "The official Telegram on Telegram. Much recursion. Very Telegram. Wow.",
-    "subscribers": 8939378,
+    "subscribers": 8934284,
     "photos": 16,
     "videos": 228,
     "files": null,
     "links": 378,
     "verified": true,
-    "photo": "https://cdn1.telesco.pe/file/V-KJ0I4-7ApUAwbC23VTd1teGh6OChdNAsXKAtJgcEhj5KFmWa5w_nP3GPXoH89yGxHrssU9bmurwflRWFXySgC7at-K6fWUCAryFDDE_0DNTSlB_Fx4gzj03YYq4y7ZF1bm2soEDsRN3ktahYqmzmyDYDyg_7Euu3dP7vFj3EOwQxhJnqkOxK4VDPBr4r44L6jPWYXkGud5A4ggwXX…",
+    "photo": "https://cdn1.telesco.pe/file/V2Ybievag1oXQoy9nDXTt8quS-PBijoFO4pTQyy_J2nIF8oeMOYw1CUxIw1sT9zVc1gY85-kwk5HT1GrczILdrN7RGAznwMIvx0FOYTMOUB17rkN6xY0J_41pq0DYHeWkj9zd0KeFLHWSFKE89tXDf9mMN020OIR5KEcnawA7KqQ7aB_HMJqxiNq0oy7GzfIR3WfPakNX0W-zhJ46xW…",
     "avatarUrl": "<hidden in this sample>",
     "isScam": false,
     "isFake": false,
     "latestPostId": 460,
     "latestPostDate": "2026-08-26T19:12:34+00:00",
     "input": "telegram",
-    "scrapedAt": "2026-12-17T16:08:52+00:00"
+    "scrapedAt": "2026-12-18T16:08:09+00:00"
   },
   {
     "type": "post",
@@ -31,8 +31,8 @@
     "text": "For all the info from today's update and a look back at 13 years of Telegram features — check out our blog:\nhttps://telegram.org/blog/welcome-messages-buttons-TG-13\n\nAugust Features\n1 • 2 • 3 • 4 • 5 • More",
     "textHtml": "For all the info from today's update and a look back at <b>13 years of Telegram features</b> — check out our blog:<br><a href=\"https://telegram.org/blog/welcome-messages-buttons-TG-13\" target=\"_blank\" rel=\"noopener\">https://telegram.org/blo…",
     "mentions": [],
-    "views": 3260000,
-    "viewsText": "3.26M",
+    "views": 3280000,
+    "viewsText": "3.28M",
     "author": null,
     "mediaType": "text",
     "media": [],
@@ -47,7 +47,7 @@
       "siteName": "Telegram",
       "title": "Welcome Messages, Buttons in Messages and Signed Gifts",
       "description": "Introducing Welcome Messages to greet new members of groups or channels, Buttons in Messages to make any text interactive, Inline Documents in Messages and much more.",
-      "image": "https://cdn4.telesco.pe/file/B_D6s8cS--TGWyFNYOYQSXANAstplKq6gFL2XzlIo__KNQAfFm9bB0wTRqe6oSVg9cFKTXJOvvw16rxtjQlop0ohS30TpKWV2jbyXK3BdU2qwEbuEo3MCinjFszj6dFlQeekpSNZGOmEqdOpXYQRygyFkaa0GUaMt7VDGs-eQO_7O-2Z90WcjDpJve2ae2pS83_C5neUWeFsEXnO_cP…"
+      "image": "https://cdn4.telesco.pe/file/iH152Q1UBmf4fbtrbl6iJ_ul1bbCAOn4020wjpMMKX1uHhexC_9Hiw60aZtBJxstxp2P9B040m6nIBeYMvg8yzNxyQqN-vkCRgnZk-y3YiwxdaRK8tzxP7oKpj6V8yihymw9PlLmrMZXgiGp2bJyGQ5rFeYIta0TWi-iDedrFirHKe6wyv-83W6NV0O_s2YdJYJoEHVXBVSdpk8v3Hw…"
     },
     "forwardedFrom": null,
     "replyTo": null,
@@ -70,7 +70,7 @@
     "linkPreviewSite": "Telegram",
     "linkPreviewTitle": "Welcome Messages, Buttons in Messages and Signed Gifts",
     "linkPreviewDescription": "Introducing Welcome Messages to greet new members of groups or channels, Buttons in Messages to make any text interactive, Inline Documents in Messages and much more.",
-    "linkPreviewImage": "https://cdn4.telesco.pe/file/B_D6s8cS--TGWyFNYOYQSXANAstplKq6gFL2XzlIo__KNQAfFm9bB0wTRqe6oSVg9cFKTXJOvvw16rxtjQlop0ohS30TpKWV2jbyXK3BdU2qwEbuEo3MCinjFszj6dFlQeekpSNZGOmEqdOpXYQRygyFkaa0GUaMt7VDGs-eQO_7O-2Z90WcjDpJve2ae2pS83_C5neUWeFsEXnO_cP…",
+    "linkPreviewImage": "https://cdn4.telesco.pe/file/iH152Q1UBmf4fbtrbl6iJ_ul1bbCAOn4020wjpMMKX1uHhexC_9Hiw60aZtBJxstxp2P9B040m6nIBeYMvg8yzNxyQqN-vkCRgnZk-y3YiwxdaRK8tzxP7oKpj6V8yihymw9PlLmrMZXgiGp2bJyGQ5rFeYIta0TWi-iDedrFirHKe6wyv-83W6NV0O_s2YdJYJoEHVXBVSdpk8v3Hw…",
     "isForwarded": false,
     "forwardedFromName": null,
     "forwardedFromUrl": null,
@@ -79,6 +79,6 @@
     "albumPostIds": null,
     "channelUsername": "<hidden in this sample>",
     "channelTitle": "Telegram News",
-    "scrapedAt": "2026-12-17T16:08:52+00:00"
+    "scrapedAt": "2026-12-18T16:08:09+00:00"
   }
 ]

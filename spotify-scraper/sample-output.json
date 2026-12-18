@@ -3,55 +3,43 @@
     "type": "track",
     "source": "https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M",
     "position": 1,
-    "trackName": "VOGUE (feat. Tame Impala & FKA Twigs)",
-    "artists": "Don Toliver, Tame Impala, FKA twigs",
-    "albumName": "NITROUS",
-    "releaseDate": "2026-12-04",
-    "duration": "3:08",
-    "durationMs": 187906,
-    "playcount": 34806554,
-    "popularity": 89,
-    "isrc": "USAT22608971",
-    "explicit": true,
-    "addedAt": "2026-12-04T05:01:26.637Z",
+    "trackName": "Stop The Wedding!",
+    "artists": "Ashe",
+    "albumName": "Stop The Wedding!",
+    "releaseDate": "2026-08-07",
+    "duration": "3:19",
+    "durationMs": 198840,
+    "playcount": 366792002,
+    "popularity": 93,
+    "isrc": "USAT22604492",
+    "explicit": false,
+    "addedAt": "2026-11-06T05:02:41.791Z",
     "addedBy": null,
-    "trackNumber": 2,
+    "trackNumber": 1,
     "discNumber": 1,
-    "bpm": 129,
-    "musicalKey": "G# minor",
-    "camelotKey": "1A",
+    "bpm": 134.1,
+    "musicalKey": "E major",
+    "camelotKey": "12B",
     "playable": true,
-    "trackId": "0KZi2EIPlUGzm75Mcp9MGo",
-    "trackUrl": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo",
+    "trackId": "3zOYmiNOuyDL0ClxJcEJ0T",
+    "trackUrl": "https://open.spotify.com/track/3zOYmiNOuyDL0ClxJcEJ0T",
     "artistIds": [
-      "4Gso3d4CscCijv0lmajZWs",
-      "5INjqkS1o8h1imAzPqGZBb",
-      "6nB0iY1cjSY1KyhYyuIIKH"
+      "6P5NO5hzJbuOqSdyPB7SJM"
     ],
-    "albumId": "7x7rZk8fM299wJZSD7yy3n",
-    "albumUrl": "https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n",
-    "coverUrl": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
-    "trackUri": "spotify:track:0KZi2EIPlUGzm75Mcp9MGo",
+    "albumId": "4dem9qxmFf4RD6fqoCH6wc",
+    "albumUrl": "https://open.spotify.com/album/4dem9qxmFf4RD6fqoCH6wc",
+    "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730893a0c33fd4b8497b0ef2f6",
+    "trackUri": "spotify:track:3zOYmiNOuyDL0ClxJcEJ0T",
     "shareUrl": null,
     "artistList": [
       {
-        "name": "Don Toliver",
-        "id": "4Gso3d4CscCijv0lmajZWs",
-        "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-      },
-      {
-        "name": "Tame Impala",
-        "id": "5INjqkS1o8h1imAzPqGZBb",
-        "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
-      },
-      {
-        "name": "FKA twigs",
-        "id": "6nB0iY1cjSY1KyhYyuIIKH",
-        "url": "https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH"
+        "name": "Ashe",
+        "id": "6P5NO5hzJbuOqSdyPB7SJM",
+        "url": "https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM"
       }
     ],
-    "albumType": "ALBUM",
-    "albumLabel": "CactusJack/Donnway/ATL",
+    "albumType": "SINGLE",
+    "albumLabel": "Atlantic Records",
     "albumCopyright": null,
     "releaseDatePrecision": "DAY",
     "albumTotalTracks": null,
@@ -60,17 +48,17 @@
     ],
     "coverImages": [
       {
-        "url": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
+        "url": "https://i.scdn.co/image/ab67616d0000b2730893a0c33fd4b8497b0ef2f6",
         "width": 640,
         "height": 640
       },
       {
-        "url": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
+        "url": "https://i.scdn.co/image/ab67616d00001e020893a0c33fd4b8497b0ef2f6",
         "width": 300,
         "height": 300
       },
       {
-        "url": "https://i.scdn.co/image/ab67616d000048517daa0908e25a26eb577f6f26",
+        "url": "https://i.scdn.co/image/ab67616d000048510893a0c33fd4b8497b0ef2f6",
         "width": 64,
         "height": 64
       }
@@ -78,66 +66,54 @@
     "playlistName": "Today’s Top Hits",
     "playlistId": "37i9dQZF1DXcBWIGoYBM5M",
     "playlistOwner": "Spotify",
-    "playlistFollowers": 33411051,
+    "playlistFollowers": 33406991,
     "playlistTracks": 50,
     "playlistOwnerId": "spotify",
-    "playlistDescription": "The hottest 50. Cover: Don Toliver",
+    "playlistDescription": "The hottest 50. Cover: ASHE",
     "playlistUrl": "https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M",
-    "playlistImageUrl": "https://i.scdn.co/image/ab67706f0000000221a4937872f1dc81e2f37cd1"
+    "playlistImageUrl": "https://i.scdn.co/image/ab67706f00000002cfa356453951f3504f0e4f41"
   },
   {
     "type": "track",
     "source": "https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M",
     "position": 2,
-    "trackName": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
-    "artists": "Justice, Tame Impala, SZA, Grand Theft Auto VI, King Gizzard & The Lizard Wizard",
-    "albumName": "Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard & the Lizard Wizard) [From GTAVI: Original Score]",
+    "trackName": "Housewife",
+    "artists": "Tate McRae",
+    "albumName": "Housewife",
     "releaseDate": "2026-10-15",
-    "duration": "3:45",
-    "durationMs": 224877,
-    "playcount": 173119127,
-    "popularity": 96,
-    "isrc": "FR6P12602660",
+    "duration": "3:29",
+    "durationMs": 208810,
+    "playcount": 290390965,
+    "popularity": 97,
+    "isrc": "USRC12601916",
     "explicit": false,
-    "addedAt": "2026-11-20T05:02:01.898Z",
+    "addedAt": "2026-11-06T05:02:41.791Z",
     "addedBy": null,
     "trackNumber": 1,
     "discNumber": 1,
-    "bpm": 126,
-    "musicalKey": "C# minor",
-    "camelotKey": "12A",
+    "bpm": 133,
+    "musicalKey": "G# minor",
+    "camelotKey": "1A",
     "playable": true,
-    "trackId": "4HCOHRCSQelz2GPX8iTamO",
-    "trackUrl": "https://open.spotify.com/track/4HCOHRCSQelz2GPX8iTamO",
+    "trackId": "2sFepQNyl1WjpROruP8bJ0",
+    "trackUrl": "https://open.spotify.com/track/2sFepQNyl1WjpROruP8bJ0",
     "artistIds": [
-      "1gR0gsQYfi6joyO1dlp76N",
-      "5INjqkS1o8h1imAzPqGZBb",
-      "7tYKF4w9nC0nq9CsPZTHyP"
+      "45dkTj5sMRSjrmBSBeiHym"
     ],
-    "albumId": "1V8Qu6CwkBfYucnCWxynq8",
-    "albumUrl": "https://open.spotify.com/album/1V8Qu6CwkBfYucnCWxynq8",
-    "coverUrl": "https://i.scdn.co/image/ab67616d0000b2734c4af9f49f2c276dca687ced",
-    "trackUri": "spotify:track:4HCOHRCSQelz2GPX8iTamO",
+    "albumId": "6JvmSyocXef7RZDZFaymNl",
+    "albumUrl": "https://open.spotify.com/album/6JvmSyocXef7RZDZFaymNl",
+    "coverUrl": "https://i.scdn.co/image/ab67616d0000b273f2d3185e46b03c243f60ce53",
+    "trackUri": "spotify:track:2sFepQNyl1WjpROruP8bJ0",
     "shareUrl": null,
     "artistList": [
       {
-        "name": "Justice",
-        "id": "1gR0gsQYfi6joyO1dlp76N",
-        "url": "https://open.spotify.com/artist/1gR0gsQYfi6joyO1dlp76N"
-      },
-      {
-        "name": "Tame Impala",
-        "id": "5INjqkS1o8h1imAzPqGZBb",
-        "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
-      },
-      {
-        "name": "SZA",
-        "id": "7tYKF4w9nC0nq9CsPZTHyP",
-        "url": "https://open.spotify.com/artist/7tYKF4w9nC0nq9CsPZTHyP"
+        "name": "Tate McRae",
+        "id": "45dkTj5sMRSjrmBSBeiHym",
+        "url": "https://open.spotify.com/artist/45dkTj5sMRSjrmBSBeiHym"
       }
     ],
     "albumType": "SINGLE",
-    "albumLabel": "Take-Two Interactive Software, Inc. / Rockstar Games / Because Music",
+    "albumLabel": "RCA Records Label",
     "albumCopyright": null,
     "releaseDatePrecision": "DAY",
     "albumTotalTracks": null,
@@ -146,17 +122,17 @@
     ],
     "coverImages": [
       {
-        "url": "https://i.scdn.co/image/ab67616d0000b2734c4af9f49f2c276dca687ced",
+        "url": "https://i.scdn.co/image/ab67616d0000b273f2d3185e46b03c243f60ce53",
         "width": 640,
         "height": 640
       },
       {
-        "url": "https://i.scdn.co/image/ab67616d00001e024c4af9f49f2c276dca687ced",
+        "url": "https://i.scdn.co/image/ab67616d00001e02f2d3185e46b03c243f60ce53",
         "width": 300,
         "height": 300
       },
       {
-        "url": "https://i.scdn.co/image/ab67616d000048514c4af9f49f2c276dca687ced",
+        "url": "https://i.scdn.co/image/ab67616d00004851f2d3185e46b03c243f60ce53",
         "width": 64,
         "height": 64
       }
@@ -164,11 +140,11 @@
     "playlistName": "Today’s Top Hits",
     "playlistId": "37i9dQZF1DXcBWIGoYBM5M",
     "playlistOwner": "Spotify",
-    "playlistFollowers": 33411051,
+    "playlistFollowers": 33406991,
     "playlistTracks": 50,
     "playlistOwnerId": "spotify",
-    "playlistDescription": "The hottest 50. Cover: Don Toliver",
+    "playlistDescription": "The hottest 50. Cover: ASHE",
     "playlistUrl": "https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M",
-    "playlistImageUrl": "https://i.scdn.co/image/ab67706f0000000221a4937872f1dc81e2f37cd1"
+    "playlistImageUrl": "https://i.scdn.co/image/ab67706f00000002cfa356453951f3504f0e4f41"
   }
 ]

@@ -40,31 +40,31 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "id": 11248079050,
-  "title": "Nike nocta Hose",
-  "price": 15,
+  "id": 11257619703,
+  "title": "Nike x  Nocta Jogging Hose.Größe L.Neu Zustand.",
+  "price": 26,
   "currency": "EUR",
-  "buyerProtectionFee": 1.45,
-  "totalPrice": 16.45,
+  "buyerProtectionFee": 2,
+  "totalPrice": 28,
   "brand": "Nike x Nocta",
   "brandId": "5839230",
-  "size": "S",
-  "condition": "Very good",
+  "size": "L",
+  "condition": "New without tags",
   "favourites": 0,
-  "photo": "https://images1.vinted.net/t/01_024cd_m7oFxKS4En99GbobqwqAZ8Pt/f800/b1446f12.webp?s=597af6e94c3586299c0258e5beef3817ccf94fc9",
+  "photo": "https://images1.vinted.net/t/06_015a0_Qu71uZyuhVTZjbjrPSF8a1Qe/f800/de23f8b5.webp?s=798f64edddec0e4ced39361d565c7b689436d6f8",
   "photos": [
-    "https://images1.vinted.net/t/01_024cd_m7oFxKS4En99GbobqwqAZ8Pt/f800/b1446f12.webp?s=597af6e94c3586299c0258e5beef3817ccf94fc9"
+    "https://images1.vinted.net/t/06_015a0_Qu71uZyuhVTZjbjrPSF8a1Qe/f800/de23f8b5.webp?s=798f64edddec0e4ced39361d565c7b689436d6f8"
   ],
-  "sellerId": 3229525819,
+  "sellerId": 3167073852,
   "sellerIsBusiness": false,
   "sellerProfileUrl": "<hidden in this sample>",
   "isPromoted": false,
   "isSold": false,
-  "url": "https://www.vinted.fr/items/11248079050-nike-nocta-hose",
+  "url": "https://www.vinted.fr/items/11257619703-nike-x-nocta-jogging-hosegrosse-lneu-zustand",
   "country": "fr",
   "site": "www.vinted.fr",
   "search": "nike | fr",
-  "scrapedAt": "2026-12-17T16:15:05Z"
+  "scrapedAt": "2026-12-18T16:16:27Z"
 }
 ```
 

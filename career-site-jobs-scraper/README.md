@@ -73,7 +73,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "jobUrl": "https://jobs.lever.co/palantir/6ed76ce8-4156-4b60-b120-403538bd66cd",
   "applyUrl": "https://jobs.lever.co/palantir/6ed76ce8-4156-4b60-b120-403538bd66cd/apply",
   "sourceUrl": "https://jobs.lever.co/palantir",
-  "scrapedAt": "2026-12-17T16:07:39.735Z"
+  "scrapedAt": "2026-12-18T16:06:50.081Z"
 }
 ```
 

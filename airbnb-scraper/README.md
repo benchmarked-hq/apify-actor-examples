@@ -42,67 +42,63 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "id": "1663639623527062900",
-  "name": "Wilde Aparthotels Lisbon Liberdade",
-  "title": "Wilde Aparthotels Lisbon Liberdade",
-  "roomType": null,
-  "area": null,
-  "rating": 4.87,
-  "reviewsCount": 84,
+  "id": "1726260032744677789",
+  "name": "Lisbon Heart Pulse Stays",
+  "title": "Apartment in Lisbon",
+  "roomType": "Apartment",
+  "area": "Lisbon",
+  "rating": 4.95,
+  "reviewsCount": 41,
   "isNew": false,
-  "priceShown": "$217",
+  "priceShown": "$156",
   "priceQualifier": "for 2 nights",
-  "pricePerNight": 108.5,
-  "totalPrice": 217,
-  "nightlyRate": 99.68,
-  "originalPrice": null,
-  "discount": null,
-  "discountPct": null,
+  "pricePerNight": 78,
+  "totalPrice": 156,
+  "nightlyRate": 77.8,
+  "originalPrice": 226,
+  "discount": 70,
+  "discountPct": 31,
   "priceBreakdown": [
     {
-      "label": "2 nights x $99.68",
-      "amount": 199.36
-    },
-    {
-      "label": "Resort fee",
-      "amount": 17.08
+      "label": "2 nights x $77.80",
+      "amount": 155.6
     }
   ],
-  "priceNote": null,
+  "priceNote": "António recently lowered the price for these dates (from the average rate for the past 60 nights).",
   "currency": "USD",
-  "checkIn": "2027-01-07",
-  "checkOut": "2027-01-09",
+  "checkIn": "2027-01-08",
+  "checkOut": "2027-01-10",
   "nights": 2,
   "adults": 2,
   "bedrooms": null,
-  "beds": null,
-  "bathrooms": null,
-  "roomsText": null,
-  "latitude": 38.7245,
-  "longitude": -9.1528,
+  "beds": 1,
+  "bathrooms": 1,
+  "roomsText": "1 double bed · 1 bath",
+  "latitude": 38.7138,
+  "longitude": -9.1439,
   "isSuperhost": false,
-  "isGuestFavorite": false,
+  "isGuestFavorite": true,
   "freeCancellation": true,
-  "payNothingUpfront": false,
+  "payNothingUpfront": true,
   "badges": [
-    "Featured hotel"
+    "Guest favorite"
   ],
   "badgeTypes": [
-    "FEATURED_HOTEL"
+    "TOP_X_GUEST_FAVORITE"
   ],
   "nameLanguage": "en",
-  "thumbnail": "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1675566802729640483/original/33615191-3f56-478e-823a-11514690fcfa.jpeg",
+  "thumbnail": "https://a0.muscache.com/im/pictures/airflow/Hosting-1726260032744677789/original/0f24bdb6-bb40-459d-ab4f-6439578b76db.jpg",
   "photos": [
-    "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1675566802729640483/original/33615191-3f56-478e-823a-11514690fcfa.jpeg",
-    "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1675566802729640483/original/2b23cea3-bc00-4993-b893-d35c1437d3bc.jpeg",
-    "https://a0.muscache.com/im/pictures/BnbProperty/BnbProperty-1675566802729640483/original/70f7c485-c480-4f6c-a2f5-0897eae8a1a7.jpeg"
+    "https://a0.muscache.com/im/pictures/airflow/Hosting-1726260032744677789/original/0f24bdb6-bb40-459d-ab4f-6439578b76db.jpg",
+    "https://a0.muscache.com/im/pictures/airflow/Hosting-1726260032744677789/original/541ade30-349b-4b87-be5c-56bf2b590c6e.jpg",
+    "https://a0.muscache.com/im/pictures/airflow/Hosting-1726260032744677789/original/984b03c4-4278-41f2-961e-5925db9ee6a3.jpg"
   ],
-  "url": "https://www.airbnb.com/rooms/1663639623527062900?check_in=2027-01-07&check_out=2027-01-09&adults=2",
+  "url": "https://www.airbnb.com/rooms/1726260032744677789?check_in=2027-01-08&check_out=2027-01-10&adults=2",
   "searchQuery": "Lisbon",
-  "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2027-01-07&checkout=2027-01-09&adults=2&currency=USD&locale=en&query=Lisbon",
+  "searchUrl": "https://www.airbnb.com/s/Lisbon/homes?checkin=2027-01-08&checkout=2027-01-10&adults=2&currency=USD&locale=en&query=Lisbon",
   "matchedLocation": "Lisbon, Portugal",
   "position": 1,
-  "scrapedAt": "2026-12-17T16:11:03+00:00"
+  "scrapedAt": "2026-12-18T16:10:44+00:00"
 }
 ```
 

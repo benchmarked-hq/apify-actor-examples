@@ -43,55 +43,43 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "type": "track",
   "source": "https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M",
   "position": 1,
-  "trackName": "VOGUE (feat. Tame Impala & FKA Twigs)",
-  "artists": "Don Toliver, Tame Impala, FKA twigs",
-  "albumName": "NITROUS",
-  "releaseDate": "2026-12-04",
-  "duration": "3:08",
-  "durationMs": 187906,
-  "playcount": 34806554,
-  "popularity": 89,
-  "isrc": "USAT22608971",
-  "explicit": true,
-  "addedAt": "2026-12-04T05:01:26.637Z",
+  "trackName": "Stop The Wedding!",
+  "artists": "Ashe",
+  "albumName": "Stop The Wedding!",
+  "releaseDate": "2026-08-07",
+  "duration": "3:19",
+  "durationMs": 198840,
+  "playcount": 366792002,
+  "popularity": 93,
+  "isrc": "USAT22604492",
+  "explicit": false,
+  "addedAt": "2026-11-06T05:02:41.791Z",
   "addedBy": null,
-  "trackNumber": 2,
+  "trackNumber": 1,
   "discNumber": 1,
-  "bpm": 129,
-  "musicalKey": "G# minor",
-  "camelotKey": "1A",
+  "bpm": 134.1,
+  "musicalKey": "E major",
+  "camelotKey": "12B",
   "playable": true,
-  "trackId": "0KZi2EIPlUGzm75Mcp9MGo",
-  "trackUrl": "https://open.spotify.com/track/0KZi2EIPlUGzm75Mcp9MGo",
+  "trackId": "3zOYmiNOuyDL0ClxJcEJ0T",
+  "trackUrl": "https://open.spotify.com/track/3zOYmiNOuyDL0ClxJcEJ0T",
   "artistIds": [
-    "4Gso3d4CscCijv0lmajZWs",
-    "5INjqkS1o8h1imAzPqGZBb",
-    "6nB0iY1cjSY1KyhYyuIIKH"
+    "6P5NO5hzJbuOqSdyPB7SJM"
   ],
-  "albumId": "7x7rZk8fM299wJZSD7yy3n",
-  "albumUrl": "https://open.spotify.com/album/7x7rZk8fM299wJZSD7yy3n",
-  "coverUrl": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
-  "trackUri": "spotify:track:0KZi2EIPlUGzm75Mcp9MGo",
+  "albumId": "4dem9qxmFf4RD6fqoCH6wc",
+  "albumUrl": "https://open.spotify.com/album/4dem9qxmFf4RD6fqoCH6wc",
+  "coverUrl": "https://i.scdn.co/image/ab67616d0000b2730893a0c33fd4b8497b0ef2f6",
+  "trackUri": "spotify:track:3zOYmiNOuyDL0ClxJcEJ0T",
   "shareUrl": null,
   "artistList": [
     {
-      "name": "Don Toliver",
-      "id": "4Gso3d4CscCijv0lmajZWs",
-      "url": "https://open.spotify.com/artist/4Gso3d4CscCijv0lmajZWs"
-    },
-    {
-      "name": "Tame Impala",
-      "id": "5INjqkS1o8h1imAzPqGZBb",
-      "url": "https://open.spotify.com/artist/5INjqkS1o8h1imAzPqGZBb"
-    },
-    {
-      "name": "FKA twigs",
-      "id": "6nB0iY1cjSY1KyhYyuIIKH",
-      "url": "https://open.spotify.com/artist/6nB0iY1cjSY1KyhYyuIIKH"
+      "name": "Ashe",
+      "id": "6P5NO5hzJbuOqSdyPB7SJM",
+      "url": "https://open.spotify.com/artist/6P5NO5hzJbuOqSdyPB7SJM"
     }
   ],
-  "albumType": "ALBUM",
-  "albumLabel": "CactusJack/Donnway/ATL",
+  "albumType": "SINGLE",
+  "albumLabel": "Atlantic Records",
   "albumCopyright": null,
   "releaseDatePrecision": "DAY",
   "albumTotalTracks": null,
@@ -100,17 +88,17 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   ],
   "coverImages": [
     {
-      "url": "https://i.scdn.co/image/ab67616d0000b2737daa0908e25a26eb577f6f26",
+      "url": "https://i.scdn.co/image/ab67616d0000b2730893a0c33fd4b8497b0ef2f6",
       "width": 640,
       "height": 640
     },
     {
-      "url": "https://i.scdn.co/image/ab67616d00001e027daa0908e25a26eb577f6f26",
+      "url": "https://i.scdn.co/image/ab67616d00001e020893a0c33fd4b8497b0ef2f6",
       "width": 300,
       "height": 300
     },
     {
-      "url": "https://i.scdn.co/image/ab67616d000048517daa0908e25a26eb577f6f26",
+      "url": "https://i.scdn.co/image/ab67616d000048510893a0c33fd4b8497b0ef2f6",
       "width": 64,
       "height": 64
     }
@@ -118,12 +106,12 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "playlistName": "Today’s Top Hits",
   "playlistId": "37i9dQZF1DXcBWIGoYBM5M",
   "playlistOwner": "Spotify",
-  "playlistFollowers": 33411051,
+  "playlistFollowers": 33406991,
   "playlistTracks": 50,
   "playlistOwnerId": "spotify",
-  "playlistDescription": "The hottest 50. Cover: Don Toliver",
+  "playlistDescription": "The hottest 50. Cover: ASHE",
   "playlistUrl": "https://open.spotify.com/playlist/37i9dQZF1DXcBWIGoYBM5M",
-  "playlistImageUrl": "https://i.scdn.co/image/ab67706f0000000221a4937872f1dc81e2f37cd1"
+  "playlistImageUrl": "https://i.scdn.co/image/ab67706f00000002cfa356453951f3504f0e4f41"
 }
 ```
 

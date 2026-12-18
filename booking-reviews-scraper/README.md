@@ -104,7 +104,7 @@ Worked example: 1,000 reviews = $1.00 on the Free plan, $0.60 on Gold.
 
 - Old hotel addresses are switched to the live listing only when exactly one hotel in the same country has the same name. A renamed hotel gets a free error row asking for the current URL.
 - Hotel pages only (`booking.com/hotel/...`); search and city pages are not expanded.
-- Review language codes are Booking's own; a few are odd (`xu`).
+- Review languages use the filter codes. For example, US English appears as `en`.
 - No hotel address or room prices. No link to a single review: Booking gives each review only a key (`reviewId`).
 - About half of Booking reviews are a score without text; they come back with empty text fields unless "With text only" is on.
 - Keep the default setting; it is included in every plan.

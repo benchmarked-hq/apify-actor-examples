@@ -55,7 +55,7 @@
         "position": 1,
         "imageUrl": null,
         "variantUrl": "https://www.allbirds.com/products/mens-wool-cruiser-waterproof-dark-grey?variant=41325624033360",
-        "updatedAt": "2026-12-17T08:08:33-08:00"
+        "updatedAt": "2026-12-18T08:07:53-08:00"
       },
       {
         "variantId": 41325624066128,
@@ -75,7 +75,7 @@
         "position": 2,
         "imageUrl": null,
         "variantUrl": "https://www.allbirds.com/products/mens-wool-cruiser-waterproof-dark-grey?variant=41325624066128",
-        "updatedAt": "2026-12-17T08:08:33-08:00"
+        "updatedAt": "2026-12-18T08:07:53-08:00"
       },
       {
         "variantId": 41325624098896,
@@ -95,7 +95,7 @@
         "position": 3,
         "imageUrl": null,
         "variantUrl": "https://www.allbirds.com/products/mens-wool-cruiser-waterproof-dark-grey?variant=41325624098896",
-        "updatedAt": "2026-12-17T08:08:33-08:00"
+        "updatedAt": "2026-12-18T08:07:53-08:00"
       }
     ],
     "imageUrl": "https://cdn.shopify.com/s/files/1/1104/4168/files/A11660_25Q3_Wool-Cruiser-Waterproof-Dark-Grey-Light-Grey-Sole_PDP_LEFT.png?v=1757024728",
@@ -131,12 +131,12 @@
     "description": "Cruise into stormy season in style. Our sleek new low-profile sneaker features a waterproof Merino wool blend upper, plus a wrap-around natural rubber blend outsole and one-piece tongue design to help keep water where it belongs (outside of…",
     "createdAt": "2025-09-04T09:03:28-07:00",
     "publishedAt": "2026-12-16T09:47:31-08:00",
-    "updatedAt": "2026-12-17T08:08:33-08:00",
+    "updatedAt": "2026-12-18T08:07:53-08:00",
     "collection": null,
     "storeUrl": "https://www.allbirds.com",
     "source": "Shopify",
     "inputUrl": "https://www.allbirds.com",
-    "scrapedAt": "2026-12-17T16:08:33.867Z"
+    "scrapedAt": "2026-12-18T16:07:53.452Z"
   },
   {
     "type": "store",
@@ -159,6 +159,6 @@
     ],
     "productsSaved": 5,
     "inputUrl": "https://www.allbirds.com",
-    "scrapedAt": "2026-12-17T16:08:33.980Z"
+    "scrapedAt": "2026-12-18T16:07:53.583Z"
   }
 ]

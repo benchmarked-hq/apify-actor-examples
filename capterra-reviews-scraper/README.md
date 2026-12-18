@@ -45,7 +45,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "site": "capterra",
   "name": "Slack",
   "rating": 4.7,
-  "reviewCount": 24699,
+  "reviewCount": 24736,
   "category": "Knowledge Management Software",
   "vendor": "Salesforce",
   "startingPrice": 8.75,

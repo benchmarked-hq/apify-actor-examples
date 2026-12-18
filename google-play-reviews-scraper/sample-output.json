@@ -13,16 +13,16 @@
     "privacyPolicy": "https://www.whatsapp.com/legal/privacy-policy",
     "installs": "10,000,000,000+",
     "minInstalls": 10000000000,
-    "realInstalls": 12617900164,
-    "rating": 4.6367817,
-    "ratingsCount": 249990359,
-    "reviewsCount": 1928574,
+    "realInstalls": 12620583134,
+    "rating": 4.6369915,
+    "ratingsCount": 250027677,
+    "reviewsCount": 1927756,
     "histogram": {
-      "1": 10022960,
-      "2": 3390496,
-      "3": 9040944,
-      "4": 22455696,
-      "5": 205080182
+      "1": 10011971,
+      "2": 3391743,
+      "3": 9043622,
+      "4": 22451765,
+      "5": 205128548
     },
     "price": 0,
     "currency": "USD",
@@ -35,7 +35,7 @@
     "offersIAP": true,
     "inAppProductPrice": "$0.40 - $199.99 per item",
     "released": "Oct 18, 2010",
-    "updated": "2026-12-17T04:05:19Z",
+    "updated": "2026-12-17T22:21:59Z",
     "version": null,
     "androidVersion": null,
     "recentChanges": "• You can now choose to share recent group history with new members when you add them to a group\n• Group calls now include the ability to transfer calls between mobile and desktop, add a waiting room for call links, and pin a participant to…",
@@ -56,33 +56,20 @@
   {
     "type": "review",
     "appId": "com.whatsapp",
-    "reviewId": "e09f49a4-a3c6-4f4f-9110-264a582da924",
+    "reviewId": "70a30321-4d72-4930-8366-56002f5f0169",
     "userName": "<hidden in this sample>",
-    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocJKpd0xWyejQ9HZHs5WlF7v7DrFTcnlHmDzWP1AYb3b_bx4fA=mo",
+    "userImage": "https://play-lh.googleusercontent.com/a/ACg8ocLj_jboDL4qy_Tl_bobje_nW8zu46HUbAAhkh4URJbS95y_LeA=mo",
     "stars": 5,
-    "text": "I have been using this app for years and l haven't found any problems and its very useful for fast communication with family,friends ect,l reccomend this app if u want fast communication",
-    "date": "2026-12-16T16:06:44Z",
+    "text": "Thank you",
+    "date": "2026-12-17T16:05:43Z",
     "thumbsUp": 0,
-    "appVersion": "2.26.48.78",
+    "appVersion": "2.23.18.79",
     "replyText": null,
     "replyDate": null,
-    "criterias": [
-      {
-        "criteria": "vaf_phase1_file_sharing",
-        "rating": null
-      },
-      {
-        "criteria": "vaf_app_quality_ads_intrusiveness",
-        "rating": null
-      },
-      {
-        "criteria": "vaf_app_quality_ads_presence",
-        "rating": null
-      }
-    ],
+    "criterias": null,
     "language": "en",
     "country": "us",
-    "reviewUrl": "https://play.google.com/store/apps/details?id=com.whatsapp&reviewId=e09f49a4-a3c6-4f4f-9110-264a582da924",
+    "reviewUrl": "https://play.google.com/store/apps/details?id=com.whatsapp&reviewId=70a30321-4d72-4930-8366-56002f5f0169",
     "appTitle": "WhatsApp"
   }
 ]

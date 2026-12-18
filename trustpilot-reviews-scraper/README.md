@@ -50,7 +50,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "trustScore": 4.8,
   "stars": 5,
   "totalReviews": 918,
-  "reviewsLast12Months": 586,
+  "reviewsLast12Months": 588,
   "ratingDistribution": {
     "total": 918,
     "one": 19,
@@ -104,7 +104,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "zipCode": "110 00",
   "country": "CZ",
   "profileImageUrl": "<hidden in this sample>",
-  "scrapedAt": "2026-12-17T16:05:22.282Z"
+  "scrapedAt": "2026-12-18T16:04:21.149Z"
 }
 ```
 

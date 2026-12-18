@@ -45,20 +45,20 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "url": "https://t.me/telegram",
   "title": "Telegram News",
   "description": "The official Telegram on Telegram. Much recursion. Very Telegram. Wow.",
-  "subscribers": 8939378,
+  "subscribers": 8934284,
   "photos": 16,
   "videos": 228,
   "files": null,
   "links": 378,
   "verified": true,
-  "photo": "https://cdn1.telesco.pe/file/V-KJ0I4-7ApUAwbC23VTd1teGh6OChdNAsXKAtJgcEhj5KFmWa5w_nP3GPXoH89yGxHrssU9bmurwflRWFXySgC7at-K6fWUCAryFDDE_0DNTSlB_Fx4gzj03YYq4y7ZF1bm2soEDsRN3ktahYqmzmyDYDyg_7Euu3dP7vFj3EOwQxhJnqkOxK4VDPBr4r44L6jPWYXkGud5A4ggwXX…",
+  "photo": "https://cdn1.telesco.pe/file/V2Ybievag1oXQoy9nDXTt8quS-PBijoFO4pTQyy_J2nIF8oeMOYw1CUxIw1sT9zVc1gY85-kwk5HT1GrczILdrN7RGAznwMIvx0FOYTMOUB17rkN6xY0J_41pq0DYHeWkj9zd0KeFLHWSFKE89tXDf9mMN020OIR5KEcnawA7KqQ7aB_HMJqxiNq0oy7GzfIR3WfPakNX0W-zhJ46xW…",
   "avatarUrl": "<hidden in this sample>",
   "isScam": false,
   "isFake": false,
   "latestPostId": 460,
   "latestPostDate": "2026-08-26T19:12:34+00:00",
   "input": "telegram",
-  "scrapedAt": "2026-12-17T16:08:52+00:00"
+  "scrapedAt": "2026-12-18T16:08:09+00:00"
 }
 ```
 

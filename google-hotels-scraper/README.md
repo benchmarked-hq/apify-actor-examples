@@ -40,145 +40,146 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "name": "Hôtel d'Orsay",
-  "entityId": "ChgI2ajtweSK7ZPpARoLL2cvMXR2M21fZnAQAQ",
-  "googleHotelId": "10647658413095380113",
-  "featureId": "0x47e66e2b387f7fbb:0xe927b456483b5459",
-  "latitude": 48.860389,
-  "longitude": 2.323112,
+  "name": "Hotel Mercure Paris Saint-Ouen",
+  "entityId": "ChkI1Zi7lM318-AEGg0vZy8xMWM2dzI2OXNiEAE",
+  "googleHotelId": "7145814205116490493",
+  "featureId": "0x47e66efc0efaab1f:0x4c1cfacd28ecc55",
+  "latitude": 48.9025847,
+  "longitude": 2.3309496999999997,
   "hotelClass": 4,
   "hotelClassText": "4-star tourist hotel",
-  "rating": 4.8,
-  "reviewsCount": 890,
+  "rating": 4.1,
+  "reviewsCount": 2436,
   "ratingDistribution": {
-    "1": 17,
-    "2": 5,
-    "3": 14,
-    "4": 100,
-    "5": 754
+    "1": 169,
+    "2": 79,
+    "3": 266,
+    "4": 652,
+    "5": 1270
   },
   "checkInTime": "2:00 PM",
   "checkOutTime": "12:00 PM",
-  "description": "Sophisticated hotel in 2 buildings from the 18th-century, offering polished rooms with free Wi-Fi.",
-  "thumbnail": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAAbIYsjJo1leaF0zmvbNUCQjyhO0oDd3Ospva9obflQcIL4vIihvcKekdUYsrZ7bkN6KUyvtPF6aq6CEFY28ZonTylD8zYMLeo9EJBJkGOR2AMXEQy9nL-OA6VU2tX61Tyvc9EQ5WOqjZPF-pgR-koVhVaI-dKkFwNkUgU94ujN3W8XPRifyCUnaq4aQw…",
+  "description": "Straightforward rooms in a relaxed hotel featuring a weekday restaurant, a bar & a gym.",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WghyCn8HHaGESRtLQwIqxoF6dsp3nJ0f9uyPW5eQgs8EY7koC8rNnCe4AMTwd7ETpGfSAFeJ1jHbUFrC2_z0U-rWTlzd7bKxm5Ay914zg7iHx0Huf4D6Hu03LJ67zxRknuAMOP-7A=s150-w92-h150-n-k-no",
   "countryCode": "FR",
-  "address": "93 Rue de Lille, 75007 Paris, France",
+  "address": "115 Av. Gabriel Péri, 93400 Saint-Ouen-sur-Seine, France",
   "phone": "<hidden in this sample>",
-  "website": "https://www.esprit-de-france.com/fr/hotels/hotel-d-orsay?utm_source=google&utm_medium=gmb&utm_campaign=fiche",
+  "website": "https://all.accor.com/lien_externe.svlt?goto=fiche_hotel&code_hotel=A780&merchantid=seo-maps-FR-A780&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
   "isVacationRental": false,
   "images": [
-    "https://lh3.googleusercontent.com/grass-proxy/AJKnRAAbIYsjJo1leaF0zmvbNUCQjyhO0oDd3Ospva9obflQcIL4vIihvcKekdUYsrZ7bkN6KUyvtPF6aq6CEFY28ZonTylD8zYMLeo9EJBJkGOR2AMXEQy9nL-OA6VU2tX61Tyvc9EQ5WOqjZPF-pgR-koVhVaI-dKkFwNkUgU94ujN3W8XPRifyCUnaq4aQw…",
-    "https://lh3.googleusercontent.com/grass-cs/AL4_8Whlgbp4PvbaTMuYsljs9dvYhit2NyGQg36Cp7k4fId9kexwR1lyyjVN1eE0UNb-OM7WKKaRY6xAbOz3a0wvu8PNRe_sWPFxXkg2fcjdo35Hx82P6jHPmvvmIlu0cZfMT_2a8nSZ6SBHGnvJ=s287-w287-h192-n-k-no-v1",
-    "https://lh3.googleusercontent.com/grass-proxy/AJKnRACvBPDtJXFvZPwa1ZCTmQaVGU9xQpnGx-XDxbRLBebUXtx3t_VcN6u9PfIlwN1IVKS9SKLXyDHYsT5B9hFntc03aKfhjWctTivL3EtXbkstnlFxlUbnWQ3QHS1tv_Van5QuJuYr7762BRmvD-puUcuF_8WkLbybSV12L4FzoochfjuqYyOhTIl18aw-Ri…"
+    "https://lh3.googleusercontent.com/grass-cs/AL4_8WghyCn8HHaGESRtLQwIqxoF6dsp3nJ0f9uyPW5eQgs8EY7koC8rNnCe4AMTwd7ETpGfSAFeJ1jHbUFrC2_z0U-rWTlzd7bKxm5Ay914zg7iHx0Huf4D6Hu03LJ67zxRknuAMOP-7A=s287-w287-h192-n-k-no-v1",
+    "https://lh3.googleusercontent.com/grass-cs/AL4_8WjoQe9FBKWi_eU1iCx7yttIQ3qGreuVBvuZrsei_D7oc_D_LoeyLj_dZSMO1o5JGrR75Pj01p902yt0kcdqNs9WlaATwDiZt5rDl-VwcWgeQoWhsM7mRo0lYIO4ruVvOEIrueayukUGhX-M=s287-w287-h192-n-k-no-v1",
+    "https://lh3.googleusercontent.com/grass-cs/AL4_8WjijZJs20fEfQrtbbdV4yfdW0IaklGfDabBShBNIBLsyaSizgkEgvBPjNEvIUrgj0mOFWLVAzxJey55rmpP8HVZi5O4J_j8Ynoop03N2VHDojldxuuDkhrFYvXXy3mYCxyWovNopoN9hdU=s287-w287-h192-n-k-no-v1"
   ],
-  "deal": null,
-  "dealPercentBelowUsual": null,
-  "isGreatDeal": null,
-  "lowestPriceWithTaxesText": "$243",
-  "lowestTotalPriceWithTaxes": 486.81,
-  "taxesAndFees": 77.14,
+  "deal": "23% less than usual",
+  "dealPercentBelowUsual": 23,
+  "isGreatDeal": false,
+  "lowestPriceWithTaxesText": "$80",
+  "lowestTotalPriceWithTaxes": 159.26,
+  "taxesAndFees": 34.72,
   "reviewAspects": [
     {
       "aspect": "Service",
-      "mentions": 185,
-      "positive": 177,
-      "negative": 5
-    },
-    {
-      "aspect": "Location",
-      "mentions": 159,
-      "positive": 149,
-      "negative": 4
+      "mentions": 109,
+      "positive": 80,
+      "negative": 24
     },
     {
       "aspect": "Property",
-      "mentions": 175,
-      "positive": 164,
+      "mentions": 100,
+      "positive": 66,
+      "negative": 21
+    },
+    {
+      "aspect": "Breakfast",
+      "mentions": 50,
+      "positive": 34,
       "negative": 8
     }
   ],
   "nearbyPlaces": [
     {
-      "name": "Musée d'Orsay",
-      "time": "2 min"
+      "name": "Basilique du Sacré-Cœur de Montmartre",
+      "time": "13 min"
     },
     {
-      "name": "Louvre Museum",
-      "time": "8 min"
+      "name": "Montmartre",
+      "time": "17 min"
     },
     {
-      "name": "Eiffel Tower",
-      "time": "9 min"
+      "name": "Arc de Triomphe",
+      "time": "13 min"
     }
   ],
-  "lowestPricePerNight": 204.84,
-  "lowestPriceText": "$205",
+  "lowestPricePerNight": 62.27,
+  "lowestPriceText": "$62",
   "currency": "USD",
-  "placeId": "ChIJu39_OCtu5kcRWVQ7SFa0J-k",
+  "placeId": "ChIJH6v6Dvxu5kcRVcyO0qzPwQQ",
   "prices": [
     {
-      "provider": "Tripadvisor.com",
-      "pricePerNight": 204.84,
-      "totalPrice": 409.67,
-      "pricePerNightText": "$205",
-      "totalPriceText": "$410",
-      "pricePerNightWithTaxes": 243.41,
-      "totalPriceWithTaxes": 486.81,
-      "isOfficialSite": false,
-      "url": "https://www.tripadvisor.com/HotelHighlight?detail=235593&m=66081&staydates=2027_01_07_2027_01_09&uguests=1_2_&supdv=desktop&supbl=localuniversal&supkl=default&supuc=US&supul=en&supia=0&supip=0&supmb=BcFtu4vY2yE01N9sL5z8PM3lySFcmw6n1yB9Ao3Es…"
-    },
-    {
       "provider": "Vio.com",
-      "pricePerNight": 208.67,
-      "totalPrice": 417.34,
-      "pricePerNightText": "$209",
-      "totalPriceText": "$417",
-      "pricePerNightWithTaxes": 247.09,
-      "totalPriceWithTaxes": 494.19,
+      "pricePerNight": 62.27,
+      "totalPrice": 124.54,
+      "pricePerNightText": "$62",
+      "totalPriceText": "$125",
+      "pricePerNightWithTaxes": 79.63,
+      "totalPriceWithTaxes": 159.26,
       "isOfficialSite": false,
-      "url": "https://deals.vio.com/?sig=73aca13c7f952d2641c156f3e69125e1eb497c325f122828ee5aa8797168b9a12d32303331333438363233&turl=https%3A%2F%2Fwww.vio.com%2FHotel%2FSearch%3FcheckIn%3D2027-01-07%26checkOut%3D2027-01-09%26currency%3DUSD%26forceCurrenc…"
+      "url": "https://deals.vio.com/?sig=73aca13c7f952d2641c156f3e69125e1eb497c325f122828ee5aa8797168b9a12d32303331333438363233&turl=https%3A%2F%2Fwww.vio.com%2FHotel%2FSearch%3FcheckIn%3D2027-01-08%26checkOut%3D2027-01-10%26currency%3DUSD%26forceCurrenc…"
     },
     {
-      "provider": "goseek.com",
-      "pricePerNight": 208.67,
-      "totalPrice": 417.34,
-      "pricePerNightText": "$209",
-      "totalPriceText": "$417",
-      "pricePerNightWithTaxes": 247.09,
-      "totalPriceWithTaxes": 494.19,
+      "provider": "dealbase.com",
+      "pricePerNight": 62.27,
+      "totalPrice": 124.54,
+      "pricePerNightText": "$62",
+      "totalPriceText": "$125",
+      "pricePerNightWithTaxes": 79.63,
+      "totalPriceWithTaxes": 159.26,
       "isOfficialSite": false,
-      "url": "https://deals.goseek.com/?sig=34c47a49c3e8320dca5a5dda0da2a460c1bc23afde972e2894a4ff0b6052fb53383131303836353931&turl=https%3A%2F%2Fwww.goseek.com%2FHotel%2FSearch%3FcheckIn%3D2027-01-07%26checkOut%3D2027-01-09%26currency%3DUSD%26forceCurre…"
+      "url": "https://deals.dealbase.com/?sig=d24b78db5ff27b2a7633c125e8c1eb65fcdd29bfbe8d2468da3702f8e475011131373338383435313339&turl=https%3A%2F%2Fwww.dealbase.com%2FHotel%2FSearch%3FcheckIn%3D2027-01-08%26checkOut%3D2027-01-10%26currency%3DUSD%26forc…"
+    },
+    {
+      "provider": "Super.com",
+      "pricePerNight": 73.37,
+      "totalPrice": 146.74,
+      "pricePerNightText": "$73",
+      "totalPriceText": "$147",
+      "pricePerNightWithTaxes": 79,
+      "totalPriceWithTaxes": 157.99,
+      "isOfficialSite": false,
+      "url": "https://www.super.com/travel/transition/?data=price=105.42%26total_price=115.96%26retail_price=157.02%26retail_total_price=172.72%26surcharge=31.99%26request_id=13633031058720049152%26ps=22273116%26pb=0-slAkZlDjP06IhVxwa_7G23p3feIC79ImTdc3c…"
     }
   ],
-  "providersCount": 21,
-  "cheapestProvider": "Tripadvisor.com",
-  "cheapestPrice": 204.84,
-  "cheapestTotalPrice": 409.67,
+  "providersCount": 25,
+  "cheapestProvider": "Vio.com",
+  "cheapestPrice": 62.27,
+  "cheapestTotalPrice": 124.54,
   "amenities": [
-    "If you'd prefer to slowly wake up in the privacy of your room, opt for our continental breakfast room service."
+    "Enjoy local produce at the buffet breakfast and a Boutique Gourmande for snacks.",
+    "Pets allowed Additional charge"
   ],
-  "about": "Comprised of 2 stately 18th-century buildings, this refined, upscale hotel is 2 minutes' walk from Musée d'Orsay, 3 minutes' walk from the Assemblée National metro stop and 1.1 km from the Musée du Louvre. Sophisticated rooms feature satell…",
+  "about": "Set among shops and eateries on a tree-lined commercial street, this informal hotel is a 5-minute walk from a metro station and a 13-minute walk from Saint-Ouen flea market. The straightforward rooms come with free Wi-Fi, marble bathrooms a…",
   "otherRatings": [
     {
-      "source": "Tripadvisor",
-      "rating": 4.7,
+      "source": "all.accor.com",
+      "rating": 4.1,
       "maxRating": 5,
-      "reviewsCount": 1627
+      "reviewsCount": 1501
     },
     {
-      "source": "Tripadvisor",
-      "rating": 5,
+      "source": "Trip.com",
+      "rating": 4.1,
       "maxRating": 5,
-      "reviewsCount": 1
+      "reviewsCount": 88
     }
   ],
-  "checkIn": "2027-01-07",
-  "checkOut": "2027-01-09",
+  "checkIn": "2027-01-08",
+  "checkOut": "2027-01-10",
   "nights": 2,
   "adults": 2,
   "searchLocation": "Paris",
-  "googleUrl": "https://www.google.com/travel/hotels/entity/ChgI2ajtweSK7ZPpARoLL2cvMXR2M21fZnAQAQ/prices?hl=en-US&gl=us&ts=CAESCgoCCAMKAggDEAAaIAoCGgASGhIUCgcI6w8QARgHEgcI6w8QARgJGAIyAhAAKgkKBToDVVNEGgA",
-  "scrapedAt": "2026-12-17T16:04:48Z"
+  "googleUrl": "https://www.google.com/travel/hotels/entity/ChkI1Zi7lM318-AEGg0vZy8xMWM2dzI2OXNiEAE/prices?hl=en-US&gl=us&ts=CAESCgoCCAMKAggDEAAaIAoCGgASGhIUCgcI6w8QARgIEgcI6w8QARgKGAIyAhAAKgkKBToDVVNEGgA",
+  "scrapedAt": "2026-12-18T16:03:45Z"
 }
 ```
 

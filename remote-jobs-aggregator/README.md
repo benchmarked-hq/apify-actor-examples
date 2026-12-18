@@ -38,39 +38,39 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
 
 ```json
 {
-  "title": "Principal Technical Support Engineer",
-  "company": "Red Hat",
+  "title": "Senior Product Manager - AI Services",
+  "company": "CDW",
   "source": "Remote OK",
   "sourceId": "remoteok",
-  "jobKey": "redhat|principaltechnicalsupportengineer",
-  "url": "https://remoteOK.com/remote-jobs/remote-principal-technical-support-engineer-red-hat-1139062",
-  "applyUrl": "https://remoteOK.com/remote-jobs/remote-principal-technical-support-engineer-red-hat-1139062",
-  "location": "Asia",
+  "jobKey": "cdw|seniorproductmanageraiservices",
+  "url": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-ai-services-cdw-1139108",
+  "applyUrl": "https://remoteOK.com/remote-jobs/remote-senior-product-manager-ai-services-cdw-1139108",
+  "location": "US Only",
   "locationRestrictions": [],
   "timezoneRestrictions": [],
   "worldwide": false,
   "jobType": null,
   "employmentType": null,
   "seniority": null,
-  "experienceLevel": "lead",
+  "experienceLevel": "senior",
   "category": null,
-  "categoryNormalized": "customer-support",
+  "categoryNormalized": "data",
   "tags": [
-    "customer support"
+    "product"
   ],
   "salaryMin": null,
   "salaryMax": null,
   "salaryCurrency": null,
   "salaryPeriod": null,
-  "postedAt": "2026-12-16T14:40:08.000Z",
+  "postedAt": "2026-12-17T14:00:07.000Z",
   "expiresAt": null,
   "companyLogo": null,
   "companyWebsite": null,
   "companyProfileUrl": null,
-  "contactEmail": "<hidden in this sample>",
+  "contactEmail": null,
   "excerpt": null,
-  "description": "About the Job:\n\nAs an L3 Care Engineer, you will be responsible for the performance, availability and reliability of our cloud-based services and underlying infrastructure, acting as a critical technical subject matter expert. You will lead…",
-  "descriptionHtml": "<p><br /><br /></p><p><b>About the Job:</b><br /><br />As an L3 Care Engineer, you will be responsible for the performance, availability and reliability of our cloud-based services and underlying infrastructure, acting as a critical technic…",
+  "description": "The Sr. Product Manager position involves being responsible for leading the activities surrounding the business analysis, product development, product management, sales enablement and financial success of AI services, including CDW's first-…",
+  "descriptionHtml": "<p>The Sr. Product Manager position involves being responsible for leading the activities surrounding the business analysis, product development, product management, sales enablement and financial success of AI services, including CDW's fir…",
   "matchedKeywords": [],
   "searchQuery": null,
   "searchSources": [
@@ -78,8 +78,8 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   ],
   "alsoOn": [],
   "attribution": "Job from Remote OK (https://remoteok.com). Link back to the job URL when you show it.",
-  "sourceJobId": "1139062",
-  "scrapedAt": "2026-12-17T16:06:48.466Z"
+  "sourceJobId": "1139108",
+  "scrapedAt": "2026-12-18T16:05:58.296Z"
 }
 ```
 

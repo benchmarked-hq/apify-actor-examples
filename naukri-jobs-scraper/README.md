@@ -69,7 +69,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "descriptionSnippet": "The ideal candidate should have strong problem-solving skills and a good understanding of software development and backend architecture. . Disclaimer: This job posting has been aggregated from external source",
   "postedAt": "2026-12-17T11:58:04.000Z",
   "postedTimestamp": 1797508684000,
-  "postedLabel": "Few Hours Ago",
+  "postedLabel": "1 Day Ago",
   "jobUrl": "https://www.naukri.com/job-listings-python-developer-novisync-solutions-india-private-limited-bengaluru-0-to-2-years-171226500274",
   "applyType": "company_site",
   "applyUrl": "https://novisync.com/about/careers/",
@@ -86,7 +86,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "source": "crawled",
   "searchKeyword": "python developer",
   "searchLocation": null,
-  "scrapedAt": "2026-12-17T16:05:53.243Z"
+  "scrapedAt": "2026-12-18T16:04:52.689Z"
 }
 ```
 

@@ -46,10 +46,10 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "name": "Hyatt Grand Central New York",
   "url": "https://www.tripadvisor.com/Hotel_Review-g60763-d93450-Reviews-Hyatt_Grand_Central_New_York-New_York_City_New_York.html",
   "rating": 3.5,
-  "reviewCount": 15102,
-  "reviewsInLanguage": 12863,
-  "ranking": "#419 of 533 hotels in New York City",
-  "rankingPosition": 419,
+  "reviewCount": 15107,
+  "reviewsInLanguage": 12867,
+  "ranking": "#418 of 533 hotels in New York City",
+  "rankingPosition": 418,
   "rankingTotal": 533,
   "address": "109 East 42nd Street Grand Central Terminal, New York City, NY 10017-8500",
   "city": "New York City",
@@ -66,9 +66,9 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   "ratingHistogram": {
     "1": 1686,
     "2": 1718,
-    "3": 2963,
-    "4": 4341,
-    "5": 4394
+    "3": 2964,
+    "4": 4342,
+    "5": 4397
   },
   "subRatings": {
     "activities_and_gym": 3.4,
@@ -81,7 +81,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
     "sleep": 3.9,
     "value": 3.4
   },
-  "photoCount": 4101,
+  "photoCount": 4102,
   "description": "Located in the heart of midtown Manhattan, elevate your stay at Hyatt Grand Central New York, the only hotel connected to the majesty and advantages of Grand Central Terminal. Our 42nd Street location places you within walking distance to t…",
   "cuisines": null,
   "diets": null,
@@ -94,7 +94,7 @@ One row from a real run. More rows: [`sample-output.json`](sample-output.json). 
   ],
   "hotelClass": 3,
   "priceMin": 220,
-  "priceMax": 749,
+  "priceMax": 745,
   "priceCurrency": "$",
   "neighborhoods": [
     "Manhattan",
